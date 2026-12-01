@@ -1,0 +1,144 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2011 AllBinary 
+// * 
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// * 
+// * Created By: Travis Berthelot 
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.emulator.device
+// jclass TrueTypeFontUtil extends TrueTypeFontUtilBase
+// jfield TrueTypeFontUtil fontImage
+$TrueTypeFontUtil__sinit = 0;
+$TrueTypeFontUtil__sv_instance = 0;
+function TrueTypeFontUtil__sget_instance() {
+    TrueTypeFontUtil__clinit();
+    return $TrueTypeFontUtil__sv_instance;
+    return 0;
+}
+function TrueTypeFontUtil__sset_instance(%v) {
+    TrueTypeFontUtil__clinit();
+    $TrueTypeFontUtil__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function TrueTypeFontUtil__clinit() {
+    if (($TrueTypeFontUtil__sinit != 0)) {
+        return 0;
+    }
+    $TrueTypeFontUtil__sinit = 1;
+    TrueTypeFontUtilBase__clinit();
+    $TrueTypeFontUtil__sv_instance = TrueTypeFontUtil__new_0();
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__initFields(%this_v) {
+    TrueTypeFontUtil__uset_fontImage(%this_v, OpenGLESImage__sget_NULL_OPENGL_IMAGE());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__s_getInstance_0() {
+    TrueTypeFontUtil__clinit();
+    return TrueTypeFontUtil__sget_instance();
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__init_0(%this_v) {
+    TrueTypeFontUtilBase__init_1(%this_v, 1);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    TrueTypeFontUtil__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__new_0() {
+    %this_v = "";
+    TrueTypeFontUtil__clinit();
+    %this_v = jnew($jcid_TrueTypeFontUtil, $jsize_TrueTypeFontUtil);
+    TrueTypeFontUtil__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function TrueTypeFontUtil__m_getAsTextureSize_1__pI(%this_v, %p_textureSize) {
+    %l_textureSize = "";
+    %l_textureSize = %p_textureSize;
+    jthrow(RuntimeException__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__m_getCellSize_1__pI(%this_v, %p_cellSize) {
+    %l_cellSize = "";
+    %l_cellSize = %p_cellSize;
+    jthrow(RuntimeException__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(%this_v, %p_filename, %p_fontSize, %p_cellSize, %p_basicColor) {
+    %l_filename = "";
+    %l_fontSize = "";
+    %l_cellSize = "";
+    %l_basicColor = "";
+    %l_filename = %p_filename;
+    %l_fontSize = %p_fontSize;
+    %l_cellSize = %p_cellSize;
+    %l_basicColor = %p_basicColor;
+    jthrow(RuntimeException__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(%this_v) {
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(%this_v, %p_gl, %p_filename, %p_cellSize, %p_basicColor) {
+    %l_gl = "";
+    %l_filename = "";
+    %l_cellSize = "";
+    %l_basicColor = "";
+    %l_gl = %p_gl;
+    %l_filename = %p_filename;
+    %l_cellSize = %p_cellSize;
+    %l_basicColor = %p_basicColor;
+    jthrow(RuntimeException__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__m_getFontWidths_2__pSI(%this_v, %p_filename, %p_fontSize) {
+    %l_filename = "";
+    %l_fontSize = "";
+    %l_filename = %p_filename;
+    %l_fontSize = %p_fontSize;
+    jthrow(RuntimeException__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

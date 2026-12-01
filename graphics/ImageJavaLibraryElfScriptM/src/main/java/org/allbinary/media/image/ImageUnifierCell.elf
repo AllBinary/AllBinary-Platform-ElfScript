@@ -1,0 +1,89 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.image
+// jclass ImageUnifierCell extends Object
+// jfield ImageUnifierCell width height
+$ImageUnifierCell__sinit = 0;
+function ImageUnifierCell__clinit() {
+    if (($ImageUnifierCell__sinit != 0)) {
+        return 0;
+    }
+    $ImageUnifierCell__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function ImageUnifierCell__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function ImageUnifierCell__init_2(%this_v, %p_width, %p_height) {
+    %l_width = "";
+    %l_height = "";
+    %l_width = %p_width;
+    %l_height = %p_height;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ImageUnifierCell__initFields(%this_v);
+    jm_setWidth_1__hO(%this_v, %l_width);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_setHeight_1__hO(%this_v, %l_height);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ImageUnifierCell__new_2(%p_width, %p_height) {
+    %this_v = "";
+    ImageUnifierCell__clinit();
+    %this_v = jnew($jcid_ImageUnifierCell, $jsize_ImageUnifierCell);
+    ImageUnifierCell__init_2(%this_v, %p_width, %p_height);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function ImageUnifierCell__m_getWidth_0(%this_v) {
+    return ImageUnifierCell__uget_width(%this_v);
+    return 0;
+    return 0;
+}
+function ImageUnifierCell__m_setWidth_1__pO(%this_v, %p_width) {
+    %l_width = "";
+    %l_width = %p_width;
+    ImageUnifierCell__uset_width(%this_v, %l_width);
+    return 0;
+    return 0;
+}
+function ImageUnifierCell__m_getHeight_0(%this_v) {
+    return ImageUnifierCell__uget_height(%this_v);
+    return 0;
+    return 0;
+}
+function ImageUnifierCell__m_setHeight_1__pO(%this_v, %p_height) {
+    %l_height = "";
+    %l_height = %p_height;
+    ImageUnifierCell__uset_height(%this_v, %l_height);
+    return 0;
+    return 0;
+}
+

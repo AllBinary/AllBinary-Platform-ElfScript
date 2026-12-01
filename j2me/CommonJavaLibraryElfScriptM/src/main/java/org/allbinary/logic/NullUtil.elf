@@ -1,0 +1,111 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic
+// jclass NullUtil extends Object
+// jfield NullUtil NULL_OBJECT NULL_CLASS NULL_OBJECT_ARRAY NULL_CHAR_ARRAY NULL_BYTE_ARRAY NULL_SHORT_ARRAY_ARRAY NULL_INT_ARRAY NULL_INT_ARRAY_ARRAY NULL_INT_ARRAY_ARRAY_ARRAY NULL_FLOAT_ARRAY
+$NullUtil__sinit = 0;
+$NullUtil__sv_instance = 0;
+function NullUtil__sget_instance() {
+    NullUtil__clinit();
+    return $NullUtil__sv_instance;
+    return 0;
+}
+function NullUtil__sset_instance(%v) {
+    NullUtil__clinit();
+    $NullUtil__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function NullUtil__clinit() {
+    if (($NullUtil__sinit != 0)) {
+        return 0;
+    }
+    $NullUtil__sinit = 1;
+    Object__clinit();
+    $NullUtil__sv_instance = NullUtil__new_0();
+    return 0;
+    return 0;
+}
+function NullUtil__initFields(%this_v) {
+    NullUtil__uset_NULL_OBJECT(%this_v, Object__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    NullUtil__uset_NULL_CLASS(%this_v, jr_classNameOf(NullUtil__uget_NULL_OBJECT(%this_v)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    NullUtil__uset_NULL_OBJECT_ARRAY(%this_v, jr_newArray(0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    NullUtil__uset_NULL_CHAR_ARRAY(%this_v, jr_newArray(0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    NullUtil__uset_NULL_BYTE_ARRAY(%this_v, jr_newArray(0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    NullUtil__uset_NULL_SHORT_ARRAY_ARRAY(%this_v, jr_newArray2(0, 0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    NullUtil__uset_NULL_INT_ARRAY(%this_v, jr_newArray(0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    NullUtil__uset_NULL_INT_ARRAY_ARRAY(%this_v, jr_newArray2(0, 0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    NullUtil__uset_NULL_INT_ARRAY_ARRAY_ARRAY(%this_v, jr_newArray3(0, 0, 0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    NullUtil__uset_NULL_FLOAT_ARRAY(%this_v, jr_newArray(0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function NullUtil__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return NullUtil__initFields(%this_v);
+    return 0;
+}
+function NullUtil__new_0() {
+    %this_v = "";
+    NullUtil__clinit();
+    %this_v = jnew($jcid_NullUtil, $jsize_NullUtil);
+    NullUtil__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function NullUtil__s_getInstance_0() {
+    NullUtil__clinit();
+    return NullUtil__sget_instance();
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,91 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.bounds
+// jclass LayerBounds extends Object implements BoundsChangeEventListener
+// jfield LayerBounds logUtil rectangle
+$LayerBounds__sinit = 0;
+function LayerBounds__clinit() {
+    if (($LayerBounds__sinit != 0)) {
+        return 0;
+    }
+    $LayerBounds__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function LayerBounds__initFields(%this_v) {
+    LayerBounds__uset_logUtil(%this_v, LogUtil__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function LayerBounds__init_1(%this_v, %p_rectangle) {
+    %l_rectangle = "";
+    %l_rectangle = %p_rectangle;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    LayerBounds__initFields(%this_v);
+    LayerBounds__uset_rectangle(%this_v, %l_rectangle);
+    return 0;
+    return 0;
+}
+function LayerBounds__new_1(%p_rectangle) {
+    %this_v = "";
+    LayerBounds__clinit();
+    %this_v = jnew($jcid_LayerBounds, $jsize_LayerBounds);
+    LayerBounds__init_1(%this_v, %p_rectangle);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function LayerBounds__m_getRectangleP_0(%this_v) {
+    return LayerBounds__uget_rectangle(%this_v);
+    return 0;
+    return 0;
+}
+function LayerBounds__m_visit_1__pO(%this_v, %p_boundsVisitorInterface) {
+    %l_boundsVisitorInterface = "";
+    %l_boundsVisitorInterface = %p_boundsVisitorInterface;
+    return 0;
+    return 0;
+}
+function LayerBounds__m_onEvent_1__pO(%this_v, %p_eventObject) {
+    %l_eventObject = "";
+    %l_eventObject = %p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function LayerBounds__m_onBoundsChangeEvent_1__pO(%this_v, %p_boundsChangeEvent) {
+    %l_boundsChangeEvent = "";
+    %l_boundsChangeEvent = %p_boundsChangeEvent;
+    LayerBounds__uset_rectangle(%this_v, jm_getRectangle_0(%l_boundsChangeEvent));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

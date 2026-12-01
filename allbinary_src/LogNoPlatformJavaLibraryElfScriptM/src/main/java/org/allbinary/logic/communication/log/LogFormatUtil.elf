@@ -1,0 +1,111 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.log
+// jclass LogFormatUtil extends Object
+$LogFormatUtil__sinit = 0;
+$LogFormatUtil__sv_instance = 0;
+function LogFormatUtil__sget_instance() {
+    LogFormatUtil__clinit();
+    return $LogFormatUtil__sv_instance;
+    return 0;
+}
+function LogFormatUtil__sset_instance(%v) {
+    LogFormatUtil__clinit();
+    $LogFormatUtil__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function LogFormatUtil__clinit() {
+    if (($LogFormatUtil__sinit != 0)) {
+        return 0;
+    }
+    $LogFormatUtil__sinit = 1;
+    Object__clinit();
+    $LogFormatUtil__sv_instance = LogFormatUtil__new_0();
+    return 0;
+    return 0;
+}
+function LogFormatUtil__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function LogFormatUtil__s_getInstance_0() {
+    LogFormatUtil__clinit();
+    return LogFormatUtil__sget_instance();
+    return 0;
+    return 0;
+}
+function LogFormatUtil__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    LogFormatUtil__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function LogFormatUtil__new_0() {
+    %this_v = "";
+    LogFormatUtil__clinit();
+    %this_v = jnew($jcid_LogFormatUtil, $jsize_LogFormatUtil);
+    LogFormatUtil__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function LogFormatUtil__m_get_4__pSSSO(%this_v, %p_className, %p_functionName, %p_specialMessage, %p_exception) {
+    %l_className = "";
+    %l_functionName = "";
+    %l_specialMessage = "";
+    %l_exception = "";
+    %l_className = %p_className;
+    %l_functionName = %p_functionName;
+    %l_specialMessage = %p_specialMessage;
+    %l_exception = %p_exception;
+    jthrow(RuntimeException__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function LogFormatUtil__m_getS_3__pSSS(%this_v, %p_className, %p_functionName, %p_specialMessage) {
+    %l_className = "";
+    %l_functionName = "";
+    %l_specialMessage = "";
+    %l_className = %p_className;
+    %l_functionName = %p_functionName;
+    %l_specialMessage = %p_specialMessage;
+    jthrow(RuntimeException__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function LogFormatUtil__m_getO_1__pO(%this_v, %p_exception) {
+    %l_exception = "";
+    %l_exception = %p_exception;
+    jthrow(RuntimeException__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

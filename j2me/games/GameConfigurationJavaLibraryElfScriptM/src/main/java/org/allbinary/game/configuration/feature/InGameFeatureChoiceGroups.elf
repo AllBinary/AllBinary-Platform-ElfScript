@@ -1,0 +1,112 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.configuration.feature
+// jclass InGameFeatureChoiceGroups extends Object
+// jfield InGameFeatureChoiceGroups hashtable
+$InGameFeatureChoiceGroups__sinit = 0;
+$InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = 0;
+function InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive() {
+    InGameFeatureChoiceGroups__clinit();
+    return $InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive;
+    return 0;
+}
+function InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsExclusive(%v) {
+    InGameFeatureChoiceGroups__clinit();
+    $InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = %v;
+    return %v;
+    return 0;
+}
+$InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = 0;
+function InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple() {
+    InGameFeatureChoiceGroups__clinit();
+    return $InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple;
+    return 0;
+}
+function InGameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple(%v) {
+    InGameFeatureChoiceGroups__clinit();
+    $InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = %v;
+    return %v;
+    return 0;
+}
+function InGameFeatureChoiceGroups__clinit() {
+    if (($InGameFeatureChoiceGroups__sinit != 0)) {
+        return 0;
+    }
+    $InGameFeatureChoiceGroups__sinit = 1;
+    Object__clinit();
+    $InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = InGameFeatureChoiceGroups__new_0();
+    $InGameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = InGameFeatureChoiceGroups__new_0();
+    return 0;
+    return 0;
+}
+function InGameFeatureChoiceGroups__initFields(%this_v) {
+    InGameFeatureChoiceGroups__uset_hashtable(%this_v, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function InGameFeatureChoiceGroups__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    InGameFeatureChoiceGroups__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function InGameFeatureChoiceGroups__new_0() {
+    %this_v = "";
+    InGameFeatureChoiceGroups__clinit();
+    %this_v = jnew($jcid_InGameFeatureChoiceGroups, $jsize_InGameFeatureChoiceGroups);
+    InGameFeatureChoiceGroups__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function InGameFeatureChoiceGroups__s_getExclusiveInstance_0() {
+    InGameFeatureChoiceGroups__clinit();
+    return InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive();
+    return 0;
+    return 0;
+}
+function InGameFeatureChoiceGroups__s_getMultipleInstance_0() {
+    InGameFeatureChoiceGroups__clinit();
+    return InGameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple();
+    return 0;
+    return 0;
+}
+function InGameFeatureChoiceGroups__m_get_0(%this_v) {
+    return InGameFeatureChoiceGroups__uget_hashtable(%this_v);
+    return 0;
+    return 0;
+}
+function InGameFeatureChoiceGroups__m_add_2__pSO(%this_v, %p_name, %p_list) {
+    %l_name = "";
+    %l_list = "";
+    %l_name = %p_name;
+    %l_list = %p_list;
+    jm_put_2__hSO(InGameFeatureChoiceGroups__uget_hashtable(%this_v), %l_name, %l_list);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

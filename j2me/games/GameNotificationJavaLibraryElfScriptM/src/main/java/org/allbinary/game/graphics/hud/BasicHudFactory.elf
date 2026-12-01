@@ -1,0 +1,114 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.graphics.hud
+// jclass BasicHudFactory extends Object
+// jfield BasicHudFactory DIRECTION_EXCEPTION VERTICAL HORIZONTAL BOTTOMLEFT BOTTOMRIGHT TOPLEFT TOPRIGHT BOTTOMCENTER TOPCENTER ABSOLUTE
+$BasicHudFactory__sinit = 0;
+$BasicHudFactory__sv_instance = 0;
+function BasicHudFactory__sget_instance() {
+    BasicHudFactory__clinit();
+    return $BasicHudFactory__sv_instance;
+    return 0;
+}
+function BasicHudFactory__sset_instance(%v) {
+    BasicHudFactory__clinit();
+    $BasicHudFactory__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function BasicHudFactory__clinit() {
+    if (($BasicHudFactory__sinit != 0)) {
+        return 0;
+    }
+    $BasicHudFactory__sinit = 1;
+    Object__clinit();
+    $BasicHudFactory__sv_instance = BasicHudFactory__new_0();
+    return 0;
+    return 0;
+}
+function BasicHudFactory__initFields(%this_v) {
+    BasicHudFactory__uset_DIRECTION_EXCEPTION(%this_v, jr_str(jr_lit("jls_56396be42536bc25")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BasicHudFactory__uset_VERTICAL(%this_v, 0);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BasicHudFactory__uset_HORIZONTAL(%this_v, 1);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BasicHudFactory__uset_BOTTOMLEFT(%this_v, 0);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BasicHudFactory__uset_BOTTOMRIGHT(%this_v, 1);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BasicHudFactory__uset_TOPLEFT(%this_v, 2);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BasicHudFactory__uset_TOPRIGHT(%this_v, 3);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BasicHudFactory__uset_BOTTOMCENTER(%this_v, 4);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BasicHudFactory__uset_TOPCENTER(%this_v, 5);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BasicHudFactory__uset_ABSOLUTE(%this_v, 6);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function BasicHudFactory__s_getInstance_0() {
+    BasicHudFactory__clinit();
+    return BasicHudFactory__sget_instance();
+    return 0;
+    return 0;
+}
+function BasicHudFactory__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BasicHudFactory__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function BasicHudFactory__new_0() {
+    %this_v = "";
+    BasicHudFactory__clinit();
+    %this_v = jnew($jcid_BasicHudFactory, $jsize_BasicHudFactory);
+    BasicHudFactory__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_56396be42536bc25 79,110,108,121,32,72,111,114,105,122,111,110,116,97,108,32,68,105,114,101,99,116,105,111,110,32,105,115,32,65,108,108,111,119,101,100,32,67,117,114,114,101,110,116,108,121
+

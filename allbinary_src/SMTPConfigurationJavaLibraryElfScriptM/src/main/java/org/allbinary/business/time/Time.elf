@@ -1,0 +1,100 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.time
+// jclass Time extends Object
+// jfield Time timeLong
+$Time__sinit = 0;
+function Time__clinit() {
+    if (($Time__sinit != 0)) {
+        return 0;
+    }
+    $Time__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function Time__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function Time__init_1(%this_v, %p_time) {
+    %l_time = "";
+    %l_time = %p_time;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    Time__initFields(%this_v);
+    Time__uset_timeLong(%this_v, Long__new_1(%l_time));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function Time__new_1(%p_time) {
+    %this_v = "";
+    Time__clinit();
+    %this_v = jnew($jcid_Time, $jsize_Time);
+    Time__init_1(%this_v, %p_time);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function Time__init_b_1(%this_v, %p_time) {
+    %l_time = "";
+    %l_time = %p_time;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    Time__initFields(%this_v);
+    Time__uset_timeLong(%this_v, Long__new_1(%l_time));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function Time__new_b_1(%p_time) {
+    %this_v = "";
+    Time__clinit();
+    %this_v = jnew($jcid_Time, $jsize_Time);
+    Time__init_b_1(%this_v, %p_time);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function Time__m_getLong_0(%this_v) {
+    return Time__uget_timeLong(%this_v);
+    return 0;
+    return 0;
+}
+function Time__m_getlong_0(%this_v) {
+    return jm_longValue_0(Time__uget_timeLong(%this_v));
+    return 0;
+    return 0;
+}
+function Time__m_toString_0(%this_v) {
+    return jm_toString_0(jm_getLong_0(%this_v));
+    return 0;
+    return 0;
+}
+

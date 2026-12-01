@@ -1,0 +1,63 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.gyro
+// jclass SingleSensorGameUpdateProcessor extends SensorGameUpdateProcessor
+$SingleSensorGameUpdateProcessor__sinit = 0;
+function SingleSensorGameUpdateProcessor__clinit() {
+    if (($SingleSensorGameUpdateProcessor__sinit != 0)) {
+        return 0;
+    }
+    $SingleSensorGameUpdateProcessor__sinit = 1;
+    SensorGameUpdateProcessor__clinit();
+    return 0;
+    return 0;
+}
+function SingleSensorGameUpdateProcessor__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function SingleSensorGameUpdateProcessor__init_0(%this_v) {
+    SensorGameUpdateProcessor__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return SingleSensorGameUpdateProcessor__initFields(%this_v);
+    return 0;
+}
+function SingleSensorGameUpdateProcessor__new_0() {
+    %this_v = "";
+    SingleSensorGameUpdateProcessor__clinit();
+    %this_v = jnew($jcid_SingleSensorGameUpdateProcessor, $jsize_SingleSensorGameUpdateProcessor);
+    SingleSensorGameUpdateProcessor__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function SingleSensorGameUpdateProcessor__m_process_1__pO(%this_v, %p_anyType) {
+    %l_anyType = "";
+    %l_anyType = %p_anyType;
+    return 0;
+    return 0;
+}
+function SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO(%this_v, %p_anyType) {
+    %l_anyType = "";
+    %l_anyType = %p_anyType;
+    return 0;
+    return 0;
+}
+

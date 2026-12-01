@@ -1,0 +1,325 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.control.search
+// jclass SearchParams extends Object
+// jfield SearchParams columnsAndSearchValues order sortBy listLength startPage endPage
+$SearchParams__sinit = 0;
+function SearchParams__clinit() {
+    if (($SearchParams__sinit != 0)) {
+        return 0;
+    }
+    $SearchParams__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function SearchParams__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function SearchParams__init_1(%this_v, %p_request) {
+    %l_request = "";
+    %l_page = "";
+    %l_index = "";
+    %l_columnName = "";
+    %l_columnValue = "";
+    %l_request = %p_request;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SearchParams__initFields(%this_v);
+    SearchParams__uset_columnsAndSearchValues(%this_v, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_setLength_1__hU(%this_v, jm_getParameter_1__hS(%l_request, SearchData__sget_LENGTH()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_setOrder_1__hU(%this_v, jm_getParameter_1__hS(%l_request, SearchData__sget_ORDER()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_page = jm_getParameter_1__hS(%l_request, SearchData__sget_PAGE());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_setStartPage_1__hS(%this_v, %l_page);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_setEndPage_1__hS(%this_v, %l_page);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_setSortBy_1__hU(%this_v, jm_getParameter_1__hS(%l_request, SearchData__sget_SORTBY()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_index = 0;
+    %l_columnName = jm_getParameter_1__hS(%l_request, jr_concat(SearchData__sget_COLUMNNAME(), jr_str(jr_lit("jls_9d7da5c980fcef16"))));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_columnValue = jm_getParameter_1__hS(%l_request, jr_concat(SearchData__sget_COLUMNVALUE(), jr_str(jr_lit("jls_9d7da5c980fcef16"))));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    while (((%l_columnName != 0) != 0)) {
+        jm_add_2__hSS(%this_v, %l_columnName, %l_columnValue);
+        if (($jexc != 0)) {
+            break;
+        }
+        %l_index = ji((%l_index + 1));
+        %l_columnName = jm_getParameter_1__hS(%l_request, jr_concat(jr_concat(jr_concat(SearchData__sget_COLUMNNAME(), jr_str(jr_lit("jls_a885273c8732bd3b"))), jr_strOfLong(%l_index)), jr_str(jr_lit("jls_d368224758b103b0"))));
+        if (($jexc != 0)) {
+            break;
+        }
+        %l_columnValue = jm_getParameter_1__hS(%l_request, jr_concat(jr_concat(jr_concat(SearchData__sget_COLUMNVALUE(), jr_str(jr_lit("jls_a885273c8732bd3b"))), jr_strOfLong(%l_index)), jr_str(jr_lit("jls_d368224758b103b0"))));
+        if (($jexc != 0)) {
+            break;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function SearchParams__new_1(%p_request) {
+    %this_v = "";
+    SearchParams__clinit();
+    %this_v = jnew($jcid_SearchParams, $jsize_SearchParams);
+    SearchParams__init_1(%this_v, %p_request);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function SearchParams__m_add_2__pSS(%this_v, %p_column, %p_value) {
+    %l_column = "";
+    %l_value = "";
+    %l_column = %p_column;
+    %l_value = %p_value;
+    jm_put_2__hSS(SearchParams__uget_columnsAndSearchValues(%this_v), %l_column, %l_value);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function SearchParams__m_setOrder_1__pS(%this_v, %p_value) {
+    %l_value = "";
+    %l_value = %p_value;
+    SearchParams__uset_order(%this_v, %l_value);
+    return 0;
+    return 0;
+}
+function SearchParams__m_setSortBy_1__pS(%this_v, %p_value) {
+    %l_value = "";
+    %l_value = %p_value;
+    SearchParams__uset_sortBy(%this_v, %l_value);
+    return 0;
+    return 0;
+}
+function SearchParams__m_setLength_1__pS(%this_v, %p_value) {
+    %l_value = "";
+    %l_value = %p_value;
+    SearchParams__uset_listLength(%this_v, %l_value);
+    return 0;
+    return 0;
+}
+function SearchParams__m_setStartPage_1__pS(%this_v, %p_value) {
+    %l_value = "";
+    %l_value = %p_value;
+    SearchParams__uset_startPage(%this_v, %l_value);
+    return 0;
+    return 0;
+}
+function SearchParams__m_setEndPage_1__pS(%this_v, %p_value) {
+    %l_value = "";
+    %l_value = %p_value;
+    SearchParams__uset_endPage(%this_v, %l_value);
+    return 0;
+    return 0;
+}
+function SearchParams__m_get_0(%this_v) {
+    return SearchParams__uget_columnsAndSearchValues(%this_v);
+    return 0;
+    return 0;
+}
+function SearchParams__m_getOrder_0(%this_v) {
+    return SearchParams__uget_order(%this_v);
+    return 0;
+    return 0;
+}
+function SearchParams__m_getSortBy_0(%this_v) {
+    return SearchParams__uget_sortBy(%this_v);
+    return 0;
+    return 0;
+}
+function SearchParams__m_getLength_0(%this_v) {
+    return SearchParams__uget_listLength(%this_v);
+    return 0;
+    return 0;
+}
+function SearchParams__m_getLengthInt_0(%this_v) {
+    if (((SearchParams__uget_listLength(%this_v) != 0) != 0)) {
+        return Integer__new_1(SearchParams__uget_listLength(%this_v));
+    } else {
+        return Integer__new_1(0);
+    }
+    return 0;
+    return 0;
+}
+function SearchParams__m_getStartPage_0(%this_v) {
+    return SearchParams__uget_startPage(%this_v);
+    return 0;
+    return 0;
+}
+function SearchParams__m_getEndPage_0(%this_v) {
+    return SearchParams__uget_endPage(%this_v);
+    return 0;
+    return 0;
+}
+function SearchParams__m_getStartPageInt_0(%this_v) {
+    if (((SearchParams__uget_startPage(%this_v) != 0) != 0)) {
+        return Integer__new_1(SearchParams__uget_startPage(%this_v));
+    } else {
+        return Integer__new_1(0);
+    }
+    return 0;
+    return 0;
+}
+function SearchParams__m_getEndPageInt_0(%this_v) {
+    if (((SearchParams__uget_endPage(%this_v) != 0) != 0)) {
+        return Integer__new_1(SearchParams__uget_endPage(%this_v));
+    } else {
+        return Integer__new_1(0);
+    }
+    return 0;
+    return 0;
+}
+function SearchParams__m_getParamsNode_1__pO(%this_v, %p_document) {
+    %l_document = "";
+    %l_paramsNode = "";
+    %l_document = %p_document;
+    %l_paramsNode = ModDomHelper__s_createNameValueNodes_3__hOSS(%l_document, SearchData__sget_PARAMS(), SearchData__sget_PARAMS());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hO(%l_paramsNode, jm_getFieldsNode_1__hO(%this_v, %l_document));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hO(%l_paramsNode, jm_getOrderNode_1__hO(%this_v, %l_document));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hO(%l_paramsNode, jm_getSortByNode_1__hO(%this_v, %l_document));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hO(%l_paramsNode, jm_getLengthNode_1__hO(%this_v, %l_document));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %l_paramsNode;
+    return 0;
+    return 0;
+}
+function SearchParams__m_getFieldsNode_1__pO(%this_v, %p_document) {
+    %l_document = "";
+    %l_fieldsNode = "";
+    %l_set = "";
+    %l_searchValueArray = "";
+    %l_size = "";
+    %l_index = "";
+    %jfirst_N70871 = "";
+    %l_key = "";
+    %l_searchValue = "";
+    %l_document = %p_document;
+    %l_fieldsNode = ModDomHelper__s_createNameValueNodes_3__hOSS(%l_document, SearchData__sget_FIELDS(), jm_toString_0(Integer__new_1(jm_size_0(SearchParams__uget_columnsAndSearchValues(%this_v)))));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_set = jm_keySet_0(SearchParams__uget_columnsAndSearchValues(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_searchValueArray = jm_toArray_0(%l_set);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_size = jr_alen(%l_searchValueArray);
+    %l_index = 0;
+    %jfirst_N70871 = 1;
+    while (1) {
+        if ((!(%jfirst_N70871 != 0))) {
+            %l_index = ji((%l_index + 1));
+        }
+        %jfirst_N70871 = 0;
+        if ((!((%l_index < %l_size) != 0))) {
+            break;
+        }
+        %l_key = jr_aget(%l_searchValueArray, %l_index);
+        if (($jexc != 0)) {
+            break;
+        }
+        %l_searchValue = jm_get_1__hS(SearchParams__uget_columnsAndSearchValues(%this_v), %l_key);
+        if (($jexc != 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(%l_fieldsNode, ModDomHelper__s_createNameValueNodes_4__hOSSS(%l_document, SearchData__sget_FIELD(), %l_key, ToDomHelper__s_convertNull_1__hS(%l_searchValue)));
+        if (($jexc != 0)) {
+            break;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %l_fieldsNode;
+    return 0;
+    return 0;
+}
+function SearchParams__m_getOrderNode_1__pO(%this_v, %p_document) {
+    %l_document = "";
+    %l_document = %p_document;
+    return ModDomHelper__s_createNameValueNodes_3__hOSS(%l_document, SearchData__sget_ORDER(), ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(%this_v)));
+    return 0;
+    return 0;
+}
+function SearchParams__m_getSortByNode_1__pO(%this_v, %p_document) {
+    %l_document = "";
+    %l_document = %p_document;
+    return ModDomHelper__s_createNameValueNodes_3__hOSS(%l_document, SearchData__sget_SORTBY(), ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(%this_v)));
+    return 0;
+    return 0;
+}
+function SearchParams__m_getLengthNode_1__pO(%this_v, %p_document) {
+    %l_document = "";
+    %l_document = %p_document;
+    return ModDomHelper__s_createNameValueNodes_3__hOSS(%l_document, SearchData__sget_LENGTH(), ToDomHelper__s_convertNull_1__hO(jm_getLength_0(%this_v)));
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_9d7da5c980fcef16 91,48,93
+//@jlsc jls_a885273c8732bd3b 91
+//@jlsc jls_d368224758b103b0 93
+

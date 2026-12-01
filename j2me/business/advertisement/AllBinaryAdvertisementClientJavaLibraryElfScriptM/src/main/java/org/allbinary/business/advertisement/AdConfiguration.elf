@@ -1,0 +1,99 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.advertisement
+// jclass AdConfiguration extends Object
+// jfield AdConfiguration INNERACTIVE LEADBOLT ADMOB
+$AdConfiguration__sinit = 0;
+function AdConfiguration__clinit() {
+    if (($AdConfiguration__sinit != 0)) {
+        return 0;
+    }
+    $AdConfiguration__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function AdConfiguration__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function AdConfiguration__init_1(%this_v, %p_advertIdArray) {
+    %l_advertIdArray = "";
+    %l_advertIdArray = %p_advertIdArray;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    AdConfiguration__initFields(%this_v);
+    AdConfiguration__uset_INNERACTIVE(%this_v, jr_aget(%l_advertIdArray, 0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    AdConfiguration__uset_ADMOB(%this_v, jr_aget(%l_advertIdArray, 1));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    AdConfiguration__uset_LEADBOLT(%this_v, jr_aget(%l_advertIdArray, 2));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function AdConfiguration__new_1(%p_advertIdArray) {
+    %this_v = "";
+    AdConfiguration__clinit();
+    %this_v = jnew($jcid_AdConfiguration, $jsize_AdConfiguration);
+    AdConfiguration__init_1(%this_v, %p_advertIdArray);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function AdConfiguration__m_getValidAdSpots_0(%this_v) {
+    return jr_newArray(0);
+    return 0;
+    return 0;
+}
+function AdConfiguration__m_process_1__pO(%this_v, %p_gameState) {
+    %l_gameState = "";
+    %l_gameState = %p_gameState;
+    return 0;
+    return 0;
+}
+function AdConfiguration__m_processDemo_1__pI(%this_v, %p_state) {
+    %l_state = "";
+    %l_state = %p_state;
+    return 0;
+    return 0;
+}
+function AdConfiguration__m_setShowAds_0(%this_v) {
+    return 0;
+    return 0;
+}
+function AdConfiguration__m_setToggleAds_1__pZ(%this_v, %p_showAds) {
+    %l_showAds = "";
+    %l_showAds = %p_showAds;
+    return 0;
+    return 0;
+}
+function AdConfiguration__m_isShowAds_0(%this_v) {
+    return 1;
+    return 0;
+    return 0;
+}
+

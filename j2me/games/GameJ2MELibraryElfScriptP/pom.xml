@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMElfScript</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMElfScript</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryElfScriptM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryElfScriptM</module>
+        <!--
+        <module>../../../../working_thirdpartyelfscript/security/BouncyCastleDESJavaLibraryElfScriptM</module>
+        <module>../../../../working_thirdpartyelfscript/communication/XmlRpc/XmlRpcJavaLibraryElfScriptM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryElfScriptM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryElfScriptM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryElfScriptM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryElfScriptM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryElfScriptM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryElfScriptM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryElfScriptM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryElfScriptM</module>
+
+        <module>../../DebugJavaLibraryElfScriptM</module>             
+        <module>../../ResourceLibraryElfScriptM</module>
+        <module>../../ResourceJ2MEJavaLibraryElfScriptM</module>
+        <!--<module>../../AndroidResourceLibraryElfScriptM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryElfScriptM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryElfScriptM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryElfScriptM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryElfScriptM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryElfScriptM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryElfScriptM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryElfScriptM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryElfScriptM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryElfScriptM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryElfScriptM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryElfScriptM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryElfScriptM</module>
+
+        <module>../../games/GameInputLibraryElfScriptM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryElfScriptM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryElfScriptM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryElfScriptM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryElfScriptM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryElfScriptM</module>   
+        <module>../../games/GameConfigurationJavaLibraryElfScriptM</module>
+
+        <module>../../games/GameIntermissionLibraryElfScriptM</module>
+
+        <module>../../GroupLibraryElfScriptM</module>
+
+        <module>../../input/NoSensorJavaLibraryElfScriptM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryElfScriptM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryElfScriptM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryElfScriptM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryElfScriptM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryElfScriptM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryElfScriptM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryElfScriptM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryElfScriptM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryElfScriptM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryElfScriptM</module>
+        <module>../../input/MotionGestureJavaLibraryElfScriptM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryElfScriptM</module>
+
+        <module>../../games/GameInputPersistanceLibraryElfScriptM</module>
+        <module>../../games/GameInputNoPersistanceLibraryElfScriptM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryElfScriptM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryElfScriptM</module>
+        <module>../../input/NoGyroSensorJavaLibraryElfScriptM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryElfScriptM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryElfScriptM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryElfScriptM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryElfScriptM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryElfScriptM</module>
+        <module>../../media/sound/SoundJ2MELibraryElfScriptM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryElfScriptM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryElfScriptM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryElfScriptM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryElfScriptM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryElfScriptM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryElfScriptM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryElfScriptM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryElfScriptM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryElfScriptM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryElfScriptM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryElfScriptM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryElfScriptM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryElfScriptM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryElfScriptM</module>
+        <module>../../games/GameResourceJavaLibraryElfScriptM</module>
+        <module>../../games/GameSoundsJavaLibraryElfScriptM</module>
+
+        <module>../../input/TouchInputLibraryElfScriptP</module>
+
+        <module>../../media/MediaDataElfScriptM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryElfScriptM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryElfScriptM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryElfScriptM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryElfScriptM</module>
+
+        <module>../../FullScreenNoneJavaLibraryElfScriptM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryElfScriptM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryElfScriptM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryElfScriptM</module>
+
+        <module>../../lib/TrigJ2MELibraryElfScriptM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryElfScriptM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryElfScriptM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryElfScriptM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryElfScriptM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryElfScriptM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryElfScriptM</module>
+
+        <module>../GameNotificationJavaLibraryElfScriptM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryElfScriptM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryElfScriptM</module>
+        <module>../SWTJavaLibraryElfScriptM</module>
+        <module>../GameJ2MELibraryElfScriptM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOElfScriptM</module>
+        -->
+    
+    </modules>
+
+</project>
+

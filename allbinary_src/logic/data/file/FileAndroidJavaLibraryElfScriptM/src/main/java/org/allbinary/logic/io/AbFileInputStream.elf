@@ -1,0 +1,127 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.io
+// jclass AbFileInputStream extends InputStream
+// jfield AbFileInputStream fileInputStream
+$AbFileInputStream__sinit = 0;
+function AbFileInputStream__clinit() {
+    if (($AbFileInputStream__sinit != 0)) {
+        return 0;
+    }
+    $AbFileInputStream__sinit = 1;
+    InputStream__clinit();
+    return 0;
+    return 0;
+}
+function AbFileInputStream__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function AbFileInputStream__init_1(%this_v, %p_fileInputStream) {
+    %l_fileInputStream = "";
+    %l_fileInputStream = %p_fileInputStream;
+    InputStream__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    AbFileInputStream__initFields(%this_v);
+    AbFileInputStream__uset_fileInputStream(%this_v, %l_fileInputStream);
+    return 0;
+    return 0;
+}
+function AbFileInputStream__new_1(%p_fileInputStream) {
+    %this_v = "";
+    AbFileInputStream__clinit();
+    %this_v = jnew($jcid_AbFileInputStream, $jsize_AbFileInputStream);
+    AbFileInputStream__init_1(%this_v, %p_fileInputStream);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function AbFileInputStream__m_mark_1__pI(%this_v, %p_readlimit) {
+    %l_readlimit = "";
+    %l_readlimit = %p_readlimit;
+    jm_mark_1__hI(AbFileInputStream__uget_fileInputStream(%this_v), %l_readlimit);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function AbFileInputStream__m_markSupported_0(%this_v) {
+    return jm_markSupported_0(AbFileInputStream__uget_fileInputStream(%this_v));
+    return 0;
+    return 0;
+}
+function AbFileInputStream__m_reset_0(%this_v) {
+    jm_reset_0(AbFileInputStream__uget_fileInputStream(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function AbFileInputStream__m_available_0(%this_v) {
+    return jm_available_0(AbFileInputStream__uget_fileInputStream(%this_v));
+    return 0;
+    return 0;
+}
+function AbFileInputStream__m_close_0(%this_v) {
+    jm_close_0(AbFileInputStream__uget_fileInputStream(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function AbFileInputStream__m_getChannel_0(%this_v) {
+    return jm_getChannel_0(AbFileInputStream__uget_fileInputStream(%this_v));
+    return 0;
+    return 0;
+}
+function AbFileInputStream__m_read_0(%this_v) {
+    return jm_read_0(AbFileInputStream__uget_fileInputStream(%this_v));
+    return 0;
+    return 0;
+}
+function AbFileInputStream__m_read_1__pA(%this_v, %p_b) {
+    %l_b = "";
+    %l_b = %p_b;
+    return jm_read_1__hA(AbFileInputStream__uget_fileInputStream(%this_v), %l_b);
+    return 0;
+    return 0;
+}
+function AbFileInputStream__m_read_3__pAII(%this_v, %p_buffer, %p_offset, %p_count) {
+    %l_buffer = "";
+    %l_offset = "";
+    %l_count = "";
+    %l_buffer = %p_buffer;
+    %l_offset = %p_offset;
+    %l_count = %p_count;
+    return jm_read_3__hAII(AbFileInputStream__uget_fileInputStream(%this_v), %l_buffer, %l_offset, %l_count);
+    return 0;
+    return 0;
+}
+function AbFileInputStream__m_skip_1__pL(%this_v, %p_n) {
+    %l_n = "";
+    %l_n = %p_n;
+    return jm_skip_1__hL(AbFileInputStream__uget_fileInputStream(%this_v), %l_n);
+    return 0;
+    return 0;
+}
+

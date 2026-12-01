@@ -1,0 +1,79 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.data.tables
+// jclass TableDataFactory extends Object
+// jfield TableDataFactory INTEGER_MAX_VALUE_STRING ZERO_STRING
+$TableDataFactory__sinit = 0;
+$TableDataFactory__sv_instance = 0;
+function TableDataFactory__sget_instance() {
+    TableDataFactory__clinit();
+    return $TableDataFactory__sv_instance;
+    return 0;
+}
+function TableDataFactory__sset_instance(%v) {
+    TableDataFactory__clinit();
+    $TableDataFactory__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function TableDataFactory__clinit() {
+    if (($TableDataFactory__sinit != 0)) {
+        return 0;
+    }
+    $TableDataFactory__sinit = 1;
+    Object__clinit();
+    $TableDataFactory__sv_instance = TableDataFactory__new_0();
+    return 0;
+    return 0;
+}
+function TableDataFactory__initFields(%this_v) {
+    TableDataFactory__uset_INTEGER_MAX_VALUE_STRING(%this_v, jr_strOfLong(Integer__sget_MAX_VALUE()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    TableDataFactory__uset_ZERO_STRING(%this_v, jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TableDataFactory__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return TableDataFactory__initFields(%this_v);
+    return 0;
+}
+function TableDataFactory__new_0() {
+    %this_v = "";
+    TableDataFactory__clinit();
+    %this_v = jnew($jcid_TableDataFactory, $jsize_TableDataFactory);
+    TableDataFactory__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function TableDataFactory__s_getInstance_0() {
+    TableDataFactory__clinit();
+    return TableDataFactory__sget_instance();
+    return 0;
+    return 0;
+}
+

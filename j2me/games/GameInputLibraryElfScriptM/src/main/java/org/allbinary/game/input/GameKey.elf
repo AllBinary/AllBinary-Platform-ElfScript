@@ -1,0 +1,76 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.input
+// jclass GameKey extends Input
+$GameKey__sinit = 0;
+$GameKey__sv_NULL_GAME_KEY = 0;
+function GameKey__sget_NULL_GAME_KEY() {
+    GameKey__clinit();
+    return $GameKey__sv_NULL_GAME_KEY;
+    return 0;
+}
+function GameKey__sset_NULL_GAME_KEY(%v) {
+    GameKey__clinit();
+    $GameKey__sv_NULL_GAME_KEY = %v;
+    return %v;
+    return 0;
+}
+function GameKey__clinit() {
+    if (($GameKey__sinit != 0)) {
+        return 0;
+    }
+    $GameKey__sinit = 1;
+    Input__clinit();
+    $GameKey__sv_NULL_GAME_KEY = GameKey__new_2(((-1)), jgetf_NULL_STRING(StringUtil__s_getInstance_0()));
+    return 0;
+    return 0;
+}
+function GameKey__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function GameKey__init_2(%this_v, %p_key, %p_name) {
+    %l_key = "";
+    %l_name = "";
+    %l_key = %p_key;
+    %l_name = %p_name;
+    Input__init_2(%this_v, %l_key, %l_name);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    GameKey__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function GameKey__new_2(%p_key, %p_name) {
+    %this_v = "";
+    GameKey__clinit();
+    %this_v = jnew($jcid_GameKey, $jsize_GameKey);
+    GameKey__init_2(%this_v, %p_key, %p_name);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function GameKey__m_toString_0(%this_v) {
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_f614d4832f6480b1"))), Input__m_toString_0(%this_v)));
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_f614d4832f6480b1 71,97,109,101,75,101,121,32
+

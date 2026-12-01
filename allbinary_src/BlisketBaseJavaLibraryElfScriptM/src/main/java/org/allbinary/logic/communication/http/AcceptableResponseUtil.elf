@@ -1,0 +1,102 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.http
+// jclass AcceptableResponseUtil extends Object
+// jfield AcceptableResponseUtil candidateVector tagNameVector
+$AcceptableResponseUtil__sinit = 0;
+$AcceptableResponseUtil__sv_instance = 0;
+function AcceptableResponseUtil__sget_instance() {
+    AcceptableResponseUtil__clinit();
+    return $AcceptableResponseUtil__sv_instance;
+    return 0;
+}
+function AcceptableResponseUtil__sset_instance(%v) {
+    AcceptableResponseUtil__clinit();
+    $AcceptableResponseUtil__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function AcceptableResponseUtil__clinit() {
+    if (($AcceptableResponseUtil__sinit != 0)) {
+        return 0;
+    }
+    $AcceptableResponseUtil__sinit = 1;
+    Object__clinit();
+    $AcceptableResponseUtil__sv_instance = AcceptableResponseUtil__new_0();
+    jm_hashCode_1__hU(TsUtil__s_getInstance_0(), jgetf_HTML(AcceptableResponseFactory__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function AcceptableResponseUtil__initFields(%this_v) {
+    AcceptableResponseUtil__uset_candidateVector(%this_v, BasicArrayListD__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    AcceptableResponseUtil__uset_tagNameVector(%this_v, BasicArrayListD__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function AcceptableResponseUtil__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return AcceptableResponseUtil__initFields(%this_v);
+    return 0;
+}
+function AcceptableResponseUtil__new_0() {
+    %this_v = "";
+    AcceptableResponseUtil__clinit();
+    %this_v = jnew($jcid_AcceptableResponseUtil, $jsize_AcceptableResponseUtil);
+    AcceptableResponseUtil__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function AcceptableResponseUtil__s_getInstance_0() {
+    AcceptableResponseUtil__clinit();
+    return AcceptableResponseUtil__sget_instance();
+    return 0;
+    return 0;
+}
+function AcceptableResponseUtil__m_get_1__pI(%this_v, %p_index) {
+    %l_index = "";
+    %l_index = %p_index;
+    return jm_get_1__hI(AcceptableResponseUtil__uget_candidateVector(%this_v), %l_index);
+    return 0;
+    return 0;
+}
+function AcceptableResponseUtil__m_getTagName_1__pI(%this_v, %p_index) {
+    %l_index = "";
+    %l_index = %p_index;
+    return jm_get_1__hI(AcceptableResponseUtil__uget_tagNameVector(%this_v), %l_index);
+    return 0;
+    return 0;
+}
+function AcceptableResponseUtil__m_size_0(%this_v) {
+    return jm_size_0(AcceptableResponseUtil__uget_candidateVector(%this_v));
+    return 0;
+    return 0;
+}
+

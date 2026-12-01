@@ -1,0 +1,91 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation.transition.shake
+// jclass ShakeEventFactory extends Object
+// jfield ShakeEventFactory MICRO SMALL MEDIUM LARGE
+$ShakeEventFactory__sinit = 0;
+$ShakeEventFactory__sv_instance = 0;
+function ShakeEventFactory__sget_instance() {
+    ShakeEventFactory__clinit();
+    return $ShakeEventFactory__sv_instance;
+    return 0;
+}
+function ShakeEventFactory__sset_instance(%v) {
+    ShakeEventFactory__clinit();
+    $ShakeEventFactory__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function ShakeEventFactory__clinit() {
+    if (($ShakeEventFactory__sinit != 0)) {
+        return 0;
+    }
+    $ShakeEventFactory__sinit = 1;
+    Object__clinit();
+    $ShakeEventFactory__sv_instance = ShakeEventFactory__new_0();
+    return 0;
+    return 0;
+}
+function ShakeEventFactory__initFields(%this_v) {
+    ShakeEventFactory__uset_MICRO(%this_v, ShakeEvent__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ShakeEventFactory__uset_SMALL(%this_v, ShakeEvent__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ShakeEventFactory__uset_MEDIUM(%this_v, ShakeEvent__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ShakeEventFactory__uset_LARGE(%this_v, ShakeEvent__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ShakeEventFactory__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return ShakeEventFactory__initFields(%this_v);
+    return 0;
+}
+function ShakeEventFactory__new_0() {
+    %this_v = "";
+    ShakeEventFactory__clinit();
+    %this_v = jnew($jcid_ShakeEventFactory, $jsize_ShakeEventFactory);
+    ShakeEventFactory__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function ShakeEventFactory__s_getInstance_0() {
+    ShakeEventFactory__clinit();
+    return ShakeEventFactory__sget_instance();
+    return 0;
+    return 0;
+}
+function ShakeEventFactory__m_init_0(%this_v) {
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,89 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.advertisement
+// jclass GameAdStateFactory extends Object implements GameAdStateFactoryInterface
+// jfield GameAdStateFactory gameAdStateArray gameAdState
+$GameAdStateFactory__sinit = 0;
+$GameAdStateFactory__sv_instance = 0;
+function GameAdStateFactory__sget_instance() {
+    GameAdStateFactory__clinit();
+    return $GameAdStateFactory__sv_instance;
+    return 0;
+}
+function GameAdStateFactory__sset_instance(%v) {
+    GameAdStateFactory__clinit();
+    $GameAdStateFactory__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function GameAdStateFactory__clinit() {
+    if (($GameAdStateFactory__sinit != 0)) {
+        return 0;
+    }
+    $GameAdStateFactory__sinit = 1;
+    Object__clinit();
+    $GameAdStateFactory__sv_instance = GameAdStateFactory__new_0();
+    return 0;
+    return 0;
+}
+function GameAdStateFactory__initFields(%this_v) {
+    %jtmp_1 = "";
+    %jtmp_1 = jr_newArray(1);
+    jr_aset(%jtmp_1, 0, GameAdState__new_1(AppNameLicensingAdConfiguration__new_0()));
+    GameAdStateFactory__uset_gameAdStateArray(%this_v, %jtmp_1);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    GameAdStateFactory__uset_gameAdState(%this_v, jr_aget(GameAdStateFactory__uget_gameAdStateArray(%this_v), 0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function GameAdStateFactory__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return GameAdStateFactory__initFields(%this_v);
+    return 0;
+}
+function GameAdStateFactory__new_0() {
+    %this_v = "";
+    GameAdStateFactory__clinit();
+    %this_v = jnew($jcid_GameAdStateFactory, $jsize_GameAdStateFactory);
+    GameAdStateFactory__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function GameAdStateFactory__s_getInstance_0() {
+    GameAdStateFactory__clinit();
+    return GameAdStateFactory__sget_instance();
+    return 0;
+    return 0;
+}
+function GameAdStateFactory__m_getCurrentInstance_0(%this_v) {
+    return GameAdStateFactory__uget_gameAdState(%this_v);
+    return 0;
+    return 0;
+}
+function GameAdStateFactory__m_getInstanceForApp_1__pO(%this_v, %p_softwareInformation) {
+    %l_softwareInformation = "";
+    %l_softwareInformation = %p_softwareInformation;
+    GameAdStateFactory__uset_gameAdState(%this_v, jr_aget(GameAdStateFactory__uget_gameAdStateArray(%this_v), 0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return jr_aget(GameAdStateFactory__uget_gameAdStateArray(%this_v), 0);
+    return 0;
+    return 0;
+}
+function GameAdStateFactory__m_isEnabled_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+

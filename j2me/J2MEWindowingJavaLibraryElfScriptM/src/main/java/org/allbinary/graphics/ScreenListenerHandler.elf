@@ -1,0 +1,100 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics
+// jclass ScreenListenerHandler extends Object
+// jfield ScreenListenerHandler screenListenerInterface
+$ScreenListenerHandler__sinit = 0;
+$ScreenListenerHandler__sv_instance = 0;
+function ScreenListenerHandler__sget_instance() {
+    ScreenListenerHandler__clinit();
+    return $ScreenListenerHandler__sv_instance;
+    return 0;
+}
+function ScreenListenerHandler__sset_instance(%v) {
+    ScreenListenerHandler__clinit();
+    $ScreenListenerHandler__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function ScreenListenerHandler__clinit() {
+    if (($ScreenListenerHandler__sinit != 0)) {
+        return 0;
+    }
+    $ScreenListenerHandler__sinit = 1;
+    Object__clinit();
+    $ScreenListenerHandler__sv_instance = ScreenListenerHandler__new_0();
+    return 0;
+    return 0;
+}
+function ScreenListenerHandler__initFields(%this_v) {
+    ScreenListenerHandler__uset_screenListenerInterface(%this_v, ScreenEmptyListener__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ScreenListenerHandler__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return ScreenListenerHandler__initFields(%this_v);
+    return 0;
+}
+function ScreenListenerHandler__new_0() {
+    %this_v = "";
+    ScreenListenerHandler__clinit();
+    %this_v = jnew($jcid_ScreenListenerHandler, $jsize_ScreenListenerHandler);
+    ScreenListenerHandler__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function ScreenListenerHandler__s_getInstance_0() {
+    ScreenListenerHandler__clinit();
+    return ScreenListenerHandler__sget_instance();
+    return 0;
+    return 0;
+}
+function ScreenListenerHandler__m_setListener_1__pO(%this_v, %p_screenListenerInterface) {
+    %l_screenListenerInterface = "";
+    %l_screenListenerInterface = %p_screenListenerInterface;
+    ScreenListenerHandler__uset_screenListenerInterface(%this_v, %l_screenListenerInterface);
+    return 0;
+    return 0;
+}
+function ScreenListenerHandler__m_fireWithState_1__pZ(%this_v, %p_isFullScreen) {
+    %l_isFullScreen = "";
+    %l_isFullScreen = %p_isFullScreen;
+    jm_onFullScreen_1__hZ(ScreenListenerHandler__uget_screenListenerInterface(%this_v), %l_isFullScreen);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ScreenListenerHandler__m_fire_0(%this_v) {
+    jm_onFullScreenDisplay_0(ScreenListenerHandler__uget_screenListenerInterface(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

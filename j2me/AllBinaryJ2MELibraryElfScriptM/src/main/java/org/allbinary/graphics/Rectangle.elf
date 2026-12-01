@@ -1,0 +1,165 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics
+// jclass Rectangle extends Object
+// jfield Rectangle point width height
+$Rectangle__sinit = 0;
+function Rectangle__clinit() {
+    if (($Rectangle__sinit != 0)) {
+        return 0;
+    }
+    $Rectangle__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function Rectangle__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function Rectangle__init_3(%this_v, %p_point, %p_width, %p_height) {
+    %l_point = "";
+    %l_width = "";
+    %l_height = "";
+    %l_point = %p_point;
+    %l_width = %p_width;
+    %l_height = %p_height;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    Rectangle__initFields(%this_v);
+    Rectangle__uset_point(%this_v, %l_point);
+    Rectangle__uset_width(%this_v, %l_width);
+    Rectangle__uset_height(%this_v, %l_height);
+    return 0;
+    return 0;
+}
+function Rectangle__new_3(%p_point, %p_width, %p_height) {
+    %this_v = "";
+    Rectangle__clinit();
+    %this_v = jnew($jcid_Rectangle, $jsize_Rectangle);
+    Rectangle__init_3(%this_v, %p_point, %p_width, %p_height);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function Rectangle__m_getPoint_0(%this_v) {
+    return Rectangle__uget_point(%this_v);
+    return 0;
+    return 0;
+}
+function Rectangle__m_setPoint_1__pO(%this_v, %p_point) {
+    %l_point = "";
+    %l_point = %p_point;
+    Rectangle__uset_point(%this_v, %l_point);
+    return 0;
+    return 0;
+}
+function Rectangle__m_getMaxX_0(%this_v) {
+    return ji((jm_getX_0(Rectangle__uget_point(%this_v)) + Rectangle__uget_width(%this_v)));
+    return 0;
+    return 0;
+}
+function Rectangle__m_getMaxY_0(%this_v) {
+    return ji((jm_getY_0(Rectangle__uget_point(%this_v)) + Rectangle__uget_height(%this_v)));
+    return 0;
+    return 0;
+}
+function Rectangle__m_getWidth_0(%this_v) {
+    return Rectangle__uget_width(%this_v);
+    return 0;
+    return 0;
+}
+function Rectangle__m_setWidth_1__pI(%this_v, %p_width) {
+    %l_width = "";
+    %l_width = %p_width;
+    Rectangle__uset_width(%this_v, %l_width);
+    return 0;
+    return 0;
+}
+function Rectangle__m_getHeight_0(%this_v) {
+    return Rectangle__uget_height(%this_v);
+    return 0;
+    return 0;
+}
+function Rectangle__m_setHeight_1__pI(%this_v, %p_height) {
+    %l_height = "";
+    %l_height = %p_height;
+    Rectangle__uset_height(%this_v, %l_height);
+    return 0;
+    return 0;
+}
+function Rectangle__m_toString_0(%this_v) {
+    %l_stringBuffer = "";
+    %l_stringBuffer = StringMaker__new_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jm_toString_0(jm_getPoint_0(%this_v)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jgetf_WIDTH_LABEL(CommonLabels__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(%l_stringBuffer, jm_getWidth_0(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jgetf_HEIGHT_LABEL(CommonLabels__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(%l_stringBuffer, jm_getHeight_0(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jr_str(jr_lit("jls_3c82654725cd8492")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(%l_stringBuffer, jm_getMaxX_0(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jr_str(jr_lit("jls_ae47d47e4ee25f68")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(%l_stringBuffer, jm_getMaxY_0(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return jm_toString_0(%l_stringBuffer);
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_3c82654725cd8492 32,77,97,120,88,58,32
+//@jlsc jls_ae47d47e4ee25f68 32,77,97,120,89,58,32
+

@@ -1,0 +1,80 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.physics.movement
+// jclass NoMovementFactory extends Object
+// jfield NoMovementFactory movement
+$NoMovementFactory__sinit = 0;
+$NoMovementFactory__sv_instance = 0;
+function NoMovementFactory__sget_instance() {
+    NoMovementFactory__clinit();
+    return $NoMovementFactory__sv_instance;
+    return 0;
+}
+function NoMovementFactory__sset_instance(%v) {
+    NoMovementFactory__clinit();
+    $NoMovementFactory__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function NoMovementFactory__clinit() {
+    if (($NoMovementFactory__sinit != 0)) {
+        return 0;
+    }
+    $NoMovementFactory__sinit = 1;
+    Object__clinit();
+    $NoMovementFactory__sv_instance = NoMovementFactory__new_0();
+    return 0;
+    return 0;
+}
+function NoMovementFactory__initFields(%this_v) {
+    NoMovementFactory__uset_movement(%this_v, Movement__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function NoMovementFactory__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return NoMovementFactory__initFields(%this_v);
+    return 0;
+}
+function NoMovementFactory__new_0() {
+    %this_v = "";
+    NoMovementFactory__clinit();
+    %this_v = jnew($jcid_NoMovementFactory, $jsize_NoMovementFactory);
+    NoMovementFactory__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function NoMovementFactory__s_getInstance_0() {
+    NoMovementFactory__clinit();
+    return NoMovementFactory__sget_instance();
+    return 0;
+    return 0;
+}
+function NoMovementFactory__m_getMovmentInstance_0(%this_v) {
+    return NoMovementFactory__uget_movement(%this_v);
+    return 0;
+    return 0;
+}
+

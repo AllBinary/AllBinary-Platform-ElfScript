@@ -1,0 +1,70 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLThreadUtil extends Object
+$OpenGLThreadUtil__sinit = 0;
+$OpenGLThreadUtil__sv_instance = 0;
+function OpenGLThreadUtil__sget_instance() {
+    OpenGLThreadUtil__clinit();
+    return $OpenGLThreadUtil__sv_instance;
+    return 0;
+}
+function OpenGLThreadUtil__sset_instance(%v) {
+    OpenGLThreadUtil__clinit();
+    $OpenGLThreadUtil__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function OpenGLThreadUtil__clinit() {
+    if (($OpenGLThreadUtil__sinit != 0)) {
+        return 0;
+    }
+    $OpenGLThreadUtil__sinit = 1;
+    Object__clinit();
+    $OpenGLThreadUtil__sv_instance = OpenGLThreadUtil__new_0();
+    return 0;
+    return 0;
+}
+function OpenGLThreadUtil__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function OpenGLThreadUtil__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return OpenGLThreadUtil__initFields(%this_v);
+    return 0;
+}
+function OpenGLThreadUtil__new_0() {
+    %this_v = "";
+    OpenGLThreadUtil__clinit();
+    %this_v = jnew($jcid_OpenGLThreadUtil, $jsize_OpenGLThreadUtil);
+    OpenGLThreadUtil__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function OpenGLThreadUtil__s_getInstance_0() {
+    OpenGLThreadUtil__clinit();
+    return OpenGLThreadUtil__sget_instance();
+    return 0;
+    return 0;
+}
+function OpenGLThreadUtil__m_set_1__pO(%this_v, %p_glSurfaceView) {
+    %l_glSurfaceView = "";
+    %l_glSurfaceView = %p_glSurfaceView;
+    return 0;
+    return 0;
+}
+function OpenGLThreadUtil__m_onPause_0(%this_v) {
+    return 0;
+    return 0;
+}
+function OpenGLThreadUtil__m_onResume_0(%this_v) {
+    return 0;
+    return 0;
+}
+

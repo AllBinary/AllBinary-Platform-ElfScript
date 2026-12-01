@@ -1,0 +1,198 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.math
+// jclass PrimitiveLongSingleton extends Object
+// jfield PrimitiveLongSingleton UNK NUMBER_ARRAY NUMBER_CHAR_ARRAY NUMBER_CHAR_ARRAYS ZERO
+$PrimitiveLongSingleton__sinit = 0;
+$PrimitiveLongSingleton__sv_instance = 0;
+function PrimitiveLongSingleton__sget_instance() {
+    PrimitiveLongSingleton__clinit();
+    return $PrimitiveLongSingleton__sv_instance;
+    return 0;
+}
+function PrimitiveLongSingleton__sset_instance(%v) {
+    PrimitiveLongSingleton__clinit();
+    $PrimitiveLongSingleton__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function PrimitiveLongSingleton__clinit() {
+    if (($PrimitiveLongSingleton__sinit != 0)) {
+        return 0;
+    }
+    $PrimitiveLongSingleton__sinit = 1;
+    Object__clinit();
+    $PrimitiveLongSingleton__sv_instance = PrimitiveLongSingleton__new_0();
+    return 0;
+    return 0;
+}
+function PrimitiveLongSingleton__initFields(%this_v) {
+    %jtmp_1 = "";
+    %jtmp_2 = "";
+    %jtmp_3 = "";
+    %jtmp_4 = "";
+    %jtmp_5 = "";
+    %jtmp_6 = "";
+    %jtmp_7 = "";
+    %jtmp_8 = "";
+    %jtmp_9 = "";
+    %jtmp_10 = "";
+    %jtmp_11 = "";
+    %jtmp_12 = "";
+    %jtmp_13 = "";
+    %jtmp_14 = "";
+    %jtmp_15 = "";
+    %jtmp_1 = jr_newArray(3);
+    jr_aset(%jtmp_1, 0, 85);
+    jr_aset(%jtmp_1, 1, 110);
+    jr_aset(%jtmp_1, 2, 107);
+    PrimitiveLongSingleton__uset_UNK(%this_v, %jtmp_1);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %jtmp_2 = jr_newArray(10);
+    jr_aset(%jtmp_2, 0, 0);
+    jr_aset(%jtmp_2, 1, 1);
+    jr_aset(%jtmp_2, 2, 2);
+    jr_aset(%jtmp_2, 3, 3);
+    jr_aset(%jtmp_2, 4, 4);
+    jr_aset(%jtmp_2, 5, 5);
+    jr_aset(%jtmp_2, 6, 6);
+    jr_aset(%jtmp_2, 7, 7);
+    jr_aset(%jtmp_2, 8, 8);
+    jr_aset(%jtmp_2, 9, 9);
+    PrimitiveLongSingleton__uset_NUMBER_ARRAY(%this_v, %jtmp_2);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %jtmp_3 = jr_newArray(10);
+    jr_aset(%jtmp_3, 0, 48);
+    jr_aset(%jtmp_3, 1, 49);
+    jr_aset(%jtmp_3, 2, 50);
+    jr_aset(%jtmp_3, 3, 51);
+    jr_aset(%jtmp_3, 4, 52);
+    jr_aset(%jtmp_3, 5, 53);
+    jr_aset(%jtmp_3, 6, 54);
+    jr_aset(%jtmp_3, 7, 55);
+    jr_aset(%jtmp_3, 8, 56);
+    jr_aset(%jtmp_3, 9, 57);
+    PrimitiveLongSingleton__uset_NUMBER_CHAR_ARRAY(%this_v, %jtmp_3);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %jtmp_4 = jr_newArray(1);
+    jr_aset(%jtmp_4, 0, 48);
+    %jtmp_5 = jr_newArray(1);
+    jr_aset(%jtmp_5, 0, 49);
+    %jtmp_6 = jr_newArray(1);
+    jr_aset(%jtmp_6, 0, 50);
+    %jtmp_7 = jr_newArray(1);
+    jr_aset(%jtmp_7, 0, 51);
+    %jtmp_8 = jr_newArray(1);
+    jr_aset(%jtmp_8, 0, 52);
+    %jtmp_9 = jr_newArray(1);
+    jr_aset(%jtmp_9, 0, 53);
+    %jtmp_10 = jr_newArray(1);
+    jr_aset(%jtmp_10, 0, 54);
+    %jtmp_11 = jr_newArray(1);
+    jr_aset(%jtmp_11, 0, 55);
+    %jtmp_12 = jr_newArray(1);
+    jr_aset(%jtmp_12, 0, 56);
+    %jtmp_13 = jr_newArray(1);
+    jr_aset(%jtmp_13, 0, 57);
+    %jtmp_14 = jr_newArray(10);
+    jr_aset(%jtmp_14, 0, %jtmp_4);
+    jr_aset(%jtmp_14, 1, %jtmp_5);
+    jr_aset(%jtmp_14, 2, %jtmp_6);
+    jr_aset(%jtmp_14, 3, %jtmp_7);
+    jr_aset(%jtmp_14, 4, %jtmp_8);
+    jr_aset(%jtmp_14, 5, %jtmp_9);
+    jr_aset(%jtmp_14, 6, %jtmp_10);
+    jr_aset(%jtmp_14, 7, %jtmp_11);
+    jr_aset(%jtmp_14, 8, %jtmp_12);
+    jr_aset(%jtmp_14, 9, %jtmp_13);
+    PrimitiveLongSingleton__uset_NUMBER_CHAR_ARRAYS(%this_v, %jtmp_14);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %jtmp_15 = jr_newArray(1);
+    jr_aset(%jtmp_15, 0, jr_aget(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(%this_v), 0));
+    PrimitiveLongSingleton__uset_ZERO(%this_v, %jtmp_15);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function PrimitiveLongSingleton__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return PrimitiveLongSingleton__initFields(%this_v);
+    return 0;
+}
+function PrimitiveLongSingleton__new_0() {
+    %this_v = "";
+    PrimitiveLongSingleton__clinit();
+    %this_v = jnew($jcid_PrimitiveLongSingleton, $jsize_PrimitiveLongSingleton);
+    PrimitiveLongSingleton__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function PrimitiveLongSingleton__s_getInstance_0() {
+    PrimitiveLongSingleton__clinit();
+    return PrimitiveLongSingleton__sget_instance();
+    return 0;
+    return 0;
+}
+function PrimitiveLongSingleton__m_getNumberFromChar_1__pC(%this_v, %p_numberAsChar) {
+    %l_numberAsChar = "";
+    %l_size = "";
+    %l_index = "";
+    %jfirst_N66717 = "";
+    %l_numberAsChar = %p_numberAsChar;
+    %l_size = jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(%this_v));
+    %l_index = 0;
+    %jfirst_N66717 = 1;
+    while (1) {
+        if ((!(%jfirst_N66717 != 0))) {
+            %l_index = ji((%l_index + 1));
+        }
+        %jfirst_N66717 = 0;
+        if ((!((%l_index < %l_size) != 0))) {
+            break;
+        }
+        if (((jr_aget(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(%this_v), %l_index) == %l_numberAsChar) != 0)) {
+            return jr_aget(PrimitiveLongSingleton__uget_NUMBER_ARRAY(%this_v), %l_index);
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jthrow(Exception__new_1(jm_toString_0(jm_appendchar_1__hC(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_acb8d7af47a0b66d"))), %l_numberAsChar))));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_acb8d7af47a0b66d 110,117,109,98,101,114,65,115,67,104,97,114,32,119,97,115,32,110,111,116,32,105,110,32,97,114,114,97,121,58,32
+

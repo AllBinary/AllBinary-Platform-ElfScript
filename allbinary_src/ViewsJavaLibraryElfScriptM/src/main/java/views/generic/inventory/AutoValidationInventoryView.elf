@@ -1,0 +1,81 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage views.generic.inventory
+// jclass AutoValidationInventoryView extends InventoryView implements ValidationComponentInterface
+$AutoValidationInventoryView__sinit = 0;
+function AutoValidationInventoryView__clinit() {
+    if (($AutoValidationInventoryView__sinit != 0)) {
+        return 0;
+    }
+    $AutoValidationInventoryView__sinit = 1;
+    InventoryView__clinit();
+    return 0;
+    return 0;
+}
+function AutoValidationInventoryView__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function AutoValidationInventoryView__init_1(%this_v, %p_transformInfoInterface) {
+    %l_transformInfoInterface = "";
+    %l_transformInfoInterface = %p_transformInfoInterface;
+    InventoryView__init_1(%this_v, %l_transformInfoInterface);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    AutoValidationInventoryView__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function AutoValidationInventoryView__new_1(%p_transformInfoInterface) {
+    %this_v = "";
+    AutoValidationInventoryView__clinit();
+    %this_v = jnew($jcid_AutoValidationInventoryView, $jsize_AutoValidationInventoryView);
+    AutoValidationInventoryView__init_1(%this_v, %p_transformInfoInterface);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function AutoValidationInventoryView__m_isValid_0(%this_v) {
+    return 1;
+    return 0;
+    return 0;
+}
+function AutoValidationInventoryView__m_toValidationInfoDoc_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+function AutoValidationInventoryView__m_toValidationInfoNode_1__pO(%this_v, %p_document) {
+    %l_document = "";
+    %l_document = %p_document;
+    return 0;
+    return 0;
+    return 0;
+}
+function AutoValidationInventoryView__m_validationInfo_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+function AutoValidationInventoryView__m_getTransformInfoInterface_0(%this_v) {
+    return InventoryView__m_getTransformInfoInterface_0(%this_v);
+    return 0;
+    return 0;
+}
+

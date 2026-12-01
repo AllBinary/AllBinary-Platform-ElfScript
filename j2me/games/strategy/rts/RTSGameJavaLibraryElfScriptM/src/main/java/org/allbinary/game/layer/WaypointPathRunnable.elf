@@ -1,0 +1,124 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2003 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer
+// jclass WaypointPathRunnable extends WaypointPathRunnableBase
+// jfield WaypointPathRunnable logUtil
+$WaypointPathRunnable__sinit = 0;
+function WaypointPathRunnable__clinit() {
+    if (($WaypointPathRunnable__sinit != 0)) {
+        return 0;
+    }
+    $WaypointPathRunnable__sinit = 1;
+    WaypointPathRunnableBase__clinit();
+    return 0;
+    return 0;
+}
+function WaypointPathRunnable__initFields(%this_v) {
+    WaypointPathRunnable__uset_logUtil(%this_v, LogUtil__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function WaypointPathRunnable__init_0(%this_v) {
+    WaypointPathRunnableBase__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    WaypointPathRunnable__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function WaypointPathRunnable__new_0() {
+    %this_v = "";
+    WaypointPathRunnable__clinit();
+    %this_v = jnew($jcid_WaypointPathRunnable, $jsize_WaypointPathRunnable);
+    WaypointPathRunnable__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function WaypointPathRunnable__m_run_0(%this_v) {
+    %l_waypointBehavior = "";
+    %l_geographicMapCellPosition = "";
+    %l_e = "";
+    %l_commonStrings = "";
+    while (1) {
+        jm_start_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(%this_v)), WaypointPathRunnable__uget_pathFindingLayer(%this_v));
+        if (($jexc != 0)) {
+            break;
+        }
+        %l_waypointBehavior = jm_getWaypointBehavior_0(WaypointPathRunnable__uget_pathFindingLayer(%this_v));
+        if (($jexc != 0)) {
+            break;
+        }
+        %l_geographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(WaypointPathRunnable__uget_pathFindingLayer(%this_v));
+        if (($jexc != 0)) {
+            break;
+        }
+        if (((%l_geographicMapCellPosition == 0) != 0)) {
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_5d78374f51a35866"))));
+            if (($jexc != 0)) {
+                break;
+            }
+        }
+        jm_setWaypointPathsList_1__hU(%l_waypointBehavior, jm_getPathsListRunnable_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(%this_v))), %l_geographicMapCellPosition));
+        if (($jexc != 0)) {
+            break;
+        }
+        jm_end_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(%this_v)), WaypointPathRunnable__uget_pathFindingLayer(%this_v));
+        if (($jexc != 0)) {
+            break;
+        }
+        Thread__s_sleep_1__hU(jladd(15, (ji(jr_imul(WaypointPathRunnable__uget_priorityP(%this_v), 2)))));
+        if (($jexc != 0)) {
+            break;
+        }
+        break;
+    }
+    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        %l_e = $jexc;
+        $jexc = 0;
+        %l_commonStrings = CommonStrings__s_getInstance_0();
+        if (($jexc != 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(WaypointPathRunnable__uget_logUtil(%this_v), jgetf_EXCEPTION(%l_commonStrings), %this_v, jgetf_RUN(%l_commonStrings), %l_e);
+        if (($jexc != 0)) {
+            return 0;
+        }
+        jm_setRunning_1__hZ(%this_v, 0);
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function WaypointPathRunnable__m_isDone_0(%this_v) {
+    return 1;
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_5d78374f51a35866 83,104,111,117,108,100,32,110,101,118,101,114,32,98,101,32,114,117,110,110,105,110,103,32,104,101,114,101
+

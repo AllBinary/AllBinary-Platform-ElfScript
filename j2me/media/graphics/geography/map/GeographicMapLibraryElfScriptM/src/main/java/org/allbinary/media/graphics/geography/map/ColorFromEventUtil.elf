@@ -1,0 +1,106 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.graphics.geography.map
+// jclass ColorFromEventUtil extends Object
+// jfield ColorFromEventUtil YELLOW COLOR_INT
+$ColorFromEventUtil__sinit = 0;
+$ColorFromEventUtil__sv_instance = 0;
+function ColorFromEventUtil__sget_instance() {
+    ColorFromEventUtil__clinit();
+    return $ColorFromEventUtil__sv_instance;
+    return 0;
+}
+function ColorFromEventUtil__sset_instance(%v) {
+    ColorFromEventUtil__clinit();
+    $ColorFromEventUtil__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function ColorFromEventUtil__clinit() {
+    if (($ColorFromEventUtil__sinit != 0)) {
+        return 0;
+    }
+    $ColorFromEventUtil__sinit = 1;
+    Object__clinit();
+    $ColorFromEventUtil__sv_instance = ColorFromEventUtil__new_0();
+    return 0;
+    return 0;
+}
+function ColorFromEventUtil__initFields(%this_v) {
+    ColorFromEventUtil__uset_YELLOW(%this_v, jgetf_YELLOW(BasicColorFactory__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ColorFromEventUtil__uset_COLOR_INT(%this_v, jm_intValue_0(ColorFromEventUtil__uget_YELLOW(%this_v)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ColorFromEventUtil__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return ColorFromEventUtil__initFields(%this_v);
+    return 0;
+}
+function ColorFromEventUtil__new_0() {
+    %this_v = "";
+    ColorFromEventUtil__clinit();
+    %this_v = jnew($jcid_ColorFromEventUtil, $jsize_ColorFromEventUtil);
+    ColorFromEventUtil__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function ColorFromEventUtil__s_getInstance_0() {
+    ColorFromEventUtil__clinit();
+    return ColorFromEventUtil__sget_instance();
+    return 0;
+    return 0;
+}
+function ColorFromEventUtil__m_getForegroundColor_1__pO(%this_v, %p_gameCanvasInterface) {
+    %l_gameCanvasInterface = "";
+    %l_color = "";
+    %l_geographicMapCompositeInterface = "";
+    %l_geographicMapInterface = "";
+    %l_foregroundBasicColor = "";
+    %l_gameCanvasInterface = %p_gameCanvasInterface;
+    %l_color = ColorFromEventUtil__uget_YELLOW(%this_v);
+    %l_geographicMapCompositeInterface = jm_getLayerManager_0(%l_gameCanvasInterface);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(%l_geographicMapCompositeInterface), 0);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if (((%l_geographicMapInterface != 0) != 0)) {
+        %l_foregroundBasicColor = jm_getForegroundBasicColor_0(%l_geographicMapInterface);
+        if (($jexc != 0)) {
+            return 0;
+        }
+        %l_color = %l_foregroundBasicColor;
+    }
+    return %l_color;
+    return 0;
+    return 0;
+}
+

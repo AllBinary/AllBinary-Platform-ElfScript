@@ -1,0 +1,88 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage views.generic.address.shipping
+// jclass UpdateValidationView extends ShippingAddressView implements ValidationComponentInterface
+$UpdateValidationView__sinit = 0;
+function UpdateValidationView__clinit() {
+    if (($UpdateValidationView__sinit != 0)) {
+        return 0;
+    }
+    $UpdateValidationView__sinit = 1;
+    ShippingAddressView__clinit();
+    return 0;
+    return 0;
+}
+function UpdateValidationView__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function UpdateValidationView__init_1(%this_v, %p_transformInfoInterface) {
+    %l_transformInfoInterface = "";
+    %l_transformInfoInterface = %p_transformInfoInterface;
+    ShippingAddressView__init_1(%this_v, %l_transformInfoInterface);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    UpdateValidationView__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function UpdateValidationView__new_1(%p_transformInfoInterface) {
+    %this_v = "";
+    UpdateValidationView__clinit();
+    %this_v = jnew($jcid_UpdateValidationView, $jsize_UpdateValidationView);
+    UpdateValidationView__init_1(%this_v, %p_transformInfoInterface);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function UpdateValidationView__m_isValid_0(%this_v) {
+    UpdateValidationView__uset_streetAddress(%this_v, StreetAddress__new_1(jm_getRequest_0(%this_v)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if (((jm_isValid_0(UpdateValidationView__uget_streetAddress(%this_v)) == 0) != 0)) {
+        return 0;
+    }
+    return jm_isValid_0(UpdateValidationView__uget_streetAddress(%this_v));
+    return 0;
+    return 0;
+}
+function UpdateValidationView__m_validationInfo_0(%this_v) {
+    return jm_validationInfo_0(UpdateValidationView__uget_streetAddress(%this_v));
+    return 0;
+    return 0;
+}
+function UpdateValidationView__m_toValidationInfoDoc_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+function UpdateValidationView__m_toValidationInfoNode_1__pO(%this_v, %p_document) {
+    %l_document = "";
+    %l_document = %p_document;
+    return 0;
+    return 0;
+    return 0;
+}
+function UpdateValidationView__m_getTransformInfoInterface_0(%this_v) {
+    return ShippingAddressView__m_getTransformInfoInterface_0(%this_v);
+    return 0;
+    return 0;
+}
+

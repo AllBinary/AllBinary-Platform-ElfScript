@@ -1,0 +1,97 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.image.analysis
+// jclass ImageAnalysisResults extends Object
+// jfield ImageAnalysisResults imageColorRangeResults imageColorResults averageAmbientLevel
+$ImageAnalysisResults__sinit = 0;
+function ImageAnalysisResults__clinit() {
+    if (($ImageAnalysisResults__sinit != 0)) {
+        return 0;
+    }
+    $ImageAnalysisResults__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function ImageAnalysisResults__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function ImageAnalysisResults__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ImageAnalysisResults__initFields(%this_v);
+    ImageAnalysisResults__uset_imageColorRangeResults(%this_v, ImageColorRangeResults__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ImageAnalysisResults__uset_imageColorResults(%this_v, ImageColorResults__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ImageAnalysisResults__new_0() {
+    %this_v = "";
+    ImageAnalysisResults__clinit();
+    %this_v = jnew($jcid_ImageAnalysisResults, $jsize_ImageAnalysisResults);
+    ImageAnalysisResults__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function ImageAnalysisResults__m_getImageColorRangeResults_0(%this_v) {
+    return ImageAnalysisResults__uget_imageColorRangeResults(%this_v);
+    return 0;
+    return 0;
+}
+function ImageAnalysisResults__m_setImageColorRangeResults_1__pO(%this_v, %p_imageColorRangeResults) {
+    %l_imageColorRangeResults = "";
+    %l_imageColorRangeResults = %p_imageColorRangeResults;
+    ImageAnalysisResults__uset_imageColorRangeResults(%this_v, %l_imageColorRangeResults);
+    return 0;
+    return 0;
+}
+function ImageAnalysisResults__m_getAverageAmbientLevel_0(%this_v) {
+    return ImageAnalysisResults__uget_averageAmbientLevel(%this_v);
+    return 0;
+    return 0;
+}
+function ImageAnalysisResults__m_setAverageAmbientLevel_1__pD(%this_v, %p_averageAmbientLevel) {
+    %l_averageAmbientLevel = "";
+    %l_averageAmbientLevel = %p_averageAmbientLevel;
+    ImageAnalysisResults__uset_averageAmbientLevel(%this_v, %l_averageAmbientLevel);
+    return 0;
+    return 0;
+}
+function ImageAnalysisResults__m_getImageColorResults_0(%this_v) {
+    return ImageAnalysisResults__uget_imageColorResults(%this_v);
+    return 0;
+    return 0;
+}
+function ImageAnalysisResults__m_setImageColorResults_1__pO(%this_v, %p_imageColorResults) {
+    %l_imageColorResults = "";
+    %l_imageColorResults = %p_imageColorResults;
+    ImageAnalysisResults__uset_imageColorResults(%this_v, %l_imageColorResults);
+    return 0;
+    return 0;
+}
+

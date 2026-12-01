@@ -1,0 +1,132 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.midlet
+// jclass ProgressMidlet extends AllBinaryMidlet
+// jfield ProgressMidlet logUtil abeClientInformation
+$ProgressMidlet__sinit = 0;
+function ProgressMidlet__clinit() {
+    if (($ProgressMidlet__sinit != 0)) {
+        return 0;
+    }
+    $ProgressMidlet__sinit = 1;
+    AllBinaryMidlet__clinit();
+    return 0;
+    return 0;
+}
+function ProgressMidlet__initFields(%this_v) {
+    ProgressMidlet__uset_logUtil(%this_v, LogUtil__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ProgressMidlet__init_1(%this_v, %p_clientInformationFactory) {
+    %l_clientInformationFactory = "";
+    %l_clientInformationFactory = %p_clientInformationFactory;
+    AllBinaryMidlet__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ProgressMidlet__initFields(%this_v);
+    jm_preInit_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ProgressMidlet__uset_abeClientInformation(%this_v, jm_getInstance_0(%l_clientInformationFactory));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ProgressMidlet__new_1(%p_clientInformationFactory) {
+    %this_v = "";
+    ProgressMidlet__clinit();
+    %this_v = jnew($jcid_ProgressMidlet, $jsize_ProgressMidlet);
+    ProgressMidlet__init_1(%this_v, %p_clientInformationFactory);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function ProgressMidlet__m_preInit_0(%this_v) {
+    return 0;
+    return 0;
+}
+function ProgressMidlet__m_exitProgress_1__pZ(%this_v, %p_isProgress) {
+    %l_isProgress = "";
+    %l_processor = "";
+    %l_primaryThreadPool = "";
+    %l_runnable = "";
+    %l_e = "";
+    %l_e2 = "";
+    %l_isProgress = %p_isProgress;
+    %l_processor = jm_getExitInstance_1__hO(MidletExitProcessorFactory__s_getInstance_0(), %this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    while (1) {
+        %l_primaryThreadPool = PrimaryThreadPool__s_getInstance_0();
+        if (($jexc != 0)) {
+            break;
+        }
+        %l_runnable = ExitRunnable__new_3(%this_v, %l_processor, %l_isProgress);
+        if (($jexc != 0)) {
+            break;
+        }
+        jm_runTask_1__hO(%l_primaryThreadPool, %l_runnable);
+        if (($jexc != 0)) {
+            break;
+        }
+        break;
+    }
+    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        %l_e = $jexc;
+        $jexc = 0;
+        jm_put_4__hSOSU(ProgressMidlet__uget_logUtil(%this_v), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_e3096899ad3235ac")), %l_e);
+        if (($jexc != 0)) {
+            return 0;
+        }
+        while (1) {
+            jm_process_0(%l_processor);
+            if (($jexc != 0)) {
+                break;
+            }
+            break;
+        }
+        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+            %l_e2 = $jexc;
+            $jexc = 0;
+            jm_put_4__hSOSU(ProgressMidlet__uget_logUtil(%this_v), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_e3096899ad3235ac")), %l_e);
+            if (($jexc != 0)) {
+                return 0;
+            }
+        }
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_e3096899ad3235ac 101,120,105,116
+

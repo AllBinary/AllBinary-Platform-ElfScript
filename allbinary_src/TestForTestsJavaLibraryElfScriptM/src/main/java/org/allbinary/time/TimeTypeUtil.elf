@@ -1,0 +1,140 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.time
+// jclass TimeTypeUtil extends Object
+// jfield TimeTypeUtil NIGHT DAY
+$TimeTypeUtil__sinit = 0;
+$TimeTypeUtil__sv_instance = 0;
+function TimeTypeUtil__sget_instance() {
+    TimeTypeUtil__clinit();
+    return $TimeTypeUtil__sv_instance;
+    return 0;
+}
+function TimeTypeUtil__sset_instance(%v) {
+    TimeTypeUtil__clinit();
+    $TimeTypeUtil__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function TimeTypeUtil__clinit() {
+    if (($TimeTypeUtil__sinit != 0)) {
+        return 0;
+    }
+    $TimeTypeUtil__sinit = 1;
+    Object__clinit();
+    $TimeTypeUtil__sv_instance = TimeTypeUtil__new_0();
+    return 0;
+    return 0;
+}
+function TimeTypeUtil__initFields(%this_v) {
+    TimeTypeUtil__uset_NIGHT(%this_v, jr_str(jr_lit("jls_af452a4c12a55322")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    TimeTypeUtil__uset_DAY(%this_v, jr_str(jr_lit("jls_495aaa8a9fe28794")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TimeTypeUtil__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return TimeTypeUtil__initFields(%this_v);
+    return 0;
+}
+function TimeTypeUtil__new_0() {
+    %this_v = "";
+    TimeTypeUtil__clinit();
+    %this_v = jnew($jcid_TimeTypeUtil, $jsize_TimeTypeUtil);
+    TimeTypeUtil__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function TimeTypeUtil__s_getInstance_0() {
+    TimeTypeUtil__clinit();
+    return TimeTypeUtil__sget_instance();
+    return 0;
+    return 0;
+}
+function TimeTypeUtil__m_isNight_0(%this_v) {
+    %l_hoursOfDay = "";
+    %l_hoursOfDay = jm_getHourOfDay_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return (((%l_hoursOfDay < 6) != 0) || ((%l_hoursOfDay > 18) != 0));
+    return 0;
+    return 0;
+}
+function TimeTypeUtil__m_getHourOfDay_0(%this_v) {
+    %l_calendar = "";
+    %l_calendar = Calendar__s_getInstance_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return jm_get_1__hI(%l_calendar, Calendar__sget_HOUR_OF_DAY());
+    return 0;
+    return 0;
+}
+function TimeTypeUtil__m_getNightOrDay_0(%this_v) {
+    %jtmp_1 = "";
+    if ((jm_isNight_0(%this_v) != 0)) {
+        %jtmp_1 = TimeTypeUtil__uget_NIGHT(%this_v);
+    } else {
+        %jtmp_1 = TimeTypeUtil__uget_DAY(%this_v);
+    }
+    return %jtmp_1;
+    return 0;
+    return 0;
+}
+function TimeTypeUtil__m_getHourOfDay_1__pL(%this_v, %p_timeInMillis) {
+    %l_timeInMillis = "";
+    %l_calendar = "";
+    %l_timeInMillis = %p_timeInMillis;
+    %l_calendar = Calendar__s_getInstance_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_setTimeInMillis_1__hL(%l_calendar, %l_timeInMillis);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return jm_get_1__hI(%l_calendar, Calendar__sget_HOUR_OF_DAY());
+    return 0;
+    return 0;
+}
+function TimeTypeUtil__m_isNight_1__pL(%this_v, %p_timeInMillis) {
+    %l_timeInMillis = "";
+    %l_hoursOfDay = "";
+    %l_timeInMillis = %p_timeInMillis;
+    %l_hoursOfDay = jm_getHourOfDay_1__hL(%this_v, %l_timeInMillis);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return (((%l_hoursOfDay < 6) != 0) || ((%l_hoursOfDay > 18) != 0));
+    return 0;
+    return 0;
+}
+function TimeTypeUtil__m_getNightOrDay_1__pL(%this_v, %p_timeInMillis) {
+    %l_timeInMillis = "";
+    %jtmp_1 = "";
+    %l_timeInMillis = %p_timeInMillis;
+    if ((jm_isNight_1__hL(%this_v, %l_timeInMillis) != 0)) {
+        %jtmp_1 = TimeTypeUtil__uget_NIGHT(%this_v);
+    } else {
+        %jtmp_1 = TimeTypeUtil__uget_DAY(%this_v);
+    }
+    return %jtmp_1;
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_af452a4c12a55322 78,105,103,104,116
+//@jlsc jls_495aaa8a9fe28794 68,97,121
+

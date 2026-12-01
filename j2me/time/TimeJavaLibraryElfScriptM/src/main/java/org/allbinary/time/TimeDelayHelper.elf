@@ -1,0 +1,269 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.time
+// jclass TimeDelayHelper extends Object
+// jfield TimeDelayHelper startTime elapsedTimeAtPause delay
+$TimeDelayHelper__sinit = 0;
+function TimeDelayHelper__clinit() {
+    if (($TimeDelayHelper__sinit != 0)) {
+        return 0;
+    }
+    $TimeDelayHelper__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__initFields(%this_v) {
+    TimeDelayHelper__uset_startTime(%this_v, ((-1)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    TimeDelayHelper__uset_elapsedTimeAtPause(%this_v, Long__sget_MIN_VALUE());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__init_1(%this_v, %p_delay) {
+    %l_delay = "";
+    %l_delay = %p_delay;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    TimeDelayHelper__initFields(%this_v);
+    TimeDelayHelper__uset_delay(%this_v, %l_delay);
+    jm_setStartTimeTNT_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__new_1(%p_delay) {
+    %this_v = "";
+    TimeDelayHelper__clinit();
+    %this_v = jnew($jcid_TimeDelayHelper, $jsize_TimeDelayHelper);
+    TimeDelayHelper__init_1(%this_v, %p_delay);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function TimeDelayHelper__m_isTimeTNT_0(%this_v) {
+    %l_currentTime = "";
+    %l_currentTime = System__s_currentTimeMillis_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if (((jlsub(%l_currentTime, TimeDelayHelper__uget_startTime(%this_v)) > TimeDelayHelper__uget_delay(%this_v)) != 0)) {
+        TimeDelayHelper__uset_startTime(%this_v, %l_currentTime);
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_isTimeSinceTNT_1__pI(%this_v, %p_delay) {
+    %l_delay = "";
+    %l_currentTime = "";
+    %l_delay = %p_delay;
+    %l_currentTime = System__s_currentTimeMillis_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if (((jlsub(%l_currentTime, TimeDelayHelper__uget_startTime(%this_v)) > %l_delay) != 0)) {
+        TimeDelayHelper__uset_startTime(%this_v, %l_currentTime);
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_isTime_1__pL(%this_v, %p_currentTime) {
+    %l_currentTime = "";
+    %l_currentTime = %p_currentTime;
+    if (((jlsub(%l_currentTime, TimeDelayHelper__uget_startTime(%this_v)) > TimeDelayHelper__uget_delay(%this_v)) != 0)) {
+        TimeDelayHelper__uset_startTime(%this_v, %l_currentTime);
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_isTimeWithoutReset_1__pL(%this_v, %p_currentTime) {
+    %l_currentTime = "";
+    %l_currentTime = %p_currentTime;
+    if (((jlsub(%l_currentTime, TimeDelayHelper__uget_startTime(%this_v)) > TimeDelayHelper__uget_delay(%this_v)) != 0)) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_isTimeSince_2__pIL(%this_v, %p_delay, %p_currentTime) {
+    %l_delay = "";
+    %l_currentTime = "";
+    %l_delay = %p_delay;
+    %l_currentTime = %p_currentTime;
+    if (((jlsub(%l_currentTime, TimeDelayHelper__uget_startTime(%this_v)) > TimeDelayHelper__uget_delay(%this_v)) != 0)) {
+        TimeDelayHelper__uset_startTime(%this_v, %l_currentTime);
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_getElapsedTNT_0(%this_v) {
+    return jlsub(System__s_currentTimeMillis_0(), TimeDelayHelper__uget_startTime(%this_v));
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_getElapsed_1__pL(%this_v, %p_currentTime) {
+    %l_currentTime = "";
+    %l_currentTime = %p_currentTime;
+    return jlsub(%l_currentTime, TimeDelayHelper__uget_startTime(%this_v));
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_isElapsed_2__pLL(%this_v, %p_currentTime, %p_time) {
+    %l_currentTime = "";
+    %l_time = "";
+    %l_currentTime = %p_currentTime;
+    %l_time = %p_time;
+    if (((jm_getElapsed_1__hL(%this_v, %l_currentTime) > %l_time) != 0)) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_isElapsedTNT_1__pL(%this_v, %p_time) {
+    %l_time = "";
+    %l_time = %p_time;
+    if (((jm_getElapsedTNT_0(%this_v) > %l_time) != 0)) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_setStartTime_1__pL(%this_v, %p_startTime) {
+    %l_startTime = "";
+    %l_startTime = %p_startTime;
+    TimeDelayHelper__uset_startTime(%this_v, %l_startTime);
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_getStartTime_0(%this_v) {
+    return TimeDelayHelper__uget_startTime(%this_v);
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_setStartTimeTNT_0(%this_v) {
+    TimeDelayHelper__uset_startTime(%this_v, System__s_currentTimeMillis_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_pause_0(%this_v) {
+    TimeDelayHelper__uset_elapsedTimeAtPause(%this_v, jm_getElapsedTNT_0(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    TimeDelayHelper__uset_startTime(%this_v, Long__sget_MAX_VALUE());
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_resume_0(%this_v) {
+    if (((TimeDelayHelper__uget_elapsedTimeAtPause(%this_v) != Long__sget_MIN_VALUE()) != 0)) {
+        TimeDelayHelper__uset_startTime(%this_v, jladd(System__s_currentTimeMillis_0(), TimeDelayHelper__uget_elapsedTimeAtPause(%this_v)));
+        if (($jexc != 0)) {
+            return 0;
+        }
+        TimeDelayHelper__uset_elapsedTimeAtPause(%this_v, Long__sget_MIN_VALUE());
+        jm_setStartTimeTNT_0(%this_v);
+        if (($jexc != 0)) {
+            return 0;
+        }
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_toStringAt_1__pL(%this_v, %p_currentTime) {
+    %l_currentTime = "";
+    %l_elapsed = "";
+    %l_commonLabels = "";
+    %l_elapsedAsString = "";
+    %l_currentTime = %p_currentTime;
+    %l_elapsed = jm_getElapsed_1__hL(%this_v, %l_currentTime);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if (((%l_elapsed > 0) != 0)) {
+        %l_commonLabels = CommonLabels__s_getInstance_0();
+        if (($jexc != 0)) {
+            return 0;
+        }
+        %l_elapsedAsString = jr_strOfLong(%l_elapsed);
+        if (($jexc != 0)) {
+            return 0;
+        }
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jgetf_START(%l_commonLabels)), TimeDelayHelper__uget_startTime(%this_v)), jgetf_CURRENT(%l_commonLabels)), %l_currentTime), jgetf_ELAPSED(%l_commonLabels)), %l_elapsedAsString));
+    } else {
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    return 0;
+    return 0;
+}
+function TimeDelayHelper__m_toString_0(%this_v) {
+    %l_currentTime = "";
+    %l_elapsed = "";
+    %l_commonLabels = "";
+    %l_elapsedAsString = "";
+    %l_currentTime = System__s_currentTimeMillis_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_elapsed = jm_getElapsed_1__hL(%this_v, %l_currentTime);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if (((%l_elapsed > 0) != 0)) {
+        %l_commonLabels = CommonLabels__s_getInstance_0();
+        if (($jexc != 0)) {
+            return 0;
+        }
+        %l_elapsedAsString = jr_strOfLong(%l_elapsed);
+        if (($jexc != 0)) {
+            return 0;
+        }
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jgetf_START(%l_commonLabels)), TimeDelayHelper__uget_startTime(%this_v)), jgetf_CURRENT(%l_commonLabels)), %l_currentTime), jgetf_ELAPSED(%l_commonLabels)), %l_elapsedAsString));
+    } else {
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,228 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.math
+// jclass SmallLongFactory extends Object
+// jfield SmallLongFactory NEGATIVE_MAX POSITIVE_MAX INTEGER_ARRAY STRING_ARRAY MIN lastMin lastNegativeMin
+$SmallLongFactory__sinit = 0;
+$SmallLongFactory__sv_instance = 0;
+function SmallLongFactory__sget_instance() {
+    SmallLongFactory__clinit();
+    return $SmallLongFactory__sv_instance;
+    return 0;
+}
+function SmallLongFactory__sset_instance(%v) {
+    SmallLongFactory__clinit();
+    $SmallLongFactory__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function SmallLongFactory__clinit() {
+    if (($SmallLongFactory__sinit != 0)) {
+        return 0;
+    }
+    $SmallLongFactory__sinit = 1;
+    Object__clinit();
+    $SmallLongFactory__sv_instance = SmallLongFactory__new_0();
+    return 0;
+    return 0;
+}
+function SmallLongFactory__initFields(%this_v) {
+    SmallLongFactory__uset_NEGATIVE_MAX(%this_v, 500);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SmallLongFactory__uset_POSITIVE_MAX(%this_v, 721);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SmallLongFactory__uset_INTEGER_ARRAY(%this_v, jr_newArray(ji((SmallLongFactory__uget_NEGATIVE_MAX(%this_v) + SmallLongFactory__uget_POSITIVE_MAX(%this_v)))));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SmallLongFactory__uset_STRING_ARRAY(%this_v, jr_newArray(ji((SmallLongFactory__uget_NEGATIVE_MAX(%this_v) + SmallLongFactory__uget_POSITIVE_MAX(%this_v)))));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SmallLongFactory__uset_MIN(%this_v, 0);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SmallLongFactory__uset_lastMin(%this_v, 0);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SmallLongFactory__uset_lastNegativeMin(%this_v, 0);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function SmallLongFactory__s_getInstance_0() {
+    SmallLongFactory__clinit();
+    return SmallLongFactory__sget_instance();
+    return 0;
+    return 0;
+}
+function SmallLongFactory__m_initWithRange_2__pII(%this_v, %p_value, %p_negativeValue) {
+    %l_value = "";
+    %l_negativeValue = "";
+    %l_index = "";
+    %jfirst_N66454 = "";
+    %jfirst_N66615 = "";
+    %l_value = %p_value;
+    %l_negativeValue = %p_negativeValue;
+    %l_index = ji((%l_value - 1));
+    %jfirst_N66454 = 1;
+    while (1) {
+        if ((!(%jfirst_N66454 != 0))) {
+            %l_index = ji((%l_index - 1));
+        }
+        %jfirst_N66454 = 0;
+        if ((!((%l_index >= SmallLongFactory__uget_lastMin(%this_v)) != 0))) {
+            break;
+        }
+        jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(%this_v), ji((%l_index + SmallLongFactory__uget_NEGATIVE_MAX(%this_v))), Long__new_1(%l_index));
+        if (($jexc != 0)) {
+            break;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_index = ji((%l_negativeValue - 1));
+    %jfirst_N66615 = 1;
+    while (1) {
+        if ((!(%jfirst_N66615 != 0))) {
+            %l_index = ji((%l_index - 1));
+        }
+        %jfirst_N66615 = 0;
+        if ((!((%l_index >= SmallLongFactory__uget_lastNegativeMin(%this_v)) != 0))) {
+            break;
+        }
+        jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(%this_v), %l_index, Long__new_1(ji((0 - %l_index))));
+        if (($jexc != 0)) {
+            break;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if (((SmallLongFactory__uget_lastMin(%this_v) < %l_value) != 0)) {
+        SmallLongFactory__uset_lastMin(%this_v, %l_value);
+        SmallLongFactory__uset_MIN(%this_v, %l_value);
+    }
+    if (((SmallLongFactory__uget_lastNegativeMin(%this_v) < %l_negativeValue) != 0)) {
+        SmallLongFactory__uset_lastNegativeMin(%this_v, %l_negativeValue);
+    }
+    return 0;
+    return 0;
+}
+function SmallLongFactory__m_init_0(%this_v) {
+    %l_index = "";
+    %jfirst_N67075 = "";
+    %jfirst_N67239 = "";
+    if (((jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(%this_v), 0) == 0) != 0)) {
+        if (((((SmallLongFactory__uget_lastMin(%this_v) < SmallLongFactory__uget_POSITIVE_MAX(%this_v)) != 0) || ((SmallLongFactory__uget_lastNegativeMin(%this_v) < SmallLongFactory__uget_NEGATIVE_MAX(%this_v)) != 0)) != 0)) {
+            %l_index = ji((SmallLongFactory__uget_POSITIVE_MAX(%this_v) - 1));
+            %jfirst_N67075 = 1;
+            while (1) {
+                if ((!(%jfirst_N67075 != 0))) {
+                    %l_index = ji((%l_index - 1));
+                }
+                %jfirst_N67075 = 0;
+                if ((!((%l_index >= SmallLongFactory__uget_lastMin(%this_v)) != 0))) {
+                    break;
+                }
+                jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(%this_v), ji((%l_index + SmallLongFactory__uget_NEGATIVE_MAX(%this_v))), Long__new_1(%l_index));
+                if (($jexc != 0)) {
+                    break;
+                }
+            }
+            if (($jexc != 0)) {
+                return 0;
+            }
+            %l_index = ji((SmallLongFactory__uget_NEGATIVE_MAX(%this_v) - 1));
+            %jfirst_N67239 = 1;
+            while (1) {
+                if ((!(%jfirst_N67239 != 0))) {
+                    %l_index = ji((%l_index - 1));
+                }
+                %jfirst_N67239 = 0;
+                if ((!((%l_index >= SmallLongFactory__uget_lastNegativeMin(%this_v)) != 0))) {
+                    break;
+                }
+                jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(%this_v), %l_index, Long__new_1(ji((0 - %l_index))));
+                if (($jexc != 0)) {
+                    break;
+                }
+            }
+            if (($jexc != 0)) {
+                return 0;
+            }
+            SmallLongFactory__uset_lastMin(%this_v, SmallLongFactory__uget_POSITIVE_MAX(%this_v));
+            SmallLongFactory__uset_lastNegativeMin(%this_v, SmallLongFactory__uget_NEGATIVE_MAX(%this_v));
+        }
+    }
+    return 0;
+    return 0;
+}
+function SmallLongFactory__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SmallLongFactory__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function SmallLongFactory__new_0() {
+    %this_v = "";
+    SmallLongFactory__clinit();
+    %this_v = jnew($jcid_SmallLongFactory, $jsize_SmallLongFactory);
+    SmallLongFactory__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function SmallLongFactory__m_getInstanceNoThrow_1__pL(%this_v, %p_index) {
+    %l_index = "";
+    %l_index = %p_index;
+    if (((jladd(%l_index, SmallLongFactory__uget_NEGATIVE_MAX(%this_v)) > ji((jr_alen(SmallLongFactory__uget_INTEGER_ARRAY(%this_v)) - 1))) != 0)) {
+        return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(%this_v), ji((((-1)) + SmallLongFactory__uget_NEGATIVE_MAX(%this_v))));
+    }
+    return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(%this_v), ji(((ji(%l_index)) + SmallLongFactory__uget_NEGATIVE_MAX(%this_v))));
+    return 0;
+    return 0;
+}
+function SmallLongFactory__m_getString_1__pI(%this_v, %p_index) {
+    %l_index = "";
+    %l_i = "";
+    %l_index = %p_index;
+    %l_i = ji((%l_index + SmallLongFactory__uget_NEGATIVE_MAX(%this_v)));
+    if (((jr_aget(SmallLongFactory__uget_STRING_ARRAY(%this_v), %l_i) == 0) != 0)) {
+        jr_aset(SmallLongFactory__uget_STRING_ARRAY(%this_v), %l_i, jm_toString_0(jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(%this_v), %l_i)));
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    return jr_aget(SmallLongFactory__uget_STRING_ARRAY(%this_v), %l_i);
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,100 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.android.input.api1
+// jclass VirtualKeyboardAPI1 extends VirtualKeyboard implements VirtualKeyboardEventListenerInterface
+$VirtualKeyboardAPI1__sinit = 0;
+$VirtualKeyboardAPI1__sv_MIN_API = 0;
+function VirtualKeyboardAPI1__sget_MIN_API() {
+    VirtualKeyboardAPI1__clinit();
+    return $VirtualKeyboardAPI1__sv_MIN_API;
+    return 0;
+}
+function VirtualKeyboardAPI1__sset_MIN_API(%v) {
+    VirtualKeyboardAPI1__clinit();
+    $VirtualKeyboardAPI1__sv_MIN_API = %v;
+    return %v;
+    return 0;
+}
+$VirtualKeyboardAPI1__sv_MAX_API = 0;
+function VirtualKeyboardAPI1__sget_MAX_API() {
+    VirtualKeyboardAPI1__clinit();
+    return $VirtualKeyboardAPI1__sv_MAX_API;
+    return 0;
+}
+function VirtualKeyboardAPI1__sset_MAX_API(%v) {
+    VirtualKeyboardAPI1__clinit();
+    $VirtualKeyboardAPI1__sv_MAX_API = %v;
+    return %v;
+    return 0;
+}
+function VirtualKeyboardAPI1__clinit() {
+    if (($VirtualKeyboardAPI1__sinit != 0)) {
+        return 0;
+    }
+    $VirtualKeyboardAPI1__sinit = 1;
+    VirtualKeyboard__clinit();
+    $VirtualKeyboardAPI1__sv_MIN_API = 1;
+    $VirtualKeyboardAPI1__sv_MAX_API = 2;
+    return 0;
+    return 0;
+}
+function VirtualKeyboardAPI1__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function VirtualKeyboardAPI1__init_1(%this_v, %p_activity) {
+    %l_activity = "";
+    %l_activity = %p_activity;
+    VirtualKeyboard__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    VirtualKeyboardAPI1__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function VirtualKeyboardAPI1__new_1(%p_activity) {
+    %this_v = "";
+    VirtualKeyboardAPI1__clinit();
+    %this_v = jnew($jcid_VirtualKeyboardAPI1, $jsize_VirtualKeyboardAPI1);
+    VirtualKeyboardAPI1__init_1(%this_v, %p_activity);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO(%this_v, %p_virtualKeyboardEvent) {
+    %l_virtualKeyboardEvent = "";
+    %l_virtualKeyboardEvent = %p_virtualKeyboardEvent;
+    VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO(%this_v, %l_virtualKeyboardEvent);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function VirtualKeyboardAPI1__m_onEvent_1__pO(%this_v, %p_eventObject) {
+    %l_eventObject = "";
+    %l_eventObject = %p_eventObject;
+    VirtualKeyboard__m_onEvent_1__hO(%this_v, %l_eventObject);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

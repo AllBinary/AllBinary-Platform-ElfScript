@@ -1,0 +1,80 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.android
+// jclass AndroidInfoFactory extends Object
+// jfield AndroidInfoFactory version
+$AndroidInfoFactory__sinit = 0;
+$AndroidInfoFactory__sv_instance = 0;
+function AndroidInfoFactory__sget_instance() {
+    AndroidInfoFactory__clinit();
+    return $AndroidInfoFactory__sv_instance;
+    return 0;
+}
+function AndroidInfoFactory__sset_instance(%v) {
+    AndroidInfoFactory__clinit();
+    $AndroidInfoFactory__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function AndroidInfoFactory__clinit() {
+    if (($AndroidInfoFactory__sinit != 0)) {
+        return 0;
+    }
+    $AndroidInfoFactory__sinit = 1;
+    Object__clinit();
+    $AndroidInfoFactory__sv_instance = AndroidInfoFactory__new_0();
+    return 0;
+    return 0;
+}
+function AndroidInfoFactory__initFields(%this_v) {
+    AndroidInfoFactory__uset_version(%this_v, 8);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function AndroidInfoFactory__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return AndroidInfoFactory__initFields(%this_v);
+    return 0;
+}
+function AndroidInfoFactory__new_0() {
+    %this_v = "";
+    AndroidInfoFactory__clinit();
+    %this_v = jnew($jcid_AndroidInfoFactory, $jsize_AndroidInfoFactory);
+    AndroidInfoFactory__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function AndroidInfoFactory__s_getInstance_0() {
+    AndroidInfoFactory__clinit();
+    return AndroidInfoFactory__sget_instance();
+    return 0;
+    return 0;
+}
+function AndroidInfoFactory__m_getVersion_0(%this_v) {
+    return AndroidInfoFactory__uget_version(%this_v);
+    return 0;
+    return 0;
+}
+

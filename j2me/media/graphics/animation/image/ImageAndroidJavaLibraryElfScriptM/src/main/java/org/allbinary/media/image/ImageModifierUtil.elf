@@ -1,0 +1,133 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.image
+// jclass ImageModifierUtil extends Object
+// jfield ImageModifierUtil paint
+$ImageModifierUtil__sinit = 0;
+function ImageModifierUtil__clinit() {
+    if (($ImageModifierUtil__sinit != 0)) {
+        return 0;
+    }
+    $ImageModifierUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function ImageModifierUtil__initFields(%this_v) {
+    ImageModifierUtil__uset_paint(%this_v, Paint__new_1(Paint__sget_ANTI_ALIAS_FLAG()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ImageModifierUtil__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return ImageModifierUtil__initFields(%this_v);
+    return 0;
+}
+function ImageModifierUtil__new_0() {
+    %this_v = "";
+    ImageModifierUtil__clinit();
+    %this_v = jnew($jcid_ImageModifierUtil, $jsize_ImageModifierUtil);
+    ImageModifierUtil__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function ImageModifierUtil__s_getInstanceOrCreate_0() {
+    ImageModifierUtil__clinit();
+    return ImageModifierUtil__new_0();
+    return 0;
+    return 0;
+}
+function ImageModifierUtil__m_setColor_4__pOOIO(%this_v, %p_unusedOriginalImage, %p_image, %p_imageIndex, %p_basicColor) {
+    %l_unusedOriginalImage = "";
+    %l_image = "";
+    %l_imageIndex = "";
+    %l_basicColor = "";
+    %l_unusedOriginalImage = %p_unusedOriginalImage;
+    %l_image = %p_image;
+    %l_imageIndex = %p_imageIndex;
+    %l_basicColor = %p_basicColor;
+    jm_setColorFilter_1__hO(ImageModifierUtil__uget_paint(%this_v), PorterDuffColorFilter__new_2(jm_intValue_0(%l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ImageModifierUtil__m_changeColor_4__pOOIO(%this_v, %p_unusedOriginalImage, %p_image, %p_imageIndex, %p_basicColor) {
+    %l_unusedOriginalImage = "";
+    %l_image = "";
+    %l_imageIndex = "";
+    %l_basicColor = "";
+    %l_unusedOriginalImage = %p_unusedOriginalImage;
+    %l_image = %p_image;
+    %l_imageIndex = %p_imageIndex;
+    %l_basicColor = %p_basicColor;
+    jm_setColorFilter_1__hO(ImageModifierUtil__uget_paint(%this_v), PorterDuffColorFilter__new_2(jm_intValue_0(%l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ImageModifierUtil__m_setAlpha_4__pOOII(%this_v, %p_originalImage, %p_image, %p_imageIndex, %p_alphaInt) {
+    %l_originalImage = "";
+    %l_image = "";
+    %l_imageIndex = "";
+    %l_alphaInt = "";
+    %l_originalImage = %p_originalImage;
+    %l_image = %p_image;
+    %l_imageIndex = %p_imageIndex;
+    %l_alphaInt = %p_alphaInt;
+    if (((%l_alphaInt != jm_getAlpha_0(ImageModifierUtil__uget_paint(%this_v))) != 0)) {
+        jm_setAlpha_1__hI(ImageModifierUtil__uget_paint(%this_v), %l_alphaInt);
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+}
+function ImageModifierUtil__m_getImageArray_1__pA(%this_v, %p_originalImageArray) {
+    %l_originalImageArray = "";
+    %l_originalImageArray = %p_originalImageArray;
+    return %l_originalImageArray;
+    return 0;
+    return 0;
+}
+function ImageModifierUtil__m_handleImage_3__pAIO(%this_v, %p_imageArray, %p_index, %p_image) {
+    %l_imageArray = "";
+    %l_index = "";
+    %l_image = "";
+    %l_imageArray = %p_imageArray;
+    %l_index = %p_index;
+    %l_image = %p_image;
+    return 0;
+    return 0;
+}
+function ImageModifierUtil__m_reset_0(%this_v) {
+    return 0;
+    return 0;
+}
+

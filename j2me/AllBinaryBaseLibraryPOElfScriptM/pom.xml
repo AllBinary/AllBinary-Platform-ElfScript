@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMElfScript</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMElfScript</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryElfScriptM</module>
+        <module>../TempBaseJavaLibraryElfScriptM</module>
+        
+        <module>../../allbinary_src/LogElfScriptM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcElfScriptM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryElfScriptM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryElfScriptM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryElfScriptM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryElfScriptM</module>
+
+        <module>../ExceptionHTMLJavaLibraryElfScriptM</module>
+        <module>../J2MEExceptionLibraryElfScriptM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryElfScriptM</module>
+        <module>../J2MEUtilJavaLibraryElfScriptM</module>
+        <module>../J2MEColorJavaLibraryElfScriptM</module>
+        <module>../EventJ2MELibraryElfScriptM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryElfScriptM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryElfScriptM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryElfScriptM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryElfScriptM</module>-->
+        <module>../logging/LoggingNoneElfScriptM</module>
+        <module>../logging/LoggingJ2MEAllElfScriptM</module>
+        <module>../logging/LoggingJ2MEExceptionElfScriptM</module>
+        <!--<module>../logging/LoggingAndroidAllElfScriptM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionElfScriptM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryElfScriptM</module>
+        
+        <module>../lib/BaseMathLibraryElfScriptM</module>
+        <module>../lib/BasicMathLibraryElfScriptM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryElfScriptM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryElfScriptM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryElfScriptM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryElfScriptM</module>
+        <module>../time/TimeJavaLibraryElfScriptM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryElfScriptM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryElfScriptM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryElfScriptM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryElfScriptM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryElfScriptM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOElfScriptM</module>
+
+        <module>../lib/TrigBaseLibraryElfScriptM</module>
+
+    </modules>
+
+</project>
+

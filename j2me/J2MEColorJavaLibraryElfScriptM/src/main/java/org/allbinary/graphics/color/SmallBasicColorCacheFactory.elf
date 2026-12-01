@@ -1,0 +1,141 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.color
+// jclass SmallBasicColorCacheFactory extends Object
+// jfield SmallBasicColorCacheFactory SIZE INDEX_TO_COLOR BASIC_COLOR_ARRAY colorIndex
+$SmallBasicColorCacheFactory__sinit = 0;
+$SmallBasicColorCacheFactory__sv_instance = 0;
+function SmallBasicColorCacheFactory__sget_instance() {
+    SmallBasicColorCacheFactory__clinit();
+    return $SmallBasicColorCacheFactory__sv_instance;
+    return 0;
+}
+function SmallBasicColorCacheFactory__sset_instance(%v) {
+    SmallBasicColorCacheFactory__clinit();
+    $SmallBasicColorCacheFactory__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function SmallBasicColorCacheFactory__clinit() {
+    if (($SmallBasicColorCacheFactory__sinit != 0)) {
+        return 0;
+    }
+    $SmallBasicColorCacheFactory__sinit = 1;
+    Object__clinit();
+    $SmallBasicColorCacheFactory__sv_instance = SmallBasicColorCacheFactory__new_0();
+    return 0;
+    return 0;
+}
+function SmallBasicColorCacheFactory__initFields(%this_v) {
+    SmallBasicColorCacheFactory__uset_SIZE(%this_v, 255);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SmallBasicColorCacheFactory__uset_INDEX_TO_COLOR(%this_v, jr_newArray(SmallBasicColorCacheFactory__uget_SIZE(%this_v)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SmallBasicColorCacheFactory__uset_BASIC_COLOR_ARRAY(%this_v, jr_newArray(SmallBasicColorCacheFactory__uget_SIZE(%this_v)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SmallBasicColorCacheFactory__uset_colorIndex(%this_v, 0);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function SmallBasicColorCacheFactory__s_getInstance_0() {
+    SmallBasicColorCacheFactory__clinit();
+    return SmallBasicColorCacheFactory__sget_instance();
+    return 0;
+    return 0;
+}
+function SmallBasicColorCacheFactory__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SmallBasicColorCacheFactory__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function SmallBasicColorCacheFactory__new_0() {
+    %this_v = "";
+    SmallBasicColorCacheFactory__clinit();
+    %this_v = jnew($jcid_SmallBasicColorCacheFactory, $jsize_SmallBasicColorCacheFactory);
+    SmallBasicColorCacheFactory__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function SmallBasicColorCacheFactory__m_add_1__pO(%this_v, %p_basicDefaultColor) {
+    %l_basicDefaultColor = "";
+    %l_basicDefaultColor = %p_basicDefaultColor;
+    jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(%this_v), SmallBasicColorCacheFactory__uget_colorIndex(%this_v), %l_basicDefaultColor);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jr_aset(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(%this_v), SmallBasicColorCacheFactory__uget_colorIndex(%this_v), jm_intValue_0(%l_basicDefaultColor));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    SmallBasicColorCacheFactory__uset_colorIndex(%this_v, ji((SmallBasicColorCacheFactory__uget_colorIndex(%this_v) + 1)));
+    return 0;
+    return 0;
+}
+function SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(%this_v, %p_colorAsInt) {
+    %l_colorAsInt = "";
+    %l_basicColor = "";
+    %l_index = "";
+    %jfirst_N66862 = "";
+    %l_ALPHA_MASK = "";
+    %l_colorAsInt = %p_colorAsInt;
+    %l_basicColor = 0;
+    %l_index = 0;
+    %jfirst_N66862 = 1;
+    while (1) {
+        if ((!(%jfirst_N66862 != 0))) {
+            %l_index = ji((%l_index + 1));
+        }
+        %jfirst_N66862 = 0;
+        if ((!((%l_index < SmallBasicColorCacheFactory__uget_SIZE(%this_v)) != 0))) {
+            break;
+        }
+        if (((jr_aget(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(%this_v), %l_index) == %l_colorAsInt) != 0)) {
+            return jr_aget(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(%this_v), %l_index);
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_ALPHA_MASK = ji((63 * 67108864 + 50331648));
+    %l_basicColor = jm_createInstanceAN_3__hIIS(BasicColorFactory__s_getInstance_0(), (jr_and(%l_colorAsInt, %l_ALPHA_MASK)), (jr_and(%l_colorAsInt, 16777215)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_add_1__hO(%this_v, %l_basicColor);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %l_basicColor;
+    return 0;
+    return 0;
+}
+

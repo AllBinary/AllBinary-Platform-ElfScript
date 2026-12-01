@@ -1,0 +1,61 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.http.file.upload
+// jclass AbFileUpload extends FileUpload
+$AbFileUpload__sinit = 0;
+function AbFileUpload__clinit() {
+    if (($AbFileUpload__sinit != 0)) {
+        return 0;
+    }
+    $AbFileUpload__sinit = 1;
+    FileUpload__clinit();
+    return 0;
+    return 0;
+}
+function AbFileUpload__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function AbFileUpload__init_1(%this_v, %p_fileItemFactory) {
+    %l_fileItemFactory = "";
+    %l_fileItemFactory = %p_fileItemFactory;
+    FileUpload__init_1(%this_v, %l_fileItemFactory);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    AbFileUpload__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function AbFileUpload__new_1(%p_fileItemFactory) {
+    %this_v = "";
+    AbFileUpload__clinit();
+    %this_v = jnew($jcid_AbFileUpload, $jsize_AbFileUpload);
+    AbFileUpload__init_1(%this_v, %p_fileItemFactory);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function AbFileUpload__m_getItemIterator_1__pO(%this_v, %p_request) {
+    %l_request = "";
+    %l_request = %p_request;
+    return FileUpload__m_getItemIterator_1__hO(%this_v, ServletRequestContext__new_1(%l_request));
+    return 0;
+    return 0;
+}
+

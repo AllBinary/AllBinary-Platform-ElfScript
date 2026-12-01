@@ -1,0 +1,674 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage javax.microedition.lcdui
+// jclass ChoiceGroupImageFactory extends Object
+// jfield ChoiceGroupImageFactory multiOff multiOn radioOff radioOn midpUtil imgMultiOffO imgMultiOnO imgRadioOffO imgRadioOnO imgMultiOff imgMultiOn imgRadioOff imgRadioOn imageArray
+$ChoiceGroupImageFactory__sinit = 0;
+$ChoiceGroupImageFactory__sv_instance = 0;
+function ChoiceGroupImageFactory__sget_instance() {
+    ChoiceGroupImageFactory__clinit();
+    return $ChoiceGroupImageFactory__sv_instance;
+    return 0;
+}
+function ChoiceGroupImageFactory__sset_instance(%v) {
+    ChoiceGroupImageFactory__clinit();
+    $ChoiceGroupImageFactory__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function ChoiceGroupImageFactory__clinit() {
+    if (($ChoiceGroupImageFactory__sinit != 0)) {
+        return 0;
+    }
+    $ChoiceGroupImageFactory__sinit = 1;
+    Object__clinit();
+    $ChoiceGroupImageFactory__sv_instance = ChoiceGroupImageFactory__new_0();
+    return 0;
+    return 0;
+}
+function ChoiceGroupImageFactory__initFields(%this_v) {
+    %jtmp_1 = "";
+    %jtmp_2 = "";
+    %jtmp_3 = "";
+    %jtmp_4 = "";
+    %jtmp_5 = "";
+    %jtmp_1 = jr_newArray(105);
+    jr_aset(%jtmp_1, 0, jr_i8(((-119))));
+    jr_aset(%jtmp_1, 1, 80);
+    jr_aset(%jtmp_1, 2, 78);
+    jr_aset(%jtmp_1, 3, 71);
+    jr_aset(%jtmp_1, 4, 13);
+    jr_aset(%jtmp_1, 5, 10);
+    jr_aset(%jtmp_1, 6, 26);
+    jr_aset(%jtmp_1, 7, 10);
+    jr_aset(%jtmp_1, 8, 0);
+    jr_aset(%jtmp_1, 9, 0);
+    jr_aset(%jtmp_1, 10, 0);
+    jr_aset(%jtmp_1, 11, 13);
+    jr_aset(%jtmp_1, 12, 73);
+    jr_aset(%jtmp_1, 13, 72);
+    jr_aset(%jtmp_1, 14, 68);
+    jr_aset(%jtmp_1, 15, 82);
+    jr_aset(%jtmp_1, 16, 0);
+    jr_aset(%jtmp_1, 17, 0);
+    jr_aset(%jtmp_1, 18, 0);
+    jr_aset(%jtmp_1, 19, 10);
+    jr_aset(%jtmp_1, 20, 0);
+    jr_aset(%jtmp_1, 21, 0);
+    jr_aset(%jtmp_1, 22, 0);
+    jr_aset(%jtmp_1, 23, 11);
+    jr_aset(%jtmp_1, 24, 2);
+    jr_aset(%jtmp_1, 25, 3);
+    jr_aset(%jtmp_1, 26, 0);
+    jr_aset(%jtmp_1, 27, 0);
+    jr_aset(%jtmp_1, 28, 0);
+    jr_aset(%jtmp_1, 29, 59);
+    jr_aset(%jtmp_1, 30, 0);
+    jr_aset(%jtmp_1, 31, jr_i8(((-12))));
+    jr_aset(%jtmp_1, 32, jr_i8(((-117))));
+    jr_aset(%jtmp_1, 33, 0);
+    jr_aset(%jtmp_1, 34, 0);
+    jr_aset(%jtmp_1, 35, 0);
+    jr_aset(%jtmp_1, 36, 6);
+    jr_aset(%jtmp_1, 37, 80);
+    jr_aset(%jtmp_1, 38, 76);
+    jr_aset(%jtmp_1, 39, 84);
+    jr_aset(%jtmp_1, 40, 69);
+    jr_aset(%jtmp_1, 41, jr_i8(((-1))));
+    jr_aset(%jtmp_1, 42, jr_i8(((-1))));
+    jr_aset(%jtmp_1, 43, jr_i8(((-1))));
+    jr_aset(%jtmp_1, 44, jr_i8(((-69))));
+    jr_aset(%jtmp_1, 45, jr_i8(((-69))));
+    jr_aset(%jtmp_1, 46, jr_i8(((-69))));
+    jr_aset(%jtmp_1, 47, jr_i8(((-57))));
+    jr_aset(%jtmp_1, 48, 75);
+    jr_aset(%jtmp_1, 49, jr_i8(((-33))));
+    jr_aset(%jtmp_1, 50, jr_i8(((-8))));
+    jr_aset(%jtmp_1, 51, 0);
+    jr_aset(%jtmp_1, 52, 0);
+    jr_aset(%jtmp_1, 53, 0);
+    jr_aset(%jtmp_1, 54, 30);
+    jr_aset(%jtmp_1, 55, 73);
+    jr_aset(%jtmp_1, 56, 68);
+    jr_aset(%jtmp_1, 57, 65);
+    jr_aset(%jtmp_1, 58, 84);
+    jr_aset(%jtmp_1, 59, 120);
+    jr_aset(%jtmp_1, 60, jr_i8(((-38))));
+    jr_aset(%jtmp_1, 61, 99);
+    jr_aset(%jtmp_1, 62, 96);
+    jr_aset(%jtmp_1, 63, 96);
+    jr_aset(%jtmp_1, 64, 96);
+    jr_aset(%jtmp_1, 65, 96);
+    jr_aset(%jtmp_1, 66, 12);
+    jr_aset(%jtmp_1, 67, 101);
+    jr_aset(%jtmp_1, 68, jr_i8(((-8))));
+    jr_aset(%jtmp_1, 69, jr_i8(((-51))));
+    jr_aset(%jtmp_1, 70, jr_i8(((-32))));
+    jr_aset(%jtmp_1, 71, jr_i8(((-64))));
+    jr_aset(%jtmp_1, 72, 32);
+    jr_aset(%jtmp_1, 73, jr_i8(((-64))));
+    jr_aset(%jtmp_1, 74, jr_i8(((-60))));
+    jr_aset(%jtmp_1, 75, jr_i8(((-64))));
+    jr_aset(%jtmp_1, 76, jr_i8(((-64))));
+    jr_aset(%jtmp_1, 77, jr_i8(((-128))));
+    jr_aset(%jtmp_1, 78, 11);
+    jr_aset(%jtmp_1, 79, 51);
+    jr_aset(%jtmp_1, 80, jr_i8(((-122))));
+    jr_aset(%jtmp_1, 81, 50);
+    jr_aset(%jtmp_1, 82, jr_i8(((-4))));
+    jr_aset(%jtmp_1, 83, 6);
+    jr_aset(%jtmp_1, 84, 0);
+    jr_aset(%jtmp_1, 85, 63);
+    jr_aset(%jtmp_1, 86, 116);
+    jr_aset(%jtmp_1, 87, 3);
+    jr_aset(%jtmp_1, 88, 1);
+    jr_aset(%jtmp_1, 89, 53);
+    jr_aset(%jtmp_1, 90, jr_i8(((-108))));
+    jr_aset(%jtmp_1, 91, 39);
+    jr_aset(%jtmp_1, 92, jr_i8(((-26))));
+    jr_aset(%jtmp_1, 93, 0);
+    jr_aset(%jtmp_1, 94, 0);
+    jr_aset(%jtmp_1, 95, 0);
+    jr_aset(%jtmp_1, 96, 0);
+    jr_aset(%jtmp_1, 97, 73);
+    jr_aset(%jtmp_1, 98, 69);
+    jr_aset(%jtmp_1, 99, 78);
+    jr_aset(%jtmp_1, 100, 68);
+    jr_aset(%jtmp_1, 101, jr_i8(((-82))));
+    jr_aset(%jtmp_1, 102, 66);
+    jr_aset(%jtmp_1, 103, 96);
+    jr_aset(%jtmp_1, 104, jr_i8(((-126))));
+    ChoiceGroupImageFactory__uset_multiOff(%this_v, %jtmp_1);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %jtmp_2 = jr_newArray(134);
+    jr_aset(%jtmp_2, 0, jr_i8(((-119))));
+    jr_aset(%jtmp_2, 1, 80);
+    jr_aset(%jtmp_2, 2, 78);
+    jr_aset(%jtmp_2, 3, 71);
+    jr_aset(%jtmp_2, 4, 13);
+    jr_aset(%jtmp_2, 5, 10);
+    jr_aset(%jtmp_2, 6, 26);
+    jr_aset(%jtmp_2, 7, 10);
+    jr_aset(%jtmp_2, 8, 0);
+    jr_aset(%jtmp_2, 9, 0);
+    jr_aset(%jtmp_2, 10, 0);
+    jr_aset(%jtmp_2, 11, 13);
+    jr_aset(%jtmp_2, 12, 73);
+    jr_aset(%jtmp_2, 13, 72);
+    jr_aset(%jtmp_2, 14, 68);
+    jr_aset(%jtmp_2, 15, 82);
+    jr_aset(%jtmp_2, 16, 0);
+    jr_aset(%jtmp_2, 17, 0);
+    jr_aset(%jtmp_2, 18, 0);
+    jr_aset(%jtmp_2, 19, 10);
+    jr_aset(%jtmp_2, 20, 0);
+    jr_aset(%jtmp_2, 21, 0);
+    jr_aset(%jtmp_2, 22, 0);
+    jr_aset(%jtmp_2, 23, 11);
+    jr_aset(%jtmp_2, 24, 2);
+    jr_aset(%jtmp_2, 25, 3);
+    jr_aset(%jtmp_2, 26, 0);
+    jr_aset(%jtmp_2, 27, 0);
+    jr_aset(%jtmp_2, 28, 0);
+    jr_aset(%jtmp_2, 29, 59);
+    jr_aset(%jtmp_2, 30, 0);
+    jr_aset(%jtmp_2, 31, jr_i8(((-12))));
+    jr_aset(%jtmp_2, 32, jr_i8(((-117))));
+    jr_aset(%jtmp_2, 33, 0);
+    jr_aset(%jtmp_2, 34, 0);
+    jr_aset(%jtmp_2, 35, 0);
+    jr_aset(%jtmp_2, 36, 12);
+    jr_aset(%jtmp_2, 37, 80);
+    jr_aset(%jtmp_2, 38, 76);
+    jr_aset(%jtmp_2, 39, 84);
+    jr_aset(%jtmp_2, 40, 69);
+    jr_aset(%jtmp_2, 41, jr_i8(((-1))));
+    jr_aset(%jtmp_2, 42, jr_i8(((-1))));
+    jr_aset(%jtmp_2, 43, jr_i8(((-1))));
+    jr_aset(%jtmp_2, 44, jr_i8(((-69))));
+    jr_aset(%jtmp_2, 45, jr_i8(((-69))));
+    jr_aset(%jtmp_2, 46, jr_i8(((-69))));
+    jr_aset(%jtmp_2, 47, 106);
+    jr_aset(%jtmp_2, 48, 106);
+    jr_aset(%jtmp_2, 49, 106);
+    jr_aset(%jtmp_2, 50, 2);
+    jr_aset(%jtmp_2, 51, 2);
+    jr_aset(%jtmp_2, 52, 2);
+    jr_aset(%jtmp_2, 53, 106);
+    jr_aset(%jtmp_2, 54, jr_i8(((-103))));
+    jr_aset(%jtmp_2, 55, 14);
+    jr_aset(%jtmp_2, 56, jr_i8(((-47))));
+    jr_aset(%jtmp_2, 57, 0);
+    jr_aset(%jtmp_2, 58, 0);
+    jr_aset(%jtmp_2, 59, 0);
+    jr_aset(%jtmp_2, 60, 53);
+    jr_aset(%jtmp_2, 61, 73);
+    jr_aset(%jtmp_2, 62, 68);
+    jr_aset(%jtmp_2, 63, 65);
+    jr_aset(%jtmp_2, 64, 84);
+    jr_aset(%jtmp_2, 65, 120);
+    jr_aset(%jtmp_2, 66, jr_i8(((-38))));
+    jr_aset(%jtmp_2, 67, 99);
+    jr_aset(%jtmp_2, 68, 96);
+    jr_aset(%jtmp_2, 69, 96);
+    jr_aset(%jtmp_2, 70, 124);
+    jr_aset(%jtmp_2, 71, jr_i8(((-64))));
+    jr_aset(%jtmp_2, 72, jr_i8(((-16))));
+    jr_aset(%jtmp_2, 73, jr_i8(((-1))));
+    jr_aset(%jtmp_2, 74, jr_i8(((-77))));
+    jr_aset(%jtmp_2, 75, 3);
+    jr_aset(%jtmp_2, 76, jr_i8(((-45))));
+    jr_aset(%jtmp_2, 77, 65);
+    jr_aset(%jtmp_2, 78, jr_i8(((-111))));
+    jr_aset(%jtmp_2, 79, 15);
+    jr_aset(%jtmp_2, 80, 76);
+    jr_aset(%jtmp_2, 81, 12);
+    jr_aset(%jtmp_2, 82, 108);
+    jr_aset(%jtmp_2, 83, 12);
+    jr_aset(%jtmp_2, 84, 76);
+    jr_aset(%jtmp_2, 85, 12);
+    jr_aset(%jtmp_2, 86, jr_i8(((-4))));
+    jr_aset(%jtmp_2, 87, 12);
+    jr_aset(%jtmp_2, 88, 76);
+    jr_aset(%jtmp_2, 89, 12);
+    jr_aset(%jtmp_2, 90, 18);
+    jr_aset(%jtmp_2, 91, 12);
+    jr_aset(%jtmp_2, 92, 76);
+    jr_aset(%jtmp_2, 93, jr_i8(((-68))));
+    jr_aset(%jtmp_2, 94, 127);
+    jr_aset(%jtmp_2, 95, 24);
+    jr_aset(%jtmp_2, 96, jr_i8(((-104))));
+    jr_aset(%jtmp_2, 97, 126);
+    jr_aset(%jtmp_2, 98, 45);
+    jr_aset(%jtmp_2, 99, 96);
+    jr_aset(%jtmp_2, 100, 96);
+    jr_aset(%jtmp_2, 101, jr_i8(((-7))));
+    jr_aset(%jtmp_2, 102, jr_i8(((-11))));
+    jr_aset(%jtmp_2, 103, jr_i8(((-109))));
+    jr_aset(%jtmp_2, 104, jr_i8(((-127))));
+    jr_aset(%jtmp_2, 105, jr_i8(((-23))));
+    jr_aset(%jtmp_2, 106, jr_i8(((-65))));
+    jr_aset(%jtmp_2, 107, 3);
+    jr_aset(%jtmp_2, 108, 3);
+    jr_aset(%jtmp_2, 109, jr_i8(((-29))));
+    jr_aset(%jtmp_2, 110, 127);
+    jr_aset(%jtmp_2, 111, jr_i8(((-122))));
+    jr_aset(%jtmp_2, 112, jr_i8(((-113))));
+    jr_aset(%jtmp_2, 113, 0);
+    jr_aset(%jtmp_2, 114, 5);
+    jr_aset(%jtmp_2, 115, 37);
+    jr_aset(%jtmp_2, 116, 12);
+    jr_aset(%jtmp_2, 117, jr_i8(((-34))));
+    jr_aset(%jtmp_2, 118, 1);
+    jr_aset(%jtmp_2, 119, jr_i8(((-99))));
+    jr_aset(%jtmp_2, 120, jr_i8(((-83))));
+    jr_aset(%jtmp_2, 121, 100);
+    jr_aset(%jtmp_2, 122, 0);
+    jr_aset(%jtmp_2, 123, 0);
+    jr_aset(%jtmp_2, 124, 0);
+    jr_aset(%jtmp_2, 125, 0);
+    jr_aset(%jtmp_2, 126, 73);
+    jr_aset(%jtmp_2, 127, 69);
+    jr_aset(%jtmp_2, 128, 78);
+    jr_aset(%jtmp_2, 129, 68);
+    jr_aset(%jtmp_2, 130, jr_i8(((-82))));
+    jr_aset(%jtmp_2, 131, 66);
+    jr_aset(%jtmp_2, 132, 96);
+    jr_aset(%jtmp_2, 133, jr_i8(((-126))));
+    ChoiceGroupImageFactory__uset_multiOn(%this_v, %jtmp_2);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %jtmp_3 = jr_newArray(120);
+    jr_aset(%jtmp_3, 0, jr_i8(((-119))));
+    jr_aset(%jtmp_3, 1, 80);
+    jr_aset(%jtmp_3, 2, 78);
+    jr_aset(%jtmp_3, 3, 71);
+    jr_aset(%jtmp_3, 4, 13);
+    jr_aset(%jtmp_3, 5, 10);
+    jr_aset(%jtmp_3, 6, 26);
+    jr_aset(%jtmp_3, 7, 10);
+    jr_aset(%jtmp_3, 8, 0);
+    jr_aset(%jtmp_3, 9, 0);
+    jr_aset(%jtmp_3, 10, 0);
+    jr_aset(%jtmp_3, 11, 13);
+    jr_aset(%jtmp_3, 12, 73);
+    jr_aset(%jtmp_3, 13, 72);
+    jr_aset(%jtmp_3, 14, 68);
+    jr_aset(%jtmp_3, 15, 82);
+    jr_aset(%jtmp_3, 16, 0);
+    jr_aset(%jtmp_3, 17, 0);
+    jr_aset(%jtmp_3, 18, 0);
+    jr_aset(%jtmp_3, 19, 11);
+    jr_aset(%jtmp_3, 20, 0);
+    jr_aset(%jtmp_3, 21, 0);
+    jr_aset(%jtmp_3, 22, 0);
+    jr_aset(%jtmp_3, 23, 11);
+    jr_aset(%jtmp_3, 24, 2);
+    jr_aset(%jtmp_3, 25, 3);
+    jr_aset(%jtmp_3, 26, 0);
+    jr_aset(%jtmp_3, 27, 0);
+    jr_aset(%jtmp_3, 28, 0);
+    jr_aset(%jtmp_3, 29, jr_i8(((-44))));
+    jr_aset(%jtmp_3, 30, jr_i8(((-62))));
+    jr_aset(%jtmp_3, 31, jr_i8(((-97))));
+    jr_aset(%jtmp_3, 32, jr_i8(((-75))));
+    jr_aset(%jtmp_3, 33, 0);
+    jr_aset(%jtmp_3, 34, 0);
+    jr_aset(%jtmp_3, 35, 0);
+    jr_aset(%jtmp_3, 36, 9);
+    jr_aset(%jtmp_3, 37, 80);
+    jr_aset(%jtmp_3, 38, 76);
+    jr_aset(%jtmp_3, 39, 84);
+    jr_aset(%jtmp_3, 40, 69);
+    jr_aset(%jtmp_3, 41, jr_i8(((-1))));
+    jr_aset(%jtmp_3, 42, jr_i8(((-1))));
+    jr_aset(%jtmp_3, 43, jr_i8(((-1))));
+    jr_aset(%jtmp_3, 44, jr_i8(((-69))));
+    jr_aset(%jtmp_3, 45, jr_i8(((-69))));
+    jr_aset(%jtmp_3, 46, jr_i8(((-69))));
+    jr_aset(%jtmp_3, 47, 106);
+    jr_aset(%jtmp_3, 48, 106);
+    jr_aset(%jtmp_3, 49, 106);
+    jr_aset(%jtmp_3, 50, jr_i8(((-44))));
+    jr_aset(%jtmp_3, 51, 13);
+    jr_aset(%jtmp_3, 52, jr_i8(((-1))));
+    jr_aset(%jtmp_3, 53, jr_i8(((-24))));
+    jr_aset(%jtmp_3, 54, 0);
+    jr_aset(%jtmp_3, 55, 0);
+    jr_aset(%jtmp_3, 56, 0);
+    jr_aset(%jtmp_3, 57, 42);
+    jr_aset(%jtmp_3, 58, 73);
+    jr_aset(%jtmp_3, 59, 68);
+    jr_aset(%jtmp_3, 60, 65);
+    jr_aset(%jtmp_3, 61, 84);
+    jr_aset(%jtmp_3, 62, 120);
+    jr_aset(%jtmp_3, 63, jr_i8(((-38))));
+    jr_aset(%jtmp_3, 64, 99);
+    jr_aset(%jtmp_3, 65, 96);
+    jr_aset(%jtmp_3, 66, 90);
+    jr_aset(%jtmp_3, 67, jr_i8(((-59))));
+    jr_aset(%jtmp_3, 68, jr_i8(((-64))));
+    jr_aset(%jtmp_3, 69, 32);
+    jr_aset(%jtmp_3, 70, jr_i8(((-63))));
+    jr_aset(%jtmp_3, 71, 48);
+    jr_aset(%jtmp_3, 72, jr_i8(((-127))));
+    jr_aset(%jtmp_3, 73, 65);
+    jr_aset(%jtmp_3, 74, jr_i8(((-127))));
+    jr_aset(%jtmp_3, 75, 65);
+    jr_aset(%jtmp_3, 76, jr_i8(((-127))));
+    jr_aset(%jtmp_3, 77, 41);
+    jr_aset(%jtmp_3, 78, jr_i8(((-127))));
+    jr_aset(%jtmp_3, 79, jr_i8(((-31))));
+    jr_aset(%jtmp_3, 80, 5);
+    jr_aset(%jtmp_3, 81, 19);
+    jr_aset(%jtmp_3, 82, 3);
+    jr_aset(%jtmp_3, 83, 3);
+    jr_aset(%jtmp_3, 84, 3);
+    jr_aset(%jtmp_3, 85, 50);
+    jr_aset(%jtmp_3, 86, 102);
+    jr_aset(%jtmp_3, 87, 80);
+    jr_aset(%jtmp_3, 88, 96);
+    jr_aset(%jtmp_3, 89, 80);
+    jr_aset(%jtmp_3, 90, 96);
+    jr_aset(%jtmp_3, 91, jr_i8(((-6))));
+    jr_aset(%jtmp_3, 92, jr_i8(((-63))));
+    jr_aset(%jtmp_3, 93, 80);
+    jr_aset(%jtmp_3, 94, jr_i8(((-64))));
+    jr_aset(%jtmp_3, 95, jr_i8(((-64))));
+    jr_aset(%jtmp_3, 96, jr_i8(((-76))));
+    jr_aset(%jtmp_3, 97, jr_i8(((-118))));
+    jr_aset(%jtmp_3, 98, 1);
+    jr_aset(%jtmp_3, 99, 0);
+    jr_aset(%jtmp_3, 100, 113);
+    jr_aset(%jtmp_3, 101, 24);
+    jr_aset(%jtmp_3, 102, 5);
+    jr_aset(%jtmp_3, 103, 61);
+    jr_aset(%jtmp_3, 104, 73);
+    jr_aset(%jtmp_3, 105, jr_i8(((-68))));
+    jr_aset(%jtmp_3, 106, jr_i8(((-100))));
+    jr_aset(%jtmp_3, 107, 98);
+    jr_aset(%jtmp_3, 108, 0);
+    jr_aset(%jtmp_3, 109, 0);
+    jr_aset(%jtmp_3, 110, 0);
+    jr_aset(%jtmp_3, 111, 0);
+    jr_aset(%jtmp_3, 112, 73);
+    jr_aset(%jtmp_3, 113, 69);
+    jr_aset(%jtmp_3, 114, 78);
+    jr_aset(%jtmp_3, 115, 68);
+    jr_aset(%jtmp_3, 116, jr_i8(((-82))));
+    jr_aset(%jtmp_3, 117, 66);
+    jr_aset(%jtmp_3, 118, 96);
+    jr_aset(%jtmp_3, 119, jr_i8(((-126))));
+    ChoiceGroupImageFactory__uset_radioOff(%this_v, %jtmp_3);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %jtmp_4 = jr_newArray(131);
+    jr_aset(%jtmp_4, 0, jr_i8(((-119))));
+    jr_aset(%jtmp_4, 1, 80);
+    jr_aset(%jtmp_4, 2, 78);
+    jr_aset(%jtmp_4, 3, 71);
+    jr_aset(%jtmp_4, 4, 13);
+    jr_aset(%jtmp_4, 5, 10);
+    jr_aset(%jtmp_4, 6, 26);
+    jr_aset(%jtmp_4, 7, 10);
+    jr_aset(%jtmp_4, 8, 0);
+    jr_aset(%jtmp_4, 9, 0);
+    jr_aset(%jtmp_4, 10, 0);
+    jr_aset(%jtmp_4, 11, 13);
+    jr_aset(%jtmp_4, 12, 73);
+    jr_aset(%jtmp_4, 13, 72);
+    jr_aset(%jtmp_4, 14, 68);
+    jr_aset(%jtmp_4, 15, 82);
+    jr_aset(%jtmp_4, 16, 0);
+    jr_aset(%jtmp_4, 17, 0);
+    jr_aset(%jtmp_4, 18, 0);
+    jr_aset(%jtmp_4, 19, 11);
+    jr_aset(%jtmp_4, 20, 0);
+    jr_aset(%jtmp_4, 21, 0);
+    jr_aset(%jtmp_4, 22, 0);
+    jr_aset(%jtmp_4, 23, 11);
+    jr_aset(%jtmp_4, 24, 2);
+    jr_aset(%jtmp_4, 25, 3);
+    jr_aset(%jtmp_4, 26, 0);
+    jr_aset(%jtmp_4, 27, 0);
+    jr_aset(%jtmp_4, 28, 0);
+    jr_aset(%jtmp_4, 29, jr_i8(((-44))));
+    jr_aset(%jtmp_4, 30, jr_i8(((-62))));
+    jr_aset(%jtmp_4, 31, jr_i8(((-97))));
+    jr_aset(%jtmp_4, 32, jr_i8(((-75))));
+    jr_aset(%jtmp_4, 33, 0);
+    jr_aset(%jtmp_4, 34, 0);
+    jr_aset(%jtmp_4, 35, 0);
+    jr_aset(%jtmp_4, 36, 12);
+    jr_aset(%jtmp_4, 37, 80);
+    jr_aset(%jtmp_4, 38, 76);
+    jr_aset(%jtmp_4, 39, 84);
+    jr_aset(%jtmp_4, 40, 69);
+    jr_aset(%jtmp_4, 41, jr_i8(((-1))));
+    jr_aset(%jtmp_4, 42, jr_i8(((-1))));
+    jr_aset(%jtmp_4, 43, jr_i8(((-1))));
+    jr_aset(%jtmp_4, 44, jr_i8(((-69))));
+    jr_aset(%jtmp_4, 45, jr_i8(((-69))));
+    jr_aset(%jtmp_4, 46, jr_i8(((-69))));
+    jr_aset(%jtmp_4, 47, 106);
+    jr_aset(%jtmp_4, 48, 106);
+    jr_aset(%jtmp_4, 49, 106);
+    jr_aset(%jtmp_4, 50, 2);
+    jr_aset(%jtmp_4, 51, 2);
+    jr_aset(%jtmp_4, 52, 2);
+    jr_aset(%jtmp_4, 53, 106);
+    jr_aset(%jtmp_4, 54, jr_i8(((-103))));
+    jr_aset(%jtmp_4, 55, 14);
+    jr_aset(%jtmp_4, 56, jr_i8(((-47))));
+    jr_aset(%jtmp_4, 57, 0);
+    jr_aset(%jtmp_4, 58, 0);
+    jr_aset(%jtmp_4, 59, 0);
+    jr_aset(%jtmp_4, 60, 50);
+    jr_aset(%jtmp_4, 61, 73);
+    jr_aset(%jtmp_4, 62, 68);
+    jr_aset(%jtmp_4, 63, 65);
+    jr_aset(%jtmp_4, 64, 84);
+    jr_aset(%jtmp_4, 65, 120);
+    jr_aset(%jtmp_4, 66, jr_i8(((-38))));
+    jr_aset(%jtmp_4, 67, 5);
+    jr_aset(%jtmp_4, 68, jr_i8(((-63))));
+    jr_aset(%jtmp_4, 69, 65);
+    jr_aset(%jtmp_4, 70, 13);
+    jr_aset(%jtmp_4, 71, 0);
+    jr_aset(%jtmp_4, 72, 32);
+    jr_aset(%jtmp_4, 73, 12);
+    jr_aset(%jtmp_4, 74, 4);
+    jr_aset(%jtmp_4, 75, jr_i8(((-63))));
+    jr_aset(%jtmp_4, 76, jr_i8(((-19))));
+    jr_aset(%jtmp_4, 77, jr_i8(((-11))));
+    jr_aset(%jtmp_4, 78, jr_i8(((-117))));
+    jr_aset(%jtmp_4, 79, 1);
+    jr_aset(%jtmp_4, 80, 18);
+    jr_aset(%jtmp_4, 81, 68);
+    jr_aset(%jtmp_4, 82, jr_i8(((-100))));
+    jr_aset(%jtmp_4, 83, 10);
+    jr_aset(%jtmp_4, 84, 52);
+    jr_aset(%jtmp_4, 85, 19);
+    jr_aset(%jtmp_4, 86, 94);
+    jr_aset(%jtmp_4, 87, 72);
+    jr_aset(%jtmp_4, 88, 64);
+    jr_aset(%jtmp_4, 89, 17);
+    jr_aset(%jtmp_4, 90, 101);
+    jr_aset(%jtmp_4, 91, jr_i8(((-122))));
+    jr_aset(%jtmp_4, 92, 44);
+    jr_aset(%jtmp_4, 93, jr_i8(((-44))));
+    jr_aset(%jtmp_4, 94, jr_i8(((-29))));
+    jr_aset(%jtmp_4, 95, 98);
+    jr_aset(%jtmp_4, 96, jr_i8(((-52))));
+    jr_aset(%jtmp_4, 97, 89);
+    jr_aset(%jtmp_4, 98, 77);
+    jr_aset(%jtmp_4, 99, jr_i8(((-102))));
+    jr_aset(%jtmp_4, 100, 40);
+    jr_aset(%jtmp_4, 101, 2);
+    jr_aset(%jtmp_4, 102, 85);
+    jr_aset(%jtmp_4, 103, jr_i8(((-95))));
+    jr_aset(%jtmp_4, 104, jr_i8(((-73))));
+    jr_aset(%jtmp_4, 105, jr_i8(((-63))));
+    jr_aset(%jtmp_4, 106, jr_i8(((-104))));
+    jr_aset(%jtmp_4, 107, jr_i8(((-63))));
+    jr_aset(%jtmp_4, 108, 37);
+    jr_aset(%jtmp_4, 109, jr_i8(((-117))));
+    jr_aset(%jtmp_4, 110, 15);
+    jr_aset(%jtmp_4, 111, jr_i8(((-40))));
+    jr_aset(%jtmp_4, 112, 119);
+    jr_aset(%jtmp_4, 113, 10);
+    jr_aset(%jtmp_4, 114, 41);
+    jr_aset(%jtmp_4, 115, 78);
+    jr_aset(%jtmp_4, 116, 26);
+    jr_aset(%jtmp_4, 117, jr_i8(((-79))));
+    jr_aset(%jtmp_4, 118, 59);
+    jr_aset(%jtmp_4, 119, 0);
+    jr_aset(%jtmp_4, 120, 0);
+    jr_aset(%jtmp_4, 121, 0);
+    jr_aset(%jtmp_4, 122, 0);
+    jr_aset(%jtmp_4, 123, 73);
+    jr_aset(%jtmp_4, 124, 69);
+    jr_aset(%jtmp_4, 125, 78);
+    jr_aset(%jtmp_4, 126, 68);
+    jr_aset(%jtmp_4, 127, jr_i8(((-82))));
+    jr_aset(%jtmp_4, 128, 66);
+    jr_aset(%jtmp_4, 129, 96);
+    jr_aset(%jtmp_4, 130, jr_i8(((-126))));
+    ChoiceGroupImageFactory__uset_radioOn(%this_v, %jtmp_4);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_midpUtil(%this_v, MIDPUtil__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOffO(%this_v, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(%this_v), ChoiceGroupImageFactory__uget_multiOff(%this_v), 0, jr_alen(ChoiceGroupImageFactory__uget_multiOff(%this_v))));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOnO(%this_v, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(%this_v), ChoiceGroupImageFactory__uget_multiOn(%this_v), 0, jr_alen(ChoiceGroupImageFactory__uget_multiOn(%this_v))));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOffO(%this_v, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(%this_v), ChoiceGroupImageFactory__uget_radioOff(%this_v), 0, jr_alen(ChoiceGroupImageFactory__uget_radioOff(%this_v))));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOnO(%this_v, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(%this_v), ChoiceGroupImageFactory__uget_radioOn(%this_v), 0, jr_alen(ChoiceGroupImageFactory__uget_radioOn(%this_v))));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOff(%this_v, ChoiceGroupImageFactory__uget_imgMultiOffO(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOn(%this_v, ChoiceGroupImageFactory__uget_imgMultiOnO(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOff(%this_v, ChoiceGroupImageFactory__uget_imgRadioOffO(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOn(%this_v, ChoiceGroupImageFactory__uget_imgRadioOnO(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %jtmp_5 = jr_newArray(4);
+    jr_aset(%jtmp_5, 0, ChoiceGroupImageFactory__uget_imgMultiOff(%this_v));
+    jr_aset(%jtmp_5, 1, ChoiceGroupImageFactory__uget_imgMultiOn(%this_v));
+    jr_aset(%jtmp_5, 2, ChoiceGroupImageFactory__uget_imgRadioOff(%this_v));
+    jr_aset(%jtmp_5, 3, ChoiceGroupImageFactory__uget_imgRadioOn(%this_v));
+    ChoiceGroupImageFactory__uset_imageArray(%this_v, %jtmp_5);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ChoiceGroupImageFactory__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return ChoiceGroupImageFactory__initFields(%this_v);
+    return 0;
+}
+function ChoiceGroupImageFactory__new_0() {
+    %this_v = "";
+    ChoiceGroupImageFactory__clinit();
+    %this_v = jnew($jcid_ChoiceGroupImageFactory, $jsize_ChoiceGroupImageFactory);
+    ChoiceGroupImageFactory__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function ChoiceGroupImageFactory__s_getInstance_0() {
+    ChoiceGroupImageFactory__clinit();
+    return ChoiceGroupImageFactory__sget_instance();
+    return 0;
+    return 0;
+}
+function ChoiceGroupImageFactory__m_getImageArray_0(%this_v) {
+    return ChoiceGroupImageFactory__uget_imageArray(%this_v);
+    return 0;
+    return 0;
+}
+function ChoiceGroupImageFactory__m_init_1__pA(%this_v, %p_imageArray) {
+    %l_imageArray = "";
+    %l_imageArray = %p_imageArray;
+    ChoiceGroupImageFactory__uset_imgMultiOff(%this_v, jr_aget(%l_imageArray, 0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jr_aset(ChoiceGroupImageFactory__uget_imageArray(%this_v), 0, ChoiceGroupImageFactory__uget_imgMultiOff(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOn(%this_v, jr_aget(%l_imageArray, 1));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jr_aset(ChoiceGroupImageFactory__uget_imageArray(%this_v), 1, ChoiceGroupImageFactory__uget_imgMultiOn(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOff(%this_v, jr_aget(%l_imageArray, 2));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jr_aset(ChoiceGroupImageFactory__uget_imageArray(%this_v), 2, ChoiceGroupImageFactory__uget_imgRadioOff(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOn(%this_v, jr_aget(%l_imageArray, 3));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jr_aset(ChoiceGroupImageFactory__uget_imageArray(%this_v), 3, ChoiceGroupImageFactory__uget_imgRadioOn(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,64 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.input
+// jclass KeyFactoryInitializer extends Init
+// jfield KeyFactoryInitializer logUtil
+$KeyFactoryInitializer__sinit = 0;
+function KeyFactoryInitializer__clinit() {
+    if (($KeyFactoryInitializer__sinit != 0)) {
+        return 0;
+    }
+    $KeyFactoryInitializer__sinit = 1;
+    Init__clinit();
+    return 0;
+    return 0;
+}
+function KeyFactoryInitializer__initFields(%this_v) {
+    KeyFactoryInitializer__uset_logUtil(%this_v, LogUtil__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function KeyFactoryInitializer__init_0(%this_v) {
+    Init__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return KeyFactoryInitializer__initFields(%this_v);
+    return 0;
+}
+function KeyFactoryInitializer__new_0() {
+    %this_v = "";
+    KeyFactoryInitializer__clinit();
+    %this_v = jnew($jcid_KeyFactoryInitializer, $jsize_KeyFactoryInitializer);
+    KeyFactoryInitializer__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function KeyFactoryInitializer__m_init_0(%this_v) {
+    jm_putF_3__hSOS(KeyFactoryInitializer__uget_logUtil(%this_v), jgetf_START(KeyFactoryInitializer__uget_commonStrings(%this_v)), %this_v, jgetf_INIT(KeyFactoryInitializer__uget_commonStrings(%this_v)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

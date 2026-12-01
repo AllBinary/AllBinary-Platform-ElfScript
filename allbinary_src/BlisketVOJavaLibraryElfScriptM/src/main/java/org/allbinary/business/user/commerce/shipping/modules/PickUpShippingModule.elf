@@ -1,0 +1,85 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.shipping.modules
+// jclass PickUpShippingModule extends Object implements ShippingInterface
+// jfield PickUpShippingModule commonStrings name description
+$PickUpShippingModule__sinit = 0;
+function PickUpShippingModule__clinit() {
+    if (($PickUpShippingModule__sinit != 0)) {
+        return 0;
+    }
+    $PickUpShippingModule__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function PickUpShippingModule__initFields(%this_v) {
+    PickUpShippingModule__uset_commonStrings(%this_v, CommonStrings__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    PickUpShippingModule__uset_name(%this_v, jr_str(jr_lit("jls_8e214b0efce5fe03")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    PickUpShippingModule__uset_description(%this_v, jr_str(jr_lit("jls_b6585223f54b9261")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function PickUpShippingModule__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    PickUpShippingModule__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function PickUpShippingModule__new_0() {
+    %this_v = "";
+    PickUpShippingModule__clinit();
+    %this_v = jnew($jcid_PickUpShippingModule, $jsize_PickUpShippingModule);
+    PickUpShippingModule__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function PickUpShippingModule__m_getCost_1__pO(%this_v, %p_order) {
+    %l_order = "";
+    %l_order = %p_order;
+    return Money__new_0();
+    return 0;
+    return 0;
+}
+function PickUpShippingModule__m_getDescription_0(%this_v) {
+    return PickUpShippingModule__uget_description(%this_v);
+    return 0;
+    return 0;
+}
+function PickUpShippingModule__m_getName_0(%this_v) {
+    return PickUpShippingModule__uget_name(%this_v);
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_8e214b0efce5fe03 78,111,32,83,104,105,112,112,105,110,103,32,40,70,111,114,32,80,105,99,107,117,112,32,79,114,100,101,114,115,32,79,110,108,121,41
+//@jlsc jls_b6585223f54b9261 84,104,105,115,32,115,104,105,112,112,105,110,103,32,109,101,116,104,111,100,32,105,115,32,102,111,114,32,112,105,99,107,117,112,32,111,114,100,101,114,115,32,111,110,108,121,46
+

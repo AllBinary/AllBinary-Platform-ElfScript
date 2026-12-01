@@ -1,0 +1,101 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.image.cache
+// jclass BufferedImageCacheable extends Object implements CacheableInterface
+// jfield BufferedImageCacheable key bufferedImage
+$BufferedImageCacheable__sinit = 0;
+function BufferedImageCacheable__clinit() {
+    if (($BufferedImageCacheable__sinit != 0)) {
+        return 0;
+    }
+    $BufferedImageCacheable__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function BufferedImageCacheable__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function BufferedImageCacheable__init_1(%this_v, %p_key) {
+    %l_key = "";
+    %l_key = %p_key;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BufferedImageCacheable__initFields(%this_v);
+    BufferedImageCacheable__uset_key(%this_v, %l_key);
+    jm_setBufferedImage_1__hO(%this_v, BufferedImage__new_3(jm_getWidth_0(%l_key), jm_getHeight_0(%l_key), jm_getType_0(%l_key)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function BufferedImageCacheable__new_1(%p_key) {
+    %this_v = "";
+    BufferedImageCacheable__clinit();
+    %this_v = jnew($jcid_BufferedImageCacheable, $jsize_BufferedImageCacheable);
+    BufferedImageCacheable__init_1(%this_v, %p_key);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function BufferedImageCacheable__m_getKey_0(%this_v) {
+    return BufferedImageCacheable__uget_key(%this_v);
+    return 0;
+    return 0;
+}
+function BufferedImageCacheable__m_getBufferedImage_0(%this_v) {
+    return BufferedImageCacheable__uget_bufferedImage(%this_v);
+    return 0;
+    return 0;
+}
+function BufferedImageCacheable__m_setBufferedImage_1__pO(%this_v, %p_bufferedImage) {
+    %l_bufferedImage = "";
+    %l_bufferedImage = %p_bufferedImage;
+    BufferedImageCacheable__uset_bufferedImage(%this_v, %l_bufferedImage);
+    return 0;
+    return 0;
+}
+function BufferedImageCacheable__m_toString_0(%this_v) {
+    %l_stringBuffer = "";
+    %l_stringBuffer = StringMaker__new_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jr_classNameOf(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jr_str(jr_lit("jls_9286618fe0b2c104")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jm_toString_0(jm_getKey_0(%this_v)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return jm_toString_0(%l_stringBuffer);
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_9286618fe0b2c104 32
+

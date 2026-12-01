@@ -1,0 +1,712 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.emulator.device
+// jclass TrueTypeFontUtil extends TrueTypeFontUtilBase
+// jfield TrueTypeFontUtil preResourceImageUtil widthFloatArray fontImage widthScale
+$TrueTypeFontUtil__sinit = 0;
+$TrueTypeFontUtil__sv_instance = 0;
+function TrueTypeFontUtil__sget_instance() {
+    TrueTypeFontUtil__clinit();
+    return $TrueTypeFontUtil__sv_instance;
+    return 0;
+}
+function TrueTypeFontUtil__sset_instance(%v) {
+    TrueTypeFontUtil__clinit();
+    $TrueTypeFontUtil__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function TrueTypeFontUtil__clinit() {
+    if (($TrueTypeFontUtil__sinit != 0)) {
+        return 0;
+    }
+    $TrueTypeFontUtil__sinit = 1;
+    TrueTypeFontUtilBase__clinit();
+    $TrueTypeFontUtil__sv_instance = TrueTypeFontUtil__new_0();
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__initFields(%this_v) {
+    TrueTypeFontUtil__uset_preResourceImageUtil(%this_v, PreResourceImageUtil__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    TrueTypeFontUtil__uset_fontImage(%this_v, OpenGLESImage__sget_NULL_OPENGL_IMAGE());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__s_getInstance_0() {
+    TrueTypeFontUtil__clinit();
+    return TrueTypeFontUtil__sget_instance();
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__init_0(%this_v) {
+    %jtmp_1 = "";
+    %jtmp_2 = "";
+    %jtmp_3 = "";
+    TrueTypeFontUtilBase__init_1(%this_v, 2);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    TrueTypeFontUtil__initFields(%this_v);
+    if ((AvianUtil__s_isAvian_0() != 0)) {
+        %jtmp_1 = jr_newArray(111);
+        jr_aset(%jtmp_1, 0, 1504);
+        jr_aset(%jtmp_1, 1, 967);
+        jr_aset(%jtmp_1, 2, 527);
+        jr_aset(%jtmp_1, 3, 961);
+        jr_aset(%jtmp_1, 4, 957);
+        jr_aset(%jtmp_1, 5, 1087);
+        jr_aset(%jtmp_1, 6, 920);
+        jr_aset(%jtmp_1, 7, 954);
+        jr_aset(%jtmp_1, 8, 973);
+        jr_aset(%jtmp_1, 9, 961);
+        jr_aset(%jtmp_1, 10, 955);
+        jr_aset(%jtmp_1, 11, 1296);
+        jr_aset(%jtmp_1, 12, 1013);
+        jr_aset(%jtmp_1, 13, 1106);
+        jr_aset(%jtmp_1, 14, 1167);
+        jr_aset(%jtmp_1, 15, 815);
+        jr_aset(%jtmp_1, 16, 815);
+        jr_aset(%jtmp_1, 17, 1216);
+        jr_aset(%jtmp_1, 18, 1110);
+        jr_aset(%jtmp_1, 19, 170);
+        jr_aset(%jtmp_1, 20, 520);
+        jr_aset(%jtmp_1, 21, 1056);
+        jr_aset(%jtmp_1, 22, 815);
+        jr_aset(%jtmp_1, 23, 1448);
+        jr_aset(%jtmp_1, 24, 1142);
+        jr_aset(%jtmp_1, 25, 1345);
+        jr_aset(%jtmp_1, 26, 927);
+        jr_aset(%jtmp_1, 27, 1345);
+        jr_aset(%jtmp_1, 28, 1030);
+        jr_aset(%jtmp_1, 29, 920);
+        jr_aset(%jtmp_1, 30, 1096);
+        jr_aset(%jtmp_1, 31, 1119);
+        jr_aset(%jtmp_1, 32, 1219);
+        jr_aset(%jtmp_1, 33, 1841);
+        jr_aset(%jtmp_1, 34, 1166);
+        jr_aset(%jtmp_1, 35, 1147);
+        jr_aset(%jtmp_1, 36, 1005);
+        jr_aset(%jtmp_1, 37, 879);
+        jr_aset(%jtmp_1, 38, 965);
+        jr_aset(%jtmp_1, 39, 792);
+        jr_aset(%jtmp_1, 40, 964);
+        jr_aset(%jtmp_1, 41, 927);
+        jr_aset(%jtmp_1, 42, 753);
+        jr_aset(%jtmp_1, 43, 1034);
+        jr_aset(%jtmp_1, 44, 916);
+        jr_aset(%jtmp_1, 45, 196);
+        jr_aset(%jtmp_1, 46, 469);
+        jr_aset(%jtmp_1, 47, 877);
+        jr_aset(%jtmp_1, 48, 166);
+        jr_aset(%jtmp_1, 49, 1563);
+        jr_aset(%jtmp_1, 50, 916);
+        jr_aset(%jtmp_1, 51, 1007);
+        jr_aset(%jtmp_1, 52, 965);
+        jr_aset(%jtmp_1, 53, 964);
+        jr_aset(%jtmp_1, 54, 631);
+        jr_aset(%jtmp_1, 55, 777);
+        jr_aset(%jtmp_1, 56, 649);
+        jr_aset(%jtmp_1, 57, 917);
+        jr_aset(%jtmp_1, 58, 1026);
+        jr_aset(%jtmp_1, 59, 1548);
+        jr_aset(%jtmp_1, 60, 993);
+        jr_aset(%jtmp_1, 61, 1028);
+        jr_aset(%jtmp_1, 62, 795);
+        jr_aset(%jtmp_1, 63, 241);
+        jr_aset(%jtmp_1, 64, 798);
+        jr_aset(%jtmp_1, 65, 241);
+        jr_aset(%jtmp_1, 66, 905);
+        jr_aset(%jtmp_1, 67, 1477);
+        jr_aset(%jtmp_1, 68, 393);
+        jr_aset(%jtmp_1, 69, 961);
+        jr_aset(%jtmp_1, 70, 961);
+        jr_aset(%jtmp_1, 71, 961);
+        jr_aset(%jtmp_1, 72, 961);
+        jr_aset(%jtmp_1, 73, 555);
+        jr_aset(%jtmp_1, 74, 1029);
+        jr_aset(%jtmp_1, 75, 1010);
+        jr_aset(%jtmp_1, 76, 1378);
+        jr_aset(%jtmp_1, 77, 952);
+        jr_aset(%jtmp_1, 78, 952);
+        jr_aset(%jtmp_1, 79, 952);
+        jr_aset(%jtmp_1, 80, 952);
+        jr_aset(%jtmp_1, 81, 463);
+        jr_aset(%jtmp_1, 82, 463);
+        jr_aset(%jtmp_1, 83, 926);
+        jr_aset(%jtmp_1, 84, 961);
+        jr_aset(%jtmp_1, 85, 491);
+        jr_aset(%jtmp_1, 86, 930);
+        jr_aset(%jtmp_1, 87, 457);
+        jr_aset(%jtmp_1, 88, 457);
+        jr_aset(%jtmp_1, 89, 644);
+        jr_aset(%jtmp_1, 90, 643);
+        jr_aset(%jtmp_1, 91, 326);
+        jr_aset(%jtmp_1, 92, 186);
+        jr_aset(%jtmp_1, 93, 1219);
+        jr_aset(%jtmp_1, 94, 241);
+        jr_aset(%jtmp_1, 95, 1599);
+        jr_aset(%jtmp_1, 96, 961);
+        jr_aset(%jtmp_1, 97, 302);
+        jr_aset(%jtmp_1, 98, 711);
+        jr_aset(%jtmp_1, 99, 961);
+        jr_aset(%jtmp_1, 100, 961);
+        jr_aset(%jtmp_1, 101, 710);
+        jr_aset(%jtmp_1, 102, 141);
+        jr_aset(%jtmp_1, 103, 1504);
+        jr_aset(%jtmp_1, 104, 1504);
+        jr_aset(%jtmp_1, 105, 1504);
+        jr_aset(%jtmp_1, 106, 1504);
+        jr_aset(%jtmp_1, 107, 1504);
+        jr_aset(%jtmp_1, 108, 1504);
+        jr_aset(%jtmp_1, 109, 1504);
+        jr_aset(%jtmp_1, 110, 1504);
+        TrueTypeFontUtil__uset_widthFloatArray(%this_v, %jtmp_1);
+        if (($jexc != 0)) {
+            return 0;
+        }
+    } else {
+        %jtmp_2 = jr_newArray(99);
+        jr_aset(%jtmp_2, 0, 1504);
+        jr_aset(%jtmp_2, 1, 967);
+        jr_aset(%jtmp_2, 2, 527);
+        jr_aset(%jtmp_2, 3, 961);
+        jr_aset(%jtmp_2, 4, 957);
+        jr_aset(%jtmp_2, 5, 1087);
+        jr_aset(%jtmp_2, 6, 920);
+        jr_aset(%jtmp_2, 7, 954);
+        jr_aset(%jtmp_2, 8, 973);
+        jr_aset(%jtmp_2, 9, 961);
+        jr_aset(%jtmp_2, 10, 955);
+        jr_aset(%jtmp_2, 11, 1296);
+        jr_aset(%jtmp_2, 12, 1013);
+        jr_aset(%jtmp_2, 13, 1106);
+        jr_aset(%jtmp_2, 14, 1167);
+        jr_aset(%jtmp_2, 15, 815);
+        jr_aset(%jtmp_2, 16, 815);
+        jr_aset(%jtmp_2, 17, 1216);
+        jr_aset(%jtmp_2, 18, 1110);
+        jr_aset(%jtmp_2, 19, 170);
+        jr_aset(%jtmp_2, 20, 520);
+        jr_aset(%jtmp_2, 21, 1056);
+        jr_aset(%jtmp_2, 22, 815);
+        jr_aset(%jtmp_2, 23, 1448);
+        jr_aset(%jtmp_2, 24, 1142);
+        jr_aset(%jtmp_2, 25, 1345);
+        jr_aset(%jtmp_2, 26, 927);
+        jr_aset(%jtmp_2, 27, 1345);
+        jr_aset(%jtmp_2, 28, 1030);
+        jr_aset(%jtmp_2, 29, 920);
+        jr_aset(%jtmp_2, 30, 1096);
+        jr_aset(%jtmp_2, 31, 1119);
+        jr_aset(%jtmp_2, 32, 1219);
+        jr_aset(%jtmp_2, 33, 1841);
+        jr_aset(%jtmp_2, 34, 1166);
+        jr_aset(%jtmp_2, 35, 1147);
+        jr_aset(%jtmp_2, 36, 1005);
+        jr_aset(%jtmp_2, 37, 879);
+        jr_aset(%jtmp_2, 38, 965);
+        jr_aset(%jtmp_2, 39, 792);
+        jr_aset(%jtmp_2, 40, 964);
+        jr_aset(%jtmp_2, 41, 927);
+        jr_aset(%jtmp_2, 42, 753);
+        jr_aset(%jtmp_2, 43, 1034);
+        jr_aset(%jtmp_2, 44, 916);
+        jr_aset(%jtmp_2, 45, 196);
+        jr_aset(%jtmp_2, 46, 469);
+        jr_aset(%jtmp_2, 47, 877);
+        jr_aset(%jtmp_2, 48, 166);
+        jr_aset(%jtmp_2, 49, 1563);
+        jr_aset(%jtmp_2, 50, 916);
+        jr_aset(%jtmp_2, 51, 1007);
+        jr_aset(%jtmp_2, 52, 965);
+        jr_aset(%jtmp_2, 53, 964);
+        jr_aset(%jtmp_2, 54, 631);
+        jr_aset(%jtmp_2, 55, 777);
+        jr_aset(%jtmp_2, 56, 649);
+        jr_aset(%jtmp_2, 57, 917);
+        jr_aset(%jtmp_2, 58, 1026);
+        jr_aset(%jtmp_2, 59, 1548);
+        jr_aset(%jtmp_2, 60, 993);
+        jr_aset(%jtmp_2, 61, 1028);
+        jr_aset(%jtmp_2, 62, 795);
+        jr_aset(%jtmp_2, 63, 241);
+        jr_aset(%jtmp_2, 64, 798);
+        jr_aset(%jtmp_2, 65, 241);
+        jr_aset(%jtmp_2, 66, 905);
+        jr_aset(%jtmp_2, 67, 1477);
+        jr_aset(%jtmp_2, 68, 393);
+        jr_aset(%jtmp_2, 69, 961);
+        jr_aset(%jtmp_2, 70, 555);
+        jr_aset(%jtmp_2, 71, 1029);
+        jr_aset(%jtmp_2, 72, 1010);
+        jr_aset(%jtmp_2, 73, 1378);
+        jr_aset(%jtmp_2, 74, 952);
+        jr_aset(%jtmp_2, 75, 463);
+        jr_aset(%jtmp_2, 76, 463);
+        jr_aset(%jtmp_2, 77, 926);
+        jr_aset(%jtmp_2, 78, 961);
+        jr_aset(%jtmp_2, 79, 491);
+        jr_aset(%jtmp_2, 80, 930);
+        jr_aset(%jtmp_2, 81, 457);
+        jr_aset(%jtmp_2, 82, 457);
+        jr_aset(%jtmp_2, 83, 644);
+        jr_aset(%jtmp_2, 84, 643);
+        jr_aset(%jtmp_2, 85, 326);
+        jr_aset(%jtmp_2, 86, 186);
+        jr_aset(%jtmp_2, 87, 1219);
+        jr_aset(%jtmp_2, 88, 241);
+        jr_aset(%jtmp_2, 89, 1599);
+        jr_aset(%jtmp_2, 90, 961);
+        jr_aset(%jtmp_2, 91, 302);
+        jr_aset(%jtmp_2, 92, 711);
+        jr_aset(%jtmp_2, 93, 961);
+        jr_aset(%jtmp_2, 94, 961);
+        jr_aset(%jtmp_2, 95, 710);
+        jr_aset(%jtmp_2, 96, 141);
+        jr_aset(%jtmp_2, 97, 1504);
+        jr_aset(%jtmp_2, 98, 1504);
+        TrueTypeFontUtil__uset_widthFloatArray(%this_v, %jtmp_2);
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    if ((((TrueTypeFontUtil__uget_scale(%this_v) == 2)) != 0)) {
+        %jtmp_3 = jr_dbits(16371, 13107, 13107, 13107);
+    } else {
+        %jtmp_3 = 1;
+    }
+    TrueTypeFontUtil__uset_widthScale(%this_v, %jtmp_3);
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__new_0() {
+    %this_v = "";
+    TrueTypeFontUtil__clinit();
+    %this_v = jnew($jcid_TrueTypeFontUtil, $jsize_TrueTypeFontUtil);
+    TrueTypeFontUtil__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(%this_v, %p_gl, %p_filename, %p_cellSize, %p_basicColor) {
+    %l_gl = "";
+    %l_filename = "";
+    %l_cellSize = "";
+    %l_basicColor = "";
+    %l_canvasStrings = "";
+    %l_openGLCapabilities = "";
+    %l_FONT_ATLAS_1024 = "";
+    %l_image = "";
+    %l_FONT_ATLAS_512 = "";
+    %l_e = "";
+    %l_commonStrings = "";
+    %l_gl = %p_gl;
+    %l_filename = %p_filename;
+    %l_cellSize = %p_cellSize;
+    %l_basicColor = %p_basicColor;
+    while (1) {
+        if (((TrueTypeFontUtil__uget_fontImage(%this_v) == OpenGLESImage__sget_NULL_OPENGL_IMAGE()) != 0)) {
+            %l_canvasStrings = CanvasStrings__s_getInstance_0();
+            if (($jexc != 0)) {
+                break;
+            }
+            %l_openGLCapabilities = OpenGLCapabilities__s_getInstance_0();
+            if (($jexc != 0)) {
+                break;
+            }
+            if ((((jm_isTextureSizeValid_1__hI(%l_openGLCapabilities, 1024) != 0) && ((TrueTypeFontUtil__uget_scale(%this_v) == 2) != 0)) != 0)) {
+                %l_FONT_ATLAS_1024 = jr_str(jr_lit("jls_59da47a54a9a4479"));
+                %l_image = Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), %l_FONT_ATLAS_1024));
+                if (($jexc != 0)) {
+                    break;
+                }
+                jm_setName_1__hS(%l_image, jgetf_FONT_ATLAS(%l_canvasStrings));
+                if (($jexc != 0)) {
+                    break;
+                }
+                TrueTypeFontUtil__uset_fontImage(%this_v, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(%this_v), %l_image));
+                if (($jexc != 0)) {
+                    break;
+                }
+            } else if ((jm_isTextureSizeValid_1__hI(%l_openGLCapabilities, 512) != 0)) {
+                %l_FONT_ATLAS_512 = jr_str(jr_lit("jls_d12bda80f506ad82"));
+                %l_image = Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), %l_FONT_ATLAS_512));
+                if (($jexc != 0)) {
+                    break;
+                }
+                jm_setName_1__hS(%l_image, jgetf_FONT_ATLAS(%l_canvasStrings));
+                if (($jexc != 0)) {
+                    break;
+                }
+                TrueTypeFontUtil__uset_fontImage(%this_v, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(%this_v), %l_image));
+                if (($jexc != 0)) {
+                    break;
+                }
+            } else {
+                %l_FONT_ATLAS_512 = jr_str(jr_lit("jls_d12bda80f506ad82"));
+                %l_image = Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), %l_FONT_ATLAS_512));
+                if (($jexc != 0)) {
+                    break;
+                }
+                jm_setName_1__hS(%l_image, jgetf_FONT_ATLAS(%l_canvasStrings));
+                if (($jexc != 0)) {
+                    break;
+                }
+                TrueTypeFontUtil__uset_fontImage(%this_v, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(%this_v), %l_image));
+                if (($jexc != 0)) {
+                    break;
+                }
+            }
+            return TrueTypeFontUtil__uget_fontImage(%this_v);
+        } else {
+            return TrueTypeFontUtil__uget_fontImage(%this_v);
+        }
+        break;
+    }
+    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        %l_e = $jexc;
+        $jexc = 0;
+        %l_commonStrings = CommonStrings__s_getInstance_0();
+        if (($jexc != 0)) {
+            return 0;
+        }
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(%l_commonStrings), %this_v, jgetf_EXCEPTION(%l_commonStrings), %l_e);
+        if (($jexc != 0)) {
+            return 0;
+        }
+        jthrow(RuntimeException__new_0());
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(%this_v) {
+    %l_image = "";
+    %l_imageLoader = "";
+    %l_width = "";
+    %l_height = "";
+    %l_pixels = "";
+    %l_imageData = "";
+    %l_index = "";
+    %jfirst_N81788 = "";
+    %l_row = "";
+    %jfirst_N81903 = "";
+    %jtmp_1 = "";
+    %l_image = jm_getFontBitmap_3__hNUU(%this_v, 0, TrueTypeFontUtil__uget_cellSize(%this_v), jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_imageLoader = ImageLoader__new_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_width = jm_getWidth_0(%l_image);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_height = jm_getHeight_0(%l_image);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_pixels = jr_newArray(ji(jr_imul(%l_width, %l_height)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_getRGB_7__hAIIIIII(%l_image, %l_pixels, 0, %l_width, 0, 0, %l_width, %l_height);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_imageData = ImageData__new_4(%l_width, %l_height, 32, PaletteData__new_3(16711680, 65280, 255));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_index = 0;
+    %jfirst_N81788 = 1;
+    while (1) {
+        if ((!(%jfirst_N81788 != 0))) {
+            %l_index = ji((%l_index + 1));
+        }
+        %jfirst_N81788 = 0;
+        if ((!((%l_index < jr_alen(%l_pixels)) != 0))) {
+            break;
+        }
+        jr_aset(%l_pixels, %l_index, (jr_and(jr_aget(%l_pixels, %l_index), 16777215)));
+        if (($jexc != 0)) {
+            break;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_row = 0;
+    %jfirst_N81903 = 1;
+    while (1) {
+        if ((!(%jfirst_N81903 != 0))) {
+            %l_row = ji((%l_row + 1));
+        }
+        %jfirst_N81903 = 0;
+        if ((!((%l_row < %l_height) != 0))) {
+            break;
+        }
+        jm_setPixels_5__hIIIAI(%l_imageData, 0, %l_row, %l_width, %l_pixels, ji(jr_imul(%l_row, %l_width)));
+        if (($jexc != 0)) {
+            break;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jsetf_transparentPixel(%l_imageData, jm_getPixel_2__hII(%l_imageData, 0, 0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %jtmp_1 = jr_newArray(1);
+    jr_aset(%jtmp_1, 0, %l_imageData);
+    jsetf_data(%l_imageLoader, %jtmp_1);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_save_2__hSI(%l_imageLoader, jr_concat(jgetf_PERIOD(CommonSeps__s_getInstance_0()), jgetf_FONT_ATLAS(CanvasStrings__s_getInstance_0())), SWT__sget_IMAGE_PNG());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__m_getFontBitmap_3__pSIO(%this_v, %p_filename, %p_cellSize, %p_basicColor) {
+    %l_filename = "";
+    %l_cellSize = "";
+    %l_basicColor = "";
+    %l_cellsPerRow2 = "";
+    %l_cellsPerRow3 = "";
+    %l_cellsPerRow4 = "";
+    %l_cellsPerRow5 = "";
+    %l_cellsPerRow6 = "";
+    %l_cellsPerRow7 = "";
+    %l_image = "";
+    %l_graphics = "";
+    %l_biggestHeight = "";
+    %l_bounds = "";
+    %l_x = "";
+    %l_y = "";
+    %l_index = "";
+    %jfirst_N82923 = "";
+    %l_filename = %p_filename;
+    %l_cellSize = %p_cellSize;
+    %l_basicColor = %p_basicColor;
+    %l_cellsPerRow2 = ji(jr_imul(TrueTypeFontUtil__uget_CELLS_PER_ROW(%this_v), 2));
+    %l_cellsPerRow3 = ji(jr_imul(TrueTypeFontUtil__uget_CELLS_PER_ROW(%this_v), 3));
+    %l_cellsPerRow4 = ji(jr_imul(TrueTypeFontUtil__uget_CELLS_PER_ROW(%this_v), 4));
+    %l_cellsPerRow5 = ji(jr_imul(TrueTypeFontUtil__uget_CELLS_PER_ROW(%this_v), 5));
+    %l_cellsPerRow6 = ji(jr_imul(TrueTypeFontUtil__uget_CELLS_PER_ROW(%this_v), 6));
+    %l_cellsPerRow7 = ji(jr_imul(TrueTypeFontUtil__uget_CELLS_PER_ROW(%this_v), 7));
+    %l_image = Image__s_createImageWH_2(TrueTypeFontUtil__uget_textureSize(%this_v), TrueTypeFontUtil__uget_textureSize(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_graphics = jm_getGraphics_0(%l_image);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_setColor_1__hI(%l_graphics, jm_intValue_0(%l_basicColor));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_biggestHeight = 0;
+    %l_bounds = Rectangle__new_3(jm_createXY_2__hII(PointFactory__s_getInstance_0(), 0, 0), %l_cellSize, %l_cellSize);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_x = 0;
+    %l_y = 0;
+    %l_index = 0;
+    %jfirst_N82923 = 1;
+    while (1) {
+        if ((!(%jfirst_N82923 != 0))) {
+            %l_index = ji((%l_index + 1));
+        }
+        %jfirst_N82923 = 0;
+        if ((!((%l_index < TrueTypeFontUtil__uget_size(%this_v)) != 0))) {
+            break;
+        }
+        jr_aset(TrueTypeFontUtil__uget_characterArray(%this_v), 0, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(%this_v), %l_index));
+        if (($jexc != 0)) {
+            break;
+        }
+        jr_aset(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index, jm_getMaxX_0(%l_bounds));
+        if (($jexc != 0)) {
+            break;
+        }
+        if (((ji((jm_getMaxY_0(%l_bounds) - jm_getX_0(jm_getPoint_0(%l_bounds)))) > %l_biggestHeight) != 0)) {
+            %l_biggestHeight = ji((jm_getMaxY_0(%l_bounds) - jm_getX_0(jm_getPoint_0(%l_bounds))));
+            if (($jexc != 0)) {
+                break;
+            }
+        }
+        %l_x = ji(jr_imul((jirem(%l_index, TrueTypeFontUtil__uget_CELLS_PER_ROW(%this_v))), %l_cellSize));
+        %l_x = ji((%l_x + (jishr(%l_cellSize, 1))));
+        %l_x = ji((%l_x - (jishr(jr_aget(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index), 1))));
+        if (($jexc != 0)) {
+            break;
+        }
+        %l_y = ji((0 - (jishr(%l_cellSize, 1))));
+        if (((%l_index >= TrueTypeFontUtil__uget_CELLS_PER_ROW(%this_v)) != 0)) {
+            %l_y = ji((%l_y + %l_cellSize));
+        }
+        if (((%l_index >= %l_cellsPerRow2) != 0)) {
+            %l_y = ji((%l_y + %l_cellSize));
+        }
+        if (((%l_index >= %l_cellsPerRow3) != 0)) {
+            %l_y = ji((%l_y + %l_cellSize));
+        }
+        if (((%l_index >= %l_cellsPerRow4) != 0)) {
+            %l_y = ji((%l_y + %l_cellSize));
+        }
+        if (((%l_index >= %l_cellsPerRow5) != 0)) {
+            %l_y = ji((%l_y + %l_cellSize));
+        }
+        if (((%l_index >= %l_cellsPerRow6) != 0)) {
+            %l_y = ji((%l_y + %l_cellSize));
+        }
+        if (((%l_index >= %l_cellsPerRow7) != 0)) {
+            %l_y = ji((%l_y + %l_cellSize));
+        }
+        %l_y = ji((%l_y + %l_cellSize));
+        %l_y = ji((%l_y - (jishr(%l_cellSize, 2))));
+        jm_drawChar_4__hUIII(%l_graphics, jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0), %l_x, %l_y, 0);
+        if (($jexc != 0)) {
+            break;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %l_image;
+    return 0;
+    return 0;
+}
+function TrueTypeFontUtil__m_getFontWidths_2__pSI(%this_v, %p_filename, %p_fontSize) {
+    %l_filename = "";
+    %l_fontSize = "";
+    %l_commonStrings = "";
+    %l_index = "";
+    %jfirst_N84071 = "";
+    %l_shortPatternIndex = "";
+    %l_w = "";
+    %l_filename = %p_filename;
+    %l_fontSize = %p_fontSize;
+    %l_commonStrings = CommonStrings__s_getInstance_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_index = 0;
+    %jfirst_N84071 = 1;
+    while (1) {
+        if ((!(%jfirst_N84071 != 0))) {
+            %l_index = ji((%l_index + 1));
+        }
+        %jfirst_N84071 = 0;
+        if ((!((%l_index < TrueTypeFontUtil__uget_size(%this_v)) != 0))) {
+            break;
+        }
+        jr_aset(TrueTypeFontUtil__uget_characterArray(%this_v), 0, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(%this_v), %l_index));
+        if (($jexc != 0)) {
+            break;
+        }
+        if (((jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0) == 32) != 0)) {
+            jr_aset(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index, (jidiv(%l_fontSize, 4)));
+            if (($jexc != 0)) {
+                break;
+            }
+        } else {
+            %l_shortPatternIndex = jm_indexOf_1__hU(TrueTypeFontUtil__uget_shortPattern(%this_v), jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0));
+            if (($jexc != 0)) {
+                break;
+            }
+            %l_w = ji((jr_d2i((jr_f32(jr_ddiv(jr_aget(TrueTypeFontUtil__uget_widthFloatArray(%this_v), %l_shortPatternIndex), 75)))) + 19));
+            if (($jexc != 0)) {
+                break;
+            }
+            jr_aset(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index, %l_w);
+            if (($jexc != 0)) {
+                break;
+            }
+            if (((((jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0) == 46) != 0) || ((jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0) == 49) != 0)) != 0)) {
+                jr_aset(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index, jladd(jr_aget(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index), 4));
+                if (($jexc != 0)) {
+                    break;
+                }
+            }
+            if (((((jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0) >= 97) != 0) && ((jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0) < 107) != 0)) != 0)) {
+                jr_aset(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index, jlsub(jr_aget(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index), 2));
+                if (($jexc != 0)) {
+                    break;
+                }
+            }
+            if (((((jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0) >= 107) != 0) && ((jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0) < 118) != 0)) != 0)) {
+                jr_aset(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index, jlsub(jr_aget(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index), 4));
+                if (($jexc != 0)) {
+                    break;
+                }
+            }
+            if (((((jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0) >= 118) != 0) && ((jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0) < 122) != 0)) != 0)) {
+                jr_aset(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index, jlsub(jr_aget(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index), 8));
+                if (($jexc != 0)) {
+                    break;
+                }
+            }
+            if (((jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0) == 68) != 0)) {
+                jr_aset(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index, jlsub(jr_aget(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index), 4));
+                if (($jexc != 0)) {
+                    break;
+                }
+            }
+            if (((((jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0) >= 65) != 0) && ((jr_aget(TrueTypeFontUtil__uget_characterArray(%this_v), 0) <= 90) != 0)) != 0)) {
+                jr_aset(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index, jlsub(jr_aget(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index), 2));
+                if (($jexc != 0)) {
+                    break;
+                }
+            }
+        }
+        jr_aset(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index, ji((jr_f32((jr_aget(TrueTypeFontUtil__uget__characterWidth(%this_v), %l_index) * TrueTypeFontUtil__uget_widthScale(%this_v))))));
+        if (($jexc != 0)) {
+            break;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return TrueTypeFontUtil__uget__characterWidth(%this_v);
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_59da47a54a9a4479 47,102,111,110,116,95,49,48,50,52,46,112,110,103
+//@jlsc jls_d12bda80f506ad82 47,102,111,110,116,95,53,49,50,46,112,110,103
+

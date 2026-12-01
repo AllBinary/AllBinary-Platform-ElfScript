@@ -1,0 +1,72 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.user.commerce.money.payment.types
+// jclass TenderType extends Object
+// jfield TenderType name
+$TenderType__sinit = 0;
+function TenderType__clinit() {
+    if (($TenderType__sinit != 0)) {
+        return 0;
+    }
+    $TenderType__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function TenderType__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function TenderType__init_1(%this_v, %p_name) {
+    %l_name = "";
+    %l_name = %p_name;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    TenderType__initFields(%this_v);
+    TenderType__uset_name(%this_v, %l_name);
+    return 0;
+    return 0;
+}
+function TenderType__new_1(%p_name) {
+    %this_v = "";
+    TenderType__clinit();
+    %this_v = jnew($jcid_TenderType, $jsize_TenderType);
+    TenderType__init_1(%this_v, %p_name);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function TenderType__m_isEqual_1__pO(%this_v, %p_tenderType) {
+    %l_tenderType = "";
+    %l_tenderType = %p_tenderType;
+    if (((jm_compareTo_1__hS(jm_toString_0(%this_v), jm_toString_0(%l_tenderType)) == 0) != 0)) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function TenderType__m_toString_0(%this_v) {
+    return TenderType__uget_name(%this_v);
+    return 0;
+    return 0;
+}
+

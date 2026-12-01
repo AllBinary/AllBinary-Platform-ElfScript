@@ -1,0 +1,43 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.advertisement
+// jclass AppNameLicensingAdConfiguration extends AdConfiguration
+$AppNameLicensingAdConfiguration__sinit = 0;
+function AppNameLicensingAdConfiguration__clinit() {
+    if (($AppNameLicensingAdConfiguration__sinit != 0)) {
+        return 0;
+    }
+    $AppNameLicensingAdConfiguration__sinit = 1;
+    AdConfiguration__clinit();
+    return 0;
+    return 0;
+}
+function AppNameLicensingAdConfiguration__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function AppNameLicensingAdConfiguration__init_0(%this_v) {
+    %jtmp_1 = "";
+    %jtmp_1 = jr_newArray(3);
+    jr_aset(%jtmp_1, 0, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    jr_aset(%jtmp_1, 1, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    jr_aset(%jtmp_1, 2, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    AdConfiguration__init_1(%this_v, %jtmp_1);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    AppNameLicensingAdConfiguration__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function AppNameLicensingAdConfiguration__new_0() {
+    %this_v = "";
+    AppNameLicensingAdConfiguration__clinit();
+    %this_v = jnew($jcid_AppNameLicensingAdConfiguration, $jsize_AppNameLicensingAdConfiguration);
+    AppNameLicensingAdConfiguration__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+

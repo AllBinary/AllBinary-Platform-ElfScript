@@ -1,0 +1,61 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2011 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.layer
+// jclass AllBinaryLayerFactory extends Object implements AllBinaryLayerFactoryInterface
+// jfield AllBinaryLayerFactory rectangle
+$AllBinaryLayerFactory__sinit = 0;
+function AllBinaryLayerFactory__clinit() {
+    if (($AllBinaryLayerFactory__sinit != 0)) {
+        return 0;
+    }
+    $AllBinaryLayerFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function AllBinaryLayerFactory__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function AllBinaryLayerFactory__init_1(%this_v, %p_rectangle) {
+    %l_rectangle = "";
+    %l_rectangle = %p_rectangle;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    AllBinaryLayerFactory__initFields(%this_v);
+    AllBinaryLayerFactory__uset_rectangle(%this_v, %l_rectangle);
+    return 0;
+    return 0;
+}
+function AllBinaryLayerFactory__new_1(%p_rectangle) {
+    %this_v = "";
+    AllBinaryLayerFactory__clinit();
+    %this_v = jnew($jcid_AllBinaryLayerFactory, $jsize_AllBinaryLayerFactory);
+    AllBinaryLayerFactory__init_1(%this_v, %p_rectangle);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function AllBinaryLayerFactory__m_getInstance_0(%this_v) {
+    return AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), AllBinaryLayerFactory__uget_rectangle(%this_v), ViewPosition__s_getInstanceD_0());
+    return 0;
+    return 0;
+}
+

@@ -1,0 +1,122 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game
+// jclass GameMode extends Object
+// jfield GameMode name
+$GameMode__sinit = 0;
+$GameMode__sv_NONE = 0;
+function GameMode__sget_NONE() {
+    GameMode__clinit();
+    return $GameMode__sv_NONE;
+    return 0;
+}
+function GameMode__sset_NONE(%v) {
+    GameMode__clinit();
+    $GameMode__sv_NONE = %v;
+    return %v;
+    return 0;
+}
+$GameMode__sv_SERVER = 0;
+function GameMode__sget_SERVER() {
+    GameMode__clinit();
+    return $GameMode__sv_SERVER;
+    return 0;
+}
+function GameMode__sset_SERVER(%v) {
+    GameMode__clinit();
+    $GameMode__sv_SERVER = %v;
+    return %v;
+    return 0;
+}
+$GameMode__sv_CLIENT = 0;
+function GameMode__sget_CLIENT() {
+    GameMode__clinit();
+    return $GameMode__sv_CLIENT;
+    return 0;
+}
+function GameMode__sset_CLIENT(%v) {
+    GameMode__clinit();
+    $GameMode__sv_CLIENT = %v;
+    return %v;
+    return 0;
+}
+function GameMode__clinit() {
+    if (($GameMode__sinit != 0)) {
+        return 0;
+    }
+    $GameMode__sinit = 1;
+    Object__clinit();
+    $GameMode__sv_NONE = GameMode__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0()));
+    $GameMode__sv_SERVER = GameMode__new_1(jr_str(jr_lit("jls_07fd75c35aeb713c")));
+    $GameMode__sv_CLIENT = GameMode__new_1(jr_str(jr_lit("jls_a52266148c79232c")));
+    return 0;
+    return 0;
+}
+function GameMode__initFields(%this_v) {
+    GameMode__uset_name(%this_v, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function GameMode__init_1(%this_v, %p_name) {
+    %l_name = "";
+    %l_name = %p_name;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    GameMode__initFields(%this_v);
+    jm_setName_1__hS(%this_v, %l_name);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function GameMode__new_1(%p_name) {
+    %this_v = "";
+    GameMode__clinit();
+    %this_v = jnew($jcid_GameMode, $jsize_GameMode);
+    GameMode__init_1(%this_v, %p_name);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function GameMode__m_setName_1__pS(%this_v, %p_name) {
+    %l_name = "";
+    %l_name = %p_name;
+    GameMode__uset_name(%this_v, %l_name);
+    return 0;
+    return 0;
+}
+function GameMode__m_getName_0(%this_v) {
+    return GameMode__uget_name(%this_v);
+    return 0;
+    return 0;
+}
+function GameMode__m_toString_0(%this_v) {
+    return jm_getName_0(%this_v);
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_07fd75c35aeb713c 83,101,114,118,101,114
+//@jlsc jls_a52266148c79232c 67,108,105,101,110,116
+

@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPElfScript</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPElfScript</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryElfScriptP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryElfScriptM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryElfScriptM</module>        
+
+        <module>../data/DataTableInterfacesElfScriptM</module>
+        
+        <module>../QueueJavaLibraryElfScriptM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryElfScriptM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryElfScriptM</module>
+
+        <module>../JavaUtilLibraryElfScriptM</module>
+        <module>../NullInitInfoJavaLibraryElfScriptM</module>        
+        <module>../InitInfoJavaLibraryElfScriptM</module>
+        <module>../PreLoaderHttpJavaLibraryElfScriptM</module>
+        
+        <module>../TagsBaseJavaLibraryElfScriptM</module>
+        <module>../CustomLoaderJavaLibraryElfScriptM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryElfScriptM</module>
+        <module>../logic/data/file/FileJavaLibraryElfScriptM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryElfScriptM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryElfScriptM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryElfScriptM</module>
+
+        <module>../VisualStyleJavaLibraryElfScriptM</module>
+
+        <module>../ConfigurationJavaLibraryElfScriptM</module>
+
+        <module>../VisualTransformBaseJavaLibraryElfScriptM</module>
+
+        <module>../CategoryBaseJavaLibraryElfScriptM</module>
+        <module>../CategoryJavaLibraryElfScriptM</module>
+
+        <module>../UserJavaLibraryElfScriptM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryElfScriptM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryElfScriptM</module>
+        <module>../PaymentGatewayJavaLibraryElfScriptM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryElfScriptM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryElfScriptM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryElfScriptM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryElfScriptM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryElfScriptM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryElfScriptM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryElfScriptM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryElfScriptM</module>
+        <module>../data/EntityVisualTransformJavaLibraryElfScriptM</module>
+        <module>../data/EntityUserJavaLibraryElfScriptM</module>
+        <module>../data/EntityWorkflowJavaLibraryElfScriptM</module>
+
+        <module>../SMTPConfigurationJavaLibraryElfScriptM</module>
+        <module>../SMTPBaseJavaLibraryElfScriptM</module>
+
+        <module>../VisualTransformJavaLibraryElfScriptM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryElfScriptM</module>
+        <module>../GatewayJavaLibraryElfScriptM</module>
+        
+        <module>../WorkflowBaseJavaLibraryElfScriptM</module>
+        <module>../WorkflowJavaLibraryElfScriptM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryElfScriptM</module>
+        <module>../BlisketPreVOJavaLibraryElfScriptM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryElfScriptM</module>
+
+        <module>../UserCommerceJavaLibraryElfScriptM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryElfScriptM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryElfScriptM</module>
+        <module>../BlisketBaseJavaLibraryElfScriptM</module>
+
+        <module>../logging/LoggingGAEAllElfScriptM</module>
+        <module>../BlisketJavaLibraryElfScriptM</module>
+        
+    </modules>
+
+</project>
+

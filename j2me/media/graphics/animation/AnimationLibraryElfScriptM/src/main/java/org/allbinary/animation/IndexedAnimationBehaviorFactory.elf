@@ -1,0 +1,64 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation
+// jclass IndexedAnimationBehaviorFactory extends AnimationBehaviorFactory
+// jfield IndexedAnimationBehaviorFactory frameDelayTime loopTotal
+$IndexedAnimationBehaviorFactory__sinit = 0;
+function IndexedAnimationBehaviorFactory__clinit() {
+    if (($IndexedAnimationBehaviorFactory__sinit != 0)) {
+        return 0;
+    }
+    $IndexedAnimationBehaviorFactory__sinit = 1;
+    AnimationBehaviorFactory__clinit();
+    return 0;
+    return 0;
+}
+function IndexedAnimationBehaviorFactory__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function IndexedAnimationBehaviorFactory__init_2(%this_v, %p_loopTotal, %p_frameDelayTime) {
+    %l_loopTotal = "";
+    %l_frameDelayTime = "";
+    %l_loopTotal = %p_loopTotal;
+    %l_frameDelayTime = %p_frameDelayTime;
+    AnimationBehaviorFactory__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    IndexedAnimationBehaviorFactory__initFields(%this_v);
+    IndexedAnimationBehaviorFactory__uset_loopTotal(%this_v, %l_loopTotal);
+    IndexedAnimationBehaviorFactory__uset_frameDelayTime(%this_v, %l_frameDelayTime);
+    return 0;
+    return 0;
+}
+function IndexedAnimationBehaviorFactory__new_2(%p_loopTotal, %p_frameDelayTime) {
+    %this_v = "";
+    IndexedAnimationBehaviorFactory__clinit();
+    %this_v = jnew($jcid_IndexedAnimationBehaviorFactory, $jsize_IndexedAnimationBehaviorFactory);
+    IndexedAnimationBehaviorFactory__init_2(%this_v, %p_loopTotal, %p_frameDelayTime);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function IndexedAnimationBehaviorFactory__m_getOrCreateInstance_0(%this_v) {
+    return IndexedAnimationBehavior__new_2(IndexedAnimationBehaviorFactory__uget_loopTotal(%this_v), IndexedAnimationBehaviorFactory__uget_frameDelayTime(%this_v));
+    return 0;
+    return 0;
+}
+

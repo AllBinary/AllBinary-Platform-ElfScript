@@ -1,0 +1,128 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2006 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.rts.technology
+// jclass DamageTechnology extends Object implements RTSInterface
+// jfield DamageTechnology level maxLevel
+$DamageTechnology__sinit = 0;
+function DamageTechnology__clinit() {
+    if (($DamageTechnology__sinit != 0)) {
+        return 0;
+    }
+    $DamageTechnology__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function DamageTechnology__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function DamageTechnology__init_1(%this_v, %p_maxLevel) {
+    %l_maxLevel = "";
+    %l_maxLevel = %p_maxLevel;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    DamageTechnology__initFields(%this_v);
+    DamageTechnology__uset_maxLevel(%this_v, %l_maxLevel);
+    return 0;
+    return 0;
+}
+function DamageTechnology__new_1(%p_maxLevel) {
+    %this_v = "";
+    DamageTechnology__clinit();
+    %this_v = jnew($jcid_DamageTechnology, $jsize_DamageTechnology);
+    DamageTechnology__init_1(%this_v, %p_maxLevel);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function DamageTechnology__m_isCompleted_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+function DamageTechnology__m_getPercentComplete_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+function DamageTechnology__m_getLevel_0(%this_v) {
+    return DamageTechnology__uget_level(%this_v);
+    return 0;
+    return 0;
+}
+function DamageTechnology__m_getMaxLevel_0(%this_v) {
+    return DamageTechnology__uget_maxLevel(%this_v);
+    return 0;
+    return 0;
+}
+function DamageTechnology__m_getCost_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+function DamageTechnology__m_downgrade_0(%this_v) {
+    return 0;
+    return 0;
+}
+function DamageTechnology__m_getDowngradeCost_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+function DamageTechnology__m_isDowngradeable_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+function DamageTechnology__m_getUpgradeCost_0(%this_v) {
+    return ji(jr_imul((ji(jr_imul(jm_getLevel_0(%this_v), jm_getLevel_0(%this_v)))), 1000));
+    return 0;
+    return 0;
+}
+function DamageTechnology__m_isUpgradeable_0(%this_v) {
+    if (((jm_getLevel_0(%this_v) < jm_getMaxLevel_0(%this_v)) != 0)) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function DamageTechnology__m_upgrade_0(%this_v) {
+    %l_unitTechnologySingletonFactory = "";
+    DamageTechnology__uset_level(%this_v, ji((DamageTechnology__uget_level(%this_v) + 1)));
+    %l_unitTechnologySingletonFactory = UnitTechnologySingletonFactory__s_getInstance_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_setDamage_1__hI(%l_unitTechnologySingletonFactory, ji((jm_getDamage_0(%l_unitTechnologySingletonFactory) + (ji(jr_imul(jm_getLevel_0(%this_v), 100))))));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function DamageTechnology__m_isSelfUpgradeable_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+

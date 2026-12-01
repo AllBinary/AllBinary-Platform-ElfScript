@@ -1,0 +1,93 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2026 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic
+// jclass ABSystemWrapper extends Object
+$ABSystemWrapper__sinit = 0;
+$ABSystemWrapper__sv_instance = 0;
+function ABSystemWrapper__sget_instance() {
+    ABSystemWrapper__clinit();
+    return $ABSystemWrapper__sv_instance;
+    return 0;
+}
+function ABSystemWrapper__sset_instance(%v) {
+    ABSystemWrapper__clinit();
+    $ABSystemWrapper__sv_instance = %v;
+    return %v;
+    return 0;
+}
+function ABSystemWrapper__clinit() {
+    if (($ABSystemWrapper__sinit != 0)) {
+        return 0;
+    }
+    $ABSystemWrapper__sinit = 1;
+    Object__clinit();
+    $ABSystemWrapper__sv_instance = ABSystemWrapper__new_0();
+    return 0;
+    return 0;
+}
+function ABSystemWrapper__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function ABSystemWrapper__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return ABSystemWrapper__initFields(%this_v);
+    return 0;
+}
+function ABSystemWrapper__new_0() {
+    %this_v = "";
+    ABSystemWrapper__clinit();
+    %this_v = jnew($jcid_ABSystemWrapper, $jsize_ABSystemWrapper);
+    ABSystemWrapper__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function ABSystemWrapper__s_getInstance_0() {
+    ABSystemWrapper__clinit();
+    return ABSystemWrapper__sget_instance();
+    return 0;
+    return 0;
+}
+function ABSystemWrapper__m_arraycopy_5__pOIOII(%this_v, %p_src, %p_srcPos, %p_dest, %p_destPos, %p_length) {
+    %l_src = "";
+    %l_srcPos = "";
+    %l_dest = "";
+    %l_destPos = "";
+    %l_length = "";
+    %l_src = %p_src;
+    %l_srcPos = %p_srcPos;
+    %l_dest = %p_dest;
+    %l_destPos = %p_destPos;
+    %l_length = %p_length;
+    jr_arraycopy(%l_src, %l_srcPos, %l_dest, %l_destPos, %l_length);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ABSystemWrapper__m_currentTimeMillis_0(%this_v) {
+    return System__s_currentTimeMillis_0();
+    return 0;
+    return 0;
+}
+

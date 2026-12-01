@@ -1,0 +1,174 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.ag.game.vector
+// jclass HealthVectorData extends Object
+$HealthVectorData__sinit = 0;
+$HealthVectorData__sv_points = 0;
+function HealthVectorData__sget_points() {
+    HealthVectorData__clinit();
+    return $HealthVectorData__sv_points;
+    return 0;
+}
+function HealthVectorData__sset_points(%v) {
+    HealthVectorData__clinit();
+    $HealthVectorData__sv_points = %v;
+    return %v;
+    return 0;
+}
+function HealthVectorData__clinit() {
+    %jtmp_1 = "";
+    %jtmp_2 = "";
+    %jtmp_3 = "";
+    %jtmp_4 = "";
+    %jtmp_5 = "";
+    %jtmp_6 = "";
+    %jtmp_7 = "";
+    %jtmp_8 = "";
+    %jtmp_9 = "";
+    %jtmp_10 = "";
+    %jtmp_11 = "";
+    %jtmp_12 = "";
+    %jtmp_13 = "";
+    %jtmp_14 = "";
+    %jtmp_15 = "";
+    %jtmp_16 = "";
+    %jtmp_17 = "";
+    %jtmp_18 = "";
+    %jtmp_19 = "";
+    %jtmp_20 = "";
+    %jtmp_21 = "";
+    %jtmp_22 = "";
+    %jtmp_23 = "";
+    if (($HealthVectorData__sinit != 0)) {
+        return 0;
+    }
+    $HealthVectorData__sinit = 1;
+    Object__clinit();
+    %jtmp_1 = jr_newArray(2);
+    jr_aset(%jtmp_1, 0, 2);
+    jr_aset(%jtmp_1, 1, 1);
+    %jtmp_2 = jr_newArray(2);
+    jr_aset(%jtmp_2, 0, 3);
+    jr_aset(%jtmp_2, 1, 2);
+    %jtmp_3 = jr_newArray(2);
+    jr_aset(%jtmp_3, 0, 3);
+    jr_aset(%jtmp_3, 1, 2);
+    %jtmp_4 = jr_newArray(2);
+    jr_aset(%jtmp_4, 0, 4);
+    jr_aset(%jtmp_4, 1, 1);
+    %jtmp_5 = jr_newArray(2);
+    jr_aset(%jtmp_5, 0, 4);
+    jr_aset(%jtmp_5, 1, 1);
+    %jtmp_6 = jr_newArray(2);
+    jr_aset(%jtmp_6, 0, 5);
+    jr_aset(%jtmp_6, 1, 1);
+    %jtmp_7 = jr_newArray(2);
+    jr_aset(%jtmp_7, 0, 5);
+    jr_aset(%jtmp_7, 1, 1);
+    %jtmp_8 = jr_newArray(2);
+    jr_aset(%jtmp_8, 0, 6);
+    jr_aset(%jtmp_8, 1, 2);
+    %jtmp_9 = jr_newArray(2);
+    jr_aset(%jtmp_9, 0, 6);
+    jr_aset(%jtmp_9, 1, 2);
+    %jtmp_10 = jr_newArray(2);
+    jr_aset(%jtmp_10, 0, 6);
+    jr_aset(%jtmp_10, 1, 3);
+    %jtmp_11 = jr_newArray(2);
+    jr_aset(%jtmp_11, 0, 6);
+    jr_aset(%jtmp_11, 1, 3);
+    %jtmp_12 = jr_newArray(2);
+    jr_aset(%jtmp_12, 0, 3);
+    jr_aset(%jtmp_12, 1, 6);
+    %jtmp_13 = jr_newArray(2);
+    jr_aset(%jtmp_13, 0, 3);
+    jr_aset(%jtmp_13, 1, 6);
+    %jtmp_14 = jr_newArray(2);
+    jr_aset(%jtmp_14, 0, 0);
+    jr_aset(%jtmp_14, 1, 3);
+    %jtmp_15 = jr_newArray(2);
+    jr_aset(%jtmp_15, 0, 0);
+    jr_aset(%jtmp_15, 1, 3);
+    %jtmp_16 = jr_newArray(2);
+    jr_aset(%jtmp_16, 0, 0);
+    jr_aset(%jtmp_16, 1, 2);
+    %jtmp_17 = jr_newArray(2);
+    jr_aset(%jtmp_17, 0, 0);
+    jr_aset(%jtmp_17, 1, 2);
+    %jtmp_18 = jr_newArray(2);
+    jr_aset(%jtmp_18, 0, 1);
+    jr_aset(%jtmp_18, 1, 1);
+    %jtmp_19 = jr_newArray(2);
+    jr_aset(%jtmp_19, 0, 1);
+    jr_aset(%jtmp_19, 1, 1);
+    %jtmp_20 = jr_newArray(2);
+    jr_aset(%jtmp_20, 0, 2);
+    jr_aset(%jtmp_20, 1, 1);
+    %jtmp_21 = jr_newArray(2);
+    jr_aset(%jtmp_21, 0, 1000);
+    jr_aset(%jtmp_21, 1, 1000);
+    %jtmp_22 = jr_newArray(21);
+    jr_aset(%jtmp_22, 0, %jtmp_1);
+    jr_aset(%jtmp_22, 1, %jtmp_2);
+    jr_aset(%jtmp_22, 2, %jtmp_3);
+    jr_aset(%jtmp_22, 3, %jtmp_4);
+    jr_aset(%jtmp_22, 4, %jtmp_5);
+    jr_aset(%jtmp_22, 5, %jtmp_6);
+    jr_aset(%jtmp_22, 6, %jtmp_7);
+    jr_aset(%jtmp_22, 7, %jtmp_8);
+    jr_aset(%jtmp_22, 8, %jtmp_9);
+    jr_aset(%jtmp_22, 9, %jtmp_10);
+    jr_aset(%jtmp_22, 10, %jtmp_11);
+    jr_aset(%jtmp_22, 11, %jtmp_12);
+    jr_aset(%jtmp_22, 12, %jtmp_13);
+    jr_aset(%jtmp_22, 13, %jtmp_14);
+    jr_aset(%jtmp_22, 14, %jtmp_15);
+    jr_aset(%jtmp_22, 15, %jtmp_16);
+    jr_aset(%jtmp_22, 16, %jtmp_17);
+    jr_aset(%jtmp_22, 17, %jtmp_18);
+    jr_aset(%jtmp_22, 18, %jtmp_19);
+    jr_aset(%jtmp_22, 19, %jtmp_20);
+    jr_aset(%jtmp_22, 20, %jtmp_21);
+    %jtmp_23 = jr_newArray(1);
+    jr_aset(%jtmp_23, 0, %jtmp_22);
+    $HealthVectorData__sv_points = %jtmp_23;
+    return 0;
+    return 0;
+}
+function HealthVectorData__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function HealthVectorData__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return HealthVectorData__initFields(%this_v);
+    return 0;
+}
+function HealthVectorData__new_0() {
+    %this_v = "";
+    HealthVectorData__clinit();
+    %this_v = jnew($jcid_HealthVectorData, $jsize_HealthVectorData);
+    HealthVectorData__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+

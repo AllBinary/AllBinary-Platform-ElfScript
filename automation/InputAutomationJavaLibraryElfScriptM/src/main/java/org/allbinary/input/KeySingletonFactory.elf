@@ -1,0 +1,347 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input
+// jclass KeySingletonFactory extends Object
+// jfield KeySingletonFactory logUtil
+$KeySingletonFactory__sinit = 0;
+$KeySingletonFactory__sv_keyStringHashtable = 0;
+function KeySingletonFactory__sget_keyStringHashtable() {
+    KeySingletonFactory__clinit();
+    return $KeySingletonFactory__sv_keyStringHashtable;
+    return 0;
+}
+function KeySingletonFactory__sset_keyStringHashtable(%v) {
+    KeySingletonFactory__clinit();
+    $KeySingletonFactory__sv_keyStringHashtable = %v;
+    return %v;
+    return 0;
+}
+$KeySingletonFactory__sv_keyArray = 0;
+function KeySingletonFactory__sget_keyArray() {
+    KeySingletonFactory__clinit();
+    return $KeySingletonFactory__sv_keyArray;
+    return 0;
+}
+function KeySingletonFactory__sset_keyArray(%v) {
+    KeySingletonFactory__clinit();
+    $KeySingletonFactory__sv_keyArray = %v;
+    return %v;
+    return 0;
+}
+function KeySingletonFactory__clinit() {
+    %jtmp_1 = "";
+    %l_logUtil = "";
+    %l_commonStrings = "";
+    %l_STATIC_BLOCK = "";
+    %l_index = "";
+    %jfirst_N72130 = "";
+    %l_keyAsString = "";
+    %l_e = "";
+    if (($KeySingletonFactory__sinit != 0)) {
+        return 0;
+    }
+    $KeySingletonFactory__sinit = 1;
+    Object__clinit();
+    $KeySingletonFactory__sv_keyStringHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
+    %jtmp_1 = jr_newArray(187);
+    jr_aset(%jtmp_1, 0, AwtKeyEvent__sget_VK_0());
+    jr_aset(%jtmp_1, 1, AwtKeyEvent__sget_VK_1());
+    jr_aset(%jtmp_1, 2, AwtKeyEvent__sget_VK_2());
+    jr_aset(%jtmp_1, 3, AwtKeyEvent__sget_VK_3());
+    jr_aset(%jtmp_1, 4, AwtKeyEvent__sget_VK_4());
+    jr_aset(%jtmp_1, 5, AwtKeyEvent__sget_VK_5());
+    jr_aset(%jtmp_1, 6, AwtKeyEvent__sget_VK_6());
+    jr_aset(%jtmp_1, 7, AwtKeyEvent__sget_VK_7());
+    jr_aset(%jtmp_1, 8, AwtKeyEvent__sget_VK_8());
+    jr_aset(%jtmp_1, 9, AwtKeyEvent__sget_VK_9());
+    jr_aset(%jtmp_1, 10, AwtKeyEvent__sget_VK_A());
+    jr_aset(%jtmp_1, 11, AwtKeyEvent__sget_VK_B());
+    jr_aset(%jtmp_1, 12, AwtKeyEvent__sget_VK_C());
+    jr_aset(%jtmp_1, 13, AwtKeyEvent__sget_VK_D());
+    jr_aset(%jtmp_1, 14, AwtKeyEvent__sget_VK_E());
+    jr_aset(%jtmp_1, 15, AwtKeyEvent__sget_VK_F());
+    jr_aset(%jtmp_1, 16, AwtKeyEvent__sget_VK_G());
+    jr_aset(%jtmp_1, 17, AwtKeyEvent__sget_VK_H());
+    jr_aset(%jtmp_1, 18, AwtKeyEvent__sget_VK_I());
+    jr_aset(%jtmp_1, 19, AwtKeyEvent__sget_VK_J());
+    jr_aset(%jtmp_1, 20, AwtKeyEvent__sget_VK_K());
+    jr_aset(%jtmp_1, 21, AwtKeyEvent__sget_VK_L());
+    jr_aset(%jtmp_1, 22, AwtKeyEvent__sget_VK_M());
+    jr_aset(%jtmp_1, 23, AwtKeyEvent__sget_VK_N());
+    jr_aset(%jtmp_1, 24, AwtKeyEvent__sget_VK_O());
+    jr_aset(%jtmp_1, 25, AwtKeyEvent__sget_VK_Q());
+    jr_aset(%jtmp_1, 26, AwtKeyEvent__sget_VK_R());
+    jr_aset(%jtmp_1, 27, AwtKeyEvent__sget_VK_S());
+    jr_aset(%jtmp_1, 28, AwtKeyEvent__sget_VK_T());
+    jr_aset(%jtmp_1, 29, AwtKeyEvent__sget_VK_U());
+    jr_aset(%jtmp_1, 30, AwtKeyEvent__sget_VK_V());
+    jr_aset(%jtmp_1, 31, AwtKeyEvent__sget_VK_W());
+    jr_aset(%jtmp_1, 32, AwtKeyEvent__sget_VK_X());
+    jr_aset(%jtmp_1, 33, AwtKeyEvent__sget_VK_Y());
+    jr_aset(%jtmp_1, 34, AwtKeyEvent__sget_VK_Z());
+    jr_aset(%jtmp_1, 35, AwtKeyEvent__sget_VK_NUMPAD0());
+    jr_aset(%jtmp_1, 36, AwtKeyEvent__sget_VK_NUMPAD1());
+    jr_aset(%jtmp_1, 37, AwtKeyEvent__sget_VK_NUMPAD2());
+    jr_aset(%jtmp_1, 38, AwtKeyEvent__sget_VK_NUMPAD3());
+    jr_aset(%jtmp_1, 39, AwtKeyEvent__sget_VK_NUMPAD4());
+    jr_aset(%jtmp_1, 40, AwtKeyEvent__sget_VK_NUMPAD5());
+    jr_aset(%jtmp_1, 41, AwtKeyEvent__sget_VK_NUMPAD6());
+    jr_aset(%jtmp_1, 42, AwtKeyEvent__sget_VK_NUMPAD7());
+    jr_aset(%jtmp_1, 43, AwtKeyEvent__sget_VK_NUMPAD8());
+    jr_aset(%jtmp_1, 44, AwtKeyEvent__sget_VK_NUMPAD9());
+    jr_aset(%jtmp_1, 45, AwtKeyEvent__sget_VK_NUM_LOCK());
+    jr_aset(%jtmp_1, 46, AwtKeyEvent__sget_VK_F1());
+    jr_aset(%jtmp_1, 47, AwtKeyEvent__sget_VK_F2());
+    jr_aset(%jtmp_1, 48, AwtKeyEvent__sget_VK_F3());
+    jr_aset(%jtmp_1, 49, AwtKeyEvent__sget_VK_F4());
+    jr_aset(%jtmp_1, 50, AwtKeyEvent__sget_VK_F5());
+    jr_aset(%jtmp_1, 51, AwtKeyEvent__sget_VK_F6());
+    jr_aset(%jtmp_1, 52, AwtKeyEvent__sget_VK_F7());
+    jr_aset(%jtmp_1, 53, AwtKeyEvent__sget_VK_F8());
+    jr_aset(%jtmp_1, 54, AwtKeyEvent__sget_VK_F9());
+    jr_aset(%jtmp_1, 55, AwtKeyEvent__sget_VK_F10());
+    jr_aset(%jtmp_1, 56, AwtKeyEvent__sget_VK_F11());
+    jr_aset(%jtmp_1, 57, AwtKeyEvent__sget_VK_F12());
+    jr_aset(%jtmp_1, 58, AwtKeyEvent__sget_VK_F13());
+    jr_aset(%jtmp_1, 59, AwtKeyEvent__sget_VK_F14());
+    jr_aset(%jtmp_1, 60, AwtKeyEvent__sget_VK_F15());
+    jr_aset(%jtmp_1, 61, AwtKeyEvent__sget_VK_F16());
+    jr_aset(%jtmp_1, 62, AwtKeyEvent__sget_VK_F17());
+    jr_aset(%jtmp_1, 63, AwtKeyEvent__sget_VK_F18());
+    jr_aset(%jtmp_1, 64, AwtKeyEvent__sget_VK_F19());
+    jr_aset(%jtmp_1, 65, AwtKeyEvent__sget_VK_F20());
+    jr_aset(%jtmp_1, 66, AwtKeyEvent__sget_VK_F21());
+    jr_aset(%jtmp_1, 67, AwtKeyEvent__sget_VK_F22());
+    jr_aset(%jtmp_1, 68, AwtKeyEvent__sget_VK_F23());
+    jr_aset(%jtmp_1, 69, AwtKeyEvent__sget_VK_F24());
+    jr_aset(%jtmp_1, 70, AwtKeyEvent__sget_VK_ACCEPT());
+    jr_aset(%jtmp_1, 71, AwtKeyEvent__sget_VK_ADD());
+    jr_aset(%jtmp_1, 72, AwtKeyEvent__sget_VK_AGAIN());
+    jr_aset(%jtmp_1, 73, AwtKeyEvent__sget_VK_ALL_CANDIDATES());
+    jr_aset(%jtmp_1, 74, AwtKeyEvent__sget_VK_ALPHANUMERIC());
+    jr_aset(%jtmp_1, 75, AwtKeyEvent__sget_VK_ALT());
+    jr_aset(%jtmp_1, 76, AwtKeyEvent__sget_VK_ALT_GRAPH());
+    jr_aset(%jtmp_1, 77, AwtKeyEvent__sget_VK_AMPERSAND());
+    jr_aset(%jtmp_1, 78, AwtKeyEvent__sget_VK_ASTERISK());
+    jr_aset(%jtmp_1, 79, AwtKeyEvent__sget_VK_AT());
+    jr_aset(%jtmp_1, 80, AwtKeyEvent__sget_VK_BACK_QUOTE());
+    jr_aset(%jtmp_1, 81, AwtKeyEvent__sget_VK_BACK_SLASH());
+    jr_aset(%jtmp_1, 82, AwtKeyEvent__sget_VK_BACK_SPACE());
+    jr_aset(%jtmp_1, 83, AwtKeyEvent__sget_VK_BEGIN());
+    jr_aset(%jtmp_1, 84, AwtKeyEvent__sget_VK_BRACELEFT());
+    jr_aset(%jtmp_1, 85, AwtKeyEvent__sget_VK_BRACERIGHT());
+    jr_aset(%jtmp_1, 86, AwtKeyEvent__sget_VK_CANCEL());
+    jr_aset(%jtmp_1, 87, AwtKeyEvent__sget_VK_CAPS_LOCK());
+    jr_aset(%jtmp_1, 88, AwtKeyEvent__sget_VK_CIRCUMFLEX());
+    jr_aset(%jtmp_1, 89, AwtKeyEvent__sget_VK_CLEAR());
+    jr_aset(%jtmp_1, 90, AwtKeyEvent__sget_VK_CLOSE_BRACKET());
+    jr_aset(%jtmp_1, 91, AwtKeyEvent__sget_VK_CODE_INPUT());
+    jr_aset(%jtmp_1, 92, AwtKeyEvent__sget_VK_COLON());
+    jr_aset(%jtmp_1, 93, AwtKeyEvent__sget_VK_COMMA());
+    jr_aset(%jtmp_1, 94, AwtKeyEvent__sget_VK_COMPOSE());
+    jr_aset(%jtmp_1, 95, AwtKeyEvent__sget_VK_CONTEXT_MENU());
+    jr_aset(%jtmp_1, 96, AwtKeyEvent__sget_VK_CONTROL());
+    jr_aset(%jtmp_1, 97, AwtKeyEvent__sget_VK_CONVERT());
+    jr_aset(%jtmp_1, 98, AwtKeyEvent__sget_VK_COPY());
+    jr_aset(%jtmp_1, 99, AwtKeyEvent__sget_VK_CUT());
+    jr_aset(%jtmp_1, 100, AwtKeyEvent__sget_VK_DEAD_ABOVEDOT());
+    jr_aset(%jtmp_1, 101, AwtKeyEvent__sget_VK_DEAD_ABOVERING());
+    jr_aset(%jtmp_1, 102, AwtKeyEvent__sget_VK_DEAD_ACUTE());
+    jr_aset(%jtmp_1, 103, AwtKeyEvent__sget_VK_DEAD_BREVE());
+    jr_aset(%jtmp_1, 104, AwtKeyEvent__sget_VK_DEAD_CARON());
+    jr_aset(%jtmp_1, 105, AwtKeyEvent__sget_VK_DEAD_CEDILLA());
+    jr_aset(%jtmp_1, 106, AwtKeyEvent__sget_VK_DEAD_CIRCUMFLEX());
+    jr_aset(%jtmp_1, 107, AwtKeyEvent__sget_VK_DEAD_DIAERESIS());
+    jr_aset(%jtmp_1, 108, AwtKeyEvent__sget_VK_DEAD_DOUBLEACUTE());
+    jr_aset(%jtmp_1, 109, AwtKeyEvent__sget_VK_DEAD_GRAVE());
+    jr_aset(%jtmp_1, 110, AwtKeyEvent__sget_VK_DEAD_IOTA());
+    jr_aset(%jtmp_1, 111, AwtKeyEvent__sget_VK_DEAD_MACRON());
+    jr_aset(%jtmp_1, 112, AwtKeyEvent__sget_VK_DEAD_OGONEK());
+    jr_aset(%jtmp_1, 113, AwtKeyEvent__sget_VK_DEAD_SEMIVOICED_SOUND());
+    jr_aset(%jtmp_1, 114, AwtKeyEvent__sget_VK_DEAD_TILDE());
+    jr_aset(%jtmp_1, 115, AwtKeyEvent__sget_VK_DEAD_VOICED_SOUND());
+    jr_aset(%jtmp_1, 116, AwtKeyEvent__sget_VK_DECIMAL());
+    jr_aset(%jtmp_1, 117, AwtKeyEvent__sget_VK_DELETE());
+    jr_aset(%jtmp_1, 118, AwtKeyEvent__sget_VK_DIVIDE());
+    jr_aset(%jtmp_1, 119, AwtKeyEvent__sget_VK_DOLLAR());
+    jr_aset(%jtmp_1, 120, AwtKeyEvent__sget_VK_DOWN());
+    jr_aset(%jtmp_1, 121, AwtKeyEvent__sget_VK_END());
+    jr_aset(%jtmp_1, 122, AwtKeyEvent__sget_VK_ENTER());
+    jr_aset(%jtmp_1, 123, AwtKeyEvent__sget_VK_EQUALS());
+    jr_aset(%jtmp_1, 124, AwtKeyEvent__sget_VK_ESCAPE());
+    jr_aset(%jtmp_1, 125, AwtKeyEvent__sget_VK_EURO_SIGN());
+    jr_aset(%jtmp_1, 126, AwtKeyEvent__sget_VK_EXCLAMATION_MARK());
+    jr_aset(%jtmp_1, 127, AwtKeyEvent__sget_VK_FINAL());
+    jr_aset(%jtmp_1, 128, AwtKeyEvent__sget_VK_FIND());
+    jr_aset(%jtmp_1, 129, AwtKeyEvent__sget_VK_FULL_WIDTH());
+    jr_aset(%jtmp_1, 130, AwtKeyEvent__sget_VK_GREATER());
+    jr_aset(%jtmp_1, 131, AwtKeyEvent__sget_VK_HALF_WIDTH());
+    jr_aset(%jtmp_1, 132, AwtKeyEvent__sget_VK_HELP());
+    jr_aset(%jtmp_1, 133, AwtKeyEvent__sget_VK_HIRAGANA());
+    jr_aset(%jtmp_1, 134, AwtKeyEvent__sget_VK_HOME());
+    jr_aset(%jtmp_1, 135, AwtKeyEvent__sget_VK_INPUT_METHOD_ON_OFF());
+    jr_aset(%jtmp_1, 136, AwtKeyEvent__sget_VK_INSERT());
+    jr_aset(%jtmp_1, 137, AwtKeyEvent__sget_VK_INVERTED_EXCLAMATION_MARK());
+    jr_aset(%jtmp_1, 138, AwtKeyEvent__sget_VK_JAPANESE_HIRAGANA());
+    jr_aset(%jtmp_1, 139, AwtKeyEvent__sget_VK_JAPANESE_KATAKANA());
+    jr_aset(%jtmp_1, 140, AwtKeyEvent__sget_VK_JAPANESE_ROMAN());
+    jr_aset(%jtmp_1, 141, AwtKeyEvent__sget_VK_KANA());
+    jr_aset(%jtmp_1, 142, AwtKeyEvent__sget_VK_KANA_LOCK());
+    jr_aset(%jtmp_1, 143, AwtKeyEvent__sget_VK_KANJI());
+    jr_aset(%jtmp_1, 144, AwtKeyEvent__sget_VK_KATAKANA());
+    jr_aset(%jtmp_1, 145, AwtKeyEvent__sget_VK_KP_DOWN());
+    jr_aset(%jtmp_1, 146, AwtKeyEvent__sget_VK_KP_LEFT());
+    jr_aset(%jtmp_1, 147, AwtKeyEvent__sget_VK_KP_RIGHT());
+    jr_aset(%jtmp_1, 148, AwtKeyEvent__sget_VK_KP_UP());
+    jr_aset(%jtmp_1, 149, AwtKeyEvent__sget_VK_LEFT());
+    jr_aset(%jtmp_1, 150, AwtKeyEvent__sget_VK_LEFT_PARENTHESIS());
+    jr_aset(%jtmp_1, 151, AwtKeyEvent__sget_VK_LESS());
+    jr_aset(%jtmp_1, 152, AwtKeyEvent__sget_VK_META());
+    jr_aset(%jtmp_1, 153, AwtKeyEvent__sget_VK_MINUS());
+    jr_aset(%jtmp_1, 154, AwtKeyEvent__sget_VK_MODECHANGE());
+    jr_aset(%jtmp_1, 155, AwtKeyEvent__sget_VK_MULTIPLY());
+    jr_aset(%jtmp_1, 156, AwtKeyEvent__sget_VK_NONCONVERT());
+    jr_aset(%jtmp_1, 157, AwtKeyEvent__sget_VK_NUMBER_SIGN());
+    jr_aset(%jtmp_1, 158, AwtKeyEvent__sget_VK_OPEN_BRACKET());
+    jr_aset(%jtmp_1, 159, AwtKeyEvent__sget_VK_PAGE_DOWN());
+    jr_aset(%jtmp_1, 160, AwtKeyEvent__sget_VK_PAGE_UP());
+    jr_aset(%jtmp_1, 161, AwtKeyEvent__sget_VK_PASTE());
+    jr_aset(%jtmp_1, 162, AwtKeyEvent__sget_VK_PAUSE());
+    jr_aset(%jtmp_1, 163, AwtKeyEvent__sget_VK_PERIOD());
+    jr_aset(%jtmp_1, 164, AwtKeyEvent__sget_VK_PLUS());
+    jr_aset(%jtmp_1, 165, AwtKeyEvent__sget_VK_PREVIOUS_CANDIDATE());
+    jr_aset(%jtmp_1, 166, AwtKeyEvent__sget_VK_PRINTSCREEN());
+    jr_aset(%jtmp_1, 167, AwtKeyEvent__sget_VK_PROPS());
+    jr_aset(%jtmp_1, 168, AwtKeyEvent__sget_VK_QUOTE());
+    jr_aset(%jtmp_1, 169, AwtKeyEvent__sget_VK_QUOTEDBL());
+    jr_aset(%jtmp_1, 170, AwtKeyEvent__sget_VK_RIGHT());
+    jr_aset(%jtmp_1, 171, AwtKeyEvent__sget_VK_RIGHT_PARENTHESIS());
+    jr_aset(%jtmp_1, 172, AwtKeyEvent__sget_VK_SCROLL_LOCK());
+    jr_aset(%jtmp_1, 173, AwtKeyEvent__sget_VK_SEMICOLON());
+    jr_aset(%jtmp_1, 174, AwtKeyEvent__sget_VK_SEPARATER());
+    jr_aset(%jtmp_1, 175, AwtKeyEvent__sget_VK_SEPARATOR());
+    jr_aset(%jtmp_1, 176, AwtKeyEvent__sget_VK_SHIFT());
+    jr_aset(%jtmp_1, 177, AwtKeyEvent__sget_VK_SLASH());
+    jr_aset(%jtmp_1, 178, AwtKeyEvent__sget_VK_SPACE());
+    jr_aset(%jtmp_1, 179, AwtKeyEvent__sget_VK_STOP());
+    jr_aset(%jtmp_1, 180, AwtKeyEvent__sget_VK_SUBTRACT());
+    jr_aset(%jtmp_1, 181, AwtKeyEvent__sget_VK_TAB());
+    jr_aset(%jtmp_1, 182, AwtKeyEvent__sget_VK_UNDEFINED());
+    jr_aset(%jtmp_1, 183, AwtKeyEvent__sget_VK_UNDERSCORE());
+    jr_aset(%jtmp_1, 184, AwtKeyEvent__sget_VK_UNDO());
+    jr_aset(%jtmp_1, 185, AwtKeyEvent__sget_VK_UP());
+    jr_aset(%jtmp_1, 186, AwtKeyEvent__sget_VK_WINDOWS());
+    $KeySingletonFactory__sv_keyArray = %jtmp_1;
+    %l_logUtil = LogUtil__s_getInstance_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_commonStrings = CommonStrings__s_getInstance_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_STATIC_BLOCK = jr_str(jr_lit("jls_f42c51e765af93c8"));
+    while (1) {
+        %l_index = 0;
+        %jfirst_N72130 = 1;
+        while (1) {
+            if ((!(%jfirst_N72130 != 0))) {
+                %l_index = ji((%l_index + 1));
+            }
+            %jfirst_N72130 = 0;
+            if ((!((%l_index < jr_alen(KeySingletonFactory__uget_keyArray(0))) != 0))) {
+                break;
+            }
+            %l_keyAsString = AwtKeyEvent__s_getKeyText_1__hO(jr_aget(KeySingletonFactory__uget_keyArray(0), %l_index));
+            if (($jexc != 0)) {
+                break;
+            }
+            jm_put_2__hSO(KeySingletonFactory__sget_keyStringHashtable(), %l_keyAsString, jr_aget(KeySingletonFactory__uget_keyArray(0), %l_index));
+            if (($jexc != 0)) {
+                break;
+            }
+        }
+        if (($jexc != 0)) {
+            break;
+        }
+        break;
+    }
+    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        %l_e = $jexc;
+        $jexc = 0;
+        jm_put_4__hSSSU(%l_logUtil, jgetf_EXCEPTION(%l_commonStrings), jr_str(jr_lit("jls_ed6f3cd2657e548c")), %l_STATIC_BLOCK, %l_e);
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function KeySingletonFactory__initFields(%this_v) {
+    KeySingletonFactory__uset_logUtil(%this_v, LogUtil__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function KeySingletonFactory__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    KeySingletonFactory__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function KeySingletonFactory__new_0() {
+    %this_v = "";
+    KeySingletonFactory__clinit();
+    %this_v = jnew($jcid_KeySingletonFactory, $jsize_KeySingletonFactory);
+    KeySingletonFactory__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function KeySingletonFactory__s_getHashtable_0() {
+    KeySingletonFactory__clinit();
+    return KeySingletonFactory__sget_keyStringHashtable();
+    return 0;
+    return 0;
+}
+function KeySingletonFactory__s_getInstance_1__pI(%p_index) {
+    %l_index = "";
+    KeySingletonFactory__clinit();
+    %l_index = %p_index;
+    return Integer__s_valueOf_1__hI(%l_index);
+    return 0;
+    return 0;
+}
+function KeySingletonFactory__s_getArray_0() {
+    KeySingletonFactory__clinit();
+    return KeySingletonFactory__sget_keyArray();
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_f42c51e765af93c8 83,116,97,116,105,99,32,66,108,111,99,107
+//@jlsc jls_ed6f3cd2657e548c 75,101,121,83,105,110,103,108,101,70,97,99,116,111,114,121
+

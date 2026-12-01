@@ -1,0 +1,160 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.ag.vector
+// jclass MineVectorData extends Object
+$MineVectorData__sinit = 0;
+$MineVectorData__sv_points = 0;
+function MineVectorData__sget_points() {
+    MineVectorData__clinit();
+    return $MineVectorData__sv_points;
+    return 0;
+}
+function MineVectorData__sset_points(%v) {
+    MineVectorData__clinit();
+    $MineVectorData__sv_points = %v;
+    return %v;
+    return 0;
+}
+function MineVectorData__clinit() {
+    %jtmp_1 = "";
+    %jtmp_2 = "";
+    %jtmp_3 = "";
+    %jtmp_4 = "";
+    %jtmp_5 = "";
+    %jtmp_6 = "";
+    %jtmp_7 = "";
+    %jtmp_8 = "";
+    %jtmp_9 = "";
+    %jtmp_10 = "";
+    %jtmp_11 = "";
+    %jtmp_12 = "";
+    %jtmp_13 = "";
+    %jtmp_14 = "";
+    %jtmp_15 = "";
+    %jtmp_16 = "";
+    %jtmp_17 = "";
+    %jtmp_18 = "";
+    %jtmp_19 = "";
+    %jtmp_20 = "";
+    if (($MineVectorData__sinit != 0)) {
+        return 0;
+    }
+    $MineVectorData__sinit = 1;
+    Object__clinit();
+    %jtmp_1 = jr_newArray(2);
+    jr_aset(%jtmp_1, 0, 10);
+    jr_aset(%jtmp_1, 1, 5);
+    %jtmp_2 = jr_newArray(2);
+    jr_aset(%jtmp_2, 0, 2);
+    jr_aset(%jtmp_2, 1, 6);
+    %jtmp_3 = jr_newArray(2);
+    jr_aset(%jtmp_3, 0, 1000);
+    jr_aset(%jtmp_3, 1, 1000);
+    %jtmp_4 = jr_newArray(2);
+    jr_aset(%jtmp_4, 0, 2);
+    jr_aset(%jtmp_4, 1, 2);
+    %jtmp_5 = jr_newArray(2);
+    jr_aset(%jtmp_5, 0, 10);
+    jr_aset(%jtmp_5, 1, 9);
+    %jtmp_6 = jr_newArray(2);
+    jr_aset(%jtmp_6, 0, 1000);
+    jr_aset(%jtmp_6, 1, 1000);
+    %jtmp_7 = jr_newArray(2);
+    jr_aset(%jtmp_7, 0, 10);
+    jr_aset(%jtmp_7, 1, 2);
+    %jtmp_8 = jr_newArray(2);
+    jr_aset(%jtmp_8, 0, 2);
+    jr_aset(%jtmp_8, 1, 9);
+    %jtmp_9 = jr_newArray(2);
+    jr_aset(%jtmp_9, 0, 1000);
+    jr_aset(%jtmp_9, 1, 1000);
+    %jtmp_10 = jr_newArray(2);
+    jr_aset(%jtmp_10, 0, 2);
+    jr_aset(%jtmp_10, 1, 5);
+    %jtmp_11 = jr_newArray(2);
+    jr_aset(%jtmp_11, 0, 10);
+    jr_aset(%jtmp_11, 1, 6);
+    %jtmp_12 = jr_newArray(2);
+    jr_aset(%jtmp_12, 0, 1000);
+    jr_aset(%jtmp_12, 1, 1000);
+    %jtmp_13 = jr_newArray(2);
+    jr_aset(%jtmp_13, 0, 7);
+    jr_aset(%jtmp_13, 1, 9);
+    %jtmp_14 = jr_newArray(2);
+    jr_aset(%jtmp_14, 0, 5);
+    jr_aset(%jtmp_14, 1, 2);
+    %jtmp_15 = jr_newArray(2);
+    jr_aset(%jtmp_15, 0, 1000);
+    jr_aset(%jtmp_15, 1, 1000);
+    %jtmp_16 = jr_newArray(2);
+    jr_aset(%jtmp_16, 0, 7);
+    jr_aset(%jtmp_16, 1, 2);
+    %jtmp_17 = jr_newArray(2);
+    jr_aset(%jtmp_17, 0, 5);
+    jr_aset(%jtmp_17, 1, 9);
+    %jtmp_18 = jr_newArray(2);
+    jr_aset(%jtmp_18, 0, 1000);
+    jr_aset(%jtmp_18, 1, 1000);
+    %jtmp_19 = jr_newArray(18);
+    jr_aset(%jtmp_19, 0, %jtmp_1);
+    jr_aset(%jtmp_19, 1, %jtmp_2);
+    jr_aset(%jtmp_19, 2, %jtmp_3);
+    jr_aset(%jtmp_19, 3, %jtmp_4);
+    jr_aset(%jtmp_19, 4, %jtmp_5);
+    jr_aset(%jtmp_19, 5, %jtmp_6);
+    jr_aset(%jtmp_19, 6, %jtmp_7);
+    jr_aset(%jtmp_19, 7, %jtmp_8);
+    jr_aset(%jtmp_19, 8, %jtmp_9);
+    jr_aset(%jtmp_19, 9, %jtmp_10);
+    jr_aset(%jtmp_19, 10, %jtmp_11);
+    jr_aset(%jtmp_19, 11, %jtmp_12);
+    jr_aset(%jtmp_19, 12, %jtmp_13);
+    jr_aset(%jtmp_19, 13, %jtmp_14);
+    jr_aset(%jtmp_19, 14, %jtmp_15);
+    jr_aset(%jtmp_19, 15, %jtmp_16);
+    jr_aset(%jtmp_19, 16, %jtmp_17);
+    jr_aset(%jtmp_19, 17, %jtmp_18);
+    %jtmp_20 = jr_newArray(1);
+    jr_aset(%jtmp_20, 0, %jtmp_19);
+    $MineVectorData__sv_points = %jtmp_20;
+    return 0;
+    return 0;
+}
+function MineVectorData__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function MineVectorData__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    MineVectorData__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function MineVectorData__new_0() {
+    %this_v = "";
+    MineVectorData__clinit();
+    %this_v = jnew($jcid_MineVectorData, $jsize_MineVectorData);
+    MineVectorData__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+

@@ -1,0 +1,150 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation.vector
+// jclass AdjustedCircleAnimation extends CircleAnimation
+// jfield AdjustedCircleAnimation xAdjustment yAdjustment
+$AdjustedCircleAnimation__sinit = 0;
+function AdjustedCircleAnimation__clinit() {
+    if (($AdjustedCircleAnimation__sinit != 0)) {
+        return 0;
+    }
+    $AdjustedCircleAnimation__sinit = 1;
+    CircleAnimation__clinit();
+    return 0;
+    return 0;
+}
+function AdjustedCircleAnimation__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function AdjustedCircleAnimation__s_createAnimation_5__pIIIIO(%p_width, %p_height, %p_xAdjustment, %p_yAdjustment, %p_basicColor) {
+    %l_width = "";
+    %l_height = "";
+    %l_xAdjustment = "";
+    %l_yAdjustment = "";
+    %l_basicColor = "";
+    %l_adjustedCircleAnimation = "";
+    AdjustedCircleAnimation__clinit();
+    %l_width = %p_width;
+    %l_height = %p_height;
+    %l_xAdjustment = %p_xAdjustment;
+    %l_yAdjustment = %p_yAdjustment;
+    %l_basicColor = %p_basicColor;
+    %l_adjustedCircleAnimation = AdjustedCircleAnimation__new_3(%l_width, %l_height, %l_basicColor);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_initXY_2__hII(%l_adjustedCircleAnimation, %l_xAdjustment, %l_yAdjustment);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %l_adjustedCircleAnimation;
+    return 0;
+    return 0;
+}
+function AdjustedCircleAnimation__s_createW_4__pIIIO(%p_width, %p_height, %p_innerWidth, %p_basicColor) {
+    %l_width = "";
+    %l_height = "";
+    %l_innerWidth = "";
+    %l_basicColor = "";
+    %l_adjustedCircleAnimation = "";
+    AdjustedCircleAnimation__clinit();
+    %l_width = %p_width;
+    %l_height = %p_height;
+    %l_innerWidth = %p_innerWidth;
+    %l_basicColor = %p_basicColor;
+    %l_adjustedCircleAnimation = AdjustedCircleAnimation__new_3(%l_width, %l_height, %l_basicColor);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_init_1__hI(%l_adjustedCircleAnimation, %l_innerWidth);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %l_adjustedCircleAnimation;
+    return 0;
+    return 0;
+}
+function AdjustedCircleAnimation__init_3(%this_v, %p_width, %p_height, %p_basicColor) {
+    %l_width = "";
+    %l_height = "";
+    %l_basicColor = "";
+    %l_width = %p_width;
+    %l_height = %p_height;
+    %l_basicColor = %p_basicColor;
+    CircleAnimation__init_3(%this_v, %l_width, %l_height, %l_basicColor);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    AdjustedCircleAnimation__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function AdjustedCircleAnimation__new_3(%p_width, %p_height, %p_basicColor) {
+    %this_v = "";
+    AdjustedCircleAnimation__clinit();
+    %this_v = jnew($jcid_AdjustedCircleAnimation, $jsize_AdjustedCircleAnimation);
+    AdjustedCircleAnimation__init_3(%this_v, %p_width, %p_height, %p_basicColor);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function AdjustedCircleAnimation__m_initXY_2__pII(%this_v, %p_xAdjustment, %p_yAdjustment) {
+    %l_xAdjustment = "";
+    %l_yAdjustment = "";
+    %l_xAdjustment = %p_xAdjustment;
+    %l_yAdjustment = %p_yAdjustment;
+    AdjustedCircleAnimation__uset_xAdjustment(%this_v, %l_xAdjustment);
+    AdjustedCircleAnimation__uset_yAdjustment(%this_v, %l_yAdjustment);
+    return 0;
+    return 0;
+}
+function AdjustedCircleAnimation__m_init_1__pI(%this_v, %p_innerWidth) {
+    %l_innerWidth = "";
+    %l_widthPortion = "";
+    %l_innerWidth = %p_innerWidth;
+    if ((AndroidUtil__s_isAndroid_0() != 0)) {
+        %l_widthPortion = (jidiv((ji(jr_imul((jidiv(%l_innerWidth, 3)), 10))), 7));
+        AdjustedCircleAnimation__uset_xAdjustment(%this_v, ji((0 - (ji(((jishr(AdjustedCircleAnimation__uget_width(%this_v), 1)) - %l_widthPortion))))));
+        AdjustedCircleAnimation__uset_yAdjustment(%this_v, AdjustedCircleAnimation__uget_xAdjustment(%this_v));
+    } else {
+        AdjustedCircleAnimation__uset_xAdjustment(%this_v, ji((0 - (ji(((jishr(AdjustedCircleAnimation__uget_width(%this_v), 1)) - %l_innerWidth))))));
+        AdjustedCircleAnimation__uset_yAdjustment(%this_v, AdjustedCircleAnimation__uget_xAdjustment(%this_v));
+    }
+    return 0;
+    return 0;
+}
+function AdjustedCircleAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
+    %l_graphics = "";
+    %l_x = "";
+    %l_y = "";
+    %l_graphics = %p_graphics;
+    %l_x = %p_x;
+    %l_y = %p_y;
+    jm_setBasicColorP3_3__hOUI(AdjustedCircleAnimation__uget_basicSetColorUtil(%this_v), %l_graphics, jm_getBasicColorP_0(%this_v), jm_getColor_0(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_drawArc_6__hIIUUIU(%l_graphics, ji((%l_x + AdjustedCircleAnimation__uget_xAdjustment(%this_v))), ji((%l_y + AdjustedCircleAnimation__uget_yAdjustment(%this_v))), AdjustedCircleAnimation__uget_width(%this_v), AdjustedCircleAnimation__uget_height(%this_v), 0, AdjustedCircleAnimation__uget_TOTAL_ANGLE(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+

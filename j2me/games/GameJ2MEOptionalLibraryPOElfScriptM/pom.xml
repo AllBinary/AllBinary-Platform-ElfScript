@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMElfScript</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMElfScript</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryElfScriptM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryElfScriptM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryElfScriptM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryElfScriptM</module>
+                <module>../../games/GameScoresLocalLibraryElfScriptM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryElfScriptM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryElfScriptM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryElfScriptM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryElfScriptM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryElfScriptM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryElfScriptM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryElfScriptM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryElfScriptM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryElfScriptM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workelfscript/j2me/media/graphics/FormJMEJavaLibraryElfScriptM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workelfscript/j2me/media/graphics/FormJSEJavaLibraryElfScriptM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryElfScriptM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryElfScriptM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryElfScriptM</module>-->
+
+        <!--
+                <module>../../../../workelfscript/j2me/ScreenCaptureAndroidJavaLibraryElfScriptM</module>
+        -->
+    </modules>
+
+</project>
+

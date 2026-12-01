@@ -25,7 +25,7 @@
     <fileSets>
         <fileSet>
             <includes>
-                <include>*.elf</include>
+                <include>*.elfscript</include>
             </includes>
         </fileSet>
     </fileSets>

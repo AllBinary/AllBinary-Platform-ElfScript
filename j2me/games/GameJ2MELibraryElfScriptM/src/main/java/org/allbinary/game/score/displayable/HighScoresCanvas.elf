@@ -1,0 +1,381 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.score.displayable
+// jclass HighScoresCanvas extends GameCommandCanvas implements HighScoresResultsListener
+// jfield HighScoresCanvas paintable highScoreCommandsFactory waitPaintable highScoresPaintable highScoresFactoryInterface colorFillPaintable highScoresHelper gameInfo highScoresCanvasInputProcessor currentCommand hasPainted
+$HighScoresCanvas__sinit = 0;
+$HighScoresCanvas__sv_NAME = 0;
+function HighScoresCanvas__sget_NAME() {
+    HighScoresCanvas__clinit();
+    return $HighScoresCanvas__sv_NAME;
+    return 0;
+}
+function HighScoresCanvas__sset_NAME(%v) {
+    HighScoresCanvas__clinit();
+    $HighScoresCanvas__sv_NAME = %v;
+    return %v;
+    return 0;
+}
+function HighScoresCanvas__clinit() {
+    if (($HighScoresCanvas__sinit != 0)) {
+        return 0;
+    }
+    $HighScoresCanvas__sinit = 1;
+    GameCommandCanvas__clinit();
+    $HighScoresCanvas__sv_NAME = jr_str(jr_lit("jls_340f15511f157eae"));
+    return 0;
+    return 0;
+}
+function HighScoresCanvas__initFields(%this_v) {
+    HighScoresCanvas__uset_paintable(%this_v, NullPaintable__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    HighScoresCanvas__uset_highScoreCommandsFactory(%this_v, HighScoreCommandsFactory__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    HighScoresCanvas__uset_waitPaintable(%this_v, SimpleTextPaintable__new_2(jgetf_PLEASE_WAIT_FOR_SERVER(HighScoresCanvas__uget_commonStrings(%this_v)), jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    HighScoresCanvas__uset_highScoresHelper(%this_v, HighScoresHelperBase__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    HighScoresCanvas__uset_currentCommand(%this_v, jr_aget(jgetf_HIGH_SCORE_COMMANDS(HighScoresCanvas__uget_highScoreCommandsFactory(%this_v)), 0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    HighScoresCanvas__uset_hasPainted(%this_v, 0);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function HighScoresCanvas__init_6(%this_v, %p_commandListener, %p_allBinaryGameLayerManager, %p_gameInfo, %p_paintable, %p_highScoresFactoryInterface, %p_highScoresCanvasInputProcessorFactoryInterface) {
+    %l_commandListener = "";
+    %l_allBinaryGameLayerManager = "";
+    %l_gameInfo = "";
+    %l_paintable = "";
+    %l_highScoresFactoryInterface = "";
+    %l_highScoresCanvasInputProcessorFactoryInterface = "";
+    %l_commandListener = %p_commandListener;
+    %l_allBinaryGameLayerManager = %p_allBinaryGameLayerManager;
+    %l_gameInfo = %p_gameInfo;
+    %l_paintable = %p_paintable;
+    %l_highScoresFactoryInterface = %p_highScoresFactoryInterface;
+    %l_highScoresCanvasInputProcessorFactoryInterface = %p_highScoresCanvasInputProcessorFactoryInterface;
+    GameCommandCanvas__init_4(%this_v, %l_commandListener, HighScoresCanvas__sget_NAME(), jm_getBackgroundBasicColor_0(%l_allBinaryGameLayerManager), jm_getForegroundBasicColor_0(%l_allBinaryGameLayerManager));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    HighScoresCanvas__initFields(%this_v);
+    jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(%this_v), jgetf_START(HighScoresCanvas__uget_commonStrings(%this_v)), %this_v, jgetf_CONSTRUCTOR(HighScoresCanvas__uget_commonStrings(%this_v)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    HighScoresCanvas__uset_highScoresPaintable(%this_v, %l_paintable);
+    HighScoresCanvas__uset_highScoresFactoryInterface(%this_v, %l_highScoresFactoryInterface);
+    HighScoresCanvas__uset_highScoresCanvasInputProcessor(%this_v, jm_getInstance_1__hO(%l_highScoresCanvasInputProcessorFactoryInterface, %this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    HighScoresCanvas__uset_gameInfo(%this_v, %l_gameInfo);
+    jm_setBasicColorP_1__hU(HighScoresCanvas__uget_waitPaintable(%this_v), jm_getForegroundBasicColor_0(%l_allBinaryGameLayerManager));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_setBasicColorP_1__hU(jm_getHighScoresPaintable_0(%this_v), jm_getForegroundBasicColor_0(%l_allBinaryGameLayerManager));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    HighScoresCanvas__uset_colorFillPaintable(%this_v, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(%l_allBinaryGameLayerManager), 0));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if (((jr_alen(jm_getHighScoresArray_0(HighScoresCanvas__uget_highScoresHelper(%this_v))) == jr_alen(jgetf_NO_HIGH_SCORES(NoHighScoresFactory__s_getInstance_0()))) != 0)) {
+        jm_setPaintable_1__hO(%this_v, HighScoresCanvas__uget_waitPaintable(%this_v));
+        if (($jexc != 0)) {
+            return 0;
+        }
+    } else {
+        jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(%this_v), jr_str(jr_lit("jls_c13fa19118762082")), %this_v, jgetf_CONSTRUCTOR(HighScoresCanvas__uget_commonStrings(%this_v)));
+        if (($jexc != 0)) {
+            return 0;
+        }
+        jm_updateCommand_1__hO(%this_v, HighScoresCanvas__uget_currentCommand(%this_v));
+        if (($jexc != 0)) {
+            return 0;
+        }
+        jm_setPaintable_1__hO(%this_v, jm_getHighScoresPaintable_0(%this_v));
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function HighScoresCanvas__new_6(%p_commandListener, %p_allBinaryGameLayerManager, %p_gameInfo, %p_paintable, %p_highScoresFactoryInterface, %p_highScoresCanvasInputProcessorFactoryInterface) {
+    %this_v = "";
+    HighScoresCanvas__clinit();
+    %this_v = jnew($jcid_HighScoresCanvas, $jsize_HighScoresCanvas);
+    HighScoresCanvas__init_6(%this_v, %p_commandListener, %p_allBinaryGameLayerManager, %p_gameInfo, %p_paintable, %p_highScoresFactoryInterface, %p_highScoresCanvasInputProcessorFactoryInterface);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function HighScoresCanvas__m_initCommands_1__pO(%this_v, %p_cmdListener) {
+    %l_cmdListener = "";
+    %l_cmdListener = %p_cmdListener;
+    jm_removeAllCommands_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_addCommand_1__hU(%this_v, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_setCommandListener_1__hO(%this_v, %l_cmdListener);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function HighScoresCanvas__m_open_0(%this_v) {
+    GameCommandCanvas__m_open_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_open_0(HighScoresCanvas__uget_highScoresCanvasInputProcessor(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function HighScoresCanvas__m_close_0(%this_v) {
+    GameCommandCanvas__m_close_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_close_0(HighScoresCanvas__uget_highScoresCanvasInputProcessor(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function HighScoresCanvas__m_paint_1__pO(%this_v, %p_graphics) {
+    %l_graphics = "";
+    %l_graphics = %p_graphics;
+    jm_paint_1__hO(HighScoresCanvas__uget_colorFillPaintable(%this_v), %l_graphics);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_paint_1__hO(HighScoresCanvas__uget_paintable(%this_v), %l_graphics);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if (((HighScoresCanvas__uget_waitPaintable(%this_v) != HighScoresCanvas__uget_paintable(%this_v)) != 0)) {
+        jm_paint_1__hO(HighScoresCanvas__uget_highScoresCanvasInputProcessor(%this_v), %l_graphics);
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    GameCommandCanvas__m_paint_1__hO(%this_v, %l_graphics);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    HighScoresCanvas__uset_hasPainted(%this_v, 1);
+    return 0;
+    return 0;
+}
+function HighScoresCanvas__m_executeUpdate_0(%this_v) {
+    %l_e = "";
+    while (1) {
+        jm_fetchHighScores_2__hOO(HighScoresCanvas__uget_highScoresFactoryInterface(%this_v), jm_getGameInfo_0(%this_v), %this_v);
+        if (($jexc != 0)) {
+            break;
+        }
+        break;
+    }
+    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        %l_e = $jexc;
+        $jexc = 0;
+        jm_put_4__hSOSU(HighScoresCanvas__uget_logUtil(%this_v), jgetf_EXCEPTION(HighScoresCanvas__uget_commonStrings(%this_v)), %this_v, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(%this_v)), %l_e);
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function HighScoresCanvas__m_getHighScoresPaintable_0(%this_v) {
+    return HighScoresCanvas__uget_highScoresPaintable(%this_v);
+    return 0;
+    return 0;
+}
+function HighScoresCanvas__m_setHighScoresArray_1__pA(%this_v, %p_highScoresArray) {
+    %l_highScoresArray = "";
+    %l_e = "";
+    %l_highScoresArray = %p_highScoresArray;
+    while (1) {
+        if (((%l_highScoresArray != 0) != 0)) {
+            jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(%this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(%this_v))), jr_alen(%l_highScoresArray))), %this_v, jr_str(jr_lit("jls_5ad080838834e5db")));
+            if (($jexc != 0)) {
+                break;
+            }
+        } else {
+            jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(%this_v), jgetf_START(HighScoresCanvas__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_5ad080838834e5db")));
+            if (($jexc != 0)) {
+                break;
+            }
+        }
+        jm_setHighScoresArray_1__hA(HighScoresCanvas__uget_highScoresHelper(%this_v), %l_highScoresArray);
+        if (($jexc != 0)) {
+            break;
+        }
+        jm_updateCommand_1__hO(%this_v, HighScoresCanvas__uget_currentCommand(%this_v));
+        if (($jexc != 0)) {
+            break;
+        }
+        jm_setPaintable_1__hO(%this_v, jm_getHighScoresPaintable_0(%this_v));
+        if (($jexc != 0)) {
+            break;
+        }
+        break;
+    }
+    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        %l_e = $jexc;
+        $jexc = 0;
+        jm_put_4__hSOSU(HighScoresCanvas__uget_logUtil(%this_v), jgetf_EXCEPTION(HighScoresCanvas__uget_commonStrings(%this_v)), %this_v, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(%this_v)), %l_e);
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function HighScoresCanvas__m_updateCommand_1__pO(%this_v, %p_command) {
+    %l_command = "";
+    %l_gameCommandsFactory = "";
+    %l_index = "";
+    %l_nextIndex = "";
+    %l_highScoresArray = "";
+    %l_command = %p_command;
+    jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(%this_v))), jm_toString_1__hO(HighScoresCanvas__uget_stringUtil(%this_v), %l_command))), %this_v, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(%this_v)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if ((jm_isHighScoreCommand_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(%this_v), %l_command) != 0)) {
+        %l_index = jm_getIndex_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(%this_v), %l_command);
+        if (($jexc != 0)) {
+            return 0;
+        }
+        %l_nextIndex = ji((%l_index + 1));
+        %l_highScoresArray = jm_getHighScoresArray_0(HighScoresCanvas__uget_highScoresHelper(%this_v));
+        if (($jexc != 0)) {
+            return 0;
+        }
+        if (((%l_nextIndex >= jr_alen(%l_highScoresArray)) != 0)) {
+            %l_nextIndex = 0;
+        }
+        if (((jr_alen(%l_highScoresArray) > 0) != 0)) {
+            jm_setHighScores_1__hO(jm_getHighScoresPaintable_0(%this_v), jr_aget(%l_highScoresArray, %l_index));
+            if (($jexc != 0)) {
+                return 0;
+            }
+        } else {
+            jm_setHighScores_1__hU(jm_getHighScoresPaintable_0(%this_v), NullHighScoresSingletonFactory__s_getInstance_0());
+            if (($jexc != 0)) {
+                return 0;
+            }
+        }
+        if (((%l_index != %l_nextIndex) != 0)) {
+            jm_removeAllCommands_0(%this_v);
+            if (($jexc != 0)) {
+                return 0;
+            }
+            jm_addCommand_1__hU(%this_v, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(%l_gameCommandsFactory));
+            if (($jexc != 0)) {
+                return 0;
+            }
+            jm_addCommand_1__hU(%this_v, jr_aget(jgetf_HIGH_SCORE_COMMANDS(HighScoresCanvas__uget_highScoreCommandsFactory(%this_v)), %l_nextIndex));
+            if (($jexc != 0)) {
+                return 0;
+            }
+        }
+    }
+    HighScoresCanvas__uset_currentCommand(%this_v, %l_command);
+    jm_close_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    GameCommandCanvas__m_initMenu_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_open_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_onChangeRepaint_1__hO(HighScoresCanvas__uget_repaintBehavior(%this_v), %this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function HighScoresCanvas__m_getGameInfo_0(%this_v) {
+    return HighScoresCanvas__uget_gameInfo(%this_v);
+    return 0;
+    return 0;
+}
+function HighScoresCanvas__m_setPaintable_1__pO(%this_v, %p_paintable) {
+    %l_paintable = "";
+    %l_paintable = %p_paintable;
+    HighScoresCanvas__uset_paintable(%this_v, %l_paintable);
+    jm_onChangeRepaint_1__hO(HighScoresCanvas__uget_repaintBehavior(%this_v), %this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_340f15511f157eae 72,105,103,104,83,99,111,114,101,115,67,97,110,118,97,115
+//@jlsc jls_c13fa19118762082 83,104,111,119,32,72,105,103,104,83,99,111,114,101,115,32,116,104,97,116,32,97,114,101,32,97,108,114,101,97,100,121,32,108,111,97,100,101,100
+//@jlsc jls_5ad080838834e5db 115,101,116,72,105,103,104,83,99,111,114,101,115,65,114,114,97,121
+

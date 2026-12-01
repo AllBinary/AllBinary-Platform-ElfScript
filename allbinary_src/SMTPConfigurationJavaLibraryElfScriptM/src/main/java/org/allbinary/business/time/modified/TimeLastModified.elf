@@ -1,0 +1,76 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.time.modified
+// jclass TimeLastModified extends Time
+$TimeLastModified__sinit = 0;
+function TimeLastModified__clinit() {
+    if (($TimeLastModified__sinit != 0)) {
+        return 0;
+    }
+    $TimeLastModified__sinit = 1;
+    Time__clinit();
+    return 0;
+    return 0;
+}
+function TimeLastModified__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function TimeLastModified__init_1(%this_v, %p_time) {
+    %l_time = "";
+    %l_time = %p_time;
+    Time__init_1(%this_v, Long__s_parseLong_1__hS(%l_time));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    TimeLastModified__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function TimeLastModified__new_1(%p_time) {
+    %this_v = "";
+    TimeLastModified__clinit();
+    %this_v = jnew($jcid_TimeLastModified, $jsize_TimeLastModified);
+    TimeLastModified__init_1(%this_v, %p_time);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function TimeLastModified__init_b_1(%this_v, %p_time) {
+    %l_time = "";
+    %l_time = %p_time;
+    Time__init_1(%this_v, %l_time);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    TimeLastModified__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function TimeLastModified__new_b_1(%p_time) {
+    %this_v = "";
+    TimeLastModified__clinit();
+    %this_v = jnew($jcid_TimeLastModified, $jsize_TimeLastModified);
+    TimeLastModified__init_b_1(%this_v, %p_time);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+

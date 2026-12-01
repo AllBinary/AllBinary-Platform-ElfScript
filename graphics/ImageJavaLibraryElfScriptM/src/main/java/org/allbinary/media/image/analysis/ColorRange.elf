@@ -1,0 +1,227 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.image.analysis
+// jclass ColorRange extends Object implements ColorRangeInterface
+// jfield ColorRange minRed maxRed minGreen maxGreen minBlue maxBlue
+$ColorRange__sinit = 0;
+function ColorRange__clinit() {
+    if (($ColorRange__sinit != 0)) {
+        return 0;
+    }
+    $ColorRange__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function ColorRange__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function ColorRange__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ColorRange__initFields(%this_v);
+    ColorRange__uset_minRed(%this_v, 0);
+    ColorRange__uset_maxRed(%this_v, 0);
+    ColorRange__uset_minGreen(%this_v, 0);
+    ColorRange__uset_maxGreen(%this_v, 0);
+    ColorRange__uset_minBlue(%this_v, 0);
+    ColorRange__uset_maxBlue(%this_v, 0);
+    return 0;
+    return 0;
+}
+function ColorRange__new_0() {
+    %this_v = "";
+    ColorRange__clinit();
+    %this_v = jnew($jcid_ColorRange, $jsize_ColorRange);
+    ColorRange__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function ColorRange__m_getMinRed_0(%this_v) {
+    return ColorRange__uget_minRed(%this_v);
+    return 0;
+    return 0;
+}
+function ColorRange__m_setMinRed_1__pI(%this_v, %p_minRed) {
+    %l_minRed = "";
+    %l_minRed = %p_minRed;
+    ColorRange__uset_minRed(%this_v, %l_minRed);
+    return 0;
+    return 0;
+}
+function ColorRange__m_getMaxRed_0(%this_v) {
+    return ColorRange__uget_maxRed(%this_v);
+    return 0;
+    return 0;
+}
+function ColorRange__m_setMaxRed_1__pI(%this_v, %p_maxRed) {
+    %l_maxRed = "";
+    %l_maxRed = %p_maxRed;
+    ColorRange__uset_maxRed(%this_v, %l_maxRed);
+    return 0;
+    return 0;
+}
+function ColorRange__m_getMinGreen_0(%this_v) {
+    return ColorRange__uget_minGreen(%this_v);
+    return 0;
+    return 0;
+}
+function ColorRange__m_setMinGreen_1__pI(%this_v, %p_minGreen) {
+    %l_minGreen = "";
+    %l_minGreen = %p_minGreen;
+    ColorRange__uset_minGreen(%this_v, %l_minGreen);
+    return 0;
+    return 0;
+}
+function ColorRange__m_getMaxGreen_0(%this_v) {
+    return ColorRange__uget_maxGreen(%this_v);
+    return 0;
+    return 0;
+}
+function ColorRange__m_setMaxGreen_1__pI(%this_v, %p_maxGreen) {
+    %l_maxGreen = "";
+    %l_maxGreen = %p_maxGreen;
+    ColorRange__uset_maxGreen(%this_v, %l_maxGreen);
+    return 0;
+    return 0;
+}
+function ColorRange__m_getMinBlue_0(%this_v) {
+    return ColorRange__uget_minBlue(%this_v);
+    return 0;
+    return 0;
+}
+function ColorRange__m_setMinBlue_1__pI(%this_v, %p_minBlue) {
+    %l_minBlue = "";
+    %l_minBlue = %p_minBlue;
+    ColorRange__uset_minBlue(%this_v, %l_minBlue);
+    return 0;
+    return 0;
+}
+function ColorRange__m_getMaxBlue_0(%this_v) {
+    return ColorRange__uget_maxBlue(%this_v);
+    return 0;
+    return 0;
+}
+function ColorRange__m_setMaxBlue_1__pI(%this_v, %p_maxBlue) {
+    %l_maxBlue = "";
+    %l_maxBlue = %p_maxBlue;
+    ColorRange__uset_maxBlue(%this_v, %l_maxBlue);
+    return 0;
+    return 0;
+}
+function ColorRange__m_isInRange_1__pO(%this_v, %p_color) {
+    %l_color = "";
+    %l_color = %p_color;
+    if (((((((((((((jm_getRed_0(%l_color) >= jm_getMinRed_0(%this_v)) != 0) && ((jm_getRed_0(%l_color) <= jm_getMaxRed_0(%this_v)) != 0)) != 0) && ((jm_getGreen_0(%l_color) >= jm_getMinGreen_0(%this_v)) != 0)) != 0) && ((jm_getGreen_0(%l_color) <= jm_getMaxGreen_0(%this_v)) != 0)) != 0) && ((jm_getBlue_0(%l_color) >= jm_getMinBlue_0(%this_v)) != 0)) != 0) && ((jm_getBlue_0(%l_color) <= jm_getMaxBlue_0(%this_v)) != 0)) != 0)) {
+        return 1;
+    } else {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ColorRange__m_toString_0(%this_v) {
+    %l_stringBuffer = "";
+    %l_stringBuffer = StringMaker__new_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jr_str(jr_lit("jls_109d1dc1046f59b6")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(%l_stringBuffer, jm_getMinRed_0(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jr_str(jr_lit("jls_f0b3d64a66b19986")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(%l_stringBuffer, jm_getMaxRed_0(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jr_str(jr_lit("jls_8e4a7e956ee64acd")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(%l_stringBuffer, jm_getMinGreen_0(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jr_str(jr_lit("jls_1ff166fd776dc768")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(%l_stringBuffer, jm_getMaxGreen_0(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jr_str(jr_lit("jls_784b4cc8f882bbcd")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(%l_stringBuffer, jm_getMinGreen_0(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_append_1__hS(%l_stringBuffer, jr_str(jr_lit("jls_35658a46b98b39b2")));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(%l_stringBuffer, jm_getMaxBlue_0(%this_v));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return jm_toString_0(%l_stringBuffer);
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_109d1dc1046f59b6 103,101,116,77,105,110,82,101,100,40,41,58,32
+//@jlsc jls_f0b3d64a66b19986 103,101,116,77,97,120,82,101,100,40,41,58,32
+//@jlsc jls_8e4a7e956ee64acd 103,101,116,77,105,110,71,114,101,101,110,40,41,58,32
+//@jlsc jls_1ff166fd776dc768 103,101,116,77,97,120,71,114,101,101,110,40,41,58,32
+//@jlsc jls_784b4cc8f882bbcd 103,101,116,77,105,110,66,108,117,101,40,41,58,32
+//@jlsc jls_35658a46b98b39b2 103,101,116,77,97,120,66,108,117,101,40,41,58,32
+

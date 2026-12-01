@@ -1,0 +1,61 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.threed
+// jclass RatioProcessor extends Object
+$RatioProcessor__sinit = 0;
+function RatioProcessor__clinit() {
+    if (($RatioProcessor__sinit != 0)) {
+        return 0;
+    }
+    $RatioProcessor__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function RatioProcessor__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function RatioProcessor__init_0(%this_v) {
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return RatioProcessor__initFields(%this_v);
+    return 0;
+}
+function RatioProcessor__new_0() {
+    %this_v = "";
+    RatioProcessor__clinit();
+    %this_v = jnew($jcid_RatioProcessor, $jsize_RatioProcessor);
+    RatioProcessor__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function RatioProcessor__m_setCustom_3__pIID(%this_v, %p_width, %p_height, %p_ratio) {
+    %l_width = "";
+    %l_height = "";
+    %l_ratio = "";
+    %l_width = %p_width;
+    %l_height = %p_height;
+    %l_ratio = %p_ratio;
+    return 0;
+    return 0;
+}
+

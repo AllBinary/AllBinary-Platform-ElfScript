@@ -1,0 +1,283 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.image
+// jclass ImageCache extends ImageCacheBase
+// jfield ImageCache commonStrings tsUtil
+$ImageCache__sinit = 0;
+$ImageCache__sv_NULL_IMAGE_CACHE = 0;
+function ImageCache__sget_NULL_IMAGE_CACHE() {
+    ImageCache__clinit();
+    return $ImageCache__sv_NULL_IMAGE_CACHE;
+    return 0;
+}
+function ImageCache__sset_NULL_IMAGE_CACHE(%v) {
+    ImageCache__clinit();
+    $ImageCache__sv_NULL_IMAGE_CACHE = %v;
+    return %v;
+    return 0;
+}
+function ImageCache__clinit() {
+    if (($ImageCache__sinit != 0)) {
+        return 0;
+    }
+    $ImageCache__sinit = 1;
+    ImageCacheBase__clinit();
+    $ImageCache__sv_NULL_IMAGE_CACHE = ImageCache__new_0();
+    return 0;
+    return 0;
+}
+function ImageCache__initFields(%this_v) {
+    ImageCache__uset_commonStrings(%this_v, CommonStrings__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ImageCache__uset_tsUtil(%this_v, TsUtil__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ImageCache__init_0(%this_v) {
+    ImageCacheBase__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    ImageCache__initFields(%this_v);
+    return 0;
+    return 0;
+}
+function ImageCache__new_0() {
+    %this_v = "";
+    ImageCache__clinit();
+    %this_v = jnew($jcid_ImageCache, $jsize_ImageCache);
+    ImageCache__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function ImageCache__m_addListener_1__pO(%this_v, %p_renderer) {
+    %l_renderer = "";
+    %l_renderer = %p_renderer;
+    return 0;
+    return 0;
+}
+function ImageCache__m_getIndex_1__pO(%this_v, %p_key) {
+    %l_key = "";
+    %l_gdResources = "";
+    %l_resourceStringArray = "";
+    %l_size = "";
+    %l_index = "";
+    %jfirst_N75331 = "";
+    %l_key = %p_key;
+    %l_gdResources = GDResources__s_getInstance_0();
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_resourceStringArray = jgetf_resourceStringArray(%l_gdResources);
+    %l_size = jr_alen(%l_resourceStringArray);
+    %l_index = 0;
+    %jfirst_N75331 = 1;
+    while (1) {
+        if ((!(%jfirst_N75331 != 0))) {
+            %l_index = ji((%l_index + 1));
+        }
+        %jfirst_N75331 = 0;
+        if ((!((%l_index < %l_size) != 0))) {
+            break;
+        }
+        if (((jr_aget(%l_resourceStringArray, %l_index) == %l_key) != 0)) {
+            return %l_index;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(ImageCache__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_1d069fa4ad133694"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_key))), %this_v, jgetf_RUN(ImageCache__uget_commonStrings(%this_v)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jthrow(RuntimeException__new_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function ImageCache__m_get_3__pSII(%this_v, %p_caller, %p_width, %p_height) {
+    %l_caller = "";
+    %l_width = "";
+    %l_height = "";
+    %l_foundIndex = "";
+    %l_image = "";
+    %l_widths = "";
+    %l_caller = %p_caller;
+    %l_width = %p_width;
+    %l_height = %p_height;
+    %l_foundIndex = jm_getIndexWH_2__hII(%this_v, %l_width, %l_height);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    %l_image = jm_getFromAvailable_3__hIII(%this_v, %l_foundIndex, %l_width, %l_height);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if (((%l_image == NullImage__sget_NULL_IMAGE()) != 0)) {
+        ImageCache__uset_volume(%this_v, jladd(ImageCache__uget_volume(%this_v), ji(jr_imul(%l_width, %l_height))));
+        if (((ImageCache__uget_volume(%this_v) > 32000) != 0)) {
+            jm_gc_0(ImageCache__uget_tsUtil(%this_v));
+            if (($jexc != 0)) {
+                return 0;
+            }
+            ImageCache__uset_volume(%this_v, 0);
+        }
+        %l_image = jm_createImage_3__hSII(%this_v, %l_caller, %l_width, %l_height);
+        if (($jexc != 0)) {
+            return 0;
+        }
+        %l_widths = ImageCache__uget_widths(%this_v);
+        if (((ImageCache__uget_nextIndex(%this_v) > ji((jr_alen(%l_widths) - 1))) != 0)) {
+            if (((%l_foundIndex == ((-1))) != 0)) {
+                %l_foundIndex = ImageCache__uget_nextIndex(%this_v);
+                jr_aset(%l_widths, ImageCache__uget_nextIndex(%this_v), %l_width);
+                if (($jexc != 0)) {
+                    return 0;
+                }
+                jr_aset(ImageCache__uget_heights(%this_v), ImageCache__uget_nextIndex(%this_v), %l_height);
+                if (($jexc != 0)) {
+                    return 0;
+                }
+                ImageCache__uset_nextIndex(%this_v, ji((ImageCache__uget_nextIndex(%this_v) + 1)));
+            }
+            jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(%this_v), %l_foundIndex), %l_image);
+            if (($jexc != 0)) {
+                return 0;
+            }
+        }
+    }
+    return %l_image;
+    return 0;
+    return 0;
+}
+function ImageCache__m_getWithKey_1__pO(%this_v, %p_key) {
+    %l_key = "";
+    %l_image = "";
+    %l_resourceUtil = "";
+    %l_resourceInputStream = "";
+    %l_e = "";
+    %l_key = %p_key;
+    %l_image = jm_getImage_1__hO(%this_v, %l_key);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if (((%l_image == NullImage__sget_NULL_IMAGE()) != 0)) {
+        %l_resourceUtil = ResourceUtil__s_getInstance_0();
+        if (($jexc != 0)) {
+            return 0;
+        }
+        %l_resourceInputStream = jm_getResourceAsStream_1__hO(%l_resourceUtil, %l_key);
+        if (($jexc != 0)) {
+            return 0;
+        }
+        if (((%l_resourceInputStream == 0) != 0)) {
+            jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_04e16b5a80285ce1"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_key)))));
+            if (($jexc != 0)) {
+                return 0;
+            }
+        }
+        while (1) {
+            %l_image = jm_createImageFromInputStream_2__hOO(%this_v, %l_key, %l_resourceInputStream);
+            if (($jexc != 0)) {
+                break;
+            }
+            break;
+        }
+        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+            %l_e = $jexc;
+            $jexc = 0;
+            jm_put_4__hSOSU(ImageCache__uget_logUtil(%this_v), jr_str(jr_lit("jls_76750ffbe532dd46")), %this_v, jgetf_GET(ImageCache__uget_commonStrings(%this_v)), %l_e);
+            if (($jexc != 0)) {
+                return 0;
+            }
+            jm_putF_3__hSOS(ImageCache__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_4ee0cde53ce6d175"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_resourceInputStream))), %this_v, jgetf_GET(ImageCache__uget_commonStrings(%this_v)));
+            if (($jexc != 0)) {
+                return 0;
+            }
+            jm_gc_0(ImageCache__uget_tsUtil(%this_v));
+            if (($jexc != 0)) {
+                return 0;
+            }
+            jm_gc_0(ImageCache__uget_tsUtil(%this_v));
+            if (($jexc != 0)) {
+                return 0;
+            }
+            jm_putF_3__hSOS(ImageCache__uget_logUtil(%this_v), Memory__s_getInfo_0(), %this_v, jgetf_GET(ImageCache__uget_commonStrings(%this_v)));
+            if (($jexc != 0)) {
+                return 0;
+            }
+            Thread__s_sleep_1__hI(100);
+            if (($jexc != 0)) {
+                return 0;
+            }
+            %l_image = jm_createImageFromInputStream_2__hOO(%this_v, %l_key, %l_resourceInputStream);
+            if (($jexc != 0)) {
+                return 0;
+            }
+        }
+        if (($jexc != 0)) {
+            return 0;
+        }
+        if ((J2MEUtil__s_isHTML_0() != 0)) {
+        } else {
+            jm_close_0(%l_resourceInputStream);
+            if (($jexc != 0)) {
+                return 0;
+            }
+        }
+        jm_put_2__hOO(ImageCache__uget_hashtable(%this_v), %l_key, %l_image);
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    return %l_image;
+    return 0;
+    return 0;
+}
+function ImageCache__m_loadImageForAnimation_0(%this_v) {
+    return 0;
+    return 0;
+}
+function ImageCache__m_progressEnded_0(%this_v) {
+    return 0;
+    return 0;
+}
+function ImageCache__m_runTask_0(%this_v) {
+    return 0;
+    return 0;
+}
+function ImageCache__m_isLazy_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_1d069fa4ad133694 117,110,97,98,108,101,32,116,111,32,102,105,110,100,32,107,101,121,58,32
+//@jlsc jls_04e16b5a80285ce1 73,109,97,103,101,32,114,101,115,111,117,114,99,101,32,105,115,32,110,111,116,32,97,118,97,105,108,97,98,108,101,32,102,111,114,32,107,101,121,58,32
+//@jlsc jls_76750ffbe532dd46 69,120,99,101,112,116,105,111,110,58,32,84,114,121,105,110,103,32,65,103,97,105,110,32,65,102,116,101,114,32,71,67
+//@jlsc jls_4ee0cde53ce6d175 73,110,112,117,116,83,116,114,101,97,109,58,32
+

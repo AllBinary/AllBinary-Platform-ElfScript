@@ -1,0 +1,116 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage admin.taghelpers
+// jclass BasketHelper extends TagHelper
+// jfield BasketHelper logUtil weblisketSession storeFrontInterface propertiesHashMap pageContext MAX
+$BasketHelper__sinit = 0;
+function BasketHelper__clinit() {
+    if (($BasketHelper__sinit != 0)) {
+        return 0;
+    }
+    $BasketHelper__sinit = 1;
+    TagHelper__clinit();
+    return 0;
+    return 0;
+}
+function BasketHelper__initFields(%this_v) {
+    BasketHelper__uset_logUtil(%this_v, LogUtil__s_getInstance_0());
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BasketHelper__uset_MAX(%this_v, 200);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function BasketHelper__init_2(%this_v, %p_hashMap, %p_pageContext) {
+    %l_hashMap = "";
+    %l_pageContext = "";
+    %l_storeName = "";
+    %l_hashMap = %p_hashMap;
+    %l_pageContext = %p_pageContext;
+    TagHelper__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BasketHelper__initFields(%this_v);
+    BasketHelper__uset_propertiesHashMap(%this_v, %l_hashMap);
+    BasketHelper__uset_pageContext(%this_v, %l_pageContext);
+    %l_storeName = jm_get_1__hS(BasketHelper__uget_propertiesHashMap(%this_v), jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    if (((%l_storeName != 0) != 0)) {
+        BasketHelper__uset_storeFrontInterface(%this_v, StoreFrontFactory__s_getInstance_1__hS(%l_storeName));
+        if (($jexc != 0)) {
+            return 0;
+        }
+    }
+    BasketHelper__uset_weblisketSession(%this_v, WeblisketSession__new_2(%l_hashMap, %l_pageContext));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function BasketHelper__new_2(%p_hashMap, %p_pageContext) {
+    %this_v = "";
+    BasketHelper__clinit();
+    %this_v = jnew($jcid_BasketHelper, $jsize_BasketHelper);
+    BasketHelper__init_2(%this_v, %p_hashMap, %p_pageContext);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function BasketHelper__m_isBasketEmpty_0(%this_v) {
+    %l_basket = "";
+    %l_e = "";
+    while (1) {
+        %l_basket = jm_getBasket_0(jm_getOrder_0(BasketHelper__uget_weblisketSession(%this_v)));
+        if (($jexc != 0)) {
+            break;
+        }
+        if (((jm_intValue_0(jm_getNumberOfItems_0(%l_basket)) <= 0) != 0)) {
+            return 1;
+        } else {
+            return 0;
+        }
+        break;
+    }
+    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        %l_e = $jexc;
+        $jexc = 0;
+        if ((jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0)) {
+            jm_put_4__hSOSU(BasketHelper__uget_logUtil(%this_v), jgetf_EXCEPTION(BasketHelper__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_1574b9f78af2ea7e")), %l_e);
+            if (($jexc != 0)) {
+                return 0;
+            }
+        }
+        return 1;
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+// The String literals (UTF-16 code units) of this file
+//@jlsc jls_1574b9f78af2ea7e 105,115,66,97,115,107,101,116,69,109,112,116,121,40,41
+

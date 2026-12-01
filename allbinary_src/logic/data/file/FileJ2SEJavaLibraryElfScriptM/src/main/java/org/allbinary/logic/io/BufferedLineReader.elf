@@ -1,0 +1,85 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.io
+// jclass BufferedLineReader extends Object
+// jfield BufferedLineReader tmpIn
+$BufferedLineReader__sinit = 0;
+function BufferedLineReader__clinit() {
+    if (($BufferedLineReader__sinit != 0)) {
+        return 0;
+    }
+    $BufferedLineReader__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+}
+function BufferedLineReader__initFields(%this_v) {
+    return 0;
+    return 0;
+}
+function BufferedLineReader__init_1(%this_v, %p_file) {
+    %l_file = "";
+    %l_file = %p_file;
+    Object__init_0(%this_v);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    BufferedLineReader__initFields(%this_v);
+    BufferedLineReader__uset_tmpIn(%this_v, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(%l_file))));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function BufferedLineReader__new_1(%p_file) {
+    %this_v = "";
+    BufferedLineReader__clinit();
+    %this_v = jnew($jcid_BufferedLineReader, $jsize_BufferedLineReader);
+    BufferedLineReader__init_1(%this_v, %p_file);
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return %this_v;
+    return 0;
+}
+function BufferedLineReader__m_readUpToLines_1__pL(%this_v, %p_readAheadIndex) {
+    %l_readAheadIndex = "";
+    %l_readAheadIndex = %p_readAheadIndex;
+    return 0;
+    return 0;
+}
+function BufferedLineReader__m_readLine_0(%this_v) {
+    return jm_readLine_0(BufferedLineReader__uget_tmpIn(%this_v));
+    return 0;
+    return 0;
+}
+function BufferedLineReader__m_ready_0(%this_v) {
+    return jm_ready_0(BufferedLineReader__uget_tmpIn(%this_v));
+    return 0;
+    return 0;
+}
+function BufferedLineReader__m_getSize_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+function BufferedLineReader__m_getCurrent_0(%this_v) {
+    return 0;
+    return 0;
+    return 0;
+}
+
