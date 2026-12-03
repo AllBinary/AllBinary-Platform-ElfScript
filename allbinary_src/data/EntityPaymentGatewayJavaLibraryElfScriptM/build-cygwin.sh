@@ -12,7 +12,12 @@
 # first (a syntax error or a local read before it is set is an [error] line), then runs the runtime setup and every static
 # initializer, then prints "ElfScript program initialized". HelloElf.exe exits 0 even after an error, so an [error] line,
 # an "Unable to find function" or "Unknown command" line, a missing "ElfScript program initialized" line, a nonzero exit
-# (a crash, such as a call depth past ~350 frames) or the timeout (exit 124) fails the module.
+# (a crash, such as a call depth past ~350 frames) or the timeout (exit 124) fails the module. A static initializer that
+# leaves a Java exception is reported ("ElfScript static initializer X__clinit left exception E", every such line goes to
+# the build log) and the exception is reset, so it does not fail the module (Tier 3, as Ring and PocketLang); the run ends
+# with "ElfScript static initializers run: N (K left an exception)", and a missing count line fails the module too. A later
+# function equal to an earlier one up to its %p_/%l_ names (two Java overloads of the same Goose kinds) is dropped by the
+# generator with a "same function defined twice" note; any other duplicate fails.
 # HelloElf.exe needs the MinGW runtime DLLs (C:/AIOGnuCOBOL/mingw64/bin on PATH; ELFSCRIPT_DLLS overrides the folder).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
@@ -130,9 +135,11 @@ errors=$((errors + findings))
 dlls="$(cygpath -u "${ELFSCRIPT_DLLS:-C:/AIOGnuCOBOL/mingw64/bin}")"
 output="$(cd "$short_tree" && PATH="$dlls:$PATH" timeout "$run_seconds" "$compiler" jprogram.elf < /dev/null 2>&1)"
 status=$?
-echo "$output" | head -60
+echo "$output" | grep -v -E "^ElfScript static initializer" | head -60
+# Every reset static initializer exception and the count line reach the build log
+echo "$output" | grep -E "^ElfScript static initializer"
 problems='\[error\]|Unable to find function|Unknown command|Unable to find object'
-if [ "$status" != "0" ] || echo "$output" | grep -q -E "$problems" || ! echo "$output" | grep -q "^ElfScript program initialized"; then
+if [ "$status" != "0" ] || echo "$output" | grep -q -E "$problems" || ! echo "$output" | grep -q "^ElfScript static initializers run: " || ! echo "$output" | grep -q "^ElfScript program initialized"; then
     echo "$output" | grep -E "$problems" | head -5
     errors=$((errors + 1))
 fi
