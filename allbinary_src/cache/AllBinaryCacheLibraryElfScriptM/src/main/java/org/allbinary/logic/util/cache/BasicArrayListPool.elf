@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.util.cache
 // jclass BasicArrayListPool extends AbstractArrayListPool
@@ -59,7 +59,7 @@ function BasicArrayListPool__m_clear_0(%this_v) {
     return 0;
     return 0;
 }
-function BasicArrayListPool__m_remove_1__pO(%this_v, %p_key) {
+function BasicArrayListPool__m_remove_1__pO__xAny(%this_v, %p_key) {
     %l_key = "";
     %l_size = "";
     %l_key = %p_key;
@@ -70,12 +70,12 @@ function BasicArrayListPool__m_remove_1__pO(%this_v, %p_key) {
     if (((%l_size > 0) != 0)) {
         return jm_removeAt_1__hI(BasicArrayListPool__uget_buffers(%this_v), ji((%l_size - 1)));
     } else {
-        return jm_getInstance_1__hO(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(%this_v), %l_key);
+        return jm_getInstance_1__hO__xAny(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(%this_v), %l_key);
     }
     return 0;
     return 0;
 }
-function BasicArrayListPool__m_addAll_1__pO(%this_v, %p_usedList) {
+function BasicArrayListPool__m_addAll_1__pO__xBasicArrayList(%this_v, %p_usedList) {
     %l_usedList = "";
     %l_index = "";
     %jfirst_N67181 = "";
@@ -93,7 +93,7 @@ function BasicArrayListPool__m_addAll_1__pO(%this_v, %p_usedList) {
         if (($jexc != 0)) {
             break;
         }
-        jm_add_1__hO(%this_v, %l_anyType);
+        jm_add_1__hO__xCacheableInterface(%this_v, %l_anyType);
         if (($jexc != 0)) {
             break;
         }
@@ -108,7 +108,7 @@ function BasicArrayListPool__m_addAll_1__pO(%this_v, %p_usedList) {
     return 0;
     return 0;
 }
-function BasicArrayListPool__m_releaseUsedBackToPool_1__pO(%this_v, %p_usedList) {
+function BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList(%this_v, %p_usedList) {
     %l_usedList = "";
     %l_index = "";
     %jfirst_N67421 = "";
@@ -131,7 +131,7 @@ function BasicArrayListPool__m_releaseUsedBackToPool_1__pO(%this_v, %p_usedList)
             if (($jexc != 0)) {
                 break;
             }
-            jm_add_1__hO(%this_v, %l_list);
+            jm_add_1__hO__xBasicArrayListCacheable(%this_v, %l_list);
             if (($jexc != 0)) {
                 break;
             }

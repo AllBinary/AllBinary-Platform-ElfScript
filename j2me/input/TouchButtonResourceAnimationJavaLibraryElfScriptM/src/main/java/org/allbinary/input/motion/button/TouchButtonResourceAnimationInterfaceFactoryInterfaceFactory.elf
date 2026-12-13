@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2011 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.button
 // jclass TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory extends BaseResourceAnimationInterfaceFactoryInterfaceFactory
@@ -67,14 +67,14 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1_
     return 0;
     return 0;
 }
-function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(%this_v, %p_imageCache, %p_level) {
+function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(%this_v, %p_imageCache, %p_level) {
     %l_imageCache = "";
     %l_level = "";
     %l_portion = "";
     %l_loadingString = "";
     %l_index = "";
     %l_progressCanvas = "";
-    %jtmp_1 = "";
+    %jtmp_N85186 = "";
     %l_touchButtonBlankResource = "";
     %l_touchButtonGenericActionResource = "";
     %l_touchButtonStartResource = "";
@@ -94,17 +94,17 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     %l_touchButtonStrafeLeftResourceImage = "";
     %l_touchButtonStrafeRightResourceImage = "";
     %l_nullAnimationFactory = "";
-    %jtmp_2 = "";
+    %jtmp_N86449 = "";
     %l_imageCompleteUtil = "";
-    %jtmp_3 = "";
-    %jtmp_4 = "";
-    %jtmp_5 = "";
-    %jtmp_6 = "";
-    %jtmp_7 = "";
-    %jtmp_8 = "";
-    %jtmp_9 = "";
-    %jtmp_10 = "";
-    %jtmp_11 = "";
+    %jtmp_N86551 = "";
+    %jtmp_N86769 = "";
+    %jtmp_N86987 = "";
+    %jtmp_N87163 = "";
+    %jtmp_N87381 = "";
+    %jtmp_N87599 = "";
+    %jtmp_N87817 = "";
+    %jtmp_N88035 = "";
+    %jtmp_N88253 = "";
     %l_touchButtonStartHintResource = "";
     %l_imageCache = %p_imageCache;
     %l_level = %p_level;
@@ -121,9 +121,9 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = %l_index;
+    %jtmp_N85186 = %l_index;
     %l_index = ji(%l_index + 1);
-    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_1);
+    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_N85186);
     if (($jexc != 0)) {
         return 0;
     }
@@ -209,9 +209,9 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
             return 0;
         }
     }
-    %jtmp_2 = %l_index;
+    %jtmp_N86449 = %l_index;
     %l_index = ji(%l_index + 1);
-    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_2);
+    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_N86449);
     if (($jexc != 0)) {
         return 0;
     }
@@ -219,13 +219,13 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_3 = %l_index;
+    %jtmp_N86551 = %l_index;
     %l_index = ji(%l_index + 1);
-    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_3);
+    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_N86551);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_waitForImage_2__hOS(%l_imageCompleteUtil, %l_touchButtonBlankResourceImage, jgetf_RESOURCE(%l_touchButtonBlankResource));
+    jm_waitForImage_2__hOS__xImage_String(%l_imageCompleteUtil, %l_touchButtonBlankResourceImage, jgetf_RESOURCE(%l_touchButtonBlankResource));
     if (($jexc != 0)) {
         return 0;
     }
@@ -233,17 +233,17 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_2__hSO(%this_v, jgetf_HINT(%l_touchButtonBlankResource), %l_nullAnimationFactory);
+    jm_add_2__hSO__xString_NullAnimationFactory(%this_v, jgetf_HINT(%l_touchButtonBlankResource), %l_nullAnimationFactory);
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_4 = %l_index;
+    %jtmp_N86769 = %l_index;
     %l_index = ji(%l_index + 1);
-    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_4);
+    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_N86769);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_waitForImage_2__hOS(%l_imageCompleteUtil, %l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(%l_touchButtonGenericActionResource));
+    jm_waitForImage_2__hOS__xImage_String(%l_imageCompleteUtil, %l_touchButtonGenericActionResourceImage, jgetf_RESOURCE(%l_touchButtonGenericActionResource));
     if (($jexc != 0)) {
         return 0;
     }
@@ -251,17 +251,17 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_2__hSO(%this_v, jgetf_HINT(%l_touchButtonGenericActionResource), %l_nullAnimationFactory);
+    jm_add_2__hSO__xString_NullAnimationFactory(%this_v, jgetf_HINT(%l_touchButtonGenericActionResource), %l_nullAnimationFactory);
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_5 = %l_index;
+    %jtmp_N86987 = %l_index;
     %l_index = ji(%l_index + 1);
-    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_5);
+    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_N86987);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_waitForImage_2__hOS(%l_imageCompleteUtil, %l_touchButtonStartResourceImage, jgetf_RESOURCE(%l_touchButtonStartResource));
+    jm_waitForImage_2__hOS__xImage_String(%l_imageCompleteUtil, %l_touchButtonStartResourceImage, jgetf_RESOURCE(%l_touchButtonStartResource));
     if (($jexc != 0)) {
         return 0;
     }
@@ -269,13 +269,13 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_6 = %l_index;
+    %jtmp_N87163 = %l_index;
     %l_index = ji(%l_index + 1);
-    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_6);
+    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_N87163);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_waitForImage_2__hOS(%l_imageCompleteUtil, %l_touchButtonUpResourceImage, jgetf_RESOURCE(%l_touchButtonUpResource));
+    jm_waitForImage_2__hOS__xImage_String(%l_imageCompleteUtil, %l_touchButtonUpResourceImage, jgetf_RESOURCE(%l_touchButtonUpResource));
     if (($jexc != 0)) {
         return 0;
     }
@@ -283,17 +283,17 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_2__hSO(%this_v, jgetf_HINT(%l_touchButtonUpResource), %l_nullAnimationFactory);
+    jm_add_2__hSO__xString_NullAnimationFactory(%this_v, jgetf_HINT(%l_touchButtonUpResource), %l_nullAnimationFactory);
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_7 = %l_index;
+    %jtmp_N87381 = %l_index;
     %l_index = ji(%l_index + 1);
-    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_7);
+    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_N87381);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_waitForImage_2__hOS(%l_imageCompleteUtil, %l_touchButtonDownResourceImage, jgetf_RESOURCE(%l_touchButtonDownResource));
+    jm_waitForImage_2__hOS__xImage_String(%l_imageCompleteUtil, %l_touchButtonDownResourceImage, jgetf_RESOURCE(%l_touchButtonDownResource));
     if (($jexc != 0)) {
         return 0;
     }
@@ -301,17 +301,17 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_2__hSO(%this_v, jgetf_HINT(%l_touchButtonDownResource), %l_nullAnimationFactory);
+    jm_add_2__hSO__xString_NullAnimationFactory(%this_v, jgetf_HINT(%l_touchButtonDownResource), %l_nullAnimationFactory);
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_8 = %l_index;
+    %jtmp_N87599 = %l_index;
     %l_index = ji(%l_index + 1);
-    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_8);
+    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_N87599);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_waitForImage_2__hOS(%l_imageCompleteUtil, %l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(%l_touchButtonTurnLeftResource));
+    jm_waitForImage_2__hOS__xImage_String(%l_imageCompleteUtil, %l_touchButtonTurnLeftResourceImage, jgetf_RESOURCE(%l_touchButtonTurnLeftResource));
     if (($jexc != 0)) {
         return 0;
     }
@@ -319,17 +319,17 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_2__hSO(%this_v, jgetf_HINT(%l_touchButtonTurnLeftResource), %l_nullAnimationFactory);
+    jm_add_2__hSO__xString_NullAnimationFactory(%this_v, jgetf_HINT(%l_touchButtonTurnLeftResource), %l_nullAnimationFactory);
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_9 = %l_index;
+    %jtmp_N87817 = %l_index;
     %l_index = ji(%l_index + 1);
-    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_9);
+    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_N87817);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_waitForImage_2__hOS(%l_imageCompleteUtil, %l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(%l_touchButtonTurnRightResource));
+    jm_waitForImage_2__hOS__xImage_String(%l_imageCompleteUtil, %l_touchButtonTurnRightResourceImage, jgetf_RESOURCE(%l_touchButtonTurnRightResource));
     if (($jexc != 0)) {
         return 0;
     }
@@ -337,17 +337,17 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_2__hSO(%this_v, jgetf_HINT(%l_touchButtonTurnRightResource), %l_nullAnimationFactory);
+    jm_add_2__hSO__xString_NullAnimationFactory(%this_v, jgetf_HINT(%l_touchButtonTurnRightResource), %l_nullAnimationFactory);
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_10 = %l_index;
+    %jtmp_N88035 = %l_index;
     %l_index = ji(%l_index + 1);
-    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_10);
+    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_N88035);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_waitForImage_2__hOS(%l_imageCompleteUtil, %l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(%l_touchButtonStrafeLeftResource));
+    jm_waitForImage_2__hOS__xImage_String(%l_imageCompleteUtil, %l_touchButtonStrafeLeftResourceImage, jgetf_RESOURCE(%l_touchButtonStrafeLeftResource));
     if (($jexc != 0)) {
         return 0;
     }
@@ -355,17 +355,17 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_2__hSO(%this_v, jgetf_HINT(%l_touchButtonStrafeLeftResource), %l_nullAnimationFactory);
+    jm_add_2__hSO__xString_NullAnimationFactory(%this_v, jgetf_HINT(%l_touchButtonStrafeLeftResource), %l_nullAnimationFactory);
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_11 = %l_index;
+    %jtmp_N88253 = %l_index;
     %l_index = ji(%l_index + 1);
-    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_11);
+    jm_addPortion_3__hISI(%l_progressCanvas, %l_portion, %l_loadingString, %jtmp_N88253);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_waitForImage_2__hOS(%l_imageCompleteUtil, %l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(%l_touchButtonStrafeRightResource));
+    jm_waitForImage_2__hOS__xImage_String(%l_imageCompleteUtil, %l_touchButtonStrafeRightResourceImage, jgetf_RESOURCE(%l_touchButtonStrafeRightResource));
     if (($jexc != 0)) {
         return 0;
     }
@@ -373,7 +373,7 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_2__hSO(%this_v, jgetf_HINT(%l_touchButtonStrafeRightResource), %l_nullAnimationFactory);
+    jm_add_2__hSO__xString_NullAnimationFactory(%this_v, jgetf_HINT(%l_touchButtonStrafeRightResource), %l_nullAnimationFactory);
     if (($jexc != 0)) {
         return 0;
     }
@@ -387,7 +387,7 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initIma
             return 0;
         }
     } else {
-        jm_add_2__hSO(%this_v, jgetf_HINT(%l_touchButtonStartResource), %l_nullAnimationFactory);
+        jm_add_2__hSO__xString_NullAnimationFactory(%this_v, jgetf_HINT(%l_touchButtonStartResource), %l_nullAnimationFactory);
         if (($jexc != 0)) {
             return 0;
         }

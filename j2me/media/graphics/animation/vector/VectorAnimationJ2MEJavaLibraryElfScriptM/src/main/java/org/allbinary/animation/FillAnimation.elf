@@ -47,7 +47,7 @@ function FillAnimation__new_4(%p_pixelBuffer, %p_width, %p_height, %p_animationB
     return %this_v;
     return 0;
 }
-function FillAnimation__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
+function FillAnimation__m_setBasicColorP_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_changed = "";
     %l_basicColor = %p_basicColor;
@@ -55,7 +55,7 @@ function FillAnimation__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
     if (((((jm_getBasicColorP_0(%this_v) == 0) != 0) || ((jm_intValue_0(jm_getBasicColorP_0(%this_v)) != jm_intValue_0(%l_basicColor)) != 0)) != 0)) {
         %l_changed = 1;
     }
-    IndexedAnimation__m_setBasicColorP_1__hO(%this_v, %l_basicColor);
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(%this_v, %l_basicColor);
     if (($jexc != 0)) {
         return 0;
     }
@@ -68,7 +68,7 @@ function FillAnimation__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
     return 0;
     return 0;
 }
-function FillAnimation__m_changeBasicColor_1__pO(%this_v, %p_basicColor) {
+function FillAnimation__m_changeBasicColor_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_changed = "";
     %l_basicColor = %p_basicColor;
@@ -76,7 +76,7 @@ function FillAnimation__m_changeBasicColor_1__pO(%this_v, %p_basicColor) {
     if (((((jm_getChangeBasicColor_0(%this_v) == 0) != 0) || ((jm_intValue_0(jm_getChangeBasicColor_0(%this_v)) != jm_intValue_0(%l_basicColor)) != 0)) != 0)) {
         %l_changed = 1;
     }
-    IndexedAnimation__m_changeBasicColor_1__hO(%this_v, %l_basicColor);
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(%this_v, %l_basicColor);
     if (($jexc != 0)) {
         return 0;
     }
@@ -130,7 +130,7 @@ function FillAnimation__m_updateModifiers_0(%this_v) {
     return 0;
     return 0;
 }
-function FillAnimation__m_paint_1__pO(%this_v, %p_g) {
+function FillAnimation__m_paint_1__pO__xGraphics(%this_v, %p_g) {
     %l_g = "";
     %l_g = %p_g;
     jm_drawRGB_8__hAIIIIIIZ(%l_g, FillAnimation__uget_pixelBuffer(%this_v), 0, FillAnimation__uget_width(%this_v), 0, 0, FillAnimation__uget_width(%this_v), FillAnimation__uget_height(%this_v), 1);

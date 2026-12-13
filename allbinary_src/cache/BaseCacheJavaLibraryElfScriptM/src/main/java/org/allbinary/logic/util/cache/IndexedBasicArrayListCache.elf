@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.util.cache
 // jclass IndexedBasicArrayListCache extends BaseBasicArrayListCache implements CacheInterface
@@ -123,27 +123,27 @@ function IndexedBasicArrayListCache__m_addDefault_0(%this_v) {
     return 0;
     return 0;
 }
-function IndexedBasicArrayListCache__m_addObject_1__pO(%this_v, %p_anyType) {
+function IndexedBasicArrayListCache__m_addObject_1__pO__xAny(%this_v, %p_anyType) {
     %l_anyType = "";
     %l_anyType = %p_anyType;
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(%this_v), %l_anyType);
+    jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(%this_v), %l_anyType);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function IndexedBasicArrayListCache__m_add_1__pO(%this_v, %p_cacheableInterface) {
+function IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface(%this_v, %p_cacheableInterface) {
     %l_cacheableInterface = "";
     %l_cacheableInterface = %p_cacheableInterface;
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(%this_v), %l_cacheableInterface);
+    jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(%this_v), %l_cacheableInterface);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function IndexedBasicArrayListCache__m_addArray_1__pA(%this_v, %p_cacheableInterfaces) {
+function IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA(%this_v, %p_cacheableInterfaces) {
     %l_cacheableInterfaces = "";
     %l_cacheableInterfaces = %p_cacheableInterfaces;
     jthrow(Exception__new_1(jr_str(jr_lit("jls_59649f3bb15f1af2"))));

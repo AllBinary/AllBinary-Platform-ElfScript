@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.content
 // jclass CommandUriAction extends Object
@@ -72,7 +72,7 @@ function CommandUriAction__s_getInstance_0() {
     return 0;
     return 0;
 }
-function CommandUriAction__m_add_2__pOS(%this_v, %p_command, %p_url) {
+function CommandUriAction__m_add_2__pOS__xCommand_String(%this_v, %p_command, %p_url) {
     %l_command = "";
     %l_url = "";
     %l_command = %p_command;
@@ -80,7 +80,7 @@ function CommandUriAction__m_add_2__pOS(%this_v, %p_command, %p_url) {
     return 0;
     return 0;
 }
-function CommandUriAction__m_process_1__pO(%this_v, %p_command) {
+function CommandUriAction__m_process_1__pO__xCommand(%this_v, %p_command) {
     %l_command = "";
     %l_command = %p_command;
     return 0;

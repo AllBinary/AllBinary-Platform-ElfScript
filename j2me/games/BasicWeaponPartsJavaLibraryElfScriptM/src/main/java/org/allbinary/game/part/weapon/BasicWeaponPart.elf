@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.part.weapon
 // jclass BasicWeaponPart extends Object implements PartInterface SalvoInterface
@@ -87,11 +87,11 @@ function BasicWeaponPart__init_5(%this_v, %p_animationInterface, %p_sourceLayerI
         return 0;
     }
     BasicWeaponPart__initFields(%this_v);
-    jm_init_4__hOOOO(%this_v, %l_sourceLayerInterface, %l_weaponProperties, %l_scoreableInterface, %l_relativeRelationship);
+    jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(%this_v, %l_sourceLayerInterface, %l_weaponProperties, %l_scoreableInterface, %l_relativeRelationship);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setAnimationInterface_1__hO(%this_v, %l_animationInterface);
+    jm_setAnimationInterface_1__hO__xAnimation(%this_v, %l_animationInterface);
     if (($jexc != 0)) {
         return 0;
     }
@@ -109,7 +109,7 @@ function BasicWeaponPart__new_5(%p_animationInterface, %p_sourceLayerInterface, 
     return %this_v;
     return 0;
 }
-function BasicWeaponPart__m_init_4__pOOOO(%this_v, %p_sourceLayerInterface, %p_weaponProperties, %p_scoreableInterface, %p_relativeRelationship) {
+function BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(%this_v, %p_sourceLayerInterface, %p_weaponProperties, %p_scoreableInterface, %p_relativeRelationship) {
     %l_sourceLayerInterface = "";
     %l_weaponProperties = "";
     %l_scoreableInterface = "";
@@ -118,11 +118,11 @@ function BasicWeaponPart__m_init_4__pOOOO(%this_v, %p_sourceLayerInterface, %p_w
     %l_weaponProperties = %p_weaponProperties;
     %l_scoreableInterface = %p_scoreableInterface;
     %l_relativeRelationship = %p_relativeRelationship;
-    jm_setOwnerLayerInterface_1__hO(%this_v, %l_sourceLayerInterface);
+    jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(%this_v, %l_sourceLayerInterface);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setWeaponProperties_1__hO(%this_v, %l_weaponProperties);
+    jm_setWeaponProperties_1__hO__xWeaponProperties(%this_v, %l_weaponProperties);
     if (($jexc != 0)) {
         return 0;
     }
@@ -131,7 +131,7 @@ function BasicWeaponPart__m_init_4__pOOOO(%this_v, %p_sourceLayerInterface, %p_w
     return 0;
     return 0;
 }
-function BasicWeaponPart__m_process_3__pOII(%this_v, %p_allbinaryLayerManager, %p_angle, %p_otherAngle) {
+function BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short(%this_v, %p_allbinaryLayerManager, %p_angle, %p_otherAngle) {
     %l_allbinaryLayerManager = "";
     %l_angle = "";
     %l_otherAngle = "";
@@ -145,7 +145,7 @@ function BasicWeaponPart__m_process_3__pOII(%this_v, %p_allbinaryLayerManager, %
     return 0;
     return 0;
 }
-function BasicWeaponPart__m_processScore_5__pOIIOO(%this_v, %p_allbinaryLayerManager, %p_angle, %p_otherAngle, %p_weaponProperties, %p_scoreableInterface) {
+function BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(%this_v, %p_allbinaryLayerManager, %p_angle, %p_otherAngle, %p_weaponProperties, %p_scoreableInterface) {
     %l_allbinaryLayerManager = "";
     %l_angle = "";
     %l_otherAngle = "";
@@ -168,7 +168,7 @@ function BasicWeaponPart__m_getOwnerLayerInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function BasicWeaponPart__m_setOwnerLayerInterface_1__pO(%this_v, %p_ownerLayerInterface) {
+function BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(%this_v, %p_ownerLayerInterface) {
     %l_ownerLayerInterface = "";
     %l_ownerLayerInterface = %p_ownerLayerInterface;
     BasicWeaponPart__uset_ownerLayerInterface(%this_v, %l_ownerLayerInterface);
@@ -180,14 +180,14 @@ function BasicWeaponPart__m_getAnimationInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function BasicWeaponPart__m_setAnimationInterface_1__pO(%this_v, %p_animationInterface) {
+function BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation(%this_v, %p_animationInterface) {
     %l_animationInterface = "";
     %l_animationInterface = %p_animationInterface;
     BasicWeaponPart__uset_animationInterface(%this_v, %l_animationInterface);
     return 0;
     return 0;
 }
-function BasicWeaponPart__m_paint_1__pO(%this_v, %p_graphics) {
+function BasicWeaponPart__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_viewPosition = "";
     %l_viewX = "";
@@ -205,14 +205,14 @@ function BasicWeaponPart__m_paint_1__pO(%this_v, %p_graphics) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paintXY_3__hOII(BasicWeaponPart__uget_animationInterface(%this_v), %l_graphics, %l_viewX, %l_viewY);
+    jm_paintXY_3__hOII__xGraphics_int_int(BasicWeaponPart__uget_animationInterface(%this_v), %l_graphics, %l_viewX, %l_viewY);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function BasicWeaponPart__m_paintThreed_1__pO(%this_v, %p_graphics) {
+function BasicWeaponPart__m_paintThreed_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     return 0;
@@ -223,7 +223,7 @@ function BasicWeaponPart__m_getWeaponProperties_0(%this_v) {
     return 0;
     return 0;
 }
-function BasicWeaponPart__m_setWeaponProperties_1__pO(%this_v, %p_weaponProperties) {
+function BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties(%this_v, %p_weaponProperties) {
     %l_weaponProperties = "";
     %l_weaponProperties = %p_weaponProperties;
     BasicWeaponPart__uset_weaponProperties(%this_v, %l_weaponProperties);

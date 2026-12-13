@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.compound
 // jclass CompoundIndexedAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
@@ -60,7 +60,7 @@ function CompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI(%this_v, 
     return 0;
     return 0;
 }
-function CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(%this_v, %p_animationArray) {
+function CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(%this_v, %p_animationArray) {
     %l_animationArray = "";
     %l_animationArray = %p_animationArray;
     return CompoundIndexedAnimation__new_2(%l_animationArray, jm_getOrCreateInstance_0(CompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(%this_v)));

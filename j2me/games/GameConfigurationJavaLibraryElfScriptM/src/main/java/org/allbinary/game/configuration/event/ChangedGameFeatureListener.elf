@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.configuration.event
 // jclass ChangedGameFeatureListener extends BaseChangedGameFeatureListener
@@ -67,10 +67,10 @@ function ChangedGameFeatureListener__s_getInstance_0() {
     return 0;
     return 0;
 }
-function ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(%this_v, %p_gameConfiguration) {
+function ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration(%this_v, %p_gameConfiguration) {
     %l_gameConfiguration = "";
     %l_gameConfiguration = %p_gameConfiguration;
-    return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(%this_v), %l_gameConfiguration);
+    return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(%this_v), %l_gameConfiguration);
     return 0;
     return 0;
 }

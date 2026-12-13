@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass CollidableCompositeLayer extends AllBinaryGameLayer implements CollidableInterfaceCompositeInterface
@@ -107,7 +107,7 @@ function CollidableCompositeLayer__m_getCollidableInferface_0(%this_v) {
     return 0;
     return 0;
 }
-function CollidableCompositeLayer__m_setCollidableInferface_1__pO(%this_v, %p_collidableInferface) {
+function CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(%this_v, %p_collidableInferface) {
     %l_collidableInferface = "";
     %l_collidableInferface = %p_collidableInferface;
     CollidableCompositeLayer__uset_collidableInferface(%this_v, %l_collidableInferface);
@@ -119,7 +119,7 @@ function CollidableCompositeLayer__m_implmentsCollidableInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function CollidableCompositeLayer__m_toStringAppend_1__pO(%this_v, %p_stringBuffer) {
+function CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker(%this_v, %p_stringBuffer) {
     %l_stringBuffer = "";
     %l_commonSeps = "";
     %l_stringBuffer = %p_stringBuffer;
@@ -127,7 +127,7 @@ function CollidableCompositeLayer__m_toStringAppend_1__pO(%this_v, %p_stringBuff
     if (($jexc != 0)) {
         return 0;
     }
-    AllBinaryGameLayer__m_toStringAppend_1__hO(%this_v, %l_stringBuffer);
+    AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(%this_v, %l_stringBuffer);
     if (($jexc != 0)) {
         return 0;
     }
@@ -148,7 +148,7 @@ function CollidableCompositeLayer__m_toString_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_toStringAppend_1__hO(%this_v, %l_stringBuffer);
+    jm_toStringAppend_1__hO__xStringMaker(%this_v, %l_stringBuffer);
     if (($jexc != 0)) {
         return 0;
     }

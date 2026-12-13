@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.part.weapon
 // jclass BasicWeaponPartCircularPool extends Object
@@ -66,7 +66,7 @@ function BasicWeaponPartCircularPool__new_0() {
     return %this_v;
     return 0;
 }
-function BasicWeaponPartCircularPool__m_init_1__pO(%this_v, %p_basicWeaponPartFactoryInterface) {
+function BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface(%this_v, %p_basicWeaponPartFactoryInterface) {
     %l_basicWeaponPartFactoryInterface = "";
     %l_basicWeaponPartFactoryInterface = %p_basicWeaponPartFactoryInterface;
     BasicWeaponPartCircularPool__uset_basicWeaponPart(%this_v, jm_getInstance_0(%l_basicWeaponPartFactoryInterface));
@@ -76,7 +76,7 @@ function BasicWeaponPartCircularPool__m_init_1__pO(%this_v, %p_basicWeaponPartFa
     return 0;
     return 0;
 }
-function BasicWeaponPartCircularPool__m_getInstance_4__pOOOO(%this_v, %p_sourceLayerInterface, %p_weaponProperties, %p_scoreableInterface, %p_relativeRelationship) {
+function BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(%this_v, %p_sourceLayerInterface, %p_weaponProperties, %p_scoreableInterface, %p_relativeRelationship) {
     %l_sourceLayerInterface = "";
     %l_weaponProperties = "";
     %l_scoreableInterface = "";
@@ -85,7 +85,7 @@ function BasicWeaponPartCircularPool__m_getInstance_4__pOOOO(%this_v, %p_sourceL
     %l_weaponProperties = %p_weaponProperties;
     %l_scoreableInterface = %p_scoreableInterface;
     %l_relativeRelationship = %p_relativeRelationship;
-    jm_init_4__hOOOO(BasicWeaponPartCircularPool__uget_basicWeaponPart(%this_v), %l_sourceLayerInterface, %l_weaponProperties, %l_scoreableInterface, %l_relativeRelationship);
+    jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(BasicWeaponPartCircularPool__uget_basicWeaponPart(%this_v), %l_sourceLayerInterface, %l_weaponProperties, %l_scoreableInterface, %l_relativeRelationship);
     if (($jexc != 0)) {
         return 0;
     }

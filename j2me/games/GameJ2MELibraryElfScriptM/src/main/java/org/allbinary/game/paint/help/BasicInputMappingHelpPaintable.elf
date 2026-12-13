@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.paint.help
 // jclass BasicInputMappingHelpPaintable extends HelpPaintable
@@ -63,7 +63,7 @@ function BasicInputMappingHelpPaintable__new_2(%p_gameInputMappingArray, %p_basi
     return %this_v;
     return 0;
 }
-function BasicInputMappingHelpPaintable__m_update_2__pOO(%this_v, %p_selectedGameKey, %p_selectedInput) {
+function BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(%this_v, %p_selectedGameKey, %p_selectedInput) {
     %l_selectedGameKey = "";
     %l_selectedInput = "";
     %l_gameKeyMapping = "";
@@ -113,7 +113,7 @@ function BasicInputMappingHelpPaintable__m_update_2__pOO(%this_v, %p_selectedGam
         if (($jexc != 0)) {
             break;
         }
-        %l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(%l_gameKeyMapping), %l_gameKey);
+        %l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(%l_gameKeyMapping), %l_gameKey);
         if (($jexc != 0)) {
             break;
         }
@@ -121,7 +121,7 @@ function BasicInputMappingHelpPaintable__m_update_2__pOO(%this_v, %p_selectedGam
         if (($jexc != 0)) {
             break;
         }
-        jr_aset(%l_keyInfo, %l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(%l_stringMaker, jm_getName_0(%l_gameInputMapping)), %l_EQUAL), jr_strOf(jm_get_1__hO(%this_v, %l_list)))));
+        jr_aset(%l_keyInfo, %l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(%l_stringMaker, jm_getName_0(%l_gameInputMapping)), %l_EQUAL), jm_get_1__hO__xBasicArrayList(%this_v, %l_list))));
         if (($jexc != 0)) {
             break;
         }
@@ -136,7 +136,7 @@ function BasicInputMappingHelpPaintable__m_update_2__pOO(%this_v, %p_selectedGam
     return 0;
     return 0;
 }
-function BasicInputMappingHelpPaintable__m_get_1__pO(%this_v, %p_keyList) {
+function BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(%this_v, %p_keyList) {
     %l_keyList = "";
     %l_commonSeps = "";
     %l_stringBuffer = "";

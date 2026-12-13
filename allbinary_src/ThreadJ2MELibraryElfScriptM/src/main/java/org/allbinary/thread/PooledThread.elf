@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.thread
 // jclass PooledThread extends Thread
@@ -90,13 +90,13 @@ function PooledThread__m_run_0(%this_v) {
                 break;
             }
             jsetf_runningTask(PooledThread__uget_threadPool(%this_v), 1);
-            jm_startTask_1__hO(PooledThread__uget_threadPool(%this_v), %l_task2);
+            jm_startTask_1__hO__xRunnable(PooledThread__uget_threadPool(%this_v), %l_task2);
             if (($jexc != 0)) {
                 break;
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_InterruptedException)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_InterruptedException) != 0))) {
             %l_ex = $jexc;
             $jexc = 0;
             %l_logUtil = LogUtil__s_getInstance_0();
@@ -120,21 +120,21 @@ function PooledThread__m_run_0(%this_v) {
             if (($jexc != 0)) {
                 break;
             }
-            jm_completedTask_1__hO(PooledThread__uget_threadPool(%this_v), %l_task2);
+            jm_completedTask_1__hO__xRunnable(PooledThread__uget_threadPool(%this_v), %l_task2);
             if (($jexc != 0)) {
                 break;
             }
             jsetf_runningTask(PooledThread__uget_threadPool(%this_v), 0);
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             %l_logUtil = LogUtil__s_getInstance_0();
             if (($jexc != 0)) {
                 break;
             }
-            jm_put_4__hSOSU(%l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(%this_v))), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_task2))), %this_v, jgetf_RUN(PooledThread__uget_commonStrings(%this_v)), %l_e);
+            jm_put_4__hSOSU(%l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(%this_v))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), %l_task2))), %this_v, jgetf_RUN(PooledThread__uget_commonStrings(%this_v)), %l_e);
             if (($jexc != 0)) {
                 break;
             }

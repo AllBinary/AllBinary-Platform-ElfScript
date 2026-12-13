@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.combat.weapon
 // jclass SimpleWeaponProperties extends Object
@@ -49,7 +49,7 @@ function SimpleWeaponProperties__new_0() {
     return %this_v;
     return 0;
 }
-function SimpleWeaponProperties__m_set_1__pO(%this_v, %p_simpleWeaponProperties) {
+function SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties(%this_v, %p_simpleWeaponProperties) {
     %l_simpleWeaponProperties = "";
     %l_simpleWeaponProperties = %p_simpleWeaponProperties;
     jm_setDamage_1__hI(%this_v, jm_getDamage_0(%l_simpleWeaponProperties));

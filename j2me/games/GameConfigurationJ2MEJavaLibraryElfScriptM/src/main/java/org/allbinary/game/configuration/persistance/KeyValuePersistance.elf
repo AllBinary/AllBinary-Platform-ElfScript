@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.configuration.persistance
 // jclass KeyValuePersistance extends BasicPersitance
@@ -56,17 +56,17 @@ function KeyValuePersistance__new_1(%p_recordId) {
     return %this_v;
     return 0;
 }
-function KeyValuePersistance__m_loadAll_1__pO(%this_v, %p_abeClientInformation) {
+function KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface(%this_v, %p_abeClientInformation) {
     %l_abeClientInformation = "";
     %l_abeClientInformation = %p_abeClientInformation;
-    jm_loadAllSize_2__hOI(%this_v, %l_abeClientInformation, 1);
+    jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(%this_v, %l_abeClientInformation, 1);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function KeyValuePersistance__m_loadAllSize_2__pOI(%this_v, %p_abeClientInformation, %p_size) {
+function KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int(%this_v, %p_abeClientInformation, %p_size) {
     %l_abeClientInformation = "";
     %l_size = "";
     %l_recordStore = "";
@@ -81,14 +81,14 @@ function KeyValuePersistance__m_loadAllSize_2__pOI(%this_v, %p_abeClientInformat
     %l_inputStream = "";
     %l_id = "";
     %l_index = "";
-    %jfirst_N72829 = "";
+    %jfirst_N72872 = "";
     %l_e = "";
-    %jsave_N71857 = "";
+    %jsave_N71900 = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_size = %p_size;
     %l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE();
     while (1) {
-        %l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(%this_v, %l_abeClientInformation), 1);
+        %l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(%this_v, %l_abeClientInformation), 1);
         if (($jexc != 0)) {
             break;
         }
@@ -123,7 +123,7 @@ function KeyValuePersistance__m_loadAllSize_2__pOI(%this_v, %p_abeClientInformat
             if (($jexc != 0)) {
                 break;
             }
-            %l_recordAsBytes = jm_getRecord_2__hOI(KeyValuePersistance__uget_tsUtil(%this_v), %l_recordStore, %l_id);
+            %l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(KeyValuePersistance__uget_tsUtil(%this_v), %l_recordStore, %l_id);
             if (($jexc != 0)) {
                 break;
             }
@@ -141,12 +141,12 @@ function KeyValuePersistance__m_loadAllSize_2__pOI(%this_v, %p_abeClientInformat
                     break;
                 }
                 %l_index = 0;
-                %jfirst_N72829 = 1;
+                %jfirst_N72872 = 1;
                 while (1) {
-                    if ((!(%jfirst_N72829 != 0))) {
+                    if ((!(%jfirst_N72872 != 0))) {
                         %l_index = ji((%l_index + 1));
                     }
-                    %jfirst_N72829 = 0;
+                    %jfirst_N72872 = 0;
                     if ((!((%l_index < %l_size) != 0))) {
                         break;
                     }
@@ -170,7 +170,7 @@ function KeyValuePersistance__m_loadAllSize_2__pOI(%this_v, %p_abeClientInformat
                 if (($jexc != 0)) {
                     break;
                 }
-                jm_add_1__hO(KeyValuePersistance__uget_valueList(%this_v), %l_hashtable);
+                jm_add_1__hO__xABHashtable(KeyValuePersistance__uget_valueList(%this_v), %l_hashtable);
                 if (($jexc != 0)) {
                     break;
                 }
@@ -185,7 +185,7 @@ function KeyValuePersistance__m_loadAllSize_2__pOI(%this_v, %p_abeClientInformat
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jthrow(%l_e);
@@ -193,7 +193,7 @@ function KeyValuePersistance__m_loadAllSize_2__pOI(%this_v, %p_abeClientInformat
             return 0;
         }
     }
-    %jsave_N71857 = $jexc;
+    %jsave_N71900 = $jexc;
     $jexc = 0;
     if (((%l_recordStore != 0) != 0)) {
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(%this_v)), %this_v, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(%this_v)));
@@ -206,7 +206,7 @@ function KeyValuePersistance__m_loadAllSize_2__pOI(%this_v, %p_abeClientInformat
         }
     }
     if (($jexc == 0)) {
-        $jexc = %jsave_N71857;
+        $jexc = %jsave_N71900;
     }
     if (($jexc != 0)) {
         return 0;
@@ -214,7 +214,7 @@ function KeyValuePersistance__m_loadAllSize_2__pOI(%this_v, %p_abeClientInformat
     return 0;
     return 0;
 }
-function KeyValuePersistance__m_save_2__pOO(%this_v, %p_abeClientInformation, %p_hashtable) {
+function KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(%this_v, %p_abeClientInformation, %p_hashtable) {
     %l_abeClientInformation = "";
     %l_hashtable = "";
     %l_recordStore = "";
@@ -226,20 +226,20 @@ function KeyValuePersistance__m_save_2__pOO(%this_v, %p_abeClientInformation, %p
     %l_anyType = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N73961 = "";
+    %jfirst_N74004 = "";
     %l_tsUtil = "";
     %l_savedGameBytes = "";
     %l_e = "";
-    %jsave_N73302 = "";
+    %jsave_N73345 = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_hashtable = %p_hashtable;
     %l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE();
     while (1) {
-        jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(%this_v))), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_hashtable))), %this_v, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(%this_v)));
+        jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(%this_v))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), %l_hashtable))), %this_v, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(%this_v)));
         if (($jexc != 0)) {
             break;
         }
-        %l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(%this_v, %l_abeClientInformation), 1);
+        %l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(%this_v, %l_abeClientInformation), 1);
         if (($jexc != 0)) {
             break;
         }
@@ -256,23 +256,23 @@ function KeyValuePersistance__m_save_2__pOO(%this_v, %p_abeClientInformation, %p
         if (($jexc != 0)) {
             break;
         }
-        %l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), %l_hashtable);
+        %l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), %l_hashtable);
         if (($jexc != 0)) {
             break;
         }
         %l_anyType = 0;
         %l_size = jr_alen(%l_objectArray);
         %l_index = 0;
-        %jfirst_N73961 = 1;
+        %jfirst_N74004 = 1;
         while (1) {
-            if ((!(%jfirst_N73961 != 0))) {
+            if ((!(%jfirst_N74004 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N73961 = 0;
+            %jfirst_N74004 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }
-            jm_writeUTF_1__hO(%l_outputStream, jr_aget(%l_objectArray, %l_index));
+            jm_writeUTF_1__hO__xString(%l_outputStream, jr_aget(%l_objectArray, %l_index));
             if (($jexc != 0)) {
                 break;
             }
@@ -284,7 +284,7 @@ function KeyValuePersistance__m_save_2__pOO(%this_v, %p_abeClientInformation, %p
             if (($jexc != 0)) {
                 break;
             }
-            %l_value = jm_get_1__hO(%l_hashtable, %l_anyType);
+            %l_value = jm_get_1__hO__xAny(%l_hashtable, %l_anyType);
             if (($jexc != 0)) {
                 break;
             }
@@ -310,7 +310,7 @@ function KeyValuePersistance__m_save_2__pOO(%this_v, %p_abeClientInformation, %p
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jthrow(%l_e);
@@ -318,7 +318,7 @@ function KeyValuePersistance__m_save_2__pOO(%this_v, %p_abeClientInformation, %p
             return 0;
         }
     }
-    %jsave_N73302 = $jexc;
+    %jsave_N73345 = $jexc;
     $jexc = 0;
     if (((%l_recordStore != 0) != 0)) {
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(%this_v)), %this_v, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(%this_v)));
@@ -331,7 +331,7 @@ function KeyValuePersistance__m_save_2__pOO(%this_v, %p_abeClientInformation, %p
         }
     }
     if (($jexc == 0)) {
-        $jexc = %jsave_N73302;
+        $jexc = %jsave_N73345;
     }
     if (($jexc != 0)) {
         return 0;

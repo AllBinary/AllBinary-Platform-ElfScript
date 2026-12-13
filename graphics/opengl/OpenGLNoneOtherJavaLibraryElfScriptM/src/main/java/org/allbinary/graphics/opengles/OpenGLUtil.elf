@@ -53,7 +53,7 @@ function OpenGLUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function OpenGLUtil__m_addImage_1__pO(%this_v, %p_image) {
+function OpenGLUtil__m_addImage_1__pO__xImage(%this_v, %p_image) {
     %l_image = "";
     %l_image = %p_image;
     return %l_image;
@@ -64,7 +64,7 @@ function OpenGLUtil__m_clear_0(%this_v) {
     return 0;
     return 0;
 }
-function OpenGLUtil__m_addRunnable_1__pO(%this_v, %p_runnable) {
+function OpenGLUtil__m_addRunnable_1__pO__xRunnable(%this_v, %p_runnable) {
     %l_runnable = "";
     %l_runnable = %p_runnable;
     return 0;

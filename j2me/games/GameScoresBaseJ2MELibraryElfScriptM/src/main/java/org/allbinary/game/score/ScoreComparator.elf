@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.score
 // jclass ScoreComparator extends Object implements RecordComparator
@@ -58,17 +58,17 @@ function ScoreComparator__new_1(%p_isHighestBest) {
     return 0;
 }
 function ScoreComparator__m_getBestScore_0(%this_v) {
-    %jtmp_1 = "";
+    %jtmp_N69378 = "";
     if ((ScoreComparator__uget_isHighestBest(%this_v) != 0)) {
-        %jtmp_1 = Long__sget_MAX_VALUE();
+        %jtmp_N69378 = Long__sget_MAX_VALUE();
     } else {
-        %jtmp_1 = 0;
+        %jtmp_N69378 = 0;
     }
-    return %jtmp_1;
+    return %jtmp_N69378;
     return 0;
     return 0;
 }
-function ScoreComparator__m_compare_2__pAA(%this_v, %p_recordOne, %p_recordTwo) {
+function ScoreComparator__m_compare_2__pAA__xbyteA_byteA(%this_v, %p_recordOne, %p_recordTwo) {
     %l_recordOne = "";
     %l_recordTwo = "";
     %l_byteArrayInputStreamOne = "";
@@ -118,7 +118,7 @@ function ScoreComparator__m_compare_2__pAA(%this_v, %p_recordOne, %p_recordTwo) 
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_EOFException)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_EOFException) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();
@@ -129,7 +129,7 @@ function ScoreComparator__m_compare_2__pAA(%this_v, %p_recordOne, %p_recordTwo) 
         if (($jexc != 0)) {
             return 0;
         }
-    } else if ((($jexc != 0) && ((jr_catch($jcid_IOException)) != 0))) {
+    } else if ((($jexc != 0) && (jr_catch($jcid_IOException) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();
@@ -140,7 +140,7 @@ function ScoreComparator__m_compare_2__pAA(%this_v, %p_recordOne, %p_recordTwo) 
         if (($jexc != 0)) {
             return 0;
         }
-    } else if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    } else if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();

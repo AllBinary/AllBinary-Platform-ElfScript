@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.image.sprite
 // jclass AllBinarySpriteRotationAnimationFactory extends BaseImageAnimationFactory implements ProceduralAnimationInterfaceFactoryInterface
@@ -63,7 +63,7 @@ function AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO(%p_image, %p
     AllBinarySpriteRotationAnimationFactory__clinit();
     %l_image = %p_image;
     %l_animationBehaviorFactory = %p_animationBehaviorFactory;
-    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(%l_image, 0, 0, %l_animationBehaviorFactory);
+    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(%l_image, 0, 0, %l_animationBehaviorFactory);
     return 0;
     return 0;
 }
@@ -213,7 +213,7 @@ function AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI(%this_v, %
     return 0;
     return 0;
 }
-function AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO(%this_v, %p_animationInterface) {
+function AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(%this_v, %p_animationInterface) {
     %l_animationInterface = "";
     %l_animationInterface = %p_animationInterface;
     return jm_getInstance_1__hI(%this_v, 0);

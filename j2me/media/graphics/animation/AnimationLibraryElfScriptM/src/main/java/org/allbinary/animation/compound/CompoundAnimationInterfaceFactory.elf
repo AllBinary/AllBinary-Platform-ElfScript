@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.compound
 // jclass CompoundAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface
@@ -97,7 +97,7 @@ function CompoundAnimationInterfaceFactory__m_createArray_1__pI(%this_v, %p_size
     return 0;
     return 0;
 }
-function CompoundAnimationInterfaceFactory__m_createAnimation_1__pA(%this_v, %p_animationInterfaceArray) {
+function CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(%this_v, %p_animationInterfaceArray) {
     %l_animationInterfaceArray = "";
     %l_animationInterfaceArray = %p_animationInterfaceArray;
     return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
@@ -109,7 +109,7 @@ function CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryI
     return 0;
     return 0;
 }
-function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(%this_v, %p_scaleProperties) {
+function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(%this_v, %p_scaleProperties) {
     %l_scaleProperties = "";
     %l_size = "";
     %l_index = "";
@@ -126,7 +126,7 @@ function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(%this_v, %p_
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
-        jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(%this_v), %l_index), %l_scaleProperties);
+        jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(%this_v), %l_index), %l_scaleProperties);
         if (($jexc != 0)) {
             break;
         }

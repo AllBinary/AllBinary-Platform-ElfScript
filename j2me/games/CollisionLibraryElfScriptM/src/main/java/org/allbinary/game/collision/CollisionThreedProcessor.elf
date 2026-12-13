@@ -34,7 +34,7 @@ function CollisionThreedProcessor__new_0() {
     return %this_v;
     return 0;
 }
-function CollisionThreedProcessor__m_isCollision_2__pOO(%this_v, %p_myLayer, %p_myLayer2) {
+function CollisionThreedProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(%this_v, %p_myLayer, %p_myLayer2) {
     %l_myLayer = "";
     %l_myLayer2 = "";
     %l_myLayer = %p_myLayer;

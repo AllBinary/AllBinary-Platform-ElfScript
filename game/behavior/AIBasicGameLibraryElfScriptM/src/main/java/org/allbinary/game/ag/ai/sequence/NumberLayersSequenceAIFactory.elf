@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.ai.sequence
 // jclass NumberLayersSequenceAIFactory extends Object
@@ -48,7 +48,7 @@ function NumberLayersSequenceAIFactory__new_0() {
     return %this_v;
     return 0;
 }
-function NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO(%this_v, %p_numberOfEnemiesLeft, %p_artificialIntelligenceInterface, %p_ownerLayerInterface, %p_gameInput) {
+function NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(%this_v, %p_numberOfEnemiesLeft, %p_artificialIntelligenceInterface, %p_ownerLayerInterface, %p_gameInput) {
     %l_numberOfEnemiesLeft = "";
     %l_artificialIntelligenceInterface = "";
     %l_ownerLayerInterface = "";

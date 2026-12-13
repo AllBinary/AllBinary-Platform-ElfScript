@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.paint.help
 // jclass HelpPaintable extends Paintable implements UpdateMyFontInterface
@@ -82,7 +82,7 @@ function HelpPaintable__new_3(%p_title, %p_backgroundBasicColor, %p_basicColor) 
     return %this_v;
     return 0;
 }
-function HelpPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function HelpPaintable__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_size = "";
@@ -127,7 +127,7 @@ function HelpPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
     return 0;
     return 0;
 }
-function HelpPaintable__m_setInputInfoP_1__pA(%this_v, %p_inputInfo) {
+function HelpPaintable__m_setInputInfoP_1__pA__xStringA(%this_v, %p_inputInfo) {
     %l_inputInfo = "";
     %l_inputInfo = %p_inputInfo;
     HelpPaintable__uset_inputInfo(%this_v, %l_inputInfo);
@@ -139,14 +139,14 @@ function HelpPaintable__m_setInputInfoP_1__pA(%this_v, %p_inputInfo) {
     return 0;
     return 0;
 }
-function HelpPaintable__m_paint_1__pO(%this_v, %p_graphics) {
+function HelpPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_halfWidth = "";
     %l_size = "";
     %l_index = "";
     %jfirst_N71179 = "";
     %l_graphics = %p_graphics;
-    jm_process_1__hO(HelpPaintable__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }

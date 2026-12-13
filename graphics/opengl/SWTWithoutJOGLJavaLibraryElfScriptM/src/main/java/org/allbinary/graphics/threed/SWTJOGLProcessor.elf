@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.threed
 // jclass SWTJOGLProcessor extends Object implements Runnable
@@ -72,7 +72,7 @@ function SWTJOGLProcessor__s_getInstance_0() {
     return 0;
     return 0;
 }
-function SWTJOGLProcessor__m_init_2__pOO(%this_v, %p_display, %p_comp) {
+function SWTJOGLProcessor__m_init_2__pOO__xAny_Any(%this_v, %p_display, %p_comp) {
     %l_display = "";
     %l_comp = "";
     %l_display = %p_display;
@@ -85,7 +85,7 @@ function SWTJOGLProcessor__m_isHolderCreated_0(%this_v) {
     return 0;
     return 0;
 }
-function SWTJOGLProcessor__m_setRenderer_1__pO(%this_v, %p_renderer) {
+function SWTJOGLProcessor__m_setRenderer_1__pO__xAny(%this_v, %p_renderer) {
     %l_renderer = "";
     %l_renderer = %p_renderer;
     return 0;
@@ -104,7 +104,7 @@ function SWTJOGLProcessor__m_onSurfaceCreated_0(%this_v) {
     return 0;
     return 0;
 }
-function SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO(%this_v, %p_event) {
+function SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny(%this_v, %p_event) {
     %l_event = "";
     %l_event = %p_event;
     return 0;
@@ -126,7 +126,7 @@ function SWTJOGLProcessor__m_addListener_0(%this_v) {
     return 0;
     return 0;
 }
-function SWTJOGLProcessor__m_addListeners_1__pO(%this_v, %p_midlet) {
+function SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet(%this_v, %p_midlet) {
     %l_midlet = "";
     %l_midlet = %p_midlet;
     return 0;
@@ -150,13 +150,13 @@ function SWTJOGLProcessor__m_setCustom_3__pIID(%this_v, %p_width, %p_height, %p_
     return 0;
     return 0;
 }
-function SWTJOGLProcessor__m_setRatioProcessor_1__pO(%this_v, %p_ratioProcessor) {
+function SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor(%this_v, %p_ratioProcessor) {
     %l_ratioProcessor = "";
     %l_ratioProcessor = %p_ratioProcessor;
     return 0;
     return 0;
 }
-function SWTJOGLProcessor__m_charWidth_2__pOC(%this_v, %p_font, %p_ch) {
+function SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char(%this_v, %p_font, %p_ch) {
     %l_font = "";
     %l_ch = "";
     %l_font = %p_font;
@@ -168,7 +168,7 @@ function SWTJOGLProcessor__m_charWidth_2__pOC(%this_v, %p_font, %p_ch) {
     return 0;
     return 0;
 }
-function SWTJOGLProcessor__m_charsWidth_4__pOAII(%this_v, %p_font, %p_ch, %p_offset, %p_length) {
+function SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int(%this_v, %p_font, %p_ch, %p_offset, %p_length) {
     %l_font = "";
     %l_ch = "";
     %l_offset = "";
@@ -184,7 +184,7 @@ function SWTJOGLProcessor__m_charsWidth_4__pOAII(%this_v, %p_font, %p_ch, %p_off
     return 0;
     return 0;
 }
-function SWTJOGLProcessor__m_stringWidth_2__pOS(%this_v, %p_font, %p_str) {
+function SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String(%this_v, %p_font, %p_str) {
     %l_font = "";
     %l_str = "";
     %l_font = %p_font;
@@ -196,7 +196,7 @@ function SWTJOGLProcessor__m_stringWidth_2__pOS(%this_v, %p_font, %p_str) {
     return 0;
     return 0;
 }
-function SWTJOGLProcessor__m_substringWidth_4__pOSII(%this_v, %p_font, %p_str, %p_offset, %p_len) {
+function SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int(%this_v, %p_font, %p_str, %p_offset, %p_len) {
     %l_font = "";
     %l_str = "";
     %l_offset = "";
@@ -238,7 +238,7 @@ function SWTJOGLProcessor_1__new_1(%p_jouter) {
     return %this_v;
     return 0;
 }
-function SWTJOGLProcessor_1__m_run_1__pO(%this_v, %p_renderer) {
+function SWTJOGLProcessor_1__m_run_1__pO__xAny(%this_v, %p_renderer) {
     %l_renderer = "";
     %l_renderer = %p_renderer;
     return 0;

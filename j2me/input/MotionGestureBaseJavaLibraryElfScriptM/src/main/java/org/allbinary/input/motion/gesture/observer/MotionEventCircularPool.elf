@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.gesture.observer
 // jclass MotionEventCircularPool extends Object
@@ -54,7 +54,7 @@ function MotionEventCircularPool__init_1(%this_v, %p_id) {
         return 0;
     }
     MotionEventCircularPool__initFields(%this_v);
-    jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(%this_v), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(%this_v), %l_id));
+    jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(%this_v), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(%this_v), %l_id));
     if (($jexc != 0)) {
         return 0;
     }
@@ -72,7 +72,7 @@ function MotionEventCircularPool__new_1(%p_id) {
     return %this_v;
     return 0;
 }
-function MotionEventCircularPool__m_getInstance_1__pO(%this_v, %p_motionGestureInput) {
+function MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput(%this_v, %p_motionGestureInput) {
     %l_motionGestureInput = "";
     %l_motionGestureInput = %p_motionGestureInput;
     return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(%this_v), ji((jm_getId_0(%l_motionGestureInput) - MotionEventCircularPool__uget_MIN(%this_v))));

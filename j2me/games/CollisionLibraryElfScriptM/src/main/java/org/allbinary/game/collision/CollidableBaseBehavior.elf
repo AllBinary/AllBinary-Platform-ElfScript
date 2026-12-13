@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.collision
 // jclass CollidableBaseBehavior extends Object implements CollidableInterface
@@ -85,14 +85,14 @@ function CollidableBaseBehavior__m_setCollidable_1__pZ(%this_v, %p_collidable) {
     return 0;
     return 0;
 }
-function CollidableBaseBehavior__m_isCollidable_1__pO(%this_v, %p_ownerLayer) {
+function CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer(%this_v, %p_ownerLayer) {
     %l_ownerLayer = "";
     %l_ownerLayer = %p_ownerLayer;
     return CollidableBaseBehavior__uget_collidable(%this_v);
     return 0;
     return 0;
 }
-function CollidableBaseBehavior__m_collide_2__pOO(%this_v, %p_ownerLayer, %p_allbinaryCollidableLayer) {
+function CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(%this_v, %p_ownerLayer, %p_allbinaryCollidableLayer) {
     %l_ownerLayer = "";
     %l_allbinaryCollidableLayer = "";
     %l_ownerLayer = %p_ownerLayer;
@@ -104,25 +104,25 @@ function CollidableBaseBehavior__m_collide_2__pOO(%this_v, %p_ownerLayer, %p_all
     return 0;
     return 0;
 }
-function CollidableBaseBehavior__m_isCollision_2__pOO(%this_v, %p_ownerLayer, %p_collisionLayer) {
+function CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(%this_v, %p_ownerLayer, %p_collisionLayer) {
     %l_ownerLayer = "";
     %l_collisionLayer = "";
     %l_ownerLayer = %p_ownerLayer;
     %l_collisionLayer = %p_collisionLayer;
-    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(%this_v), %l_ownerLayer, %l_collisionLayer);
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(%this_v), %l_ownerLayer, %l_collisionLayer);
     return 0;
     return 0;
 }
-function CollidableBaseBehavior__m_isCollisionInterface_2__pOO(%this_v, %p_ownerLayer, %p_collidableInterfaceCompositeInterface) {
+function CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(%this_v, %p_ownerLayer, %p_collidableInterfaceCompositeInterface) {
     %l_ownerLayer = "";
     %l_collidableInterfaceCompositeInterface = "";
     %l_ownerLayer = %p_ownerLayer;
     %l_collidableInterfaceCompositeInterface = %p_collidableInterfaceCompositeInterface;
-    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(%this_v), %l_ownerLayer, %l_collidableInterfaceCompositeInterface);
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(%this_v), %l_ownerLayer, %l_collidableInterfaceCompositeInterface);
     return 0;
     return 0;
 }
-function CollidableBaseBehavior__m_collideInterface_2__pOO(%this_v, %p_ownerLayer, %p_collidableInterfaceCompositeInterface) {
+function CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(%this_v, %p_ownerLayer, %p_collidableInterfaceCompositeInterface) {
     %l_ownerLayer = "";
     %l_collidableInterfaceCompositeInterface = "";
     %l_ownerLayer = %p_ownerLayer;
@@ -134,7 +134,7 @@ function CollidableBaseBehavior__m_collideInterface_2__pOO(%this_v, %p_ownerLaye
     return 0;
     return 0;
 }
-function CollidableBaseBehavior__m_paint_2__pOO(%this_v, %p_ownerLayer, %p_graphics) {
+function CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics(%this_v, %p_ownerLayer, %p_graphics) {
     %l_ownerLayer = "";
     %l_graphics = "";
     %l_ownerLayer = %p_ownerLayer;
@@ -142,7 +142,7 @@ function CollidableBaseBehavior__m_paint_2__pOO(%this_v, %p_ownerLayer, %p_graph
     return 0;
     return 0;
 }
-function CollidableBaseBehavior__m_getCollisionTypeWith_1__pO(%this_v, %p_layerInterface) {
+function CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(%this_v, %p_layerInterface) {
     %l_layerInterface = "";
     %l_layerInterface = %p_layerInterface;
     return jgetf_NONE(CollisionTypeFactory__s_getInstance_0());

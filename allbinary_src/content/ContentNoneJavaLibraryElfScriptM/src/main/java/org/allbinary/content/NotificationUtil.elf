@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.content
 // jclass NotificationUtil extends Object
@@ -67,7 +67,7 @@ function NotificationUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function NotificationUtil__m_notify_3__pOSS(%this_v, %p_command, %p_resource, %p_message) {
+function NotificationUtil__m_notify_3__pOSS__xCommand_String_String(%this_v, %p_command, %p_resource, %p_message) {
     %l_command = "";
     %l_resource = "";
     %l_message = "";

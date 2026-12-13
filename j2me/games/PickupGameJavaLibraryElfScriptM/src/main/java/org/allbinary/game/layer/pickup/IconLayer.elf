@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.pickup
 // jclass IconLayer extends AllBinaryLayer
@@ -70,7 +70,7 @@ function IconLayer__new_3(%p_animationInterface, %p_width, %p_height) {
     return %this_v;
     return 0;
 }
-function IconLayer__m_paint_1__pO(%this_v, %p_graphics) {
+function IconLayer__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(%this_v), %l_graphics, IconLayer__uget_x(%this_v), IconLayer__uget_y(%this_v));
@@ -80,7 +80,7 @@ function IconLayer__m_paint_1__pO(%this_v, %p_graphics) {
     return 0;
     return 0;
 }
-function IconLayer__m_paintThreed_1__pO(%this_v, %p_graphics) {
+function IconLayer__m_paintThreed_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(%this_v), %l_graphics, IconLayer__uget_x(%this_v), IconLayer__uget_y(%this_v), IconLayer__uget_z(%this_v));

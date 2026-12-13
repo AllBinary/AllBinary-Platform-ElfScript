@@ -51,7 +51,7 @@ function StupidTimer__new_0() {
     return %this_v;
     return 0;
 }
-function StupidTimer__m_visitBool_1__pO(%this_v, %p_visitorInterface) {
+function StupidTimer__m_visitBool_1__pO__xVisitor(%this_v, %p_visitorInterface) {
     %l_visitorInterface = "";
     %l_result = "";
     %l_result2 = "";
@@ -68,7 +68,7 @@ function StupidTimer__m_visitBool_1__pO(%this_v, %p_visitorInterface) {
     return 0;
     return 0;
 }
-function StupidTimer__m_visit_2__pOO(%this_v, %p_visitorInterface, %p_timeDelayHelper) {
+function StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper(%this_v, %p_visitorInterface, %p_timeDelayHelper) {
     %l_visitorInterface = "";
     %l_timeDelayHelper = "";
     %l_tookTooLong = "";
@@ -78,12 +78,12 @@ function StupidTimer__m_visit_2__pOO(%this_v, %p_visitorInterface, %p_timeDelayH
     %l_timeDelayHelper = %p_timeDelayHelper;
     %l_tookTooLong = 0;
     %l_WAITING_FOR = jr_str(jr_lit("jls_cef04c44009862f2"));
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), %l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_visitorInterface))), %this_v, jgetf_VISIT(StupidTimer__uget_commonStrings(%this_v)));
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), %l_WAITING_FOR), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), %l_visitorInterface))), %this_v, jgetf_VISIT(StupidTimer__uget_commonStrings(%this_v)));
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = 0;
-    while ((jm_visitBool_1__hO(%this_v, %l_visitorInterface) != 0)) {
+    while ((jm_visitBool_1__hO__xVisitor(%this_v, %l_visitorInterface) != 0)) {
         if (((jirem(%l_index, 10) == 0) != 0)) {
             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), %l_WAITING_FOR), %l_index)), %this_v, jgetf_VISIT(StupidTimer__uget_commonStrings(%this_v)));
             if (($jexc != 0)) {
@@ -104,7 +104,7 @@ function StupidTimer__m_visit_2__pOO(%this_v, %p_visitorInterface, %p_timeDelayH
         return 0;
     }
     if ((%l_tookTooLong != 0)) {
-        jm_put_4__hSOSO(StupidTimer__uget_logUtil(%this_v), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(%this_v)), %this_v, jgetf_VISIT(StupidTimer__uget_commonStrings(%this_v)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_eb1b8ec1ca8f491a"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_visitorInterface)))));
+        jm_put_4__hSOSO(StupidTimer__uget_logUtil(%this_v), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(%this_v)), %this_v, jgetf_VISIT(StupidTimer__uget_commonStrings(%this_v)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_eb1b8ec1ca8f491a"))), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), %l_visitorInterface)))));
         if (($jexc != 0)) {
             return 0;
         }

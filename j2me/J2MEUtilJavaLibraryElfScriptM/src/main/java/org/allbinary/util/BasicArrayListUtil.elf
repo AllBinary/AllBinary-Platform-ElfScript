@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.util
 // jclass BasicArrayListUtil extends Object
@@ -80,11 +80,11 @@ function BasicArrayListUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function BasicArrayListUtil__m_getRandom_1__pO(%this_v, %p_list) {
+function BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_i_random = "";
     %l_list = %p_list;
-    %l_i_random = jm_getRandomIndex_1__hO(%this_v, %l_list);
+    %l_i_random = jm_getRandomIndex_1__hO__xBasicArrayList(%this_v, %l_list);
     if (($jexc != 0)) {
         return 0;
     }
@@ -92,21 +92,21 @@ function BasicArrayListUtil__m_getRandom_1__pO(%this_v, %p_list) {
     return 0;
     return 0;
 }
-function BasicArrayListUtil__m_getRandomIndex_1__pO(%this_v, %p_list) {
+function BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_list = %p_list;
     return jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(%this_v), jm_size_0(%l_list));
     return 0;
     return 0;
 }
-function BasicArrayListUtil__m_reverse_1__pO(%this_v, %p_list) {
+function BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_lastMinusOneIndex = "";
     %l_temp = "";
     %l_size = "";
     %l_secondSwapIndex = "";
     %l_index = "";
-    %jfirst_N68128 = "";
+    %jfirst_N68114 = "";
     %l_list = %p_list;
     %l_lastMinusOneIndex = ji((jm_size_0(%l_list) - 2));
     if (($jexc != 0)) {
@@ -116,12 +116,12 @@ function BasicArrayListUtil__m_reverse_1__pO(%this_v, %p_list) {
     %l_size = jidiv(%l_lastMinusOneIndex, 2);
     %l_secondSwapIndex = 0;
     %l_index = 0;
-    %jfirst_N68128 = 1;
+    %jfirst_N68114 = 1;
     while (1) {
-        if ((!(%jfirst_N68128 != 0))) {
+        if ((!(%jfirst_N68114 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N68128 = 0;
+        %jfirst_N68114 = 0;
         if ((!((%l_index <= %l_size) != 0))) {
             break;
         }
@@ -134,7 +134,7 @@ function BasicArrayListUtil__m_reverse_1__pO(%this_v, %p_list) {
         if (($jexc != 0)) {
             break;
         }
-        jm_addAt_2__hIO(%l_list, ji((%l_secondSwapIndex + 1)), %l_temp);
+        jm_addAt_2__hIO__xint_Any(%l_list, ji((%l_secondSwapIndex + 1)), %l_temp);
         if (($jexc != 0)) {
             break;
         }
@@ -145,13 +145,13 @@ function BasicArrayListUtil__m_reverse_1__pO(%this_v, %p_list) {
     return 0;
     return 0;
 }
-function BasicArrayListUtil__m_log_1__pO(%this_v, %p_list) {
+function BasicArrayListUtil__m_log_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_S_LABEL = "";
     %l_size = "";
     %l_stringBuffer = "";
     %l_index = "";
-    %jfirst_N68654 = "";
+    %jfirst_N68640 = "";
     %l_usedList = "";
     %l_list = %p_list;
     %l_S_LABEL = jr_str(jr_lit("jls_fff68f98414677f1"));
@@ -172,12 +172,12 @@ function BasicArrayListUtil__m_log_1__pO(%this_v, %p_list) {
         return 0;
     }
     %l_index = ji((%l_size - 1));
-    %jfirst_N68654 = 1;
+    %jfirst_N68640 = 1;
     while (1) {
-        if ((!(%jfirst_N68654 != 0))) {
+        if ((!(%jfirst_N68640 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N68654 = 0;
+        %jfirst_N68640 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -256,7 +256,7 @@ function BasicArrayListUtil__s_main_1__pA(%p_args) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), %l_list);
+    jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), %l_list);
     if (($jexc != 0)) {
         return 0;
     }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.canvas
 // jclass BaseGameStatistics extends Object
@@ -27,12 +27,12 @@ function BaseGameStatistics__clinit() {
     return 0;
 }
 function BaseGameStatistics__initFields(%this_v) {
-    %jtmp_1 = "";
-    %jtmp_2 = "";
-    %jtmp_3 = "";
-    %jtmp_4 = "";
-    %jtmp_5 = "";
-    %jtmp_6 = "";
+    %jtmp_N67981 = "";
+    %jtmp_N68209 = "";
+    %jtmp_N68272 = "";
+    %jtmp_N68287 = "";
+    %jtmp_N68350 = "";
+    %jtmp_N68204 = "";
     BaseGameStatistics__uset_timeDelayHelper(%this_v, TimeDelayHelper__new_1(Integer__sget_MAX_VALUE()));
     if (($jexc != 0)) {
         return 0;
@@ -57,18 +57,18 @@ function BaseGameStatistics__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = jr_newArray(10);
-    jr_aset(%jtmp_1, 0, jr_str(jr_lit("jls_7ab8d578c5eade80")));
-    jr_aset(%jtmp_1, 1, BaseGameStatistics__uget_EMPTY_STRING(%this_v));
-    jr_aset(%jtmp_1, 2, jr_str(jr_lit("jls_1b329544f23a5c3f")));
-    jr_aset(%jtmp_1, 3, BaseGameStatistics__uget_EMPTY_STRING(%this_v));
-    jr_aset(%jtmp_1, 4, jr_str(jr_lit("jls_83b1a6b3208257a9")));
-    jr_aset(%jtmp_1, 5, BaseGameStatistics__uget_EMPTY_STRING(%this_v));
-    jr_aset(%jtmp_1, 6, jr_str(jr_lit("jls_7eb091f5a0d12d5c")));
-    jr_aset(%jtmp_1, 7, BaseGameStatistics__uget_EMPTY_STRING(%this_v));
-    jr_aset(%jtmp_1, 8, jr_str(jr_lit("jls_8205beb47c998795")));
-    jr_aset(%jtmp_1, 9, BaseGameStatistics__uget_EMPTY_STRING(%this_v));
-    BaseGameStatistics__uset_STRING_ARRAY(%this_v, %jtmp_1);
+    %jtmp_N67981 = jr_newArray(10);
+    jr_aset(%jtmp_N67981, 0, jr_str(jr_lit("jls_7ab8d578c5eade80")));
+    jr_aset(%jtmp_N67981, 1, BaseGameStatistics__uget_EMPTY_STRING(%this_v));
+    jr_aset(%jtmp_N67981, 2, jr_str(jr_lit("jls_1b329544f23a5c3f")));
+    jr_aset(%jtmp_N67981, 3, BaseGameStatistics__uget_EMPTY_STRING(%this_v));
+    jr_aset(%jtmp_N67981, 4, jr_str(jr_lit("jls_83b1a6b3208257a9")));
+    jr_aset(%jtmp_N67981, 5, BaseGameStatistics__uget_EMPTY_STRING(%this_v));
+    jr_aset(%jtmp_N67981, 6, jr_str(jr_lit("jls_7eb091f5a0d12d5c")));
+    jr_aset(%jtmp_N67981, 7, BaseGameStatistics__uget_EMPTY_STRING(%this_v));
+    jr_aset(%jtmp_N67981, 8, jr_str(jr_lit("jls_8205beb47c998795")));
+    jr_aset(%jtmp_N67981, 9, BaseGameStatistics__uget_EMPTY_STRING(%this_v));
+    BaseGameStatistics__uset_STRING_ARRAY(%this_v, %jtmp_N67981);
     if (($jexc != 0)) {
         return 0;
     }
@@ -84,48 +84,48 @@ function BaseGameStatistics__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_2 = jr_newArray(14);
-    jr_aset(%jtmp_2, 0, 70);
-    jr_aset(%jtmp_2, 1, 114);
-    jr_aset(%jtmp_2, 2, 97);
-    jr_aset(%jtmp_2, 3, 109);
-    jr_aset(%jtmp_2, 4, 101);
-    jr_aset(%jtmp_2, 5, 115);
-    jr_aset(%jtmp_2, 6, 47);
-    jr_aset(%jtmp_2, 7, 49);
-    jr_aset(%jtmp_2, 8, 48);
-    jr_aset(%jtmp_2, 9, 32);
-    jr_aset(%jtmp_2, 10, 83);
-    jr_aset(%jtmp_2, 11, 101);
-    jr_aset(%jtmp_2, 12, 99);
-    jr_aset(%jtmp_2, 13, 58);
-    %jtmp_3 = jr_newArray(2);
-    jr_aset(%jtmp_3, 0, 88);
-    jr_aset(%jtmp_3, 1, 88);
-    %jtmp_4 = jr_newArray(14);
-    jr_aset(%jtmp_4, 0, 80);
-    jr_aset(%jtmp_4, 1, 97);
-    jr_aset(%jtmp_4, 2, 105);
-    jr_aset(%jtmp_4, 3, 110);
-    jr_aset(%jtmp_4, 4, 116);
-    jr_aset(%jtmp_4, 5, 115);
-    jr_aset(%jtmp_4, 6, 47);
-    jr_aset(%jtmp_4, 7, 49);
-    jr_aset(%jtmp_4, 8, 48);
-    jr_aset(%jtmp_4, 9, 32);
-    jr_aset(%jtmp_4, 10, 83);
-    jr_aset(%jtmp_4, 11, 101);
-    jr_aset(%jtmp_4, 12, 99);
-    jr_aset(%jtmp_4, 13, 58);
-    %jtmp_5 = jr_newArray(2);
-    jr_aset(%jtmp_5, 0, 88);
-    jr_aset(%jtmp_5, 1, 88);
-    %jtmp_6 = jr_newArray(4);
-    jr_aset(%jtmp_6, 0, %jtmp_2);
-    jr_aset(%jtmp_6, 1, %jtmp_3);
-    jr_aset(%jtmp_6, 2, %jtmp_4);
-    jr_aset(%jtmp_6, 3, %jtmp_5);
-    BaseGameStatistics__uset_CHAR_ARRAY(%this_v, %jtmp_6);
+    %jtmp_N68209 = jr_newArray(14);
+    jr_aset(%jtmp_N68209, 0, 70);
+    jr_aset(%jtmp_N68209, 1, 114);
+    jr_aset(%jtmp_N68209, 2, 97);
+    jr_aset(%jtmp_N68209, 3, 109);
+    jr_aset(%jtmp_N68209, 4, 101);
+    jr_aset(%jtmp_N68209, 5, 115);
+    jr_aset(%jtmp_N68209, 6, 47);
+    jr_aset(%jtmp_N68209, 7, 49);
+    jr_aset(%jtmp_N68209, 8, 48);
+    jr_aset(%jtmp_N68209, 9, 32);
+    jr_aset(%jtmp_N68209, 10, 83);
+    jr_aset(%jtmp_N68209, 11, 101);
+    jr_aset(%jtmp_N68209, 12, 99);
+    jr_aset(%jtmp_N68209, 13, 58);
+    %jtmp_N68272 = jr_newArray(2);
+    jr_aset(%jtmp_N68272, 0, 88);
+    jr_aset(%jtmp_N68272, 1, 88);
+    %jtmp_N68287 = jr_newArray(14);
+    jr_aset(%jtmp_N68287, 0, 80);
+    jr_aset(%jtmp_N68287, 1, 97);
+    jr_aset(%jtmp_N68287, 2, 105);
+    jr_aset(%jtmp_N68287, 3, 110);
+    jr_aset(%jtmp_N68287, 4, 116);
+    jr_aset(%jtmp_N68287, 5, 115);
+    jr_aset(%jtmp_N68287, 6, 47);
+    jr_aset(%jtmp_N68287, 7, 49);
+    jr_aset(%jtmp_N68287, 8, 48);
+    jr_aset(%jtmp_N68287, 9, 32);
+    jr_aset(%jtmp_N68287, 10, 83);
+    jr_aset(%jtmp_N68287, 11, 101);
+    jr_aset(%jtmp_N68287, 12, 99);
+    jr_aset(%jtmp_N68287, 13, 58);
+    %jtmp_N68350 = jr_newArray(2);
+    jr_aset(%jtmp_N68350, 0, 88);
+    jr_aset(%jtmp_N68350, 1, 88);
+    %jtmp_N68204 = jr_newArray(4);
+    jr_aset(%jtmp_N68204, 0, %jtmp_N68209);
+    jr_aset(%jtmp_N68204, 1, %jtmp_N68272);
+    jr_aset(%jtmp_N68204, 2, %jtmp_N68287);
+    jr_aset(%jtmp_N68204, 3, %jtmp_N68350);
+    BaseGameStatistics__uset_CHAR_ARRAY(%this_v, %jtmp_N68204);
     if (($jexc != 0)) {
         return 0;
     }

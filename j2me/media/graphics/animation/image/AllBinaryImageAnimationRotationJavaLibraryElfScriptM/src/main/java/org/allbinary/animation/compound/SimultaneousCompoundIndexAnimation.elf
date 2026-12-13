@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.compound
 // jclass SimultaneousCompoundIndexAnimation extends IndexedAnimation
@@ -138,7 +138,7 @@ function SimultaneousCompoundIndexAnimation__m_nextFrame_0(%this_v) {
     return 0;
     return 0;
 }
-function SimultaneousCompoundIndexAnimation__m_setSequence_1__pA(%this_v, %p_sequence) {
+function SimultaneousCompoundIndexAnimation__m_setSequence_1__pA__xintA(%this_v, %p_sequence) {
     %l_sequence = "";
     %l_sequence = %p_sequence;
     return 0;
@@ -149,7 +149,7 @@ function SimultaneousCompoundIndexAnimation__m_getSequence_0(%this_v) {
     return 0;
     return 0;
 }
-function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
+function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII__xGraphics_int_int(%this_v, %p_graphics, %p_x, %p_y) {
     %l_graphics = "";
     %l_x = "";
     %l_y = "";
@@ -166,7 +166,7 @@ function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(%this_v, %p_graph
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
-        jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(%this_v), %l_index), %l_graphics, %l_x, %l_y);
+        jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(%this_v), %l_index), %l_graphics, %l_x, %l_y);
         if (($jexc != 0)) {
             break;
         }
@@ -177,7 +177,7 @@ function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(%this_v, %p_graph
     return 0;
     return 0;
 }
-function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII(%this_v, %p_graphics, %p_x, %p_y, %p_z) {
+function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(%this_v, %p_graphics, %p_x, %p_y, %p_z) {
     %l_graphics = "";
     %l_x = "";
     %l_y = "";
@@ -196,7 +196,7 @@ function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII(%this_v, 
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
-        jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(%this_v), %l_index), %l_graphics, %l_x, %l_y, %l_z);
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(%this_v), %l_index), %l_graphics, %l_x, %l_y, %l_z);
         if (($jexc != 0)) {
             break;
         }
@@ -207,7 +207,7 @@ function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII(%this_v, 
     return 0;
     return 0;
 }
-function SimultaneousCompoundIndexAnimation__m_set_1__pO(%this_v, %p_gl) {
+function SimultaneousCompoundIndexAnimation__m_set_1__pO__xGL(%this_v, %p_gl) {
     %l_gl = "";
     %l_index = "";
     %jfirst_N69471 = "";
@@ -220,7 +220,7 @@ function SimultaneousCompoundIndexAnimation__m_set_1__pO(%this_v, %p_gl) {
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
-        jm_set_1__hO(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(%this_v), %l_index), %l_gl);
+        jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(%this_v), %l_index), %l_gl);
         if (($jexc != 0)) {
             break;
         }
@@ -236,7 +236,7 @@ function SimultaneousCompoundIndexAnimation__m_getAnimationInterfaceArray_0(%thi
     return 0;
     return 0;
 }
-function SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA(%this_v, %p_animationInterfaceArray) {
+function SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA__xIndexedAnimationA(%this_v, %p_animationInterfaceArray) {
     %l_animationInterfaceArray = "";
     %l_animationInterfaceArray = %p_animationInterfaceArray;
     SimultaneousCompoundIndexAnimation__uset_animationInterfaceArray(%this_v, %l_animationInterfaceArray);

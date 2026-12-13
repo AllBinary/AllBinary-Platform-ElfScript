@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.io.file
 // jclass AbFile extends Object implements AbFileInterface
@@ -228,10 +228,10 @@ function AbFile__m_list_0(%this_v) {
     return 0;
     return 0;
 }
-function AbFile__m_listWithFilter_1__pO(%this_v, %p_filter) {
+function AbFile__m_listWithFilter_1__pO__xFilenameFilter(%this_v, %p_filter) {
     %l_filter = "";
     %l_filter = %p_filter;
-    return jm_list_1__hO(AbFile__uget_file(%this_v), %l_filter);
+    return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(%this_v), %l_filter);
     return 0;
     return 0;
 }
@@ -240,17 +240,17 @@ function AbFile__m_listFiles_0(%this_v) {
     return 0;
     return 0;
 }
-function AbFile__m_listFilesFileNameFilter_1__pO(%this_v, %p_filter) {
+function AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter(%this_v, %p_filter) {
     %l_filter = "";
     %l_filter = %p_filter;
-    return jm_listFiles_1__hO(AbFile__uget_file(%this_v), %l_filter);
+    return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(%this_v), %l_filter);
     return 0;
     return 0;
 }
-function AbFile__m_listFilesFileFilter_1__pO(%this_v, %p_filter) {
+function AbFile__m_listFilesFileFilter_1__pO__xFileFilter(%this_v, %p_filter) {
     %l_filter = "";
     %l_filter = %p_filter;
-    return jm_listFiles_1__hO(AbFile__uget_file(%this_v), %l_filter);
+    return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(%this_v), %l_filter);
     return 0;
     return 0;
 }
@@ -264,7 +264,7 @@ function AbFile__m_mkdirs_0(%this_v) {
     return 0;
     return 0;
 }
-function AbFile__m_renameTo_1__pO(%this_v, %p_dest) {
+function AbFile__m_renameTo_1__pO__xAbFile(%this_v, %p_dest) {
     %l_dest = "";
     %l_dest = %p_dest;
     return jm_renameTo_1__hO(AbFile__uget_file(%this_v), jm_getFile_0(%l_dest));
@@ -351,14 +351,14 @@ function AbFile__m_getUsableSpace_0(%this_v) {
     return 0;
     return 0;
 }
-function AbFile__m_compareTo_1__pO(%this_v, %p_pathname) {
+function AbFile__m_compareTo_1__pO__xFile(%this_v, %p_pathname) {
     %l_pathname = "";
     %l_pathname = %p_pathname;
-    return jm_compareTo_1__hO(AbFile__uget_file(%this_v), %l_pathname);
+    return jm_compareTo_1__hO__xFile(AbFile__uget_file(%this_v), %l_pathname);
     return 0;
     return 0;
 }
-function AbFile__m_equals_1__pO(%this_v, %p_obj) {
+function AbFile__m_equals_1__pO__xAny(%this_v, %p_obj) {
     %l_obj = "";
     %l_obj = %p_obj;
     return jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(%this_v), %l_obj);

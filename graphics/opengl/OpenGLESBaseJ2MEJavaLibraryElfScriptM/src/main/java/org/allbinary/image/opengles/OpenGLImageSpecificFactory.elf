@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.image.opengles
 // jclass OpenGLImageSpecificFactory extends Object
@@ -76,7 +76,7 @@ function OpenGLImageSpecificFactory__s_getInstance_0() {
     return 0;
     return 0;
 }
-function OpenGLImageSpecificFactory__m_setImageFactory_1__pO(%this_v, %p_imageFactory) {
+function OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory(%this_v, %p_imageFactory) {
     %l_imageFactory = "";
     %l_imageFactory = %p_imageFactory;
     OpenGLImageSpecificFactory__uset_imageFactory(%this_v, %l_imageFactory);

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.configuration.feature
 // jclass GameFeatureChoiceGroups extends Object
@@ -97,12 +97,12 @@ function GameFeatureChoiceGroups__m_get_0(%this_v) {
     return 0;
     return 0;
 }
-function GameFeatureChoiceGroups__m_add_2__pSO(%this_v, %p_name, %p_list) {
+function GameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList(%this_v, %p_name, %p_list) {
     %l_name = "";
     %l_list = "";
     %l_name = %p_name;
     %l_list = %p_list;
-    jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(%this_v), %l_name, %l_list);
+    jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(%this_v), %l_name, %l_list);
     if (($jexc != 0)) {
         return 0;
     }

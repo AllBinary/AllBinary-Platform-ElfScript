@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.score
 // jclass HighScoresHelperBase extends Object implements HighScoresHelperBaseInterface
@@ -57,7 +57,7 @@ function HighScoresHelperBase__new_0() {
     return %this_v;
     return 0;
 }
-function HighScoresHelperBase__m_setHighScoresArray_1__pA(%this_v, %p_highScoresArrayP) {
+function HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA(%this_v, %p_highScoresArrayP) {
     %l_highScoresArrayP = "";
     %l_commonStrings = "";
     %l_highScoresArrayP = %p_highScoresArrayP;
@@ -97,7 +97,7 @@ function HighScoresHelperBase__m_isAnyHighScores_0(%this_v) {
     return 0;
     return 0;
 }
-function HighScoresHelperBase__m_setSelectedHighScores_1__pO(%this_v, %p_selectedHighScores) {
+function HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores(%this_v, %p_selectedHighScores) {
     %l_selectedHighScores = "";
     %l_selectedHighScores = %p_selectedHighScores;
     return 0;

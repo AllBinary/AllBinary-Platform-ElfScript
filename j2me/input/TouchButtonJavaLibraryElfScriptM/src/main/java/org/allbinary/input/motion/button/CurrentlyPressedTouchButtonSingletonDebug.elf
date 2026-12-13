@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.button
 // jclass CurrentlyPressedTouchButtonSingletonDebug extends CurrentlyPressedTouchButtonSingleton
@@ -104,7 +104,7 @@ function CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0() {
     return 0;
     return 0;
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO(%this_v, %p_append, %p_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput(%this_v, %p_append, %p_touchButtonInput) {
     %l_append = "";
     %l_touchButtonInput = "";
     %l_stringBuffer = "";
@@ -175,50 +175,50 @@ function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0(%this
     return 0;
     return 0;
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(%this_v, %p_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput(%this_v, %p_touchButtonInput) {
     %l_touchButtonInput = "";
     %l_touchButtonInput = %p_touchButtonInput;
-    jm_appendTouchButtonInput_2__hSO(%this_v, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(%this_v), %l_touchButtonInput);
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(%this_v, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(%this_v), %l_touchButtonInput);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(%this_v, %p_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput(%this_v, %p_touchButtonInput) {
     %l_touchButtonInput = "";
     %l_touchButtonInput = %p_touchButtonInput;
-    jm_appendTouchButtonInput_2__hSO(%this_v, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(%this_v), %l_touchButtonInput);
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(%this_v, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(%this_v), %l_touchButtonInput);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(%this_v, %p_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput(%this_v, %p_touchButtonInput) {
     %l_touchButtonInput = "";
     %l_touchButtonInput = %p_touchButtonInput;
-    jm_appendTouchButtonInput_2__hSO(%this_v, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(%this_v), %l_touchButtonInput);
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(%this_v, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(%this_v), %l_touchButtonInput);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(%this_v, %p_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput(%this_v, %p_touchButtonInput) {
     %l_touchButtonInput = "";
     %l_touchButtonInput = %p_touchButtonInput;
-    jm_appendTouchButtonInput_2__hSO(%this_v, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(%this_v), %l_touchButtonInput);
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(%this_v, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(%this_v), %l_touchButtonInput);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(%this_v, %p_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput(%this_v, %p_touchButtonInput) {
     %l_touchButtonInput = "";
     %l_touchButtonInput = %p_touchButtonInput;
-    jm_appendTouchButtonInput_2__hSO(%this_v, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(%this_v), %l_touchButtonInput);
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(%this_v, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(%this_v), %l_touchButtonInput);
     if (($jexc != 0)) {
         return 0;
     }
@@ -245,11 +245,11 @@ function CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI(%this_v, %p
     return 0;
     return 0;
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(%this_v, %p_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput(%this_v, %p_touchButtonInput) {
     %l_touchButtonInput = "";
     %l_isRemoved = "";
     %l_touchButtonInput = %p_touchButtonInput;
-    %l_isRemoved = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(%this_v, %l_touchButtonInput);
+    %l_isRemoved = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(%this_v, %l_touchButtonInput);
     if (($jexc != 0)) {
         return 0;
     }
@@ -265,10 +265,10 @@ function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(%this_v, %p_t
     return 0;
     return 0;
 }
-function CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(%this_v, %p_touchButtonInput) {
+function CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput(%this_v, %p_touchButtonInput) {
     %l_touchButtonInput = "";
     %l_touchButtonInput = %p_touchButtonInput;
-    CurrentlyPressedTouchButtonSingleton__m_add_1__hO(%this_v, %l_touchButtonInput);
+    CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(%this_v, %l_touchButtonInput);
     if (($jexc != 0)) {
         return 0;
     }

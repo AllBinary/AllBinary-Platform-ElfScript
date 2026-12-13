@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.gesture.observer
 // jclass ResolveCompleteMotionGestureListener extends Object implements CompleteMotionGestureListenerInterface
@@ -49,7 +49,7 @@ function ResolveCompleteMotionGestureListener__init_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
+    jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
     if (($jexc != 0)) {
         return 0;
     }
@@ -67,7 +67,7 @@ function ResolveCompleteMotionGestureListener__new_0() {
     return %this_v;
     return 0;
 }
-function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(%this_v, %p_list) {
+function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_configuration = "";
     %l_commandActionsList = "";
@@ -103,12 +103,12 @@ function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(
         if (($jexc != 0)) {
             break;
         }
-        if (((jm_isMotionGestureArrayEquals_1__hO(%l_association, %l_list) == 1) != 0)) {
+        if (((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(%l_association, %l_list) == 1) != 0)) {
             %l_completeMotionGestureInputEvent = jm_getCommandAction_0(%l_association);
             if (($jexc != 0)) {
                 break;
             }
-            jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), %l_completeMotionGestureInputEvent);
+            jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), %l_completeMotionGestureInputEvent);
             if (($jexc != 0)) {
                 break;
             }

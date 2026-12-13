@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass GameKeyMappingFactory extends Object
@@ -187,7 +187,7 @@ function GameKeyMappingFactory__m_getGameKey_1__pI(%this_v, %p_key) {
     return 0;
     return 0;
 }
-function GameKeyMappingFactory__m_setGameKey_1__pO(%this_v, %p_gameKey) {
+function GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey(%this_v, %p_gameKey) {
     %l_gameKey = "";
     %l_gameKey = %p_gameKey;
     jr_aset(GameKeyMappingFactory__uget_intKeyToGameKey(%this_v), jm_getId_0(%l_gameKey), %l_gameKey);

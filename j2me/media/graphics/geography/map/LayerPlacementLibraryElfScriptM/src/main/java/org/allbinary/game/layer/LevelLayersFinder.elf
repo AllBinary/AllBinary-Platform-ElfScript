@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass LevelLayersFinder extends Object
@@ -72,7 +72,7 @@ function LevelLayersFinder__s_getInstance_0() {
     return 0;
     return 0;
 }
-function LevelLayersFinder__m_get_1__pO(%this_v, %p_hashtable) {
+function LevelLayersFinder__m_get_1__pO__xABHashtable(%this_v, %p_hashtable) {
     %l_hashtable = "";
     %l_smallIntegerSingletonFactory = "";
     %l_list = "";
@@ -96,12 +96,12 @@ function LevelLayersFinder__m_get_1__pO(%this_v, %p_hashtable) {
     %l_layerHashtableCanBeNull = 0;
     %l_integerCanBeNull = 0;
     %l_cachedIntegerCanBeNull = 0;
-    while ((jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(%this_v), %l_enumeration) != 0)) {
-        %l_layerHashtableCanBeNull = jm_get_1__hO(%l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(%this_v), %l_enumeration));
+    while ((jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(%this_v), %l_enumeration) != 0)) {
+        %l_layerHashtableCanBeNull = jm_get_1__hO__xAny(%l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(%this_v), %l_enumeration));
         if (($jexc != 0)) {
             break;
         }
-        %l_integerCanBeNull = jm_get_1__hO(%l_layerHashtableCanBeNull, Layer__sget_ID());
+        %l_integerCanBeNull = jm_get_1__hO__xAny(%l_layerHashtableCanBeNull, Layer__sget_ID());
         if (($jexc != 0)) {
             break;
         }
@@ -109,8 +109,8 @@ function LevelLayersFinder__m_get_1__pO(%this_v, %p_hashtable) {
         if (($jexc != 0)) {
             break;
         }
-        if (((!(jm_contains_1__hO(%l_list, %l_cachedIntegerCanBeNull) != 0)) != 0)) {
-            jm_add_1__hO(%l_list, %l_cachedIntegerCanBeNull);
+        if (((!(jm_contains_1__hO__xInteger(%l_list, %l_cachedIntegerCanBeNull) != 0)) != 0)) {
+            jm_add_1__hO__xInteger(%l_list, %l_cachedIntegerCanBeNull);
             if (($jexc != 0)) {
                 break;
             }

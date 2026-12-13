@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.special
 // jclass CollidableDestroyableDamageableLayer extends CollidableCompositeLayer implements DestroyableInterface DamageableInterface PickupCompositeInterface SpecialGameInputInterface
@@ -150,10 +150,10 @@ function CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(%this_v
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_paint_1__pO(%this_v, %p_graphics) {
+function CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
-    CollidableCompositeLayer__m_paint_1__hO(%this_v, %l_graphics);
+    CollidableCompositeLayer__m_paint_1__hO__xGraphics(%this_v, %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -195,14 +195,14 @@ function CollidableDestroyableDamageableLayer__m_getGroupInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA(%this_v, %p_teamInterface) {
+function CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA(%this_v, %p_teamInterface) {
     %l_teamInterface = "";
     %l_teamInterface = %p_teamInterface;
     CollidableDestroyableDamageableLayer__uset_groupInterface(%this_v, %l_teamInterface);
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO(%this_v, %p_allBinaryGameLayerManager) {
+function CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(%this_v, %p_allBinaryGameLayerManager) {
     %l_allBinaryGameLayerManager = "";
     %l_allBinaryGameLayerManager = %p_allBinaryGameLayerManager;
     CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP(%this_v, %l_allBinaryGameLayerManager);
@@ -271,7 +271,7 @@ function CollidableDestroyableDamageableLayer__m_strafeRight_0(%this_v) {
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_fire_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
@@ -279,7 +279,7 @@ function CollidableDestroyableDamageableLayer__m_fire_2__pOO(%this_v, %p_layerMa
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_special1_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
@@ -287,7 +287,7 @@ function CollidableDestroyableDamageableLayer__m_special1_2__pOO(%this_v, %p_lay
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_special2_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
@@ -295,7 +295,7 @@ function CollidableDestroyableDamageableLayer__m_special2_2__pOO(%this_v, %p_lay
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_special3_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
@@ -303,7 +303,7 @@ function CollidableDestroyableDamageableLayer__m_special3_2__pOO(%this_v, %p_lay
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_special4_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
@@ -311,7 +311,7 @@ function CollidableDestroyableDamageableLayer__m_special4_2__pOO(%this_v, %p_lay
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_special5_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
@@ -343,7 +343,7 @@ function CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI(%this_v, %p_xA
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI(%this_v, %p_layerManager, %p_gameKeyEvent, %p_xAnalogValue) {
+function CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(%this_v, %p_layerManager, %p_gameKeyEvent, %p_xAnalogValue) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_xAnalogValue = "";
@@ -353,7 +353,7 @@ function CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI(%this_v, %
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI(%this_v, %p_layerManager, %p_gameKeyEvent, %p_xAnalogValue) {
+function CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(%this_v, %p_layerManager, %p_gameKeyEvent, %p_xAnalogValue) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_xAnalogValue = "";
@@ -363,7 +363,7 @@ function CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI(%this_v, %p
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO(%this_v, %p_destroyedEvent) {
+function CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent(%this_v, %p_destroyedEvent) {
     %l_destroyedEvent = "";
     %l_destroyedEvent = %p_destroyedEvent;
     return 0;
@@ -374,20 +374,20 @@ function CollidableDestroyableDamageableLayer__m_getPickupBehavior_0(%this_v) {
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO(%this_v, %p_pickupBehavior) {
+function CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior(%this_v, %p_pickupBehavior) {
     %l_pickupBehavior = "";
     %l_pickupBehavior = %p_pickupBehavior;
     CollidableDestroyableDamageableLayer__uset_pickupBehavior(%this_v, %l_pickupBehavior);
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_addPart_1__pO(%this_v, %p_pickedUpLayerInterfaceFactoryInterface) {
+function CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface(%this_v, %p_pickedUpLayerInterfaceFactoryInterface) {
     %l_pickedUpLayerInterfaceFactoryInterface = "";
     %l_pickedUpLayerInterfaceFactoryInterface = %p_pickedUpLayerInterfaceFactoryInterface;
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(%this_v, %p_partInterfaceArray) {
+function CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA(%this_v, %p_partInterfaceArray) {
     %l_partInterfaceArray = "";
     %l_partInterfaceArray = %p_partInterfaceArray;
     CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(%this_v, %l_partInterfaceArray);
@@ -399,14 +399,14 @@ function CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(%this_v
     return 0;
     return 0;
 }
-function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(%this_v, %p_stringBuffer) {
+function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker(%this_v, %p_stringBuffer) {
     %l_stringBuffer = "";
     %l_commonSeps = "";
     %l_positionStrings = "";
     %l_groupInterfaceArray = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N81261 = "";
+    %jfirst_N82082 = "";
     %l_pickupBehavior = "";
     %l_stringBuffer = %p_stringBuffer;
     %l_commonSeps = CommonSeps__s_getInstance_0();
@@ -417,7 +417,7 @@ function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(%this_v, %
     if (($jexc != 0)) {
         return 0;
     }
-    CollidableCompositeLayer__m_toStringAppend_1__hO(%this_v, %l_stringBuffer);
+    CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(%this_v, %l_stringBuffer);
     if (($jexc != 0)) {
         return 0;
     }
@@ -431,12 +431,12 @@ function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(%this_v, %
     }
     %l_size = jr_alen(%l_groupInterfaceArray);
     %l_index = 0;
-    %jfirst_N81261 = 1;
+    %jfirst_N82082 = 1;
     while (1) {
-        if ((!(%jfirst_N81261 != 0))) {
+        if ((!(%jfirst_N82082 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N81261 = 0;
+        %jfirst_N82082 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -523,7 +523,7 @@ function CollidableDestroyableDamageableLayer__m_toString_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_toStringAppend_1__hO(%this_v, %l_stringBuffer);
+    jm_toStringAppend_1__hO__xStringMaker(%this_v, %l_stringBuffer);
     if (($jexc != 0)) {
         return 0;
     }

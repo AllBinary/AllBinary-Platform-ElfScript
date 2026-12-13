@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.tracking
 // jclass TrackingEvent extends AllBinaryEventObject
@@ -43,7 +43,7 @@ function TrackingEvent__init_1(%this_v, %p_allBinaryLayerInterface) {
     }
     TrackingEvent__initFields(%this_v);
     if (((%l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0()) != 0)) {
-        jm_setLayerInterface_1__hO(%this_v, %l_allBinaryLayerInterface);
+        jm_setLayerInterface_1__hO__xAllBinaryLayer(%this_v, %l_allBinaryLayerInterface);
         if (($jexc != 0)) {
             return 0;
         }
@@ -62,10 +62,10 @@ function TrackingEvent__new_1(%p_allBinaryLayerInterface) {
     return %this_v;
     return 0;
 }
-function TrackingEvent__m_init_1__pO(%this_v, %p_anyType) {
+function TrackingEvent__m_init_1__pO__xAny(%this_v, %p_anyType) {
     %l_anyType = "";
     %l_anyType = %p_anyType;
-    jm_setSource_1__hO(%this_v, %l_anyType);
+    jm_setSource_1__hO__xAny(%this_v, %l_anyType);
     if (($jexc != 0)) {
         return 0;
     }
@@ -77,14 +77,14 @@ function TrackingEvent__m_getLayerInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function TrackingEvent__m_setLayerInterface_1__pO(%this_v, %p_layerInterface) {
+function TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(%this_v, %p_layerInterface) {
     %l_layerInterface = "";
     %l_layerInterface = %p_layerInterface;
     TrackingEvent__uset_layerInterface(%this_v, %l_layerInterface);
     return 0;
     return 0;
 }
-function TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(%this_v, %p_layerInterface) {
+function TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(%this_v, %p_layerInterface) {
     %l_layerInterface = "";
     %l_layerInterface = %p_layerInterface;
     TrackingEvent__uset_layerInterface(%this_v, %l_layerInterface);

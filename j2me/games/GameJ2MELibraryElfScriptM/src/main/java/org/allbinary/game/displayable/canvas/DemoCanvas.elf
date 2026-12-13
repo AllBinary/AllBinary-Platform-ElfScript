@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass DemoCanvas extends RunnableCanvas implements GameCanvasRunnableInterface MenuListener DisplayChangeEventListener DemoPaintableInterface
@@ -190,7 +190,7 @@ function DemoCanvas__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    DemoCanvas__uset_lastKeyNotMapped(%this_v, ((-1)));
+    DemoCanvas__uset_lastKeyNotMapped(%this_v, (-1));
     if (($jexc != 0)) {
         return 0;
     }
@@ -241,7 +241,7 @@ function DemoCanvas__init_7(%this_v, %p_abeClientInformation, %p_commandListener
     }
     DemoCanvas__uset_overlayPaintable(%this_v, %l_overlayPaintable);
     DemoCanvas__uset_highScoresFactoryInterface(%this_v, %l_highScoresFactoryInterface);
-    jm_setDefaultPaintableInterface_1__hO(%this_v, %l_paintable);
+    jm_setDefaultPaintableInterface_1__hO__xPaintable(%this_v, %l_paintable);
     if (($jexc != 0)) {
         return 0;
     }
@@ -283,7 +283,7 @@ function DemoCanvas__new_7(%p_abeClientInformation, %p_commandListener, %p_highS
     return %this_v;
     return 0;
 }
-function DemoCanvas__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);
@@ -293,7 +293,7 @@ function DemoCanvas__m_onEvent_1__pO(%this_v, %p_eventObject) {
     return 0;
     return 0;
 }
-function DemoCanvas__m_onDisplayChangeEvent_1__pO(%this_v, %p_displayChangeEvent) {
+function DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(%this_v, %p_displayChangeEvent) {
     %l_displayChangeEvent = "";
     %l_scrollSelectionForm = "";
     %l_formType = "";
@@ -318,7 +318,7 @@ function DemoCanvas__m_onDisplayChangeEvent_1__pO(%this_v, %p_displayChangeEvent
             if (($jexc != 0)) {
                 break;
             }
-            jm_init_2__hOO(%l_scrollSelectionForm, %l_rectangle, %l_formType);
+            jm_init_2__hOO__xRectangle_FormType(%l_scrollSelectionForm, %l_rectangle, %l_formType);
             if (($jexc != 0)) {
                 break;
             }
@@ -329,7 +329,7 @@ function DemoCanvas__m_onDisplayChangeEvent_1__pO(%this_v, %p_displayChangeEvent
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(DemoCanvas__uget_logUtil(%this_v), jgetf_EXCEPTION(DemoCanvas__uget_commonStrings(%this_v)), %this_v, jgetf_ON_DISPLAY_CHANGE_EVENT(DemoCanvas__uget_canvasStrings(%this_v)), %l_e);
@@ -345,7 +345,7 @@ function DemoCanvas__m_onDisplayChangeEvent_1__pO(%this_v, %p_displayChangeEvent
 }
 function DemoCanvas__m_getCustomCommands_0(%this_v) {
     %l_gameCommandsFactory = "";
-    %jtmp_1 = "";
+    %jtmp_N106500 = "";
     %l_commandArray = "";
     %l_commandList = "";
     %l_inApplicationPurchaseFactory = "";
@@ -357,12 +357,12 @@ function DemoCanvas__m_getCustomCommands_0(%this_v) {
         return 0;
     }
     if ((J2MEUtil__s_isHTML_0() != 0)) {
-        %jtmp_1 = jr_newArray(4);
-        jr_aset(%jtmp_1, 0, jgetf_START_COMMAND(%l_gameCommandsFactory));
-        jr_aset(%jtmp_1, 1, jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()));
-        jr_aset(%jtmp_1, 2, GameInputMappingCanvas__sget_DISPLAY());
-        jr_aset(%jtmp_1, 3, jgetf_DISPLAY_ABOUT(%l_gameCommandsFactory));
-        %l_commandArray = %jtmp_1;
+        %jtmp_N106500 = jr_newArray(4);
+        jr_aset(%jtmp_N106500, 0, jgetf_START_COMMAND(%l_gameCommandsFactory));
+        jr_aset(%jtmp_N106500, 1, jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()));
+        jr_aset(%jtmp_N106500, 2, GameInputMappingCanvas__sget_DISPLAY());
+        jr_aset(%jtmp_N106500, 3, jgetf_DISPLAY_ABOUT(%l_gameCommandsFactory));
+        %l_commandArray = %jtmp_N106500;
         if (($jexc != 0)) {
             return 0;
         }
@@ -385,7 +385,7 @@ function DemoCanvas__m_getCustomCommands_0(%this_v) {
             if (($jexc != 0)) {
                 return 0;
             }
-            if (((((jm_size_0(%l_list) > 0) != 0) && ((!(jm_isPurchased_1__hO(%l_inApplicationPurchaseFactory, jm_get_1__hI(%l_list, 0)) != 0)) != 0)) != 0)) {
+            if (((((jm_size_0(%l_list) > 0) != 0) && ((!(jm_isPurchased_1__hO__xLockableFeature(%l_inApplicationPurchaseFactory, jm_get_1__hI(%l_list, 0)) != 0)) != 0)) != 0)) {
                 jm_add_1__hU(%l_commandList, jgetf_BUY_COMMAND(%l_gameCommandsFactory));
                 if (($jexc != 0)) {
                     return 0;
@@ -422,7 +422,7 @@ function DemoCanvas__m_getCustomCommands_0(%this_v) {
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
         }
@@ -442,12 +442,12 @@ function DemoCanvas__m_getCustomCommands_0(%this_v) {
     return 0;
     return 0;
 }
-function DemoCanvas__m_initCommands_1__pO(%this_v, %p_cmdListener) {
+function DemoCanvas__m_initCommands_1__pO__xCommandListener(%this_v, %p_cmdListener) {
     %l_cmdListener = "";
     %l_commandArray = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N106225 = "";
+    %jfirst_N106765 = "";
     %l_cmdListener = %p_cmdListener;
     jm_removeAllCommands_0(%this_v);
     if (($jexc != 0)) {
@@ -459,16 +459,16 @@ function DemoCanvas__m_initCommands_1__pO(%this_v, %p_cmdListener) {
     }
     %l_size = jr_alen(%l_commandArray);
     %l_index = 0;
-    %jfirst_N106225 = 1;
+    %jfirst_N106765 = 1;
     while (1) {
-        if ((!(%jfirst_N106225 != 0))) {
+        if ((!(%jfirst_N106765 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N106225 = 0;
+        %jfirst_N106765 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
-        jm_addCommand_1__hO(%this_v, jr_aget(%l_commandArray, %l_index));
+        jm_addCommand_1__hO__xCommand(%this_v, jr_aget(%l_commandArray, %l_index));
         if (($jexc != 0)) {
             break;
         }
@@ -480,7 +480,7 @@ function DemoCanvas__m_initCommands_1__pO(%this_v, %p_cmdListener) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setCommandListener_1__hO(%this_v, %l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(%this_v, %l_cmdListener);
     if (($jexc != 0)) {
         return 0;
     }
@@ -499,7 +499,7 @@ function DemoCanvas__m_mediaInit_0(%this_v) {
     return 0;
     return 0;
 }
-function DemoCanvas__m_itemStateChanged_1__pO(%this_v, %p_item) {
+function DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem(%this_v, %p_item) {
     %l_item = "";
     %l_item = %p_item;
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(%this_v)), %this_v);
@@ -545,7 +545,7 @@ function DemoCanvas__m_initMenu_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setMenuForm_1__hO(%this_v, %l_scrollSelectionForm);
+    jm_setMenuForm_1__hO__xScrollSelectionForm(%this_v, %l_scrollSelectionForm);
     if (($jexc != 0)) {
         return 0;
     }
@@ -557,12 +557,12 @@ function DemoCanvas__m_initMenu_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_init_2__hOO(%l_scrollSelectionForm, %l_rectangle2, %l_formType2);
+    jm_init_2__hOO__xRectangle_FormType(%l_scrollSelectionForm, %l_rectangle2, %l_formType2);
     if (($jexc != 0)) {
         return 0;
     }
     if (((jm_getMenuForm_0(%this_v) != ScrollSelectionFormNoneFactory__s_getInstance_0()) != 0)) {
-        jm_setMenuInputProcessor_1__hO(%this_v, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), %this_v, jm_getMenuForm_0(%this_v)));
+        jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor(%this_v, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), %this_v, jm_getMenuForm_0(%this_v)));
         if (($jexc != 0)) {
             return 0;
         }
@@ -689,7 +689,7 @@ function DemoCanvas__m_addGameKeyEvent_2__pIZ(%this_v, %p_keyCode, %p_repeated) 
             if (($jexc != 0)) {
                 break;
             }
-            jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), %l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), %l_gameKeyEvent);
             if (($jexc != 0)) {
                 break;
             }
@@ -704,7 +704,7 @@ function DemoCanvas__m_addGameKeyEvent_2__pIZ(%this_v, %p_keyCode, %p_repeated) 
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(DemoCanvas__uget_logUtil(%this_v), jr_str(jr_lit("jls_4b5a67fa7649aa92")), %this_v, jgetf_ADD_KEY_EVENT(DemoCanvas__uget_gameInputStrings(%this_v)), %l_e);
@@ -736,7 +736,7 @@ function DemoCanvas__m_removeGameKeyEvent_2__pIZ(%this_v, %p_keyCode, %p_repeate
             if (($jexc != 0)) {
                 break;
             }
-            jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), %l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), %l_gameKeyEvent);
             if (($jexc != 0)) {
                 break;
             }
@@ -748,7 +748,7 @@ function DemoCanvas__m_removeGameKeyEvent_2__pIZ(%this_v, %p_keyCode, %p_repeate
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(DemoCanvas__uget_logUtil(%this_v), jr_str(jr_lit("jls_4b5a67fa7649aa92")), %this_v, jgetf_REMOVE_KEY_EVENT(DemoCanvas__uget_gameInputStrings(%this_v)), %l_e);
@@ -817,7 +817,7 @@ function DemoCanvas__m_isGameOver_0(%this_v) {
     return 0;
     return 0;
 }
-function DemoCanvas__m_setLoadStateHashtable_1__pO(%this_v, %p_hashtable) {
+function DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(%this_v, %p_hashtable) {
     %l_hashtable = "";
     %l_hashtable = %p_hashtable;
     jm_putF_3__hSOS(DemoCanvas__uget_logUtil(%this_v), jr_str(jr_lit("jls_df99f27a4cd8c76a")), %this_v, jr_str(jr_lit("jls_e48f269ad7358895")));
@@ -851,48 +851,48 @@ function DemoCanvas__m_setHighScoreSubmitted_1__pZ(%this_v, %p_isNotUsed) {
     return 0;
     return 0;
 }
-function DemoCanvas__m_paint_1__pO(%this_v, %p_graphics) {
+function DemoCanvas__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
-    jm_paint_1__hO(DemoCanvas__uget_paintableInterface(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paintXY_3__hOII(DemoCanvas__uget_paintedSpecialAnimationInterface(%this_v), %l_graphics, 0, 0);
+    jm_paintXY_3__hOII__xGraphics_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(%this_v), %l_graphics, 0, 0);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(DemoCanvas__uget_highScoresPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(DemoCanvas__uget_highScoresPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(DemoCanvas__uget_overlayPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(DemoCanvas__uget_overlayPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(DemoCanvas__uget_fullscreenPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(DemoCanvas__uget_fullscreenPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(DemoCanvas__uget_progressPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(DemoCanvas__uget_progressPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function DemoCanvas__m_paintThreed_1__pO(%this_v, %p_graphics) {
+function DemoCanvas__m_paintThreed_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
-    jm_paintThreed_1__hO(DemoCanvas__uget_paintableInterface(%this_v), %l_graphics);
+    jm_paintThreed_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paintThreedXYZ_4__hOIII(DemoCanvas__uget_paintedSpecialAnimationInterface(%this_v), %l_graphics, 0, 0, 0);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(%this_v), %l_graphics, 0, 0, 0);
     if (($jexc != 0)) {
         return 0;
     }
@@ -924,7 +924,7 @@ function DemoCanvas__m_demoStateChange_0(%this_v) {
             if (((%l_highScores == NullHighScoresSingletonFactory__s_getInstance_0()) != 0)) {
                 %l_newState = 0;
             } else {
-                jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(%this_v), %l_highScores);
+                jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(%this_v), %l_highScores);
                 if (($jexc != 0)) {
                     return 0;
                 }
@@ -1062,11 +1062,11 @@ function DemoCanvas__m_create_0(%this_v) {
 function DemoCanvas__m_start_0(%this_v) {
     %l_gameCanvas = "";
     %l_gameCanvas = DemoCanvas__uget_gameCanvas(%this_v);
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_08db6608c310a9f8"))), jm_toString_1__hO(DemoCanvas__uget_stringUtil(%this_v), %l_gameCanvas))), %this_v, jgetf_START(DemoCanvas__uget_commonStrings(%this_v)));
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_08db6608c310a9f8"))), jm_toString_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_stringUtil(%this_v), %l_gameCanvas))), %this_v, jgetf_START(DemoCanvas__uget_commonStrings(%this_v)));
     if (($jexc != 0)) {
         return 0;
     }
-    DemoCanvas__uset_canvasThread(%this_v, jm_getInstanceGameCanvasRunnable_1__hO(DemoCanvas__uget_threadFactoryUtil(%this_v), %l_gameCanvas));
+    DemoCanvas__uset_canvasThread(%this_v, jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_threadFactoryUtil(%this_v), %l_gameCanvas));
     if (($jexc != 0)) {
         return 0;
     }
@@ -1177,11 +1177,11 @@ function DemoCanvas__m_process_0(%this_v) {
                 if (($jexc != 0)) {
                     return 0;
                 }
-                jm_setThread_1__hO(DemoCanvas__uget_demoGameRunnable(%this_v), %l_thread);
+                jm_setThread_1__hO__xThread(DemoCanvas__uget_demoGameRunnable(%this_v), %l_thread);
                 if (($jexc != 0)) {
                     return 0;
                 }
-                jm_start_1__hO(DemoCanvas__uget_threadFactoryUtil(%this_v), %l_thread);
+                jm_start_1__hO__xThread(DemoCanvas__uget_threadFactoryUtil(%this_v), %l_thread);
                 if (($jexc != 0)) {
                     return 0;
                 }
@@ -1375,7 +1375,7 @@ function DemoCanvas__m_run_0(%this_v) {
             if (($jexc != 0)) {
                 break;
             }
-            jm_setRunnable_1__hO(%l_currentDisplayableFactory, %l_demoGameRunnable);
+            jm_setRunnable_1__hO__xDemoGameRunnable(%l_currentDisplayableFactory, %l_demoGameRunnable);
             if (($jexc != 0)) {
                 break;
             }
@@ -1397,7 +1397,7 @@ function DemoCanvas__m_run_0(%this_v) {
             if (($jexc != 0)) {
                 break;
             }
-            jm_setRunnable_1__hO(%l_currentDisplayableFactory, %l_demoGameRunnable);
+            jm_setRunnable_1__hO__xDemoGameRunnable(%l_currentDisplayableFactory, %l_demoGameRunnable);
             if (($jexc != 0)) {
                 break;
             }
@@ -1406,23 +1406,14 @@ function DemoCanvas__m_run_0(%this_v) {
                 break;
             }
         } else {
-            while ((jm_isRunning_0(%this_v) != 0)) {
-                jm_run3_0(%this_v);
-                if (($jexc != 0)) {
-                    break;
-                }
-            }
-            if (($jexc != 0)) {
-                break;
-            }
-            jm_end_0(%this_v);
+            jm_runCanvasLoop_0(%this_v);
             if (($jexc != 0)) {
                 break;
             }
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(DemoCanvas__uget_logUtil(%this_v), jgetf_EXCEPTION(DemoCanvas__uget_commonStrings(%this_v)), %this_v, jgetf_RUN(DemoCanvas__uget_commonStrings(%this_v)), %l_e);
@@ -1434,6 +1425,23 @@ function DemoCanvas__m_run_0(%this_v) {
         return 0;
     }
     jm_putF_3__hSOS(DemoCanvas__uget_logUtil(%this_v), jgetf_END_RUNNABLE(DemoCanvas__uget_commonStrings(%this_v)), %this_v, jgetf_RUN(DemoCanvas__uget_commonStrings(%this_v)));
+    if (($jexc != 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+}
+function DemoCanvas__m_runCanvasLoop_0(%this_v) {
+    while ((jm_isRunning_0(%this_v) != 0)) {
+        jm_run3_0(%this_v);
+        if (($jexc != 0)) {
+            break;
+        }
+    }
+    if (($jexc != 0)) {
+        return 0;
+    }
+    jm_end_0(%this_v);
     if (($jexc != 0)) {
         return 0;
     }
@@ -1495,7 +1503,7 @@ function DemoCanvas__m_setRunning_1__pZ(%this_v, %p_running) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOUU(DemoCanvas__uget_logUtil(%this_v), jgetf_EXCEPTION(DemoCanvas__uget_commonStrings(%this_v)), %this_v, DemoCanvas__uget_SET_RUNNING(%this_v), %l_e);
@@ -1553,7 +1561,7 @@ function DemoCanvas__m_end_0(%this_v) {
     return 0;
     return 0;
 }
-function DemoCanvas__m_setGameState_1__pO(%this_v, %p_gameState) {
+function DemoCanvas__m_setGameState_1__pO__xGameState(%this_v, %p_gameState) {
     %l_gameState = "";
     %l_gameState = %p_gameState;
     return 0;
@@ -1607,7 +1615,7 @@ function DemoCanvas__m_getRealHighScoresPaintable_0(%this_v) {
     return 0;
     return 0;
 }
-function DemoCanvas__m_setSpecialAnimationInterface_1__pO(%this_v, %p_specialAnimationInterface) {
+function DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation(%this_v, %p_specialAnimationInterface) {
     %l_specialAnimationInterface = "";
     %l_specialAnimationInterface = %p_specialAnimationInterface;
     jm_setFrame_1__hI(%l_specialAnimationInterface, 0);
@@ -1623,7 +1631,7 @@ function DemoCanvas__m_getSpecialAnimationInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function DemoCanvas__m_setPaintableInterface_1__pO(%this_v, %p_paintableInterface) {
+function DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface(%this_v, %p_paintableInterface) {
     %l_paintableInterface = "";
     %l_paintableInterface = %p_paintableInterface;
     DemoCanvas__uset_paintableInterface(%this_v, %l_paintableInterface);
@@ -1635,7 +1643,7 @@ function DemoCanvas__m_getPaintableInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function DemoCanvas__m_setDefaultPaintableInterface_1__pO(%this_v, %p_defaultPaintableInterface) {
+function DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable(%this_v, %p_defaultPaintableInterface) {
     %l_defaultPaintableInterface = "";
     %l_defaultPaintableInterface = %p_defaultPaintableInterface;
     DemoCanvas__uset_defaultPaintableInterface(%this_v, %l_defaultPaintableInterface);
@@ -1652,7 +1660,7 @@ function DemoCanvas__m_getHighScoresFactoryInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function DemoCanvas__m_setMenuInputProcessor_1__pO(%this_v, %p_menuInputProcessor) {
+function DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(%this_v, %p_menuInputProcessor) {
     %l_menuInputProcessor = "";
     %l_menuInputProcessor = %p_menuInputProcessor;
     DemoCanvas__uset_menuInputProcessor(%this_v, %l_menuInputProcessor);
@@ -1669,7 +1677,7 @@ function DemoCanvas__m_getMenuForm_0(%this_v) {
     return 0;
     return 0;
 }
-function DemoCanvas__m_setMenuForm_1__pO(%this_v, %p_menuForm) {
+function DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(%this_v, %p_menuForm) {
     %l_menuForm = "";
     %l_menuForm = %p_menuForm;
     DemoCanvas__uset_menuForm(%this_v, %l_menuForm);
@@ -1686,7 +1694,7 @@ function DemoCanvas__m_getOverlayPaintable_0(%this_v) {
     return 0;
     return 0;
 }
-function DemoCanvas__m_setBasicGameDemoPaintable_1__pO(%this_v, %p_basicGameDemoPaintable) {
+function DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable(%this_v, %p_basicGameDemoPaintable) {
     %l_basicGameDemoPaintable = "";
     %l_basicGameDemoPaintable = %p_basicGameDemoPaintable;
     DemoCanvas__uset_basicGameDemoPaintable(%this_v, %l_basicGameDemoPaintable);

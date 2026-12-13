@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation
 // jclass NullAnimationFactory extends Object implements AnimationInterfaceFactoryInterface ProceduralAnimationInterfaceFactoryInterface
@@ -97,14 +97,14 @@ function NullAnimationFactory__m_getInstance_1__pI(%this_v, %p_instanceId) {
     return 0;
     return 0;
 }
-function NullAnimationFactory__m_getInstanceAnimation_1__pO(%this_v, %p_animationInterface) {
+function NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(%this_v, %p_animationInterface) {
     %l_animationInterface = "";
     %l_animationInterface = %p_animationInterface;
     return NullAnimationFactory__uget_NULL_ANIMATION(%this_v);
     return 0;
     return 0;
 }
-function NullAnimationFactory__m_setInitialScale_1__pO(%this_v, %p_scaleProperties) {
+function NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(%this_v, %p_scaleProperties) {
     %l_scaleProperties = "";
     %l_scaleProperties = %p_scaleProperties;
     return 0;
@@ -136,7 +136,7 @@ function NullAnimationFactory_1__new_1(%p_jouter) {
     return %this_v;
     return 0;
 }
-function NullAnimationFactory_1__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
+function NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int(%this_v, %p_graphics, %p_x, %p_y) {
     %l_graphics = "";
     %l_x = "";
     %l_y = "";

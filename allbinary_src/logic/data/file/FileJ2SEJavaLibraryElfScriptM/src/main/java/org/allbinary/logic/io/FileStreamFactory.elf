@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.io
 // jclass FileStreamFactory extends Object
@@ -85,11 +85,11 @@ function FileStreamFactory__m_getFileInputStreamInstance_2__pSS(%this_v, %p_path
     if (($jexc != 0)) {
         return 0;
     }
-    %l_file = AbFile__s_createAbFileFromAbPath_1__hO(%l_FILEABPATH);
+    %l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(%l_FILEABPATH);
     if (($jexc != 0)) {
         return 0;
     }
-    return AbFileInputStream__s_createFromAbFile_1__hO(%l_file);
+    return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(%l_file);
     return 0;
     return 0;
 }
@@ -104,7 +104,7 @@ function FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(%this_v, %p_pat
     if (($jexc != 0)) {
         return 0;
     }
-    %l_file = AbFile__s_createAbFileFromAbPath_1__hO(%l_FILEABPATH);
+    %l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(%l_FILEABPATH);
     if (($jexc != 0)) {
         return 0;
     }
@@ -118,7 +118,7 @@ function FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(%this_v, %p_pat
             return 0;
         }
     }
-    return AbFileOutputStream__s_createFromAbFile_1__hO(%l_file);
+    return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(%l_file);
     return 0;
     return 0;
 }
@@ -133,7 +133,7 @@ function FileStreamFactory__m_delete_2__pSS(%this_v, %p_path, %p_fileName) {
     if (($jexc != 0)) {
         return 0;
     }
-    %l_file = AbFile__s_createAbFileFromAbPath_1__hO(%l_FILEABPATH);
+    %l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(%l_FILEABPATH);
     if (($jexc != 0)) {
         return 0;
     }

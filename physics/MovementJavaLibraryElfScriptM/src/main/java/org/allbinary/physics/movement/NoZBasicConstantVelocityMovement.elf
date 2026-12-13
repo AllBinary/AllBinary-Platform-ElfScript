@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.physics.movement
 // jclass NoZBasicConstantVelocityMovement extends Movement implements VelocityInterfaceCompositeInterface
@@ -48,7 +48,7 @@ function NoZBasicConstantVelocityMovement__init_2(%this_v, %p_basicDecimal, %p_v
         return 0;
     }
     NoZBasicConstantVelocityMovement__initFields(%this_v);
-    jm_setSpeedBasicDecimal_1__hO(%this_v, %l_basicDecimal);
+    jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(%this_v, %l_basicDecimal);
     if (($jexc != 0)) {
         return 0;
     }
@@ -67,7 +67,7 @@ function NoZBasicConstantVelocityMovement__new_2(%p_basicDecimal, %p_velocityPro
     return %this_v;
     return 0;
 }
-function NoZBasicConstantVelocityMovement__m_init_3__pOII(%this_v, %p_speedBasicDecimal, %p_angle, %p_otherAngle) {
+function NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(%this_v, %p_speedBasicDecimal, %p_angle, %p_otherAngle) {
     %l_speedBasicDecimal = "";
     %l_angle = "";
     %l_otherAngle = "";
@@ -87,7 +87,7 @@ function NoZBasicConstantVelocityMovement__m_init_3__pOII(%this_v, %p_speedBasic
     return 0;
     return 0;
 }
-function NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(%this_v, %p_layer, %p_radius, %p_angle, %p_otherAngle) {
+function NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(%this_v, %p_layer, %p_radius, %p_angle, %p_otherAngle) {
     %l_layer = "";
     %l_radius = "";
     %l_angle = "";
@@ -118,7 +118,7 @@ function NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(%this_v,
     return 0;
     return 0;
 }
-function NoZBasicConstantVelocityMovement__m_process_1__pO(%this_v, %p_layer) {
+function NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(%this_v, %p_layer) {
     %l_layer = "";
     %l_layer = %p_layer;
     jm_moveDXYZ_3__hIII(%l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(%this_v))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(%this_v))), 0);
@@ -146,14 +146,14 @@ function NoZBasicConstantVelocityMovement__m_getVelocityProperties_0(%this_v) {
     return 0;
     return 0;
 }
-function NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO(%this_v, %p_velocityProperties) {
+function NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties(%this_v, %p_velocityProperties) {
     %l_velocityProperties = "";
     %l_velocityProperties = %p_velocityProperties;
     NoZBasicConstantVelocityMovement__uset_velocityProperties(%this_v, %l_velocityProperties);
     return 0;
     return 0;
 }
-function NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(%this_v, %p_speedBasicDecimal) {
+function NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal(%this_v, %p_speedBasicDecimal) {
     %l_speedBasicDecimal = "";
     %l_speedBasicDecimal = %p_speedBasicDecimal;
     NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(%this_v, %l_speedBasicDecimal);

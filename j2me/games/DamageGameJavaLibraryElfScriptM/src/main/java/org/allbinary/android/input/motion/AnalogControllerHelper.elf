@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.android.input.motion
 // jclass AnalogControllerHelper extends Object
@@ -73,7 +73,7 @@ function AnalogControllerHelper__new_1(%p_reduceTimeFactor) {
     return %this_v;
     return 0;
 }
-function AnalogControllerHelper__m_right_2__pOI(%this_v, %p_collidableDestroyableDamageableLayer, %p_xAnalogValue) {
+function AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int(%this_v, %p_collidableDestroyableDamageableLayer, %p_xAnalogValue) {
     %l_collidableDestroyableDamageableLayer = "";
     %l_xAnalogValue = "";
     %l_collidableDestroyableDamageableLayer = %p_collidableDestroyableDamageableLayer;
@@ -88,7 +88,7 @@ function AnalogControllerHelper__m_right_2__pOI(%this_v, %p_collidableDestroyabl
     return 0;
     return 0;
 }
-function AnalogControllerHelper__m_left_2__pOI(%this_v, %p_collidableDestroyableDamageableLayer, %p_xAnalogValue) {
+function AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int(%this_v, %p_collidableDestroyableDamageableLayer, %p_xAnalogValue) {
     %l_collidableDestroyableDamageableLayer = "";
     %l_xAnalogValue = "";
     %l_collidableDestroyableDamageableLayer = %p_collidableDestroyableDamageableLayer;
@@ -103,7 +103,7 @@ function AnalogControllerHelper__m_left_2__pOI(%this_v, %p_collidableDestroyable
     return 0;
     return 0;
 }
-function AnalogControllerHelper__m_up_2__pOI(%this_v, %p_collidableDestroyableDamageableLayer, %p_xAnalogValue) {
+function AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int(%this_v, %p_collidableDestroyableDamageableLayer, %p_xAnalogValue) {
     %l_collidableDestroyableDamageableLayer = "";
     %l_xAnalogValue = "";
     %l_collidableDestroyableDamageableLayer = %p_collidableDestroyableDamageableLayer;
@@ -118,7 +118,7 @@ function AnalogControllerHelper__m_up_2__pOI(%this_v, %p_collidableDestroyableDa
     return 0;
     return 0;
 }
-function AnalogControllerHelper__m_down_2__pOI(%this_v, %p_collidableDestroyableDamageableLayer, %p_xAnalogValue) {
+function AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int(%this_v, %p_collidableDestroyableDamageableLayer, %p_xAnalogValue) {
     %l_collidableDestroyableDamageableLayer = "";
     %l_xAnalogValue = "";
     %l_collidableDestroyableDamageableLayer = %p_collidableDestroyableDamageableLayer;

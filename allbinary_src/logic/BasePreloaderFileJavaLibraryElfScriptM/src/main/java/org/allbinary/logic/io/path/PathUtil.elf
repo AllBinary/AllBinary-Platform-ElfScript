@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.io.path
 // jclass PathUtil extends Object
@@ -77,28 +77,28 @@ function PathUtil__new_0() {
     return %this_v;
     return 0;
 }
-function PathUtil__m_getExtensionWithAbFilePath_1__pO(%this_v, %p_abFilePath) {
+function PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath(%this_v, %p_abFilePath) {
     %l_abFilePath = "";
     %l_abFilePath = %p_abFilePath;
     return jm_getExtension_1__hS(PathUtil__uget_abPathData(%this_v), jm_toString_0(%l_abFilePath));
     return 0;
     return 0;
 }
-function PathUtil__m_getExtensionWithAbPath_1__pO(%this_v, %p_abPath) {
+function PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath(%this_v, %p_abPath) {
     %l_abPath = "";
     %l_abPath = %p_abPath;
     return jm_getExtension_1__hS(PathUtil__uget_abPathData(%this_v), jm_toString_0(%l_abPath));
     return 0;
     return 0;
 }
-function PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO(%this_v, %p_abFilePath) {
+function PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath(%this_v, %p_abFilePath) {
     %l_abFilePath = "";
     %l_abFilePath = %p_abFilePath;
     return jm_getWithoutExtension_1__hS(%this_v, jm_toString_0(%l_abFilePath));
     return 0;
     return 0;
 }
-function PathUtil__m_getWithoutExtensionWithAbPath_1__pO(%this_v, %p_abPath) {
+function PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath(%this_v, %p_abPath) {
     %l_abPath = "";
     %l_abPath = %p_abPath;
     return jm_getWithoutExtension_1__hS(%this_v, jm_toString_0(%l_abPath));

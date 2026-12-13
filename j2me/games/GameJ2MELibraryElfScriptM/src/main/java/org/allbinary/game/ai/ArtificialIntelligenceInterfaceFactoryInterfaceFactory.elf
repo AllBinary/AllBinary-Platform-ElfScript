@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ai
 // jclass ArtificialIntelligenceInterfaceFactoryInterfaceFactory extends Object
@@ -80,13 +80,13 @@ function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0
     return 0;
     return 0;
 }
-function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(%this_v, %p_hashtable) {
+function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable(%this_v, %p_hashtable) {
     %l_hashtable = "";
     %l_typeInteger = "";
     %l_type = "";
     %l_artificialIntelligenceInterfaceFactoryInterface = "";
     %l_hashtable = %p_hashtable;
-    %l_typeInteger = jm_get_1__hO(%l_hashtable, BasicAI__sget_ID());
+    %l_typeInteger = jm_get_1__hO__xAny(%l_hashtable, BasicAI__sget_ID());
     if (($jexc != 0)) {
         return 0;
     }
@@ -102,10 +102,10 @@ function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFr
     return 0;
     return 0;
 }
-function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(%this_v, %p_artificialIntelligenceInterfaceFactoryInterface) {
+function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface(%this_v, %p_artificialIntelligenceInterfaceFactoryInterface) {
     %l_artificialIntelligenceInterfaceFactoryInterface = "";
     %l_artificialIntelligenceInterfaceFactoryInterface = %p_artificialIntelligenceInterfaceFactoryInterface;
-    jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(%this_v), %l_artificialIntelligenceInterfaceFactoryInterface);
+    jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(%this_v), %l_artificialIntelligenceInterfaceFactoryInterface);
     if (($jexc != 0)) {
         return 0;
     }

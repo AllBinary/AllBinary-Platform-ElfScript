@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2026 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2026 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic
 // jclass ABSystemWrapper extends Object
@@ -67,7 +67,7 @@ function ABSystemWrapper__s_getInstance_0() {
     return 0;
     return 0;
 }
-function ABSystemWrapper__m_arraycopy_5__pOIOII(%this_v, %p_src, %p_srcPos, %p_dest, %p_destPos, %p_length) {
+function ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int(%this_v, %p_src, %p_srcPos, %p_dest, %p_destPos, %p_length) {
     %l_src = "";
     %l_srcPos = "";
     %l_dest = "";

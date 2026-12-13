@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.apache.xmlrpc
 // jclass NullXmlRpcHandler extends Object implements XmlRpcHandler
@@ -61,7 +61,7 @@ function NullXmlRpcHandler__new_0() {
     return %this_v;
     return 0;
 }
-function NullXmlRpcHandler__m_execute_2__pSO(%this_v, %p_method, %p_params) {
+function NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList(%this_v, %p_method, %p_params) {
     %l_method = "";
     %l_params = "";
     %l_method = %p_method;

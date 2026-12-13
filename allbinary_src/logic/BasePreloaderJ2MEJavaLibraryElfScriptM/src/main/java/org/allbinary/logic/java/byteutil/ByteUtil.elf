@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.java.byteutil
 // jclass ByteUtil extends Object
@@ -68,7 +68,7 @@ function ByteUtil__new_0() {
     return %this_v;
     return 0;
 }
-function ByteUtil__m_xor_2__pAI(%this_v, %p_array, %p_mask) {
+function ByteUtil__m_xor_2__pAI__xbyteA_byte(%this_v, %p_array, %p_mask) {
     %l_array = "";
     %l_mask = "";
     %l_bytes = "";
@@ -102,7 +102,7 @@ function ByteUtil__m_xor_2__pAI(%this_v, %p_array, %p_mask) {
     return 0;
     return 0;
 }
-function ByteUtil__m_not_1__pA(%this_v, %p_array) {
+function ByteUtil__m_not_1__pA__xbyteA(%this_v, %p_array) {
     %l_array = "";
     %l_bytes = "";
     %l_size = "";
@@ -128,7 +128,7 @@ function ByteUtil__m_not_1__pA(%this_v, %p_array) {
     return 0;
     return 0;
 }
-function ByteUtil__m_xorByte_2__pAI(%this_v, %p_array, %p_index) {
+function ByteUtil__m_xorByte_2__pAI__xbyteA_int(%this_v, %p_array, %p_index) {
     %l_array = "";
     %l_index = "";
     %l_mask = "";
@@ -157,13 +157,13 @@ function ByteUtil__m_xorByte_2__pAI(%this_v, %p_array, %p_index) {
         %l_mask = 64;
     }
     if (((%l_index == 7) != 0)) {
-        %l_mask = jr_i8(((-127)));
+        %l_mask = jr_i8((-127));
     }
     return jm_xor_2__hAI(%this_v, %l_array, %l_mask);
     return 0;
     return 0;
 }
-function ByteUtil__m_compare_2__pAA(%this_v, %p_newByteArray, %p_oldByteArray) {
+function ByteUtil__m_compare_2__pAA__xbyteA_byteA(%this_v, %p_newByteArray, %p_oldByteArray) {
     %l_newByteArray = "";
     %l_oldByteArray = "";
     %l_size = "";
@@ -197,7 +197,7 @@ function ByteUtil__m_compare_2__pAA(%this_v, %p_newByteArray, %p_oldByteArray) {
     return 0;
     return 0;
 }
-function ByteUtil__m_compareWithStats_4__pAIAA(%this_v, %p_newByteArray, %p_newSize, %p_oldByteArray, %p_stats) {
+function ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA(%this_v, %p_newByteArray, %p_newSize, %p_oldByteArray, %p_stats) {
     %l_newByteArray = "";
     %l_newSize = "";
     %l_oldByteArray = "";
@@ -210,7 +210,7 @@ function ByteUtil__m_compareWithStats_4__pAIAA(%this_v, %p_newByteArray, %p_newS
     %l_oldByteArray = %p_oldByteArray;
     %l_stats = %p_stats;
     if (((%l_newSize != jr_alen(%l_oldByteArray)) != 0)) {
-        jr_aset(%l_stats, 0, ((-1)));
+        jr_aset(%l_stats, 0, (-1));
         if (($jexc != 0)) {
             return 0;
         }

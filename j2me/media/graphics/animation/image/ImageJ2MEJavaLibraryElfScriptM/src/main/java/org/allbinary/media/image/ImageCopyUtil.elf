@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.image
 // jclass ImageCopyUtil extends Object
@@ -97,14 +97,14 @@ function ImageCopyUtil__new_0() {
     return %this_v;
     return 0;
 }
-function ImageCopyUtil__m_createImageForRotation_1__pO(%this_v, %p_originalImage) {
+function ImageCopyUtil__m_createImageForRotation_1__pO__xImage(%this_v, %p_originalImage) {
     %l_originalImage = "";
     %l_originalImage = %p_originalImage;
-    return jm_createImage_1__hO(%this_v, %l_originalImage);
+    return jm_createImage_1__hO__xImage(%this_v, %l_originalImage);
     return 0;
     return 0;
 }
-function ImageCopyUtil__m_createImage_1__pO(%this_v, %p_originalImage) {
+function ImageCopyUtil__m_createImage_1__pO__xImage(%this_v, %p_originalImage) {
     %l_originalImage = "";
     %l_image = "";
     %l_originalImage = %p_originalImage;
@@ -120,7 +120,7 @@ function ImageCopyUtil__m_createImage_1__pO(%this_v, %p_originalImage) {
         return 0;
     }
     if ((jm_isMutable_0(%l_image) != 0)) {
-        jm_drawImage_4__hOIII(jm_getGraphics_0(%l_image), %l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(%this_v));
+        jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(%l_image), %l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(%this_v));
         if (($jexc != 0)) {
             return 0;
         }
@@ -134,7 +134,7 @@ function ImageCopyUtil__m_createImage_1__pO(%this_v, %p_originalImage) {
     return 0;
     return 0;
 }
-function ImageCopyUtil__m_createImageScale_3__pODZ(%this_v, %p_originalImage, %p_canvasScale, %p_resize) {
+function ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(%this_v, %p_originalImage, %p_canvasScale, %p_resize) {
     %l_originalImage = "";
     %l_canvasScale = "";
     %l_resize = "";
@@ -187,7 +187,7 @@ function ImageCopyUtil__m_createImageScale_3__pODZ(%this_v, %p_originalImage, %p
         if (($jexc != 0)) {
             return 0;
         }
-        jm_drawImage_4__hOIII(%l_graphics, %l_originalImage, %l_halfWidthDelta, %l_halfHeightDelta, ImageCopyUtil__uget_anchor(%this_v));
+        jm_drawImage_4__hOIII__xImage_int_int_int(%l_graphics, %l_originalImage, %l_halfWidthDelta, %l_halfHeightDelta, ImageCopyUtil__uget_anchor(%this_v));
         if (($jexc != 0)) {
             return 0;
         }

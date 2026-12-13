@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2011 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.terrain
 // jclass TerrainEvent extends AllBinaryEventObject
@@ -87,14 +87,14 @@ function TerrainEvent__m_getBasicTerrainInfo_0(%this_v) {
     return 0;
     return 0;
 }
-function TerrainEvent__m_setBasicTerrainInfo_1__pO(%this_v, %p_basicTerrainInfo) {
+function TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo(%this_v, %p_basicTerrainInfo) {
     %l_basicTerrainInfo = "";
     %l_basicTerrainInfo = %p_basicTerrainInfo;
     TerrainEvent__uset_basicTerrainInfo(%this_v, %l_basicTerrainInfo);
     return 0;
     return 0;
 }
-function TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO(%this_v, %p_basicTerrainInfo) {
+function TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo(%this_v, %p_basicTerrainInfo) {
     %l_basicTerrainInfo = "";
     %l_basicTerrainInfo = %p_basicTerrainInfo;
     TerrainEvent__uset_basicTerrainInfo(%this_v, %l_basicTerrainInfo);

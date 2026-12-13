@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass InputPersistance extends BasicPersitance
@@ -56,7 +56,7 @@ function InputPersistance__new_1(%p_name) {
     return %this_v;
     return 0;
 }
-function InputPersistance__m_loadAll_1__pO(%this_v, %p_abeClientInformation) {
+function InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(%this_v, %p_abeClientInformation) {
     %l_abeClientInformation = "";
     %l_recordStore = "";
     %l_recordEnum = "";
@@ -65,7 +65,7 @@ function InputPersistance__m_loadAll_1__pO(%this_v, %p_abeClientInformation) {
     %l_smallIntegerSingletonFactory = "";
     %l_id = "";
     %l_abeClientInformation = %p_abeClientInformation;
-    %l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(%this_v, %l_abeClientInformation), 1);
+    %l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(%this_v, %l_abeClientInformation), 1);
     if (($jexc != 0)) {
         return 0;
     }
@@ -100,7 +100,7 @@ function InputPersistance__m_loadAll_1__pO(%this_v, %p_abeClientInformation) {
         if (($jexc != 0)) {
             break;
         }
-        jm_add_1__hO(InputPersistance__uget_valueList(%this_v), %l_hashtable);
+        jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(%this_v), %l_hashtable);
         if (($jexc != 0)) {
             break;
         }
@@ -119,7 +119,7 @@ function InputPersistance__m_loadAll_1__pO(%this_v, %p_abeClientInformation) {
     return 0;
     return 0;
 }
-function InputPersistance__m_save_2__pOO(%this_v, %p_abeClientInformation, %p_hashtable) {
+function InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(%this_v, %p_abeClientInformation, %p_hashtable) {
     %l_abeClientInformation = "";
     %l_hashtable = "";
     %l_recordStore = "";
@@ -129,34 +129,34 @@ function InputPersistance__m_save_2__pOO(%this_v, %p_abeClientInformation, %p_ha
     %l_inputObjectArray = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N71295 = "";
+    %jfirst_N71338 = "";
     %l_index2 = "";
-    %jfirst_N71420 = "";
+    %jfirst_N71463 = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_hashtable = %p_hashtable;
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(%this_v))), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_hashtable))), %this_v, jgetf_SAVE(InputPersistance__uget_commonStrings(%this_v)));
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(%this_v))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), %l_hashtable))), %this_v, jgetf_SAVE(InputPersistance__uget_commonStrings(%this_v)));
     if (($jexc != 0)) {
         return 0;
     }
-    %l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(%this_v, %l_abeClientInformation), 1);
+    %l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(%this_v, %l_abeClientInformation), 1);
     if (($jexc != 0)) {
         return 0;
     }
     %l_gameActionInput = 0;
     %l_list = 0;
     %l_input = 0;
-    %l_inputObjectArray = jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(%this_v), %l_hashtable);
+    %l_inputObjectArray = jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(%this_v), %l_hashtable);
     if (($jexc != 0)) {
         return 0;
     }
     %l_size = jr_alen(%l_inputObjectArray);
     %l_index = 0;
-    %jfirst_N71295 = 1;
+    %jfirst_N71338 = 1;
     while (1) {
-        if ((!(%jfirst_N71295 != 0))) {
+        if ((!(%jfirst_N71338 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71295 = 0;
+        %jfirst_N71338 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -169,12 +169,12 @@ function InputPersistance__m_save_2__pOO(%this_v, %p_abeClientInformation, %p_ha
             break;
         }
         %l_index2 = 0;
-        %jfirst_N71420 = 1;
+        %jfirst_N71463 = 1;
         while (1) {
-            if ((!(%jfirst_N71420 != 0))) {
+            if ((!(%jfirst_N71463 != 0))) {
                 %l_index2 = ji((%l_index2 + 1));
             }
-            %jfirst_N71420 = 0;
+            %jfirst_N71463 = 0;
             if ((!((%l_index2 < jm_size_0(%l_list)) != 0))) {
                 break;
             }

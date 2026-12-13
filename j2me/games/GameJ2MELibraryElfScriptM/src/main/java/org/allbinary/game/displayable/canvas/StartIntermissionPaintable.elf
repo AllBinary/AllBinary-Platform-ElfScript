@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass StartIntermissionPaintable extends InitUpdatePaintable implements UpdateMyFontInterface
@@ -90,7 +90,7 @@ function StartIntermissionPaintable__init_4(%this_v, %p_gameCanvas, %p_stringArr
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(%this_v, %l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(%this_v, %l_basicColor);
     if (($jexc != 0)) {
         return 0;
     }
@@ -117,7 +117,7 @@ function StartIntermissionPaintable__new_4(%p_gameCanvas, %p_stringArray, %p_bas
     return %this_v;
     return 0;
 }
-function StartIntermissionPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_graphics = %p_graphics;
@@ -136,15 +136,15 @@ function StartIntermissionPaintable__m_updateMeasurement_1__pO(%this_v, %p_graph
     return 0;
     return 0;
 }
-function StartIntermissionPaintable__m_paint_1__pO(%this_v, %p_graphics) {
+function StartIntermissionPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_existingFont = "";
     %l_displayInfo = "";
     %l_beginWidth = "";
     %l_index = "";
-    %jfirst_N83722 = "";
+    %jfirst_N83800 = "";
     %l_graphics = %p_graphics;
-    jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -166,12 +166,12 @@ function StartIntermissionPaintable__m_paint_1__pO(%this_v, %p_graphics) {
     }
     %l_beginWidth = 0;
     %l_index = ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(%this_v)) - 1));
-    %jfirst_N83722 = 1;
+    %jfirst_N83800 = 1;
     while (1) {
-        if ((!(%jfirst_N83722 != 0))) {
+        if ((!(%jfirst_N83800 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N83722 = 0;
+        %jfirst_N83800 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -194,7 +194,7 @@ function StartIntermissionPaintable__m_paint_1__pO(%this_v, %p_graphics) {
         return 0;
     }
     StartIntermissionPaintable__uset_hasChanged(%this_v, 0);
-    jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(%this_v), %l_existingFont, %l_graphics);
+    jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(%this_v), %l_existingFont, %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -204,7 +204,7 @@ function StartIntermissionPaintable__m_paint_1__pO(%this_v, %p_graphics) {
 function StartIntermissionPaintable__m_update_0(%this_v) {
     %l_level = "";
     %l_index = "";
-    %jfirst_N84468 = "";
+    %jfirst_N84546 = "";
     %l_level = jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(%this_v))));
     if (($jexc != 0)) {
         return 0;
@@ -214,12 +214,12 @@ function StartIntermissionPaintable__m_update_0(%this_v) {
         return 0;
     }
     %l_index = ji((jr_alen(StartIntermissionPaintable__uget_stringArray(%this_v)) - 1));
-    %jfirst_N84468 = 1;
+    %jfirst_N84546 = 1;
     while (1) {
-        if ((!(%jfirst_N84468 != 0))) {
+        if ((!(%jfirst_N84546 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N84468 = 0;
+        %jfirst_N84546 = 0;
         if ((!((%l_index >= 1) != 0))) {
             break;
         }
@@ -234,7 +234,7 @@ function StartIntermissionPaintable__m_update_0(%this_v) {
     return 0;
     return 0;
 }
-function StartIntermissionPaintable__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
+function StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_basicColor = %p_basicColor;
     StartIntermissionPaintable__uset_basicColor(%this_v, %l_basicColor);

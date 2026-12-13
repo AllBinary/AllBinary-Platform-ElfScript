@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.string.tokens
 // jclass Tokenizer extends Object
@@ -98,12 +98,12 @@ function Tokenizer__m_getInsideSep_1__pS(%this_v, %p_string) {
         if (($jexc != 0)) {
             break;
         }
-        if (((%l_index != ((-1))) != 0)) {
+        if (((%l_index != (-1)) != 0)) {
             %l_end = jm_indexOf_2__hSI(%l_string, Tokenizer__uget_endSep(%this_v), ji((%l_index + jm_length_0(Tokenizer__uget_sep(%this_v)))));
             if (($jexc != 0)) {
                 break;
             }
-            if (((%l_end != ((-1))) != 0)) {
+            if (((%l_end != (-1)) != 0)) {
                 jm_add_1__hS(%l_tokenList, jm_substring_2__hII(%l_string, ji((%l_index + jm_length_0(Tokenizer__uget_sep(%this_v)))), ji((%l_end - (ji((jm_length_0(Tokenizer__uget_endSep(%this_v)) - 1)))))));
                 if (($jexc != 0)) {
                     break;
@@ -125,7 +125,7 @@ function Tokenizer__m_getInsideSep_1__pS(%this_v, %p_string) {
     return 0;
     return 0;
 }
-function Tokenizer__m_getTokensFromString_2__pSO(%this_v, %p_string, %p_tokenVector) {
+function Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList(%this_v, %p_string, %p_tokenVector) {
     %l_string = "";
     %l_tokenVector = "";
     %l_index = "";
@@ -139,7 +139,7 @@ function Tokenizer__m_getTokensFromString_2__pSO(%this_v, %p_string, %p_tokenVec
         if (($jexc != 0)) {
             break;
         }
-        if (((%l_end != ((-1))) != 0)) {
+        if (((%l_end != (-1)) != 0)) {
             jm_add_1__hS(%l_tokenVector, jm_substring_2__hII(%l_string, %l_index, %l_end));
             if (($jexc != 0)) {
                 break;
@@ -163,14 +163,14 @@ function Tokenizer__m_getTokensFromString_2__pSO(%this_v, %p_string, %p_tokenVec
     return 0;
     return 0;
 }
-function Tokenizer__m_getTokens_1__pO(%this_v, %p_stringVector) {
+function Tokenizer__m_getTokens_1__pO__xBasicArrayList(%this_v, %p_stringVector) {
     %l_stringVector = "";
     %l_tokenHashtable = "";
     %l_string = "";
     %l_end = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N69647 = "";
+    %jfirst_N70873 = "";
     %l_stringVector = %p_stringVector;
     %l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
     if (($jexc != 0)) {
@@ -186,12 +186,12 @@ function Tokenizer__m_getTokens_1__pO(%this_v, %p_stringVector) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N69647 = 1;
+    %jfirst_N70873 = 1;
     while (1) {
-        if ((!(%jfirst_N69647 != 0))) {
+        if ((!(%jfirst_N70873 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69647 = 0;
+        %jfirst_N70873 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

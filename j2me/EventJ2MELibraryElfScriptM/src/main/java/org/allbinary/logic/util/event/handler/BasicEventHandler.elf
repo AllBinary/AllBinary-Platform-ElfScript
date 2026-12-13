@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.util.event.handler
 // jclass BasicEventHandler extends Object implements BasicEventHandlerInterface
@@ -74,7 +74,7 @@ function BasicEventHandler__m_removeAllListeners_0(%this_v) {
     return 0;
     return 0;
 }
-function BasicEventHandler__m_addListeners_1__pO(%this_v, %p_vector) {
+function BasicEventHandler__m_addListeners_1__pO__xBasicArrayList(%this_v, %p_vector) {
     %l_vector = "";
     %l_eventListenerInterface = "";
     %l_size = "";
@@ -100,7 +100,7 @@ function BasicEventHandler__m_addListeners_1__pO(%this_v, %p_vector) {
         if (($jexc != 0)) {
             break;
         }
-        jm_addListenerInterface_1__hO(%this_v, %l_eventListenerInterface);
+        jm_addListenerInterface_1__hO__xEventListenerInterface(%this_v, %l_eventListenerInterface);
         if (($jexc != 0)) {
             break;
         }
@@ -111,7 +111,7 @@ function BasicEventHandler__m_addListeners_1__pO(%this_v, %p_vector) {
     return 0;
     return 0;
 }
-function BasicEventHandler__m_removeListeners_1__pO(%this_v, %p_vector) {
+function BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList(%this_v, %p_vector) {
     %l_vector = "";
     %l_eventListenerInterface = "";
     %l_size = "";
@@ -137,7 +137,7 @@ function BasicEventHandler__m_removeListeners_1__pO(%this_v, %p_vector) {
         if (($jexc != 0)) {
             break;
         }
-        jm_removeListener_1__hO(%this_v, %l_eventListenerInterface);
+        jm_removeListener_1__hO__xEventListenerInterface(%this_v, %l_eventListenerInterface);
         if (($jexc != 0)) {
             break;
         }
@@ -148,11 +148,11 @@ function BasicEventHandler__m_removeListeners_1__pO(%this_v, %p_vector) {
     return 0;
     return 0;
 }
-function BasicEventHandler__m_addListenerSingleThreaded_1__pO(%this_v, %p_eventListenerInterface) {
+function BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
-    if (((!(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(%this_v), %l_eventListenerInterface) != 0)) != 0)) {
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(%this_v), %l_eventListenerInterface);
+    if (((!(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(%this_v), %l_eventListenerInterface) != 0)) != 0)) {
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(%this_v), %l_eventListenerInterface);
         if (($jexc != 0)) {
             return 0;
         }
@@ -160,11 +160,11 @@ function BasicEventHandler__m_addListenerSingleThreaded_1__pO(%this_v, %p_eventL
     return 0;
     return 0;
 }
-function BasicEventHandler__m_addListenerInterface_1__pO(%this_v, %p_eventListenerInterface) {
+function BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
-    if (((!(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(%this_v), %l_eventListenerInterface) != 0)) != 0)) {
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(%this_v), %l_eventListenerInterface);
+    if (((!(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(%this_v), %l_eventListenerInterface) != 0)) != 0)) {
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(%this_v), %l_eventListenerInterface);
         if (($jexc != 0)) {
             return 0;
         }
@@ -172,27 +172,27 @@ function BasicEventHandler__m_addListenerInterface_1__pO(%this_v, %p_eventListen
     return 0;
     return 0;
 }
-function BasicEventHandler__m_removeListenerSingleThreaded_1__pO(%this_v, %p_eventListenerInterface) {
+function BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(%this_v), %l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(%this_v), %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function BasicEventHandler__m_removeListener_1__pO(%this_v, %p_eventListenerInterface) {
+function BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(%this_v), %l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(%this_v), %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function BasicEventHandler__m_fireEvent_1__pO(%this_v, %p_eventObject) {
+function BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventListenerInterface = "";
     %l_index = "";
@@ -206,13 +206,13 @@ function BasicEventHandler__m_fireEvent_1__pO(%this_v, %p_eventObject) {
             if (($jexc != 0)) {
                 break;
             }
-            jm_process_2__hOO(%this_v, %l_eventObject, %l_eventListenerInterface);
+            jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(%this_v, %l_eventObject, %l_eventListenerInterface);
             if (($jexc != 0)) {
                 break;
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(%this_v), jgetf_EXCEPTION(BasicEventHandler__uget_commonStrings(%this_v)), %this_v, jgetf_FIRE_EVENT(BasicEventHandler__uget_eventStrings(%this_v)), %l_e);
@@ -231,12 +231,12 @@ function BasicEventHandler__m_fireEvent_1__pO(%this_v, %p_eventObject) {
     return 0;
     return 0;
 }
-function BasicEventHandler__m_process_2__pOO(%this_v, %p_eventObject, %p_eventListenerInterface) {
+function BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(%this_v, %p_eventObject, %p_eventListenerInterface) {
     %l_eventObject = "";
     %l_eventListenerInterface = "";
     %l_eventObject = %p_eventObject;
     %l_eventListenerInterface = %p_eventListenerInterface;
-    jm_onEvent_1__hO(%l_eventListenerInterface, %l_eventObject);
+    jm_onEvent_1__hO__xAllBinaryEventObject(%l_eventListenerInterface, %l_eventObject);
     if (($jexc != 0)) {
         return 0;
     }
@@ -283,7 +283,7 @@ function BasicEventHandler__m_toString_0(%this_v) {
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(%this_v), jgetf_EXCEPTION(BasicEventHandler__uget_commonStrings(%this_v)), %this_v, jgetf_TOSTRING(BasicEventHandler__uget_commonStrings(%this_v)), %l_e);

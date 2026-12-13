@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass PlayerGameInput extends GameInput implements GameKeyEventListenerInterface
@@ -61,45 +61,45 @@ function PlayerGameInput__new_3(%p_gameKeyEventList, %p_removalGameKeyEventList,
     return %this_v;
     return 0;
 }
-function PlayerGameInput__m_onPressGameKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
-    jm_add_1__hO(%this_v, %l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(%this_v, %l_gameKeyEvent);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_addForRemoval_1__hO(%this_v, %l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(%this_v, %l_gameKeyEvent);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function PlayerGameInput__m_onDownGameKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
-    jm_add_1__hO(%this_v, %l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(%this_v, %l_gameKeyEvent);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function PlayerGameInput__m_onDownKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
-    jm_add_1__hO(%this_v, %l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(%this_v, %l_gameKeyEvent);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_addForRemoval_1__hO(%this_v, %l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(%this_v, %l_gameKeyEvent);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function PlayerGameInput__m_onDownKey_1__pO(%this_v, %p_gameKeyEvent) {
+function PlayerGameInput__m_onDownKey_1__pO__xInteger(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
     PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(%l_gameKeyEvent))), %this_v, jgetf_ON_DOWN_GAME_KEY(PlayerGameInput__uget_gameInputStrings(%this_v)));
@@ -109,23 +109,23 @@ function PlayerGameInput__m_onDownKey_1__pO(%this_v, %p_gameKeyEvent) {
     return 0;
     return 0;
 }
-function PlayerGameInput__m_onUpGameKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
-    jm_addForRemoval_1__hO(%this_v, %l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(%this_v, %l_gameKeyEvent);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function PlayerGameInput__m_onUpKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
     return 0;
     return 0;
 }
-function PlayerGameInput__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);

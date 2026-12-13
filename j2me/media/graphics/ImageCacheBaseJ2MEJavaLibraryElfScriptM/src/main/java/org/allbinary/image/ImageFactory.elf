@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.image
 // jclass ImageFactory extends Object
@@ -85,13 +85,13 @@ function ImageFactory__m_createImage_3__pSII(%this_v, %p_caller, %p_width, %p_he
     return 0;
     return 0;
 }
-function ImageFactory__m_createImageFromInputStream_2__pOO(%this_v, %p_key, %p_inputStream) {
+function ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream(%this_v, %p_key, %p_inputStream) {
     %l_key = "";
     %l_inputStream = "";
     %l_image = "";
     %l_key = %p_key;
     %l_inputStream = %p_inputStream;
-    %l_image = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), %l_inputStream);
+    %l_image = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), %l_inputStream);
     if (($jexc != 0)) {
         return 0;
     }
@@ -99,10 +99,10 @@ function ImageFactory__m_createImageFromInputStream_2__pOO(%this_v, %p_key, %p_i
     return 0;
     return 0;
 }
-function ImageFactory__m_createImageFromInputStream_1__pO(%this_v, %p_inputStream) {
+function ImageFactory__m_createImageFromInputStream_1__pO__xInputStream(%this_v, %p_inputStream) {
     %l_inputStream = "";
     %l_inputStream = %p_inputStream;
-    return jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), %l_inputStream);
+    return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), %l_inputStream);
     return 0;
     return 0;
 }

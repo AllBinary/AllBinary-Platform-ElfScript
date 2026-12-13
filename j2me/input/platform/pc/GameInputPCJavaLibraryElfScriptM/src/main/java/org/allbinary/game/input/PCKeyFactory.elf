@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass PCKeyFactory extends Object
@@ -392,7 +392,7 @@ function PCKeyFactory__s_getInstance_0() {
     return 0;
     return 0;
 }
-function PCKeyFactory__m_isSubmission_1__pO(%this_v, %p_input) {
+function PCKeyFactory__m_isSubmission_1__pO__xInput(%this_v, %p_input) {
     %l_input = "";
     %l_input = %p_input;
     if (((%l_input == PCKeyFactory__uget_ENTER(%this_v)) != 0)) {
@@ -402,7 +402,7 @@ function PCKeyFactory__m_isSubmission_1__pO(%this_v, %p_input) {
     return 0;
     return 0;
 }
-function PCKeyFactory__m_isDelete_1__pO(%this_v, %p_input) {
+function PCKeyFactory__m_isDelete_1__pO__xInput(%this_v, %p_input) {
     %l_input = "";
     %l_input = %p_input;
     if (((%l_input == PCKeyFactory__uget_DEL(%this_v)) != 0)) {
@@ -412,7 +412,7 @@ function PCKeyFactory__m_isDelete_1__pO(%this_v, %p_input) {
     return 0;
     return 0;
 }
-function PCKeyFactory__m_isBackSpace_1__pO(%this_v, %p_input) {
+function PCKeyFactory__m_isBackSpace_1__pO__xInput(%this_v, %p_input) {
     %l_input = "";
     %l_input = %p_input;
     if (((%l_input == PCKeyFactory__uget_BACK_SPACE(%this_v)) != 0)) {
@@ -422,7 +422,7 @@ function PCKeyFactory__m_isBackSpace_1__pO(%this_v, %p_input) {
     return 0;
     return 0;
 }
-function PCKeyFactory__m_isUp_1__pO(%this_v, %p_input) {
+function PCKeyFactory__m_isUp_1__pO__xInput(%this_v, %p_input) {
     %l_input = "";
     %l_input = %p_input;
     if (((((%l_input == PCKeyFactory__uget_DPAD_UP(%this_v)) != 0) || ((%l_input == PCKeyFactory__uget_DPAD_UP2(%this_v)) != 0)) != 0)) {
@@ -432,7 +432,7 @@ function PCKeyFactory__m_isUp_1__pO(%this_v, %p_input) {
     return 0;
     return 0;
 }
-function PCKeyFactory__m_isDown_1__pO(%this_v, %p_input) {
+function PCKeyFactory__m_isDown_1__pO__xInput(%this_v, %p_input) {
     %l_input = "";
     %l_input = %p_input;
     if (((((%l_input == PCKeyFactory__uget_DPAD_DOWN(%this_v)) != 0) || ((%l_input == PCKeyFactory__uget_DPAD_DOWN2(%this_v)) != 0)) != 0)) {
@@ -442,7 +442,7 @@ function PCKeyFactory__m_isDown_1__pO(%this_v, %p_input) {
     return 0;
     return 0;
 }
-function PCKeyFactory__m_isLeft_1__pO(%this_v, %p_input) {
+function PCKeyFactory__m_isLeft_1__pO__xInput(%this_v, %p_input) {
     %l_input = "";
     %l_input = %p_input;
     if (((((%l_input == PCKeyFactory__uget_DPAD_LEFT(%this_v)) != 0) || ((%l_input == PCKeyFactory__uget_DPAD_LEFT2(%this_v)) != 0)) != 0)) {
@@ -452,7 +452,7 @@ function PCKeyFactory__m_isLeft_1__pO(%this_v, %p_input) {
     return 0;
     return 0;
 }
-function PCKeyFactory__m_isRight_1__pO(%this_v, %p_input) {
+function PCKeyFactory__m_isRight_1__pO__xInput(%this_v, %p_input) {
     %l_input = "";
     %l_input = %p_input;
     if (((((%l_input == PCKeyFactory__uget_DPAD_RIGHT(%this_v)) != 0) || ((%l_input == PCKeyFactory__uget_DPAD_RIGHT2(%this_v)) != 0)) != 0)) {
@@ -462,7 +462,7 @@ function PCKeyFactory__m_isRight_1__pO(%this_v, %p_input) {
     return 0;
     return 0;
 }
-function PCKeyFactory__m_isEnter_1__pO(%this_v, %p_input) {
+function PCKeyFactory__m_isEnter_1__pO__xInput(%this_v, %p_input) {
     %l_input = "";
     %l_input = %p_input;
     if (((%l_input == PCKeyFactory__uget_ENTER(%this_v)) != 0)) {

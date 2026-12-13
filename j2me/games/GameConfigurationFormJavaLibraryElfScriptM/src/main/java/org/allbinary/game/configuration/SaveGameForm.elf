@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.configuration
 // jclass SaveGameForm extends CommandForm
@@ -98,7 +98,7 @@ function SaveGameForm__init_4(%this_v, %p_commandListener, %p_title, %p_backgrou
     if (($jexc != 0)) {
         return 0;
     }
-    jm_initCommands_1__hO(%this_v, %l_commandListener);
+    jm_initCommands_1__hO__xCommandListener(%this_v, %l_commandListener);
     if (($jexc != 0)) {
         return 0;
     }
@@ -116,7 +116,7 @@ function SaveGameForm__new_4(%p_commandListener, %p_title, %p_backgrounBasicColo
     return %this_v;
     return 0;
 }
-function SaveGameForm__m_initCommands_1__pO(%this_v, %p_cmdListener) {
+function SaveGameForm__m_initCommands_1__pO__xCommandListener(%this_v, %p_cmdListener) {
     %l_cmdListener = "";
     %l_gameCommandsFactory = "";
     %l_cmdListener = %p_cmdListener;
@@ -136,7 +136,7 @@ function SaveGameForm__m_initCommands_1__pO(%this_v, %p_cmdListener) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setCommandListener_1__hO(%this_v, %l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(%this_v, %l_cmdListener);
     if (($jexc != 0)) {
         return 0;
     }

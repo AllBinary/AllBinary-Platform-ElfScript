@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass CommandFormInputProcessor extends BasicMenuInputProcessor
@@ -147,13 +147,13 @@ function CommandFormInputProcessor__m_processCommand_0(%this_v) {
             return 0;
         }
     } else {
-        jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(%this_v, %l_command));
+        jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(%this_v, %l_command));
         if (($jexc != 0)) {
             return 0;
         }
     }
     if (((%l_command == jgetf_QUIT_COMMAND(GameCommandsFactory__s_getInstance_0())) != 0)) {
-        return ((-1));
+        return (-1);
     } else {
         return 1;
     }
@@ -167,7 +167,7 @@ function CommandFormInputProcessor__m_processInputList_0(%this_v) {
     %l_key = "";
     %l_gameKeyEvent = "";
     %l_index = "";
-    %jfirst_N83522 = "";
+    %jfirst_N83635 = "";
     %l_e = "";
     while (1) {
         %l_motionInputsIndex = jm_processMotionInputs_0(%this_v);
@@ -185,12 +185,12 @@ function CommandFormInputProcessor__m_processInputList_0(%this_v) {
         %l_key = 0;
         %l_gameKeyEvent = 0;
         %l_index = 0;
-        %jfirst_N83522 = 1;
+        %jfirst_N83635 = 1;
         while (1) {
-            if ((!(%jfirst_N83522 != 0))) {
+            if ((!(%jfirst_N83635 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N83522 = 0;
+            %jfirst_N83635 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }
@@ -218,18 +218,18 @@ function CommandFormInputProcessor__m_processInputList_0(%this_v) {
         if (((((%l_size > 0) != 0) || ((%l_motionInputsIndex >= 0) != 0)) != 0)) {
             return 1;
         } else {
-            return ((-1));
+            return (-1);
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(CommandFormInputProcessor__uget_logUtil(%this_v), jgetf_EXCEPTION(CommandFormInputProcessor__uget_commonStrings(%this_v)), %this_v, jgetf_PROCESS_INPUT(CommandFormInputProcessor__uget_gameInputStrings(%this_v)), %l_e);
         if (($jexc != 0)) {
             return 0;
         }
-        return ((-1));
+        return (-1);
     }
     if (($jexc != 0)) {
         return 0;
@@ -249,7 +249,7 @@ function CommandFormInputProcessor__m_processMotionInputs_0(%this_v) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_processMotionInput_1__hO(%this_v, %l_motionGestureEvent);
+        jm_processMotionInput_1__hO__xMotionGestureEvent(%this_v, %l_motionGestureEvent);
         if (($jexc != 0)) {
             return 0;
         }
@@ -262,7 +262,7 @@ function CommandFormInputProcessor__m_processMotionInputs_0(%this_v) {
     return 0;
     return 0;
 }
-function CommandFormInputProcessor__m_processMotionInput_1__pO(%this_v, %p_motionGestureEvent) {
+function CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(%this_v, %p_motionGestureEvent) {
     %l_motionGestureEvent = "";
     %l_touchMotionGestureFactory = "";
     %l_motionGestureInput = "";
@@ -282,12 +282,12 @@ function CommandFormInputProcessor__m_processMotionInput_1__pO(%this_v, %p_motio
         if (($jexc != 0)) {
             return 0;
         }
-        if ((jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(%this_v), %l_point) != 0)) {
-            %l_index = jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(%this_v), %l_point);
+        if ((jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(%this_v), %l_point) != 0)) {
+            %l_index = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(%this_v), %l_point);
             if (($jexc != 0)) {
                 return 0;
             }
-            if (((%l_index != ((-1))) != 0)) {
+            if (((%l_index != (-1)) != 0)) {
                 jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
                 if (($jexc != 0)) {
                     return 0;

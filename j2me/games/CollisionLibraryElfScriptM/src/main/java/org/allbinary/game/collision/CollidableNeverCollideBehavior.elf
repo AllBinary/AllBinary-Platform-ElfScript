@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.collision
 // jclass CollidableNeverCollideBehavior extends CollidableBaseBehavior
@@ -51,7 +51,7 @@ function CollidableNeverCollideBehavior__new_1(%p_isCollidable) {
     return %this_v;
     return 0;
 }
-function CollidableNeverCollideBehavior__m_isCollision_2__pOO(%this_v, %p_ownerLayer, %p_allbinaryCollidableLayer) {
+function CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(%this_v, %p_ownerLayer, %p_allbinaryCollidableLayer) {
     %l_ownerLayer = "";
     %l_allbinaryCollidableLayer = "";
     %l_ownerLayer = %p_ownerLayer;
@@ -60,7 +60,7 @@ function CollidableNeverCollideBehavior__m_isCollision_2__pOO(%this_v, %p_ownerL
     return 0;
     return 0;
 }
-function CollidableNeverCollideBehavior__m_collide_2__pOO(%this_v, %p_ownerLayer, %p_allbinaryCollidableLayer) {
+function CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(%this_v, %p_ownerLayer, %p_allbinaryCollidableLayer) {
     %l_ownerLayer = "";
     %l_allbinaryCollidableLayer = "";
     %l_ownerLayer = %p_ownerLayer;
@@ -68,7 +68,7 @@ function CollidableNeverCollideBehavior__m_collide_2__pOO(%this_v, %p_ownerLayer
     return 0;
     return 0;
 }
-function CollidableNeverCollideBehavior__m_collideInterface_2__pOO(%this_v, %p_ownerLayer, %p_collidableInterfaceCompositeInterface) {
+function CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(%this_v, %p_ownerLayer, %p_collidableInterfaceCompositeInterface) {
     %l_ownerLayer = "";
     %l_collidableInterfaceCompositeInterface = "";
     %l_ownerLayer = %p_ownerLayer;
@@ -76,7 +76,7 @@ function CollidableNeverCollideBehavior__m_collideInterface_2__pOO(%this_v, %p_o
     return 0;
     return 0;
 }
-function CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO(%this_v, %p_ownerLayer, %p_collidableInterfaceCompositeInterface) {
+function CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(%this_v, %p_ownerLayer, %p_collidableInterfaceCompositeInterface) {
     %l_ownerLayer = "";
     %l_collidableInterfaceCompositeInterface = "";
     %l_ownerLayer = %p_ownerLayer;

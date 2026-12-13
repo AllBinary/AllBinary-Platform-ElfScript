@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.communication.log
 // jclass LogUtil extends Object
@@ -77,7 +77,7 @@ function LogUtil__new_0() {
     return %this_v;
     return 0;
 }
-function LogUtil__m_putL_1__pO(%this_v, %p_log) {
+function LogUtil__m_putL_1__pO__xLog(%this_v, %p_log) {
     %l_log = "";
     %l_exception = "";
     %l_specialMessage = "";
@@ -106,14 +106,14 @@ function LogUtil__m_putL_1__pO(%this_v, %p_log) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_put_4__hSOSO(%this_v, %l_specialMessage, %l_anyType, %l_functionName, %l_exception);
+    jm_put_4__hSOSO__xString_Any_String_Any(%this_v, %l_specialMessage, %l_anyType, %l_functionName, %l_exception);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function LogUtil__m_putF_3__pSOS(%this_v, %p_specialMessage, %p_anyType, %p_functionName) {
+function LogUtil__m_putF_3__pSOS__xString_Any_String(%this_v, %p_specialMessage, %p_anyType, %p_functionName) {
     %l_specialMessage = "";
     %l_anyType = "";
     %l_functionName = "";
@@ -133,7 +133,7 @@ function LogUtil__m_putFS_3__pSSS(%this_v, %p_specialMessage, %p_className, %p_f
     return 0;
     return 0;
 }
-function LogUtil__m_put_4__pSOSO(%this_v, %p_specialMessage, %p_anyType, %p_functionName, %p_exception) {
+function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(%this_v, %p_specialMessage, %p_anyType, %p_functionName, %p_exception) {
     %l_specialMessage = "";
     %l_anyType = "";
     %l_functionName = "";
@@ -154,7 +154,7 @@ function LogUtil__m_put_4__pSOSO(%this_v, %p_specialMessage, %p_anyType, %p_func
             return 0;
         }
     }
-    %l_message = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(%this_v), %l_className, %l_functionName, %l_specialMessage, %l_exception);
+    %l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(%this_v), %l_className, %l_functionName, %l_specialMessage, %l_exception);
     if (($jexc != 0)) {
         return 0;
     }

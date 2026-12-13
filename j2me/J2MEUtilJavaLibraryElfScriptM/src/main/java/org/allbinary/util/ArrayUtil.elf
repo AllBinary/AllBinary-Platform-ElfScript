@@ -58,7 +58,7 @@ function ArrayUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function ArrayUtil__m_copyOf_2__pAI(%this_v, %p_original, %p_newLength) {
+function ArrayUtil__m_copyOf_2__pAI__xAnyA_int(%this_v, %p_original, %p_newLength) {
     %l_original = "";
     %l_newLength = "";
     %l_original = %p_original;
@@ -67,7 +67,7 @@ function ArrayUtil__m_copyOf_2__pAI(%this_v, %p_original, %p_newLength) {
     return 0;
     return 0;
 }
-function ArrayUtil__m_copyOfType_3__pAIO(%this_v, %p_original, %p_newLength, %p_newType) {
+function ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class(%this_v, %p_original, %p_newLength, %p_newType) {
     %l_original = "";
     %l_newLength = "";
     %l_newType = "";
@@ -87,7 +87,7 @@ function ArrayUtil__m_copyOfType_3__pAIO(%this_v, %p_original, %p_newLength, %p_
     return 0;
     return 0;
 }
-function ArrayUtil__m_copyOfbyte_2__pAI(%this_v, %p_original, %p_newLength) {
+function ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int(%this_v, %p_original, %p_newLength) {
     %l_original = "";
     %l_newLength = "";
     %l_copy = "";
@@ -105,7 +105,7 @@ function ArrayUtil__m_copyOfbyte_2__pAI(%this_v, %p_original, %p_newLength) {
     return 0;
     return 0;
 }
-function ArrayUtil__m_copyOfshort_2__pAI(%this_v, %p_original, %p_newLength) {
+function ArrayUtil__m_copyOfshort_2__pAI__xshortA_int(%this_v, %p_original, %p_newLength) {
     %l_original = "";
     %l_newLength = "";
     %l_copy = "";
@@ -123,7 +123,7 @@ function ArrayUtil__m_copyOfshort_2__pAI(%this_v, %p_original, %p_newLength) {
     return 0;
     return 0;
 }
-function ArrayUtil__m_copyOfint_2__pAI(%this_v, %p_original, %p_newLength) {
+function ArrayUtil__m_copyOfint_2__pAI__xintA_int(%this_v, %p_original, %p_newLength) {
     %l_original = "";
     %l_newLength = "";
     %l_copy = "";
@@ -141,7 +141,7 @@ function ArrayUtil__m_copyOfint_2__pAI(%this_v, %p_original, %p_newLength) {
     return 0;
     return 0;
 }
-function ArrayUtil__m_copyOflong_2__pAI(%this_v, %p_original, %p_newLength) {
+function ArrayUtil__m_copyOflong_2__pAI__xlongA_int(%this_v, %p_original, %p_newLength) {
     %l_original = "";
     %l_newLength = "";
     %l_copy = "";
@@ -159,7 +159,7 @@ function ArrayUtil__m_copyOflong_2__pAI(%this_v, %p_original, %p_newLength) {
     return 0;
     return 0;
 }
-function ArrayUtil__m_copyOfchar_2__pAI(%this_v, %p_original, %p_newLength) {
+function ArrayUtil__m_copyOfchar_2__pAI__xcharA_int(%this_v, %p_original, %p_newLength) {
     %l_original = "";
     %l_newLength = "";
     %l_copy = "";
@@ -177,7 +177,7 @@ function ArrayUtil__m_copyOfchar_2__pAI(%this_v, %p_original, %p_newLength) {
     return 0;
     return 0;
 }
-function ArrayUtil__m_copyOffloat_2__pAI(%this_v, %p_original, %p_newLength) {
+function ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int(%this_v, %p_original, %p_newLength) {
     %l_original = "";
     %l_newLength = "";
     %l_copy = "";
@@ -195,7 +195,7 @@ function ArrayUtil__m_copyOffloat_2__pAI(%this_v, %p_original, %p_newLength) {
     return 0;
     return 0;
 }
-function ArrayUtil__m_copyOfdouble_2__pAI(%this_v, %p_original, %p_newLength) {
+function ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int(%this_v, %p_original, %p_newLength) {
     %l_original = "";
     %l_newLength = "";
     %l_copy = "";
@@ -213,7 +213,7 @@ function ArrayUtil__m_copyOfdouble_2__pAI(%this_v, %p_original, %p_newLength) {
     return 0;
     return 0;
 }
-function ArrayUtil__m_copyOfboolean_2__pAI(%this_v, %p_original, %p_newLength) {
+function ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(%this_v, %p_original, %p_newLength) {
     %l_original = "";
     %l_newLength = "";
     %l_copy = "";
@@ -231,7 +231,7 @@ function ArrayUtil__m_copyOfboolean_2__pAI(%this_v, %p_original, %p_newLength) {
     return 0;
     return 0;
 }
-function ArrayUtil__m_reverse_1__pA(%this_v, %p_intArray) {
+function ArrayUtil__m_reverse_1__pA__xintA(%this_v, %p_intArray) {
     %l_intArray = "";
     %l_length = "";
     %l_temp = "";
@@ -271,7 +271,7 @@ function ArrayUtil__m_reverse_1__pA(%this_v, %p_intArray) {
     return 0;
     return 0;
 }
-function ArrayUtil__m_flip_3__pAII(%this_v, %p_intArray, %p_width, %p_height) {
+function ArrayUtil__m_flip_3__pAII__xintA_int_int(%this_v, %p_intArray, %p_width, %p_height) {
     %l_intArray = "";
     %l_width = "";
     %l_height = "";
@@ -335,7 +335,7 @@ function ArrayUtil__m_flip_3__pAII(%this_v, %p_intArray, %p_width, %p_height) {
     return 0;
     return 0;
 }
-function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(%this_v, %p_twoDimensionalIntArray) {
+function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(%this_v, %p_twoDimensionalIntArray) {
     %l_twoDimensionalIntArray = "";
     %l_stringBuffer = "";
     %l_commonSeps = "";
@@ -411,7 +411,7 @@ function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(%this_v, %p_twoDimens
     return 0;
     return 0;
 }
-function ArrayUtil__m_toStringFromObjectArray_1__pA(%this_v, %p_objectArray) {
+function ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(%this_v, %p_objectArray) {
     %l_objectArray = "";
     %l_stringBuffer = "";
     %l_commonSeps = "";
@@ -452,7 +452,7 @@ function ArrayUtil__m_toStringFromObjectArray_1__pA(%this_v, %p_objectArray) {
     return 0;
     return 0;
 }
-function ArrayUtil__m_toStringFromByteArray_1__pA(%this_v, %p_byteArray) {
+function ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(%this_v, %p_byteArray) {
     %l_byteArray = "";
     %l_stringBuffer = "";
     %l_commonSeps = "";

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.data.resource
 // jclass ResourceUtil extends Object
@@ -91,7 +91,7 @@ function ResourceUtil__m_setLoadingPaths_2__pSS(%this_v, %p_path, %p_ext) {
     return 0;
     return 0;
 }
-function ResourceUtil__m_setClassLoader_1__pO(%this_v, %p_classLoader) {
+function ResourceUtil__m_setClassLoader_1__pO__xClassLoader(%this_v, %p_classLoader) {
     %l_classLoader = "";
     %l_classLoader = %p_classLoader;
     return 0;
@@ -147,7 +147,7 @@ function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(%this_v, %p_resource,
     return 0;
     return 0;
 }
-function ResourceUtil__m_addResource_2__pSO(%this_v, %p_resource, %p_value) {
+function ResourceUtil__m_addResource_2__pSO__xString_Integer(%this_v, %p_resource, %p_value) {
     %l_resource = "";
     %l_value = "";
     %l_resource = %p_resource;

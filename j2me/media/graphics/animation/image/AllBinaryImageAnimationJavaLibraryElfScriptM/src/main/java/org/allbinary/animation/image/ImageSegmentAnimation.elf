@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.image
 // jclass ImageSegmentAnimation extends ImageAnimation
@@ -107,7 +107,7 @@ function ImageSegmentAnimation__m_getSize_0(%this_v) {
     return 0;
     return 0;
 }
-function ImageSegmentAnimation__m_setSequence_1__pA(%this_v, %p_sequenceArray) {
+function ImageSegmentAnimation__m_setSequence_1__pA__xintA(%this_v, %p_sequenceArray) {
     %l_sequenceArray = "";
     %l_sequenceArray = %p_sequenceArray;
     ImageSegmentAnimation__uset_sequenceArray(%this_v, %l_sequenceArray);
@@ -119,7 +119,7 @@ function ImageSegmentAnimation__m_getSequence_0(%this_v) {
     return 0;
     return 0;
 }
-function ImageSegmentAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
+function ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int(%this_v, %p_graphics, %p_x, %p_y) {
     %l_graphics = "";
     %l_x = "";
     %l_y = "";

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass AllBinaryGameLayerManager extends AllBinaryLayerManager
@@ -128,7 +128,7 @@ function AllBinaryGameLayerManager__m_getBackgroundBasicColor_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO(%this_v, %p_backgroundBasicColor) {
+function AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor(%this_v, %p_backgroundBasicColor) {
     %l_backgroundBasicColor = "";
     %l_backgroundBasicColor = %p_backgroundBasicColor;
     AllBinaryGameLayerManager__uset_backgroundBasicColor(%this_v, %l_backgroundBasicColor);
@@ -144,7 +144,7 @@ function AllBinaryGameLayerManager__m_getForegroundBasicColor_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO(%this_v, %p_foregroundBasicColor) {
+function AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor(%this_v, %p_foregroundBasicColor) {
     %l_foregroundBasicColor = "";
     %l_foregroundBasicColor = %p_foregroundBasicColor;
     AllBinaryGameLayerManager__uset_foregroundBasicColor(%this_v, %l_foregroundBasicColor);
@@ -160,14 +160,14 @@ function AllBinaryGameLayerManager__m_getGameInfo_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameLayerManager__m_setGameInfo_1__pO(%this_v, %p_gameInfo) {
+function AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo(%this_v, %p_gameInfo) {
     %l_gameInfo = "";
     %l_gameInfo = %p_gameInfo;
     AllBinaryGameLayerManager__uset_gameInfo(%this_v, %l_gameInfo);
     return 0;
     return 0;
 }
-function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO(%this_v, %p_list) {
+function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_layerProcessorInterfaceArray = "";
     %l_size = "";
@@ -204,7 +204,7 @@ function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO(%this_v, %p_li
     return 0;
     return 0;
 }
-function AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO(%this_v, %p_playerGameInputCompositeInterface) {
+function AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface(%this_v, %p_playerGameInputCompositeInterface) {
     %l_playerGameInputCompositeInterface = "";
     %l_playerGameInputCompositeInterface = %p_playerGameInputCompositeInterface;
     AllBinaryGameLayerManager__uset_playerGameInputCompositeInterface(%this_v, %l_playerGameInputCompositeInterface);

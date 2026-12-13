@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.util.cache
 // jclass AbstractArrayListPool extends Object implements PoolInterface
@@ -69,7 +69,7 @@ function AbstractArrayListPool__m_clear_0(%this_v) {
     return 0;
     return 0;
 }
-function AbstractArrayListPool__m_remove_1__pO(%this_v, %p_key) {
+function AbstractArrayListPool__m_remove_1__pO__xAny(%this_v, %p_key) {
     %l_key = "";
     %l_key = %p_key;
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbstractArrayListPool__uget_commonStrings(%this_v))));
@@ -79,17 +79,17 @@ function AbstractArrayListPool__m_remove_1__pO(%this_v, %p_key) {
     return 0;
     return 0;
 }
-function AbstractArrayListPool__m_add_1__pO(%this_v, %p_cacheableInterface) {
+function AbstractArrayListPool__m_add_1__pO__xCacheableInterface(%this_v, %p_cacheableInterface) {
     %l_cacheableInterface = "";
     %l_cacheableInterface = %p_cacheableInterface;
-    jm_add_1__hO(AbstractArrayListPool__uget_buffers(%this_v), %l_cacheableInterface);
+    jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(%this_v), %l_cacheableInterface);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AbstractArrayListPool__m_addArray_1__pA(%this_v, %p_cacheableInterfaces) {
+function AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA(%this_v, %p_cacheableInterfaces) {
     %l_cacheableInterfaces = "";
     %l_index = "";
     %jfirst_N67341 = "";

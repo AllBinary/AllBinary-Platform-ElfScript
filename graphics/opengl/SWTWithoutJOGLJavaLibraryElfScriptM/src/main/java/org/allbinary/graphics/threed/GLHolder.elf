@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.threed
 // jclass GLHolder extends Object
@@ -54,13 +54,13 @@ function GLHolder__new_0() {
     return %this_v;
     return 0;
 }
-function GLHolder__m_runOnSurfaceCreated_1__pO(%this_v, %p_renderer) {
+function GLHolder__m_runOnSurfaceCreated_1__pO__xAny(%this_v, %p_renderer) {
     %l_renderer = "";
     %l_renderer = %p_renderer;
     return 0;
     return 0;
 }
-function GLHolder__m_runOnSurfaceChanged_3__pOII(%this_v, %p_renderer, %p_width, %p_height) {
+function GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int(%this_v, %p_renderer, %p_width, %p_height) {
     %l_renderer = "";
     %l_width = "";
     %l_height = "";
@@ -70,7 +70,7 @@ function GLHolder__m_runOnSurfaceChanged_3__pOII(%this_v, %p_renderer, %p_width,
     return 0;
     return 0;
 }
-function GLHolder__m_run_1__pO(%this_v, %p_renderer) {
+function GLHolder__m_run_1__pO__xAny(%this_v, %p_renderer) {
     %l_renderer = "";
     %l_renderer = %p_renderer;
     return 0;

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.resource
 // jclass FeaturedResourceFactory extends Object
@@ -235,14 +235,14 @@ function FeaturedResourceFactory__m_clear_0(%this_v) {
     return 0;
     return 0;
 }
-function FeaturedResourceFactory__m_add_1__pO(%this_v, %p_featureInterface) {
+function FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface(%this_v, %p_featureInterface) {
     %l_featureInterface = "";
     %l_featureInterface = %p_featureInterface;
-    jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_featureInterface))), %this_v, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(%this_v)));
+    jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xGameFeatureControlledInterface(StringUtil__s_getInstance_0(), %l_featureInterface))), %this_v, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(%this_v)));
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(FeaturedResourceFactory__uget_list(%this_v), %l_featureInterface);
+    jm_add_1__hO__xGameFeatureControlledInterface(FeaturedResourceFactory__uget_list(%this_v), %l_featureInterface);
     if (($jexc != 0)) {
         return 0;
     }

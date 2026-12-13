@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.ai.scroller
 // jclass FlockingAI extends BasicAI
@@ -65,7 +65,7 @@ function FlockingAI__new_3(%p_hashtable, %p_ownerLayerInterface, %p_gameInput) {
     return %this_v;
     return 0;
 }
-function FlockingAI__m_processAI_1__pO(%this_v, %p_allBinaryLayerManager) {
+function FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_maxDistance = "";
     %l_farAllbinaryLayer = "";
@@ -75,7 +75,7 @@ function FlockingAI__m_processAI_1__pO(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayer = "";
     %l_ownerLayerInterface = "";
     %l_index = "";
-    %jfirst_N80771 = "";
+    %jfirst_N80907 = "";
     %l_distance = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     %l_maxDistance = 0;
@@ -95,12 +95,12 @@ function FlockingAI__m_processAI_1__pO(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayer = 0;
     %l_ownerLayerInterface = 0;
     %l_index = 0;
-    %jfirst_N80771 = 1;
+    %jfirst_N80907 = 1;
     while (1) {
-        if ((!(%jfirst_N80771 != 0))) {
+        if ((!(%jfirst_N80907 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N80771 = 0;
+        %jfirst_N80907 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -109,7 +109,7 @@ function FlockingAI__m_processAI_1__pO(%this_v, %p_allBinaryLayerManager) {
             break;
         }
         if (((jm_getType_0(%l_allBinaryLayer) != WeaponLayer__s_getStaticType_0()) != 0)) {
-            %l_distance = jm_getXYDistance_1__hO(%this_v, %l_allBinaryLayer);
+            %l_distance = jm_getXYDistance_1__hO__xAllBinaryLayer(%this_v, %l_allBinaryLayer);
             if (($jexc != 0)) {
                 break;
             }
@@ -157,7 +157,7 @@ function FlockingAI__m_processAI_1__pO(%this_v, %p_allBinaryLayerManager) {
     return 0;
     return 0;
 }
-function FlockingAI__m_getXYDistance_1__pO(%this_v, %p_allBinaryLayer) {
+function FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer(%this_v, %p_allBinaryLayer) {
     %l_allBinaryLayer = "";
     %l_ownerLayerInterface = "";
     %l_xTotalDistance = "";

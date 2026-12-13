@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.io.file
 // jclass FileFactory extends Object
@@ -74,12 +74,12 @@ function FileFactory__m_getInstance_1__pS(%this_v, %p_filePath) {
     return 0;
     return 0;
 }
-function FileFactory__m_getInstance_2__pOS(%this_v, %p_file, %p_childFilePath) {
+function FileFactory__m_getInstance_2__pOS__xAbFile_String(%this_v, %p_file, %p_childFilePath) {
     %l_file = "";
     %l_childFilePath = "";
     %l_file = %p_file;
     %l_childFilePath = %p_childFilePath;
-    return AbFile__s_createAbFileWithChild_2__hOS(%l_file, %l_childFilePath);
+    return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(%l_file, %l_childFilePath);
     return 0;
     return 0;
 }

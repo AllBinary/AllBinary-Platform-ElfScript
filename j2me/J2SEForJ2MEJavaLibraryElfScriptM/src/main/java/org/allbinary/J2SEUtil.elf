@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary
 // jclass J2SEUtil extends Object
@@ -67,7 +67,7 @@ function J2SEUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function J2SEUtil__m_getHashMapAsArray_1__pO(%this_v, %p_hashMap) {
+function J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap(%this_v, %p_hashMap) {
     %l_hashMap = "";
     %l_objectArray = "";
     %l_hashMap = %p_hashMap;
@@ -79,7 +79,7 @@ function J2SEUtil__m_getHashMapAsArray_1__pO(%this_v, %p_hashMap) {
     return 0;
     return 0;
 }
-function J2SEUtil__m_getMapAsArray_1__pO(%this_v, %p_map) {
+function J2SEUtil__m_getMapAsArray_1__pO__xMap(%this_v, %p_map) {
     %l_map = "";
     %l_objectArray = "";
     %l_map = %p_map;
@@ -91,7 +91,7 @@ function J2SEUtil__m_getMapAsArray_1__pO(%this_v, %p_map) {
     return 0;
     return 0;
 }
-function J2SEUtil__m_getSetAsArray_1__pO(%this_v, %p_set) {
+function J2SEUtil__m_getSetAsArray_1__pO__xSet(%this_v, %p_set) {
     %l_set = "";
     %l_objectArray = "";
     %l_set = %p_set;

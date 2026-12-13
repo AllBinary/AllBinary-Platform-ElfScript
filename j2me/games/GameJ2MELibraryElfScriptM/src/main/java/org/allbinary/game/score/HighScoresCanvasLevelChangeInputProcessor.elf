@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.score
 // jclass HighScoresCanvasLevelChangeInputProcessor extends HighScoresCanvasInputProcessor implements UpdateMyFontInterface
@@ -72,7 +72,7 @@ function HighScoresCanvasLevelChangeInputProcessor__new_1(%p_highScoresCanvas) {
     return %this_v;
     return 0;
 }
-function HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_graphics = %p_graphics;
@@ -111,7 +111,7 @@ function HighScoresCanvasLevelChangeInputProcessor__m_update_0(%this_v) {
     %l_list = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N79925 = "";
+    %jfirst_N80030 = "";
     %l_anyType = "";
     %l_key = "";
     %l_list = jm_getGameKeyEventList_0(%this_v);
@@ -123,12 +123,12 @@ function HighScoresCanvasLevelChangeInputProcessor__m_update_0(%this_v) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N79925 = 1;
+    %jfirst_N80030 = 1;
     while (1) {
-        if ((!(%jfirst_N79925 != 0))) {
+        if ((!(%jfirst_N80030 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N79925 = 0;
+        %jfirst_N80030 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -136,7 +136,7 @@ function HighScoresCanvasLevelChangeInputProcessor__m_update_0(%this_v) {
         if (($jexc != 0)) {
             break;
         }
-        %l_key = GameKeyEventUtil__s_getKey_1__hO(%l_anyType);
+        %l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(%l_anyType);
         if (($jexc != 0)) {
             break;
         }
@@ -166,12 +166,12 @@ function HighScoresCanvasLevelChangeInputProcessor__m_update_0(%this_v) {
     return 0;
     return 0;
 }
-function HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(%this_v, %p_graphics) {
+function HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_width = "";
     %l_topScoresWidth = "";
     %l_graphics = %p_graphics;
-    jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }

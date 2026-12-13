@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2011 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.java.exception
 // jclass ExceptionUtil extends Object
@@ -86,7 +86,7 @@ function ExceptionUtil__new_0() {
     return %this_v;
     return 0;
 }
-function ExceptionUtil__m_getStackTrace_1__pO(%this_v, %p_e) {
+function ExceptionUtil__m_getStackTrace_1__pO__xThrowable(%this_v, %p_e) {
     %l_e = "";
     %l_e = %p_e;
     jm_printStackTrace_0(%l_e);

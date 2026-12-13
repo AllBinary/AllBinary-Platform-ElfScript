@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.image.sprite
 // jclass AnimationFactorySpriteScaleUtil extends Object
@@ -88,7 +88,7 @@ function AnimationFactorySpriteScaleUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(%this_v, %p_image, %p_width, %p_height, %p_scaleWidth, %p_scaleHeight) {
+function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(%this_v, %p_image, %p_width, %p_height, %p_scaleWidth, %p_scaleHeight) {
     %l_image = "";
     %l_width = "";
     %l_height = "";
@@ -120,16 +120,16 @@ function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(%this_v, %p_im
         %l_scaleX = jr_f32(jr_ddiv((jr_f32(%l_scaleWidth)), (jr_f32(%l_width))));
         %l_scaleY = jr_f32(jr_ddiv((jr_f32(%l_scaleHeight)), (jr_f32(%l_height))));
         if ((((((((%l_scaleX == 1) != 0) && ((%l_scaleY == 1) != 0))) != 0) || (((((%l_scaleX == 0) != 0) || ((%l_scaleY == 0) != 0))) != 0)) != 0)) {
-            %l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(%this_v), %l_image);
+            %l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(%this_v), %l_image);
             if (($jexc != 0)) {
                 return 0;
             }
-            %l_sprite = jm_createSprite_3__hOII(%l_spriteFactory, %l_scaledImage, %l_width, %l_height);
+            %l_sprite = jm_createSprite_3__hOII__xImage_int_int(%l_spriteFactory, %l_scaledImage, %l_width, %l_height);
             if (($jexc != 0)) {
                 return 0;
             }
         } else {
-            if ((jm_isCustomScaling_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(%this_v), %l_image) != 0)) {
+            if ((jm_isCustomScaling_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(%this_v), %l_image) != 0)) {
                 %l_width2 = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(%this_v), jr_f32((jr_f32((%l_scaleWidth)) - jr_dbits(16352, 0, 0, 0))));
                 if (($jexc != 0)) {
                     return 0;
@@ -155,17 +155,17 @@ function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(%this_v, %p_im
             if (($jexc != 0)) {
                 return 0;
             }
-            %l_sprite = jm_createSprite_3__hOII(%l_spriteFactory, %l_scaledImage, jr_d2i((jr_f32((jr_f32(%l_width) * %l_scaleX)))), jr_d2i((jr_f32((jr_f32(%l_height) * %l_scaleY)))));
+            %l_sprite = jm_createSprite_3__hOII__xImage_int_int(%l_spriteFactory, %l_scaledImage, jr_d2i((jr_f32((jr_f32(%l_width) * %l_scaleX)))), jr_d2i((jr_f32((jr_f32(%l_height) * %l_scaleY)))));
             if (($jexc != 0)) {
                 return 0;
             }
         }
     } else {
-        %l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(%this_v), %l_image);
+        %l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(%this_v), %l_image);
         if (($jexc != 0)) {
             return 0;
         }
-        %l_sprite = jm_createSprite_3__hOII(%l_spriteFactory, %l_scaledImage, %l_width, %l_height);
+        %l_sprite = jm_createSprite_3__hOII__xImage_int_int(%l_spriteFactory, %l_scaledImage, %l_width, %l_height);
         if (($jexc != 0)) {
             return 0;
         }

@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2007 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2007 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.util.cache
 // jclass CacheType extends Object
@@ -76,7 +76,7 @@ function CacheType__m_toString_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_append_1(%l_stringBuffer, jr_strOf(jm_getVendor_0(%this_v)));
+    jm_append_1__hO(%l_stringBuffer, jm_getVendor_0(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
@@ -84,7 +84,7 @@ function CacheType__m_toString_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_append_1(%l_stringBuffer, jr_strOf(jm_getType_0(%this_v)));
+    jm_append_1__hO(%l_stringBuffer, jm_getType_0(%this_v));
     if (($jexc != 0)) {
         return 0;
     }

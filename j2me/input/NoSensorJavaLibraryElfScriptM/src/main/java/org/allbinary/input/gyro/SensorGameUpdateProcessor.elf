@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.gyro
 // jclass SensorGameUpdateProcessor extends Object
@@ -53,7 +53,7 @@ function SensorGameUpdateProcessor__new_0() {
     return %this_v;
     return 0;
 }
-function SensorGameUpdateProcessor__m_setInputSensor_1__pO(%this_v, %p_inputSensor) {
+function SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor(%this_v, %p_inputSensor) {
     %l_inputSensor = "";
     %l_inputSensor = %p_inputSensor;
     SensorGameUpdateProcessor__uset_inputSensor(%this_v, %l_inputSensor);
@@ -65,13 +65,13 @@ function SensorGameUpdateProcessor__m_getInputSensor_0(%this_v) {
     return 0;
     return 0;
 }
-function SensorGameUpdateProcessor__m_process_1__pO(%this_v, %p_anyType) {
+function SensorGameUpdateProcessor__m_process_1__pO__xAny(%this_v, %p_anyType) {
     %l_anyType = "";
     %l_anyType = %p_anyType;
     return 0;
     return 0;
 }
-function SensorGameUpdateProcessor__m_sendNotifications_1__pO(%this_v, %p_anyType) {
+function SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(%this_v, %p_anyType) {
     %l_anyType = "";
     %l_anyType = %p_anyType;
     return 0;

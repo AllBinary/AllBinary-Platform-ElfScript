@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.graphics.hud
 // jclass BasicHud_1 extends Object implements UpdateMyFontInterface
@@ -96,7 +96,7 @@ function BasicHud_1__init_4(%this_v, %p_location, %p_direction, %p_bufferZone, %
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(%this_v, %l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(%this_v, %l_basicColor);
     if (($jexc != 0)) {
         return 0;
     }
@@ -118,7 +118,7 @@ function BasicHud_1__new_4(%p_location, %p_direction, %p_bufferZone, %p_basicCol
     return %this_v;
     return 0;
 }
-function BasicHud_1__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function BasicHud_1__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_e = "";
     %l_commonStrings = "";
@@ -138,7 +138,7 @@ function BasicHud_1__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();
@@ -223,7 +223,7 @@ function BasicHud_1__m_getHudGraphicsPositionWH_4__pIIII(%this_v, %p_width, %p_h
     return 0;
     return 0;
 }
-function BasicHud_1__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function BasicHud_1__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);
@@ -233,7 +233,7 @@ function BasicHud_1__m_onEvent_1__pO(%this_v, %p_eventObject) {
     return 0;
     return 0;
 }
-function BasicHud_1__m_onDisplayChangeEvent_1__pO(%this_v, %p_displayChangeEvent) {
+function BasicHud_1__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(%this_v, %p_displayChangeEvent) {
     %l_displayChangeEvent = "";
     %l_displayChangeEvent = %p_displayChangeEvent;
     BasicHud_1__uset_myFontProcessor(%this_v, BasicHud_1__uget_updateMyFontProcessor(%this_v));
@@ -297,7 +297,7 @@ function BasicHud_1__m_setX_1__pI(%this_v, %p_x) {
     return 0;
     return 0;
 }
-function BasicHud_1__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
+function BasicHud_1__m_setBasicColorP_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_basicColor = %p_basicColor;
     BasicHud_1__uset_basicColor(%this_v, %l_basicColor);
@@ -321,7 +321,7 @@ function BasicHud_1__m_getY_0(%this_v) {
     return 0;
     return 0;
 }
-function BasicHud_1__m_paintSSO_4__pOSSI(%this_v, %p_graphics, %p_string, %p_string2, %p_offset) {
+function BasicHud_1__m_paintSSO_4__pOSSI__xGraphics_String_String_int(%this_v, %p_graphics, %p_string, %p_string2, %p_offset) {
     %l_graphics = "";
     %l_string = "";
     %l_string2 = "";
@@ -330,7 +330,7 @@ function BasicHud_1__m_paintSSO_4__pOSSI(%this_v, %p_graphics, %p_string, %p_str
     %l_string = %p_string;
     %l_string2 = %p_string2;
     %l_offset = %p_offset;
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -349,7 +349,7 @@ function BasicHud_1__m_paintSSO_4__pOSSI(%this_v, %p_graphics, %p_string, %p_str
     return 0;
     return 0;
 }
-function BasicHud_1__m_paintSSOO_5__pOSSII(%this_v, %p_graphics, %p_string, %p_string2, %p_offset, %p_offset2) {
+function BasicHud_1__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int(%this_v, %p_graphics, %p_string, %p_string2, %p_offset, %p_offset2) {
     %l_graphics = "";
     %l_string = "";
     %l_string2 = "";
@@ -360,7 +360,7 @@ function BasicHud_1__m_paintSSOO_5__pOSSII(%this_v, %p_graphics, %p_string, %p_s
     %l_string2 = %p_string2;
     %l_offset = %p_offset;
     %l_offset2 = %p_offset2;
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -379,7 +379,7 @@ function BasicHud_1__m_paintSSOO_5__pOSSII(%this_v, %p_graphics, %p_string, %p_s
     return 0;
     return 0;
 }
-function BasicHud_1__m_paintDXY_9__pOAIIAIIII(%this_v, %p_graphics, %p_charArray, %p_offset, %p_len, %p_charArray2, %p_offset2, %p_len2, %p_xOffset, %p_xOffset2) {
+function BasicHud_1__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int(%this_v, %p_graphics, %p_charArray, %p_offset, %p_len, %p_charArray2, %p_offset2, %p_len2, %p_xOffset, %p_xOffset2) {
     %l_graphics = "";
     %l_charArray = "";
     %l_offset = "";
@@ -399,7 +399,7 @@ function BasicHud_1__m_paintDXY_9__pOAIIAIIII(%this_v, %p_graphics, %p_charArray
     %l_len2 = %p_len2;
     %l_xOffset = %p_xOffset;
     %l_xOffset2 = %p_xOffset2;
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -422,7 +422,7 @@ function BasicHud_1__m_paintDXY_9__pOAIIAIIII(%this_v, %p_graphics, %p_charArray
     return 0;
     return 0;
 }
-function BasicHud_1__m_paintDX_8__pOAIIAIII(%this_v, %p_graphics, %p_charArray, %p_offset, %p_len, %p_charArray2, %p_offset2, %p_len2, %p_xOffset) {
+function BasicHud_1__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int(%this_v, %p_graphics, %p_charArray, %p_offset, %p_len, %p_charArray2, %p_offset2, %p_len2, %p_xOffset) {
     %l_graphics = "";
     %l_charArray = "";
     %l_offset = "";
@@ -440,7 +440,7 @@ function BasicHud_1__m_paintDX_8__pOAIIAIII(%this_v, %p_graphics, %p_charArray, 
     %l_offset2 = %p_offset2;
     %l_len2 = %p_len2;
     %l_xOffset = %p_xOffset;
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -463,7 +463,7 @@ function BasicHud_1__m_paintDX_8__pOAIIAIII(%this_v, %p_graphics, %p_charArray, 
     return 0;
     return 0;
 }
-function BasicHud_1__m_paintOffsetAndLength_4__pOAII(%this_v, %p_graphics, %p_charArray, %p_offset, %p_len) {
+function BasicHud_1__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int(%this_v, %p_graphics, %p_charArray, %p_offset, %p_len) {
     %l_graphics = "";
     %l_charArray = "";
     %l_offset = "";
@@ -473,7 +473,7 @@ function BasicHud_1__m_paintOffsetAndLength_4__pOAII(%this_v, %p_graphics, %p_ch
     %l_charArray = %p_charArray;
     %l_offset = %p_offset;
     %l_len = %p_len;
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -492,13 +492,13 @@ function BasicHud_1__m_paintOffsetAndLength_4__pOAII(%this_v, %p_graphics, %p_ch
     return 0;
     return 0;
 }
-function BasicHud_1__m_paintString_2__pOS(%this_v, %p_graphics, %p_string) {
+function BasicHud_1__m_paintString_2__pOS__xGraphics_String(%this_v, %p_graphics, %p_string) {
     %l_graphics = "";
     %l_string = "";
     %l_y = "";
     %l_graphics = %p_graphics;
     %l_string = %p_string;
-    jm_process_1__hO(BasicHud_1__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }

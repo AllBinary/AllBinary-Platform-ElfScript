@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.gesture.configuration
 // jclass MotionGestureConfiguration extends Object
@@ -82,12 +82,12 @@ function MotionGestureConfiguration__new_0() {
     return %this_v;
     return 0;
 }
-function MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(%this_v, %p_list, %p_commandAction) {
+function MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent(%this_v, %p_list, %p_commandAction) {
     %l_list = "";
     %l_commandAction = "";
     %l_list = %p_list;
     %l_commandAction = %p_commandAction;
-    jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(%this_v), MotionGestureToMotionGestureActionAssociation__new_2(%l_list, %l_commandAction));
+    jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(%this_v), MotionGestureToMotionGestureActionAssociation__new_2(%l_list, %l_commandAction));
     if (($jexc != 0)) {
         return 0;
     }
@@ -172,7 +172,7 @@ function MotionGestureConfiguration__m_getColor_0(%this_v) {
     return 0;
     return 0;
 }
-function MotionGestureConfiguration__m_setColor_1__pO(%this_v, %p_color) {
+function MotionGestureConfiguration__m_setColor_1__pO__xBasicColor(%this_v, %p_color) {
     %l_color = "";
     %l_color = %p_color;
     MotionGestureConfiguration__uset_color(%this_v, %l_color);

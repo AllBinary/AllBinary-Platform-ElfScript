@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.configuration.feature
 // jclass GameFeatureFormUtil extends Object
@@ -76,7 +76,7 @@ function GameFeatureFormUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(%this_v, %p_hashtable, %p_name, %p_option) {
+function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int(%this_v, %p_hashtable, %p_name, %p_option) {
     %l_hashtable = "";
     %l_name = "";
     %l_option = "";
@@ -88,7 +88,7 @@ function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(%this_v, %p_hashtable, %p
     %l_GET_CHOICE_GROUP = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N80676 = "";
+    %jfirst_N81198 = "";
     %l_gameFeature = "";
     %l_hashtable = %p_hashtable;
     %l_name = %p_name;
@@ -101,7 +101,7 @@ function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(%this_v, %p_hashtable, %p
     if (($jexc != 0)) {
         return 0;
     }
-    %l_list = jm_get_1__hO(%l_hashtable, %l_name);
+    %l_list = jm_get_1__hO__xAny(%l_hashtable, %l_name);
     if (($jexc != 0)) {
         return 0;
     }
@@ -116,12 +116,12 @@ function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(%this_v, %p_hashtable, %p
         return 0;
     }
     %l_index = 0;
-    %jfirst_N80676 = 1;
+    %jfirst_N81198 = 1;
     while (1) {
-        if ((!(%jfirst_N80676 != 0))) {
+        if ((!(%jfirst_N81198 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N80676 = 0;
+        %jfirst_N81198 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -141,7 +141,7 @@ function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(%this_v, %p_hashtable, %p
         if (($jexc != 0)) {
             break;
         }
-        if ((jm_isFeature_1__hO(%l_features, %l_gameFeature) != 0)) {
+        if ((jm_isFeature_1__hO__xFeature(%l_features, %l_gameFeature) != 0)) {
             jm_setSelectedIndex_2__hIZ(%l_choiceGroup, %l_index, 1);
             if (($jexc != 0)) {
                 break;
@@ -155,7 +155,7 @@ function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(%this_v, %p_hashtable, %p
     return 0;
     return 0;
 }
-function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(%this_v, %p_form, %p_hashtable, %p_option) {
+function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int(%this_v, %p_form, %p_hashtable, %p_option) {
     %l_form = "";
     %l_hashtable = "";
     %l_option = "";
@@ -166,7 +166,7 @@ function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(%this_v, %p_form, %p_hash
     %l_objectArray = "";
     %l_name = "";
     %l_index = "";
-    %jfirst_N81493 = "";
+    %jfirst_N82015 = "";
     %l_form = %p_form;
     %l_hashtable = %p_hashtable;
     %l_option = %p_option;
@@ -180,18 +180,18 @@ function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(%this_v, %p_form, %p_hash
     if (($jexc != 0)) {
         return 0;
     }
-    %l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), %l_hashtable);
+    %l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), %l_hashtable);
     if (($jexc != 0)) {
         return 0;
     }
     %l_name = 0;
     %l_index = 0;
-    %jfirst_N81493 = 1;
+    %jfirst_N82015 = 1;
     while (1) {
-        if ((!(%jfirst_N81493 != 0))) {
+        if ((!(%jfirst_N82015 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N81493 = 0;
+        %jfirst_N82015 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -207,7 +207,7 @@ function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(%this_v, %p_form, %p_hash
         if (($jexc != 0)) {
             break;
         }
-        jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(%this_v), %l_form, jm_getChoiceGroup_3__hOSI(%this_v, %l_hashtable, %l_name, %l_option));
+        jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(%this_v), %l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(%this_v, %l_hashtable, %l_name, %l_option));
         if (($jexc != 0)) {
             break;
         }
@@ -218,11 +218,11 @@ function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(%this_v, %p_form, %p_hash
     return 0;
     return 0;
 }
-function GameFeatureFormUtil__m_setDefault_1__pO(%this_v, %p_form) {
+function GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm(%this_v, %p_form) {
     %l_form = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N81983 = "";
+    %jfirst_N82505 = "";
     %l_item = "";
     %l_form = %p_form;
     %l_size = jm_size_0(%l_form);
@@ -230,12 +230,12 @@ function GameFeatureFormUtil__m_setDefault_1__pO(%this_v, %p_form) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N81983 = 1;
+    %jfirst_N82505 = 1;
     while (1) {
-        if ((!(%jfirst_N81983 != 0))) {
+        if ((!(%jfirst_N82505 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N81983 = 0;
+        %jfirst_N82505 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -244,12 +244,12 @@ function GameFeatureFormUtil__m_setDefault_1__pO(%this_v, %p_form) {
             break;
         }
         if ((jisa(jclass(%l_item), $jcid_GameConfigurationGauge) != 0)) {
-            jm_setDefault_1__hO(GameConfigurationUtil__s_getInstance_0(), %l_item);
+            jm_setDefault_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), %l_item);
             if (($jexc != 0)) {
                 break;
             }
         } else if ((jisa(jclass(%l_item), $jcid_ChoiceGroup) != 0)) {
-            jm_setDefault_1__hO(GameFeatureUtil__s_getInstance_0(), %l_item);
+            jm_setDefault_1__hO__xChoiceGroup(GameFeatureUtil__s_getInstance_0(), %l_item);
             if (($jexc != 0)) {
                 break;
             }

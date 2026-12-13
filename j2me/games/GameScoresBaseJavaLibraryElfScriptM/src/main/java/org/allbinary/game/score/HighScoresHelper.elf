@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.score
 // jclass HighScoresHelper extends HighScoresHelperBase
@@ -31,7 +31,7 @@ function HighScoresHelper__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    HighScoresHelper__uset_lastIndex(%this_v, ((-1)));
+    HighScoresHelper__uset_lastIndex(%this_v, (-1));
     if (($jexc != 0)) {
         return 0;
     }
@@ -57,7 +57,7 @@ function HighScoresHelper__new_0() {
     return %this_v;
     return 0;
 }
-function HighScoresHelper__m_setHighScoresArray_1__pA(%this_v, %p_highScoresArrayP) {
+function HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA(%this_v, %p_highScoresArrayP) {
     %l_highScoresArrayP = "";
     %l_highScoresArrayP = %p_highScoresArrayP;
     HighScoresHelperBase__m_setHighScoresArray_1__hA(%this_v, %l_highScoresArrayP);

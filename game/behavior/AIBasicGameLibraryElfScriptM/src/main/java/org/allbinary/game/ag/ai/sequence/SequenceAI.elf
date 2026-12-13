@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.ai.sequence
 // jclass SequenceAI extends ArrayAI
@@ -69,10 +69,10 @@ function SequenceAI__new_3(%p_artificialIntelligenceInterfaceArray, %p_ownerLaye
     return %this_v;
     return 0;
 }
-function SequenceAI__m_processAI_1__pO(%this_v, %p_allBinaryLayerManager) {
+function SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
-    jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(%this_v), SequenceAI__uget_index(%this_v)), %l_allBinaryLayerManager);
+    jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(%this_v), SequenceAI__uget_index(%this_v)), %l_allBinaryLayerManager);
     if (($jexc != 0)) {
         return 0;
     }

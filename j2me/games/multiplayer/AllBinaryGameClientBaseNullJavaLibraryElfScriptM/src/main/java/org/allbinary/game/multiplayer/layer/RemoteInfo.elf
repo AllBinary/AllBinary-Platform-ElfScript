@@ -1,9 +1,9 @@
 //
-// * 
-// * To change this license header, choose License Headers in Project Properties. 
-// * To change this template file, choose Tools | Templates 
-// * and open the template in the editor.  
-// 
+// *
+// * To change this license header, choose License Headers in Project Properties.
+// * To change this template file, choose Tools | Templates
+// * and open the template in the editor.
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.multiplayer.layer
 // jclass RemoteInfo extends Object
@@ -39,7 +39,7 @@ function RemoteInfo__clinit() {
     $RemoteInfo__sinit = 1;
     Object__clinit();
     $RemoteInfo__sv_NEW_PLAYER_ID = 0;
-    $RemoteInfo__sv_REMOTE_INFO = RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ((-1)), ((-1)), RemoteInfo__sget_NEW_PLAYER_ID());
+    $RemoteInfo__sv_REMOTE_INFO = RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), (-1), (-1), RemoteInfo__sget_NEW_PLAYER_ID());
     return 0;
     return 0;
 }

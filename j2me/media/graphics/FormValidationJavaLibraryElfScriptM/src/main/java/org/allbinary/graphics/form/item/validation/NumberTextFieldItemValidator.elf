@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.form.item.validation
 // jclass NumberTextFieldItemValidator extends ValidatorBase
@@ -62,14 +62,14 @@ function NumberTextFieldItemValidator__new_4(%p_textFieldItem, %p_maxChars, %p_m
     return %this_v;
     return 0;
 }
-function NumberTextFieldItemValidator__m_isNumberValid_1__pO(%this_v, %p_value) {
+function NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger(%this_v, %p_value) {
     %l_value = "";
     %l_value = %p_value;
     return jgetf_TRUE(BooleanFactory__s_getInstance_0());
     return 0;
     return 0;
 }
-function NumberTextFieldItemValidator__m_toNumberVector_1__pO(%this_v, %p_value) {
+function NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger(%this_v, %p_value) {
     %l_value = "";
     %l_value = %p_value;
     return BasicArrayListD__new_0();
@@ -101,7 +101,7 @@ function NumberTextFieldItemValidator__m_isValid_0(%this_v) {
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_NumberFormatException)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_NumberFormatException) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             %l_result = jgetf_FALSE(BooleanFactory__s_getInstance_0());
@@ -194,7 +194,7 @@ function NumberTextFieldItemValidator__m_toList_0(%this_v) {
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_NumberFormatException)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_NumberFormatException) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             jm_delete_2__hII(%l_stringMaker, 0, jm_length_0(%l_stringMaker));

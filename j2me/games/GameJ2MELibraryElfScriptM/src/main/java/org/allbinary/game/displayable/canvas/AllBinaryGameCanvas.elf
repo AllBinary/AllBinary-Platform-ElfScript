@@ -10,8 +10,8 @@
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
 // *
 // * Created By: Travis Berthelot
-// * 
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass AllBinaryGameCanvas extends RunnableCanvas implements AllBinaryGameCanvasInterface GameCanvasRunnableInterface MenuListener IntermissionCompositeInterface IntermissionEnableListenerInterface PopupMenuInterface DisplayChangeEventListener UpdateMyFontInterface
@@ -349,7 +349,7 @@ function AllBinaryGameCanvas__init_5(%this_v, %p_commandListener, %p_gameLayerMa
         return 0;
     }
     AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface(%this_v, %l_gameInitializationInterfaceFactoryInterface);
-    jm_init_2__hOZ(%this_v, %l_gameLayerManager, %l_buffered);
+    jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean(%this_v, %l_gameLayerManager, %l_buffered);
     if (($jexc != 0)) {
         return 0;
     }
@@ -403,7 +403,7 @@ function AllBinaryGameCanvas__new_5(%p_commandListener, %p_gameLayerManager, %p_
     return %this_v;
     return 0;
 }
-function AllBinaryGameCanvas__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_popupMenuRectangle = "";
@@ -416,7 +416,7 @@ function AllBinaryGameCanvas__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
         if (($jexc != 0)) {
             break;
         }
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(%this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(%this_v))), jgetf_FD_WIDTH(AllBinaryGameCanvas__uget_canvasStrings(%this_v))), MyFontProcessor__s_defaultCharWidth_1__hO(%l_font)), jgetf_FD_HEIGHT(AllBinaryGameCanvas__uget_canvasStrings(%this_v))), jm_getHeight_0(%l_font))), %this_v, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(%this_v)));
+        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(%this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(%this_v))), jgetf_FD_WIDTH(AllBinaryGameCanvas__uget_canvasStrings(%this_v))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(%l_font)), jgetf_FD_HEIGHT(AllBinaryGameCanvas__uget_canvasStrings(%this_v))), jm_getHeight_0(%l_font))), %this_v, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(%this_v)));
         if (($jexc != 0)) {
             break;
         }
@@ -424,7 +424,7 @@ function AllBinaryGameCanvas__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
         if (($jexc != 0)) {
             break;
         }
-        jm_updateMeasurement_1__hO(AllBinaryGameCanvas__uget_myFormUtil(%this_v), %l_graphics);
+        jm_updateMeasurement_1__hO__xGraphics(AllBinaryGameCanvas__uget_myFormUtil(%this_v), %l_graphics);
         if (($jexc != 0)) {
             break;
         }
@@ -436,7 +436,7 @@ function AllBinaryGameCanvas__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
         if (($jexc != 0)) {
             break;
         }
-        jm_init_1__hO(%l_basicPopupMenuPaintable, %l_popupMenuRectangle);
+        jm_init_1__hO__xRectangle(%l_basicPopupMenuPaintable, %l_popupMenuRectangle);
         if (($jexc != 0)) {
             break;
         }
@@ -445,7 +445,7 @@ function AllBinaryGameCanvas__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
             if (($jexc != 0)) {
                 break;
             }
-            jm_init_1__hO(%l_popupMenuInputProcessor, %l_popupMenuRectangle);
+            jm_init_1__hO__xRectangle(%l_popupMenuInputProcessor, %l_popupMenuRectangle);
             if (($jexc != 0)) {
                 break;
             }
@@ -456,7 +456,7 @@ function AllBinaryGameCanvas__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(AllBinaryGameCanvas__uget_logUtil(%this_v), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(%this_v)), %this_v, jgetf_ON_DISPLAY_CHANGE_EVENT(AllBinaryGameCanvas__uget_canvasStrings(%this_v)), %l_e);
@@ -490,7 +490,7 @@ function AllBinaryGameCanvas__m_setCurrentThread_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);
@@ -500,7 +500,7 @@ function AllBinaryGameCanvas__m_onEvent_1__pO(%this_v, %p_eventObject) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(%this_v, %p_displayChangeEvent) {
+function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(%this_v, %p_displayChangeEvent) {
     %l_displayChangeEvent = "";
     %l_e = "";
     %l_displayChangeEvent = %p_displayChangeEvent;
@@ -516,7 +516,7 @@ function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(%this_v, %p_displayCh
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(AllBinaryGameCanvas__uget_logUtil(%this_v), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(%this_v)), %this_v, jgetf_ON_DISPLAY_CHANGE_EVENT(AllBinaryGameCanvas__uget_canvasStrings(%this_v)), %l_e);
@@ -530,7 +530,7 @@ function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(%this_v, %p_displayCh
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(%this_v, %p_displayChangeEvent) {
+function AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent(%this_v, %p_displayChangeEvent) {
     %l_displayChangeEvent = "";
     %l_formType = "";
     %l_rectangle = "";
@@ -543,7 +543,7 @@ function AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(%this_v, %p_displayCha
     if (($jexc != 0)) {
         return 0;
     }
-    jm_init_2__hOO(AllBinaryGameCanvas__uget_menuForm(%this_v), %l_rectangle, %l_formType);
+    jm_init_2__hOO__xRectangle_FormType(AllBinaryGameCanvas__uget_menuForm(%this_v), %l_rectangle, %l_formType);
     if (($jexc != 0)) {
         return 0;
     }
@@ -570,7 +570,7 @@ function AllBinaryGameCanvas__m_processSleep_0(%this_v) {
             }
         }
     }
-    if (((jm_processInputList_0(AllBinaryGameCanvas__uget_menuInputProcessor(%this_v)) != ((-1))) != 0)) {
+    if (((jm_processInputList_0(AllBinaryGameCanvas__uget_menuInputProcessor(%this_v)) != (-1)) != 0)) {
         jm_process_0(AllBinaryGameCanvas__uget_runnableCanvasRefreshHelper(%this_v));
         if (($jexc != 0)) {
             return 0;
@@ -592,11 +592,11 @@ function AllBinaryGameCanvas__m_initPopupMenu_0(%this_v) {
             return 0;
         }
         if ((jm_isFeature_1__hU(%l_features, jgetf_TOUCH_ENABLED(AllBinaryGameCanvas__uget_touchFeatureFactory(%this_v))) != 0)) {
-            jm_setOpenMenuPaintable_1__hO(%this_v, BasicPopupMenuPaintable__new_3(%l_popupMenuRectangle, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(%this_v)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(%this_v))));
+            jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable(%this_v, BasicPopupMenuPaintable__new_3(%l_popupMenuRectangle, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(%this_v)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(%this_v))));
             if (($jexc != 0)) {
                 return 0;
             }
-            jm_setPopupMenuInputProcessor_1__hO(%this_v, PopupMenuInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), %this_v, %l_popupMenuRectangle));
+            jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor(%this_v, PopupMenuInputProcessor__new_4(BasicArrayListD__new_0(), (-1), %this_v, %l_popupMenuRectangle));
             if (($jexc != 0)) {
                 return 0;
             }
@@ -615,7 +615,7 @@ function AllBinaryGameCanvas__m_initMenu_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(AllBinaryGameCanvas__uget_logUtil(%this_v), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_9a9b3a98085ee1ca")), %l_e);
@@ -674,7 +674,7 @@ function AllBinaryGameCanvas__m_initMenu2_0(%this_v) {
         return 0;
     }
     if ((jm_isFeature_1__hU(%l_features, jgetf_TOUCH_ENABLED(AllBinaryGameCanvas__uget_touchFeatureFactory(%this_v))) != 0)) {
-        AllBinaryGameCanvas__uset_mainMenuInputProcessor(%this_v, PopupCommandFormInputProcessor__new_5(BasicArrayListD__new_0(), ((-1)), %this_v, %l_scrollSelectionForm, jm_getPopupMenuInputProcessor_0(%this_v)));
+        AllBinaryGameCanvas__uset_mainMenuInputProcessor(%this_v, PopupCommandFormInputProcessor__new_5(BasicArrayListD__new_0(), (-1), %this_v, %l_scrollSelectionForm, jm_getPopupMenuInputProcessor_0(%this_v)));
         if (($jexc != 0)) {
             return 0;
         }
@@ -685,7 +685,7 @@ function AllBinaryGameCanvas__m_initMenu2_0(%this_v) {
         return 0;
     }
     if (((%l_scrollSelectionForm != ScrollSelectionFormNoneFactory__s_getInstance_0()) != 0)) {
-        jm_setFormPaintable_1__hO(%this_v, FormPaintable__new_1(%l_scrollSelectionForm));
+        jm_setFormPaintable_1__hO__xFormPaintable(%this_v, FormPaintable__new_1(%l_scrollSelectionForm));
         if (($jexc != 0)) {
             return 0;
         }
@@ -707,7 +707,7 @@ function AllBinaryGameCanvas__m_updateMenu_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(AllBinaryGameCanvas__uget_logUtil(%this_v), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_9a9b3a98085ee1ca")), %l_e);
@@ -728,7 +728,7 @@ function AllBinaryGameCanvas__m_updateMenu2_0(%this_v) {
     %l_items = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N112075 = "";
+    %jfirst_N112531 = "";
     %l_formType = "";
     %l_rectangle = "";
     %l_scrollSelectionForm = jm_getMenuForm_0(%this_v);
@@ -753,16 +753,16 @@ function AllBinaryGameCanvas__m_updateMenu2_0(%this_v) {
     }
     %l_size = jr_alen(%l_items);
     %l_index = 0;
-    %jfirst_N112075 = 1;
+    %jfirst_N112531 = 1;
     while (1) {
-        if ((!(%jfirst_N112075 != 0))) {
+        if ((!(%jfirst_N112531 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N112075 = 0;
+        %jfirst_N112531 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
-        jm_append_1(%l_scrollSelectionForm, jr_strOf(jr_aget(%l_items, %l_index)));
+        jm_append_1__hO(%l_scrollSelectionForm, jr_aget(%l_items, %l_index));
         if (($jexc != 0)) {
             break;
         }
@@ -778,7 +778,7 @@ function AllBinaryGameCanvas__m_updateMenu2_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_init_2__hOO(%l_scrollSelectionForm, %l_rectangle, %l_formType);
+    jm_init_2__hOO__xRectangle_FormType(%l_scrollSelectionForm, %l_rectangle, %l_formType);
     if (($jexc != 0)) {
         return 0;
     }
@@ -982,7 +982,7 @@ function AllBinaryGameCanvas__m_processorInit_0(%this_v) {
     return 0;
 }
 function AllBinaryGameCanvas__m_setProcessGameProcessorInit_0(%this_v) {
-    jm_setProcessGameProcessor_1__hO(%this_v, GameProcessor__new_1(%this_v));
+    jm_setProcessGameProcessor_1__hO__xGameProcessor(%this_v, GameProcessor__new_1(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
@@ -997,7 +997,7 @@ function AllBinaryGameCanvas__m_initSpecialPaint_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_init_2__pOZ(%this_v, %p_gameLayerManager, %p_buffered) {
+function AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean(%this_v, %p_gameLayerManager, %p_buffered) {
     %l_gameLayerManager = "";
     %l_buffered = "";
     %l_BUFF_MESSAGE = "";
@@ -1012,7 +1012,7 @@ function AllBinaryGameCanvas__m_init_2__pOZ(%this_v, %p_gameLayerManager, %p_buf
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setLayerManager_1__hO(%this_v, %l_gameLayerManager);
+    jm_setLayerManager_1__hO__xAllBinaryGameLayerManager(%this_v, %l_gameLayerManager);
     if (($jexc != 0)) {
         return 0;
     }
@@ -1069,7 +1069,7 @@ function AllBinaryGameCanvas__m_init_2__pOZ(%this_v, %p_gameLayerManager, %p_buf
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setEndGameStatePaintable_1__hO(%this_v, EndGamePaintable__new_1(%this_v));
+    jm_setEndGameStatePaintable_1__hO__xEndGamePaintable(%this_v, EndGamePaintable__new_1(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
@@ -1121,7 +1121,7 @@ function AllBinaryGameCanvas__m_mediaInit_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_initConfigurable_1__pO(%this_v, %p_abeClientInformation) {
+function AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface(%this_v, %p_abeClientInformation) {
     %l_abeClientInformation = "";
     %l_progressCanvas = "";
     %l_gameFeatureFactory = "";
@@ -1197,10 +1197,10 @@ function AllBinaryGameCanvas__m_initConfigurable_1__pO(%this_v, %p_abeClientInfo
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_initApp_1__pO(%this_v, %p_abeClientInformation) {
+function AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(%this_v, %p_abeClientInformation) {
     %l_abeClientInformation = "";
     %l_abeClientInformation = %p_abeClientInformation;
-    jm_initConfigurable_1__hO(%this_v, %l_abeClientInformation);
+    jm_initConfigurable_1__hO__xAbeClientInformationInterface(%this_v, %l_abeClientInformation);
     if (($jexc != 0)) {
         return 0;
     }
@@ -1238,7 +1238,7 @@ function AllBinaryGameCanvas__m_initTouch_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), %l_gameInitializedEvent);
+    jm_fireEvent_1__hO__xGameInitializedEvent(GameInitializedEventHandler__s_getInstance_0(), %l_gameInitializedEvent);
     if (($jexc != 0)) {
         return 0;
     }
@@ -1257,7 +1257,7 @@ function AllBinaryGameCanvas__m_initTouch_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO(%this_v, %p_nextTouchInput) {
+function AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput(%this_v, %p_nextTouchInput) {
     %l_nextTouchInput = "";
     %l_nextTouchInput = %p_nextTouchInput;
     if (((%l_nextTouchInput != AllBinaryGameCanvas__uget_currentTouchInputFactory(%this_v)) != 0)) {
@@ -1311,7 +1311,7 @@ function AllBinaryGameCanvas__m_postInitTouch_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_initCommands_1__pO(%this_v, %p_cmdListener) {
+function AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener(%this_v, %p_cmdListener) {
     %l_cmdListener = "";
     %l_cmdListener = %p_cmdListener;
     jm_removeAllCommands_0(%this_v);
@@ -1322,7 +1322,7 @@ function AllBinaryGameCanvas__m_initCommands_1__pO(%this_v, %p_cmdListener) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setCommandListener_1__hO(%this_v, %l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(%this_v, %l_cmdListener);
     if (($jexc != 0)) {
         return 0;
     }
@@ -1384,7 +1384,7 @@ function AllBinaryGameCanvas__m_addCommands_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_itemStateChanged_1__pO(%this_v, %p_item) {
+function AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem(%this_v, %p_item) {
     %l_item = "";
     %l_itemLabel = "";
     %l_gameFeatureUtil = "";
@@ -1405,12 +1405,12 @@ function AllBinaryGameCanvas__m_itemStateChanged_1__pO(%this_v, %p_item) {
                 break;
             }
             if ((jm_isExclusive_1__hS(%l_gameFeatureUtil, %l_itemLabel) != 0)) {
-                jm_updateExclusiveForChoiceGroup_1__hO(%l_gameFeatureUtil, %l_item);
+                jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(%l_gameFeatureUtil, %l_item);
                 if (($jexc != 0)) {
                     break;
                 }
             } else {
-                jm_updateMultiple_1__hO(%l_gameFeatureUtil, %l_item);
+                jm_updateMultiple_1__hO__xChoiceGroup(%l_gameFeatureUtil, %l_item);
                 if (($jexc != 0)) {
                     break;
                 }
@@ -1434,7 +1434,7 @@ function AllBinaryGameCanvas__m_itemStateChanged_1__pO(%this_v, %p_item) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(AllBinaryGameCanvas__uget_logUtil(%this_v), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_7d018ff03cd4a5d2")), %l_e);
@@ -1495,7 +1495,7 @@ function AllBinaryGameCanvas__m_getLayerManager_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setLayerManager_1__pO(%this_v, %p_layerManager) {
+function AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager(%this_v, %p_layerManager) {
     %l_layerManager = "";
     %l_layerManager = %p_layerManager;
     AllBinaryGameCanvas__uset_gameLayerManager(%this_v, %l_layerManager);
@@ -1565,10 +1565,10 @@ function AllBinaryGameCanvas__m_getGameState_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setGameState_1__pO(%this_v, %p_gameState) {
+function AllBinaryGameCanvas__m_setGameState_1__pO__xGameState(%this_v, %p_gameState) {
     %l_gameState = "";
     %l_gameState = %p_gameState;
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(%this_v))), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(%this_v), %l_gameState))), %this_v, jgetf_SET_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(%this_v)));
+    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(%this_v))), jm_toString_1__hO__xGameState(AllBinaryGameCanvas__uget_stringUtil(%this_v), %l_gameState))), %this_v, jgetf_SET_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(%this_v)));
     if (($jexc != 0)) {
         return 0;
     }
@@ -1636,19 +1636,19 @@ function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0(%this_v) {
 }
 function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(%this_v) {
     %l_index = "";
-    %jfirst_N120916 = "";
+    %jfirst_N121372 = "";
     %l_playerGameInput = "";
     jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(%this_v), jr_str(jr_lit("jls_45ec409956035912")), %this_v, jr_str(jr_lit("jls_b7633a2b25d1df9b")));
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(%this_v)) - 1));
-    %jfirst_N120916 = 1;
+    %jfirst_N121372 = 1;
     while (1) {
-        if ((!(%jfirst_N120916 != 0))) {
+        if ((!(%jfirst_N121372 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N120916 = 0;
+        %jfirst_N121372 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -1656,7 +1656,7 @@ function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(%this_v) {
         if (($jexc != 0)) {
             break;
         }
-        jm_removeKeyInputListener_1__hO(%this_v, %l_playerGameInput);
+        jm_removeKeyInputListener_1__hO__xPlayerGameInput(%this_v, %l_playerGameInput);
         if (($jexc != 0)) {
             break;
         }
@@ -1671,10 +1671,10 @@ function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_removeKeyInputListener_1__pO(%this_v, %p_playerGameInput) {
+function AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput(%this_v, %p_playerGameInput) {
     %l_playerGameInput = "";
     %l_playerGameInput = %p_playerGameInput;
-    jm_removeListener_1__hO(AllBinaryGameCanvas__uget_gameKeyEventHandler(%this_v), %l_playerGameInput);
+    jm_removeListener_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_gameKeyEventHandler(%this_v), %l_playerGameInput);
     if (($jexc != 0)) {
         return 0;
     }
@@ -1739,7 +1739,7 @@ function AllBinaryGameCanvas__m_cleanupGame_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO(%this_v, %p_resourceLoadingLevel) {
+function AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel(%this_v, %p_resourceLoadingLevel) {
     %l_resourceLoadingLevel = "";
     %l_gameInitializedEvent = "";
     %l_resourceLoadingLevel = %p_resourceLoadingLevel;
@@ -1747,11 +1747,11 @@ function AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO(%this_v, %p_resou
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setResourceLoadingLevel_1__hO(%l_gameInitializedEvent, %l_resourceLoadingLevel);
+    jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel(%l_gameInitializedEvent, %l_resourceLoadingLevel);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), %l_gameInitializedEvent);
+    jm_fireEvent_1__hO__xGameInitializedEvent(GameInitializedEventHandler__s_getInstance_0(), %l_gameInitializedEvent);
     if (($jexc != 0)) {
         return 0;
     }
@@ -1770,7 +1770,7 @@ function AllBinaryGameCanvas__m_loadResources_1__pI(%this_v, %p_level) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), %l_gameInitializedEvent);
+    jm_fireEvent_1__hO__xGameInitializedEvent(GameInitializedEventHandler__s_getInstance_0(), %l_gameInitializedEvent);
     if (($jexc != 0)) {
         return 0;
     }
@@ -1909,19 +1909,19 @@ function AllBinaryGameCanvas__m_buildGame_1__pI(%this_v, %p_portion) {
 function AllBinaryGameCanvas__m_buildGame2_0(%this_v) {
     %l_playerGameInput = "";
     %l_index = "";
-    %jfirst_N123512 = "";
+    %jfirst_N123968 = "";
     PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(%this_v))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(%this_v)))), %this_v, AllBinaryGameCanvas__uget_BUILD_GAME(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
     %l_playerGameInput = 0;
     %l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(%this_v)) - 1));
-    %jfirst_N123512 = 1;
+    %jfirst_N123968 = 1;
     while (1) {
-        if ((!(%jfirst_N123512 != 0))) {
+        if ((!(%jfirst_N123968 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N123512 = 0;
+        %jfirst_N123968 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -1937,7 +1937,7 @@ function AllBinaryGameCanvas__m_buildGame2_0(%this_v) {
         if (($jexc != 0)) {
             break;
         }
-        jm_addKeyInputListener_1__hO(%this_v, %l_playerGameInput);
+        jm_addKeyInputListener_1__hO__xPlayerGameInput(%this_v, %l_playerGameInput);
         if (($jexc != 0)) {
             break;
         }
@@ -1948,17 +1948,17 @@ function AllBinaryGameCanvas__m_buildGame2_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_addKeyInputListener_1__pO(%this_v, %p_playerGameInput) {
+function AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput(%this_v, %p_playerGameInput) {
     %l_playerGameInput = "";
     %l_playerGameInput = %p_playerGameInput;
-    jm_addListenerForPlayer_2__hOI(GameKeyEventHandler__s_getInstance_0(), %l_playerGameInput, jm_getPlayerInputId_0(%l_playerGameInput));
+    jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int(GameKeyEventHandler__s_getInstance_0(), %l_playerGameInput, jm_getPlayerInputId_0(%l_playerGameInput));
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO(%this_v, %p_gameCanvasStartListener) {
+function AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface(%this_v, %p_gameCanvasStartListener) {
     %l_gameCanvasStartListener = "";
     %l_gameCanvasStartListener = %p_gameCanvasStartListener;
     AllBinaryGameCanvas__uset_gameCanvasStartListener(%this_v, %l_gameCanvasStartListener);
@@ -1979,7 +1979,7 @@ function AllBinaryGameCanvas__m_loadState_0(%this_v) {
         return 0;
     }
     if (((((%l_hashtable != 0) != 0) && ((jm_size_0(%l_hashtable) > 0) != 0)) != 0)) {
-        %l_levelAsString = jm_get_1__hO(%l_hashtable, GameInfo__sget_LEVEL_NAME());
+        %l_levelAsString = jm_get_1__hO__xAny(%l_hashtable, GameInfo__sget_LEVEL_NAME());
         if (($jexc != 0)) {
             return 0;
         }
@@ -2008,10 +2008,10 @@ function AllBinaryGameCanvas__m_getLoadStateHashtable_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO(%this_v, %p_hashtable) {
+function AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(%this_v, %p_hashtable) {
     %l_hashtable = "";
     %l_hashtable = %p_hashtable;
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(AllBinaryGameCanvas__uget_commonLabels(%this_v))), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(%this_v), %l_hashtable))), %this_v, jr_str(jr_lit("jls_e48f269ad7358895")));
+    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(AllBinaryGameCanvas__uget_commonLabels(%this_v))), jm_toString_1__hO__xABHashtable(AllBinaryGameCanvas__uget_stringUtil(%this_v), %l_hashtable))), %this_v, jr_str(jr_lit("jls_e48f269ad7358895")));
     if (($jexc != 0)) {
         return 0;
     }
@@ -2034,7 +2034,7 @@ function AllBinaryGameCanvas__m_getCurrentStateHashtable_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_1ea65a061fba19a8"))), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(%this_v), %l_hashtable))), %this_v, jr_str(jr_lit("jls_c945a774a27a7f75")));
+    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_1ea65a061fba19a8"))), jm_toString_1__hO__xABHashtable(AllBinaryGameCanvas__uget_stringUtil(%this_v), %l_hashtable))), %this_v, jr_str(jr_lit("jls_c945a774a27a7f75")));
     if (($jexc != 0)) {
         return 0;
     }
@@ -2042,7 +2042,7 @@ function AllBinaryGameCanvas__m_getCurrentStateHashtable_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_paintGameOver_1__pO(%this_v, %p_graphics) {
+function AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinaryGameCanvas__uget_commonStrings(%this_v)), %this_v);
@@ -2052,10 +2052,10 @@ function AllBinaryGameCanvas__m_paintGameOver_1__pO(%this_v, %p_graphics) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_draw_1__pO(%this_v, %p_graphics) {
+function AllBinaryGameCanvas__m_draw_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_colorFillPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_colorFillPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -2063,27 +2063,27 @@ function AllBinaryGameCanvas__m_draw_1__pO(%this_v, %p_graphics) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_gameSpecificPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_gameSpecificPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_clear_1__pO(%this_v, %p_graphics) {
+function AllBinaryGameCanvas__m_clear_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_colorFillPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_colorFillPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_paint_1__pO(%this_v, %p_graphics) {
+function AllBinaryGameCanvas__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
-    jm_process_1__hO(AllBinaryGameCanvas__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(AllBinaryGameCanvas__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -2091,22 +2091,22 @@ function AllBinaryGameCanvas__m_paint_1__pO(%this_v, %p_graphics) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_draw_1__hO(%this_v, %l_graphics);
+    jm_draw_1__hO__xGraphics(%this_v, %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_menuPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_menuPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_progressPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_progressPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_paintThreed_1__pO(%this_v, %p_graphics) {
+function AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     return 0;
@@ -2116,29 +2116,29 @@ function AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0(%this_v) 
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_nonBotPaint_1__pO(%this_v, %p_graphics) {
+function AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_endGamePaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_endGamePaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_intermissionPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_intermissionPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paintIntermission_1__hO(%this_v, %l_graphics);
+    jm_paintIntermission_1__hO__xGraphics(%this_v, %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_touchPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_touchPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_paintIntermission_1__pO(%this_v, %p_graphics) {
+function AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     return 0;
@@ -2420,7 +2420,7 @@ function AllBinaryGameCanvas__m_run_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(AllBinaryGameCanvas__uget_logUtil(%this_v), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(%this_v)), %this_v, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(%this_v)), %l_e);
@@ -2570,7 +2570,7 @@ function AllBinaryGameCanvas__m_setRunning_1__pZ(%this_v, %p_running) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOUU(AllBinaryGameCanvas__uget_logUtil(%this_v), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(%this_v)), %this_v, AllBinaryGameCanvas__uget_SET_RUNNING(%this_v), %l_e);
@@ -2649,7 +2649,7 @@ function AllBinaryGameCanvas__m_createHighScore_1__pL(%this_v, %p_score) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ(%this_v, %p_abeClientInformation, %p_name, %p_score, %p_autoSubmit, %p_isLast) {
+function AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(%this_v, %p_abeClientInformation, %p_name, %p_score, %p_autoSubmit, %p_isLast) {
     %l_abeClientInformation = "";
     %l_name = "";
     %l_score = "";
@@ -2667,7 +2667,7 @@ function AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ(%this_v, %p_abeClientInfo
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ(%this_v, %p_abeClientInformation, %p_name, %p_score, %p_autoSubmit, %p_isLast) {
+function AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(%this_v, %p_abeClientInformation, %p_name, %p_score, %p_autoSubmit, %p_isLast) {
     %l_abeClientInformation = "";
     %l_name = "";
     %l_score = "";
@@ -2695,7 +2695,7 @@ function AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ(%this_v, %p_abeClientInf
         }
     }
     if ((%l_autoSubmit != 0)) {
-        jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), SaveHighScoreRunnable__new_2(%l_isLast, %l_textBox));
+        jm_runTask_1__hO__xSaveHighScoreRunnable(SecondaryThreadPool__s_getInstance_0(), SaveHighScoreRunnable__new_2(%l_isLast, %l_textBox));
         if (($jexc != 0)) {
             return 0;
         }
@@ -2725,7 +2725,7 @@ function AllBinaryGameCanvas__m_getSourceId_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setProgressPaintable_1__pO(%this_v, %p_paintable) {
+function AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface(%this_v, %p_paintable) {
     %l_paintable = "";
     %l_paintable = %p_paintable;
     AllBinaryGameCanvas__uset_progressPaintable(%this_v, %l_paintable);
@@ -2742,7 +2742,7 @@ function AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setTouchPaintableP_1__pO(%this_v, %p_paintable) {
+function AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable(%this_v, %p_paintable) {
     %l_paintable = "";
     %l_paintable = %p_paintable;
     AllBinaryGameCanvas__uset_touchPaintable(%this_v, %l_paintable);
@@ -2754,7 +2754,7 @@ function AllBinaryGameCanvas__m_getTouchPaintableP_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setEndGamePaintable_1__pO(%this_v, %p_endGamePaintable) {
+function AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable(%this_v, %p_endGamePaintable) {
     %l_endGamePaintable = "";
     %l_endGamePaintable = %p_endGamePaintable;
     AllBinaryGameCanvas__uset_endGamePaintable(%this_v, %l_endGamePaintable);
@@ -2766,7 +2766,7 @@ function AllBinaryGameCanvas__m_getEndGamePaintable_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO(%this_v, %p_intermissionPaintable) {
+function AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable(%this_v, %p_intermissionPaintable) {
     %l_intermissionPaintable = "";
     %l_intermissionPaintable = %p_intermissionPaintable;
     AllBinaryGameCanvas__uset_intermissionPaintable(%this_v, %l_intermissionPaintable);
@@ -2783,7 +2783,7 @@ function AllBinaryGameCanvas__m_getEndGameInfoP_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO(%this_v, %p_highScoresPaintable) {
+function AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable(%this_v, %p_highScoresPaintable) {
     %l_highScoresPaintable = "";
     %l_highScoresPaintable = %p_highScoresPaintable;
     AllBinaryGameCanvas__uset_highScoresPaintable(%this_v, %l_highScoresPaintable);
@@ -2803,15 +2803,15 @@ function AllBinaryGameCanvas__m_getRealHighScoresPaintable_0(%this_v) {
 function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(%this_v) {
     %l_playerGameInput = "";
     %l_index = "";
-    %jfirst_N132911 = "";
+    %jfirst_N133367 = "";
     %l_playerGameInput = 0;
     %l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(%this_v)) - 1));
-    %jfirst_N132911 = 1;
+    %jfirst_N133367 = 1;
     while (1) {
-        if ((!(%jfirst_N132911 != 0))) {
+        if ((!(%jfirst_N133367 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N132911 = 0;
+        %jfirst_N133367 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -2819,7 +2819,7 @@ function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(%this_v) {
         if (($jexc != 0)) {
             break;
         }
-        jm_removeListener_1__hO(AllBinaryGameCanvas__uget_gameKeyEventHandler(%this_v), %l_playerGameInput);
+        jm_removeListener_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_gameKeyEventHandler(%this_v), %l_playerGameInput);
         if (($jexc != 0)) {
             break;
         }
@@ -2834,17 +2834,17 @@ function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_addPlayerGameInput_1__pO(%this_v, %p_playerGameInput) {
+function AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput(%this_v, %p_playerGameInput) {
     %l_playerGameInput = "";
     %l_playerGameInput = %p_playerGameInput;
-    jm_add_1__hO(AllBinaryGameCanvas__uget_localPlayerGameInputList(%this_v), %l_playerGameInput);
+    jm_add_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_localPlayerGameInputList(%this_v), %l_playerGameInput);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO(%this_v, %p_menuInputProcessor) {
+function AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(%this_v, %p_menuInputProcessor) {
     %l_menuInputProcessor = "";
     %l_menuInputProcessor = %p_menuInputProcessor;
     AllBinaryGameCanvas__uset_menuInputProcessor(%this_v, %l_menuInputProcessor);
@@ -2861,7 +2861,7 @@ function AllBinaryGameCanvas__m_getMenuForm_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setMenuForm_1__pO(%this_v, %p_menuForm) {
+function AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(%this_v, %p_menuForm) {
     %l_menuForm = "";
     %l_menuForm = %p_menuForm;
     AllBinaryGameCanvas__uset_menuForm(%this_v, %l_menuForm);
@@ -2880,7 +2880,7 @@ function AllBinaryGameCanvas__m_setStartLevel_1__pI(%this_v, %p_startLevel) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO(%this_v, %p_touchButtonsPaintable) {
+function AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable(%this_v, %p_touchButtonsPaintable) {
     %l_touchButtonsPaintable = "";
     %l_touchButtonsPaintable = %p_touchButtonsPaintable;
     AllBinaryGameCanvas__uset_touchButtonsPaintable(%this_v, %l_touchButtonsPaintable);
@@ -2892,7 +2892,7 @@ function AllBinaryGameCanvas__m_getTouchButtonsPaintable_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setGameInputProcessor_1__pO(%this_v, %p_gameInputProcessor) {
+function AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor(%this_v, %p_gameInputProcessor) {
     %l_gameInputProcessor = "";
     %l_gameInputProcessor = %p_gameInputProcessor;
     AllBinaryGameCanvas__uset_gameInputProcessor(%this_v, %l_gameInputProcessor);
@@ -2904,7 +2904,7 @@ function AllBinaryGameCanvas__m_getGameInputProcessor_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setEndGameProcessor_1__pO(%this_v, %p_endGameProcessor) {
+function AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor(%this_v, %p_endGameProcessor) {
     %l_endGameProcessor = "";
     %l_endGameProcessor = %p_endGameProcessor;
     AllBinaryGameCanvas__uset_endGameProcessor(%this_v, %l_endGameProcessor);
@@ -2916,7 +2916,7 @@ function AllBinaryGameCanvas__m_getEndGameProcessor_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO(%this_v, %p_endGameStatePaintable) {
+function AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable(%this_v, %p_endGameStatePaintable) {
     %l_endGameStatePaintable = "";
     %l_endGameStatePaintable = %p_endGameStatePaintable;
     AllBinaryGameCanvas__uset_endGameStatePaintable(%this_v, %l_endGameStatePaintable);
@@ -2928,7 +2928,7 @@ function AllBinaryGameCanvas__m_getEndGameStatePaintable_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO(%this_v, %p_nonBotPaintable) {
+function AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable(%this_v, %p_nonBotPaintable) {
     %l_nonBotPaintable = "";
     %l_nonBotPaintable = %p_nonBotPaintable;
     AllBinaryGameCanvas__uset_nonBotPaintable(%this_v, %l_nonBotPaintable);
@@ -2940,7 +2940,7 @@ function AllBinaryGameCanvas__m_getNonBotPaintableP_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO(%this_v, %p_startIntermissionPaintable) {
+function AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable(%this_v, %p_startIntermissionPaintable) {
     %l_startIntermissionPaintable = "";
     %l_startIntermissionPaintable = %p_startIntermissionPaintable;
     AllBinaryGameCanvas__uset_startIntermissionPaintable(%this_v, %l_startIntermissionPaintable);
@@ -2952,7 +2952,7 @@ function AllBinaryGameCanvas__m_getStartIntermissionPaintable_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setMainStateProcessor_1__pO(%this_v, %p_mainStateProcessor) {
+function AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor(%this_v, %p_mainStateProcessor) {
     %l_mainStateProcessor = "";
     %l_mainStateProcessor = %p_mainStateProcessor;
     AllBinaryGameCanvas__uset_mainStateProcessor(%this_v, %l_mainStateProcessor);
@@ -2964,7 +2964,7 @@ function AllBinaryGameCanvas__m_getMainStateProcessor_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO(%this_v, %p_processGameProcessor) {
+function AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor(%this_v, %p_processGameProcessor) {
     %l_processGameProcessor = "";
     %l_processGameProcessor = %p_processGameProcessor;
     AllBinaryGameCanvas__uset_processGameProcessor(%this_v, %l_processGameProcessor);
@@ -2976,7 +2976,7 @@ function AllBinaryGameCanvas__m_getProcessGameProcessor_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO(%this_v, %p_openMenuPaintable) {
+function AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable(%this_v, %p_openMenuPaintable) {
     %l_openMenuPaintable = "";
     %l_openMenuPaintable = %p_openMenuPaintable;
     AllBinaryGameCanvas__uset_openMenuPaintable(%this_v, %l_openMenuPaintable);
@@ -2988,7 +2988,7 @@ function AllBinaryGameCanvas__m_getOpenMenuPaintable_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO(%this_v, %p_popupMenuInputProcessor) {
+function AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor(%this_v, %p_popupMenuInputProcessor) {
     %l_popupMenuInputProcessor = "";
     %l_popupMenuInputProcessor = %p_popupMenuInputProcessor;
     AllBinaryGameCanvas__uset_popupMenuInputProcessor(%this_v, %l_popupMenuInputProcessor);
@@ -3015,7 +3015,7 @@ function AllBinaryGameCanvas__m_getRawInputProcessor_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setInputProcessor_1__pO(%this_v, %p_inputProcessor) {
+function AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor(%this_v, %p_inputProcessor) {
     %l_inputProcessor = "";
     %l_inputProcessor = %p_inputProcessor;
     AllBinaryGameCanvas__uset_inputProcessor(%this_v, %l_inputProcessor);
@@ -3027,7 +3027,7 @@ function AllBinaryGameCanvas__m_getInputProcessor_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setMenuPaintable_1__pO(%this_v, %p_menuPaintable) {
+function AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable(%this_v, %p_menuPaintable) {
     %l_menuPaintable = "";
     %l_menuPaintable = %p_menuPaintable;
     AllBinaryGameCanvas__uset_menuPaintable(%this_v, %l_menuPaintable);
@@ -3039,7 +3039,7 @@ function AllBinaryGameCanvas__m_getMenuPaintable_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setFormPaintable_1__pO(%this_v, %p_formPaintable) {
+function AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable(%this_v, %p_formPaintable) {
     %l_formPaintable = "";
     %l_formPaintable = %p_formPaintable;
     AllBinaryGameCanvas__uset_formPaintable(%this_v, %l_formPaintable);
@@ -3051,7 +3051,7 @@ function AllBinaryGameCanvas__m_getFormPaintable_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO(%this_v, %p_gameSpecificPaintable) {
+function AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable(%this_v, %p_gameSpecificPaintable) {
     %l_gameSpecificPaintable = "";
     %l_gameSpecificPaintable = %p_gameSpecificPaintable;
     AllBinaryGameCanvas__uset_gameSpecificPaintable(%this_v, %l_gameSpecificPaintable);

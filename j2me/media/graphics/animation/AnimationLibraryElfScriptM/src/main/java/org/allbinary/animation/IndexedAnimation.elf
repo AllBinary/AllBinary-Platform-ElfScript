@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation
 // jclass IndexedAnimation extends Animation implements IndexedAnimationInterface
@@ -115,7 +115,7 @@ function IndexedAnimation__m_isLastFrame_0(%this_v) {
     return 0;
     return 0;
 }
-function IndexedAnimation__m_setSequence_1__pA(%this_v, %p_sequence) {
+function IndexedAnimation__m_setSequence_1__pA__xintA(%this_v, %p_sequence) {
     %l_sequence = "";
     %l_sequence = %p_sequence;
     return 0;
@@ -126,7 +126,7 @@ function IndexedAnimation__m_getSequence_0(%this_v) {
     return 0;
     return 0;
 }
-function IndexedAnimation__m_setState_1__pO(%this_v, %p_indexedAnimation) {
+function IndexedAnimation__m_setState_1__pO__xIndexedAnimation(%this_v, %p_indexedAnimation) {
     %l_indexedAnimation = "";
     %l_indexedAnimation = %p_indexedAnimation;
     jm_setFrame_1__hI(%this_v, jm_getFrame_0(%l_indexedAnimation));

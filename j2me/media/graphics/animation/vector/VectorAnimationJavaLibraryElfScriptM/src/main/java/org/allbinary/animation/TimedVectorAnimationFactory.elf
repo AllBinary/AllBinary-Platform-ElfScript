@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation
 // jclass TimedVectorAnimationFactory extends Object implements VectorAnimationFactoryInterface
@@ -48,7 +48,7 @@ function TimedVectorAnimationFactory__new_0() {
     return %this_v;
     return 0;
 }
-function TimedVectorAnimationFactory__m_getInstance_2__pAO(%this_v, %p_points, %p_basicColor) {
+function TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor(%this_v, %p_points, %p_basicColor) {
     %l_points = "";
     %l_basicColor = "";
     %l_points = %p_points;

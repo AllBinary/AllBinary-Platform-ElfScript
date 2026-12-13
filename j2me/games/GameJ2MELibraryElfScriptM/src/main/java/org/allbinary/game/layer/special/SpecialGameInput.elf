@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.special
 // jclass SpecialGameInput extends Object implements SpecialGameInputInterface
@@ -72,7 +72,7 @@ function SpecialGameInput__m_strafeRight_0(%this_v) {
     return 0;
     return 0;
 }
-function SpecialGameInput__m_fire_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
@@ -80,7 +80,7 @@ function SpecialGameInput__m_fire_2__pOO(%this_v, %p_layerManager, %p_gameKeyEve
     return 0;
     return 0;
 }
-function SpecialGameInput__m_special1_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
@@ -88,7 +88,7 @@ function SpecialGameInput__m_special1_2__pOO(%this_v, %p_layerManager, %p_gameKe
     return 0;
     return 0;
 }
-function SpecialGameInput__m_special2_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
@@ -96,7 +96,7 @@ function SpecialGameInput__m_special2_2__pOO(%this_v, %p_layerManager, %p_gameKe
     return 0;
     return 0;
 }
-function SpecialGameInput__m_special3_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
@@ -104,7 +104,7 @@ function SpecialGameInput__m_special3_2__pOO(%this_v, %p_layerManager, %p_gameKe
     return 0;
     return 0;
 }
-function SpecialGameInput__m_special4_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
@@ -112,7 +112,7 @@ function SpecialGameInput__m_special4_2__pOO(%this_v, %p_layerManager, %p_gameKe
     return 0;
     return 0;
 }
-function SpecialGameInput__m_special5_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
@@ -120,13 +120,13 @@ function SpecialGameInput__m_special5_2__pOO(%this_v, %p_layerManager, %p_gameKe
     return 0;
     return 0;
 }
-function SpecialGameInput__m_paint_1__pO(%this_v, %p_graphics) {
+function SpecialGameInput__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     return 0;
     return 0;
 }
-function SpecialGameInput__m_paintThreed_1__pO(%this_v, %p_graphics) {
+function SpecialGameInput__m_paintThreed_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     return 0;

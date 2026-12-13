@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.bounds.event
 // jclass BoundsChangeEventHandler extends BasicEventHandler
@@ -68,14 +68,14 @@ function BoundsChangeEventHandler__s_getInstance_0() {
     return 0;
     return 0;
 }
-function BoundsChangeEventHandler__m_process_2__pOO(%this_v, %p_eventObject, %p_eventListenerInterface) {
+function BoundsChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(%this_v, %p_eventObject, %p_eventListenerInterface) {
     %l_eventObject = "";
     %l_eventListenerInterface = "";
     %l_boundsChangeEventListener = "";
     %l_eventObject = %p_eventObject;
     %l_eventListenerInterface = %p_eventListenerInterface;
     %l_boundsChangeEventListener = %l_eventListenerInterface;
-    jm_onBoundsChangeEvent_1__hO(%l_boundsChangeEventListener, %l_eventObject);
+    jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent(%l_boundsChangeEventListener, %l_eventObject);
     if (($jexc != 0)) {
         return 0;
     }

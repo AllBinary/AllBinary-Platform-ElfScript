@@ -55,7 +55,7 @@ function XmlRpcClient__m_setBasicAuthentication_2__pSS(%this_v, %p_user, %p_pass
     return 0;
     return 0;
 }
-function XmlRpcClient__m_execute_2__pSO(%this_v, %p_method, %p_params) {
+function XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList(%this_v, %p_method, %p_params) {
     %l_method = "";
     %l_params = "";
     %l_method = %p_method;
@@ -64,7 +64,7 @@ function XmlRpcClient__m_execute_2__pSO(%this_v, %p_method, %p_params) {
     return 0;
     return 0;
 }
-function XmlRpcClient__m_executeWithCrypt_3__pSOO(%this_v, %p_method, %p_params, %p_cryptInterface) {
+function XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface(%this_v, %p_method, %p_params, %p_cryptInterface) {
     %l_method = "";
     %l_params = "";
     %l_cryptInterface = "";

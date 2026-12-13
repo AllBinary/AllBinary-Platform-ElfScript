@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.image
 // jclass ImageArrayRotationAnimationPool extends BasicArrayListResetablePool
@@ -70,13 +70,13 @@ function ImageArrayRotationAnimationPool__s_getInstance_0() {
     return 0;
     return 0;
 }
-function ImageArrayRotationAnimationPool__m_remove_1__pO(%this_v, %p_key) {
+function ImageArrayRotationAnimationPool__m_remove_1__pO__xAny(%this_v, %p_key) {
     %l_key = "";
     %l_cacheableInterface = "";
     %l_allBinaryImageRotationAnimationInfo = "";
     %l_imageArrayRotationAnimationCacheable = "";
     %l_key = %p_key;
-    %l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO(%this_v, %l_key);
+    %l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO__xAny(%this_v, %l_key);
     if (($jexc != 0)) {
         return 0;
     }

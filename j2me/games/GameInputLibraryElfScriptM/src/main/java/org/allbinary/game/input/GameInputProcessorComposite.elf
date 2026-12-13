@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass GameInputProcessorComposite extends PlayerGameInput
@@ -39,7 +39,7 @@ function GameInputProcessorComposite__init_2(%this_v, %p_name, %p_gameInputProce
     %l_gameInputProcessorInterface = "";
     %l_name = %p_name;
     %l_gameInputProcessorInterface = %p_gameInputProcessorInterface;
-    PlayerGameInput__init_3(%this_v, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)));
+    PlayerGameInput__init_3(%this_v, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1));
     if (($jexc != 0)) {
         return 0;
     }
@@ -68,13 +68,13 @@ function GameInputProcessorComposite__m_update_0(%this_v) {
         if (($jexc != 0)) {
             break;
         }
-        jm_onInput_1__hO(GameInputProcessorComposite__uget_gameInputProcessorInterface(%this_v), %l_list);
+        jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(%this_v), %l_list);
         if (($jexc != 0)) {
             break;
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(GameInputProcessorComposite__uget_logUtil(%this_v), jgetf_EXCEPTION(GameInputProcessorComposite__uget_commonStrings(%this_v)), %this_v, jgetf_UPDATE(GameInputProcessorComposite__uget_commonStrings(%this_v)), %l_e);

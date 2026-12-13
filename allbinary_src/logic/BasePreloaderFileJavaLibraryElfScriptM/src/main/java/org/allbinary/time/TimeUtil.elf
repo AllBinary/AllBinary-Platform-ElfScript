@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.time
 // jclass TimeUtil extends Object
@@ -80,7 +80,7 @@ function TimeUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function TimeUtil__m_setCalendar_5__pOSSSS(%this_v, %p_calendar, %p_yearString, %p_monthString, %p_dayString, %p_hourString) {
+function TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String(%this_v, %p_calendar, %p_yearString, %p_monthString, %p_dayString, %p_hourString) {
     %l_calendar = "";
     %l_yearString = "";
     %l_monthString = "";
@@ -118,7 +118,7 @@ function TimeUtil__m_setCalendar_5__pOSSSS(%this_v, %p_calendar, %p_yearString, 
     return 0;
     return 0;
 }
-function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(%this_v, %p_calendar, %p_yearString, %p_monthString, %p_dayString, %p_hourString, %p_minuteString, %p_secondString) {
+function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(%this_v, %p_calendar, %p_yearString, %p_monthString, %p_dayString, %p_hourString, %p_minuteString, %p_secondString) {
     %l_calendar = "";
     %l_yearString = "";
     %l_monthString = "";
@@ -170,7 +170,7 @@ function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(%this_v, %p_calendar, %p_ye
     return 0;
     return 0;
 }
-function TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(%this_v, %p_calendar, %p_yearsString, %p_monthsString, %p_daysString, %p_hoursString, %p_minutesString, %p_secondsString) {
+function TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(%this_v, %p_calendar, %p_yearsString, %p_monthsString, %p_daysString, %p_hoursString, %p_minutesString, %p_secondsString) {
     %l_calendar = "";
     %l_yearsString = "";
     %l_monthsString = "";

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input.mapping
 // jclass GameInputMapping extends Object
@@ -52,7 +52,7 @@ function GameInputMapping__init_2(%this_v, %p_name, %p_gameKey) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setGameKey_1__hO(%this_v, %l_gameKey);
+    jm_setGameKey_1__hO__xGameKey(%this_v, %l_gameKey);
     if (($jexc != 0)) {
         return 0;
     }
@@ -70,7 +70,7 @@ function GameInputMapping__new_2(%p_name, %p_gameKey) {
     return %this_v;
     return 0;
 }
-function GameInputMapping__m_setGameKey_1__pO(%this_v, %p_gameKey) {
+function GameInputMapping__m_setGameKey_1__pO__xGameKey(%this_v, %p_gameKey) {
     %l_gameKey = "";
     %l_gameKey = %p_gameKey;
     GameInputMapping__uset_gameKey(%this_v, %l_gameKey);

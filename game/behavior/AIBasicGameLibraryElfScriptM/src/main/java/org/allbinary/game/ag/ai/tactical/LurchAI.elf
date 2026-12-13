@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.ai.tactical
 // jclass LurchAI extends BasicAI
@@ -58,15 +58,15 @@ function LurchAI__new_2(%p_ownerLayerInterface, %p_gameInput) {
     return %this_v;
     return 0;
 }
-function LurchAI__m_processAI_1__pO(%this_v, %p_allBinaryLayerManager) {
+function LurchAI__m_processAI_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_ownerLayerInterface = "";
     %l_x = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
-    if (((LurchAI__uget_currentSpeed(%this_v) == ((-1))) != 0)) {
+    if (((LurchAI__uget_currentSpeed(%this_v) == (-1)) != 0)) {
         LurchAI__uset_currentSpeed(%this_v, 5);
     } else {
-        LurchAI__uset_currentSpeed(%this_v, ((-1)));
+        LurchAI__uset_currentSpeed(%this_v, (-1));
     }
     %l_ownerLayerInterface = jm_getOwnerLayerInterface_0(%this_v);
     if (($jexc != 0)) {

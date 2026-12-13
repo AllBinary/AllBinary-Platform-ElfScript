@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.image.opengles
 // jclass OpenGLImageUtilBase extends Object
@@ -48,7 +48,7 @@ function OpenGLImageUtilBase__new_0() {
     return %this_v;
     return 0;
 }
-function OpenGLImageUtilBase__m_paint_3__pOOI(%this_v, %p_alphaBitmap, %p_originalBitmap, %p_index) {
+function OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int(%this_v, %p_alphaBitmap, %p_originalBitmap, %p_index) {
     %l_alphaBitmap = "";
     %l_originalBitmap = "";
     %l_index = "";
@@ -62,7 +62,7 @@ function OpenGLImageUtilBase__m_paint_3__pOOI(%this_v, %p_alphaBitmap, %p_origin
     return 0;
     return 0;
 }
-function OpenGLImageUtilBase__m_paint_4__pOOIO(%this_v, %p_colorBitmap, %p_originalBitmap, %p_alpha, %p_basicColor) {
+function OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor(%this_v, %p_colorBitmap, %p_originalBitmap, %p_alpha, %p_basicColor) {
     %l_colorBitmap = "";
     %l_originalBitmap = "";
     %l_alpha = "";
@@ -88,7 +88,7 @@ function OpenGLImageUtilBase__m_createImage_1__pS(%this_v, %p_name) {
     return 0;
     return 0;
 }
-function OpenGLImageUtilBase__m_createImageFromInputStream_1__pO(%this_v, %p_inputStream) {
+function OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream(%this_v, %p_inputStream) {
     %l_inputStream = "";
     %l_inputStream = %p_inputStream;
     jthrow(RuntimeException__new_0());

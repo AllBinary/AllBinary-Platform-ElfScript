@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.drop
 // jclass DropLayerFactory extends Object
@@ -95,10 +95,10 @@ function DropLayerFactory__m_getRandomInstance_0(%this_v) {
     return 0;
     return 0;
 }
-function DropLayerFactory__m_add_1__pO(%this_v, %p_layerInterfaceFactoryInterface) {
+function DropLayerFactory__m_add_1__pO__xPickedUpLayerInterfaceFactoryInterface(%this_v, %p_layerInterfaceFactoryInterface) {
     %l_layerInterfaceFactoryInterface = "";
     %l_layerInterfaceFactoryInterface = %p_layerInterfaceFactoryInterface;
-    jm_add_1__hO(DropLayerFactory__uget_list(%this_v), %l_layerInterfaceFactoryInterface);
+    jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(DropLayerFactory__uget_list(%this_v), %l_layerInterfaceFactoryInterface);
     if (($jexc != 0)) {
         return 0;
     }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation
 // jclass VectorAnimationUtil extends Object
@@ -68,7 +68,7 @@ function VectorAnimationUtil__new_0() {
     return %this_v;
     return 0;
 }
-function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI(%this_v, %p_vector, %p_pointsPerFrame) {
+function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int(%this_v, %p_vector, %p_pointsPerFrame) {
     %l_vector = "";
     %l_pointsPerFrame = "";
     %l_size = "";
@@ -105,7 +105,7 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPer
         if (($jexc != 0)) {
             break;
         }
-        %l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(%this_v, %l_nextBasicArrayList);
+        %l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(%this_v, %l_nextBasicArrayList);
         if (($jexc != 0)) {
             break;
         }
@@ -139,7 +139,7 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPer
     return 0;
     return 0;
 }
-function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(%this_v, %p_vector) {
+function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList(%this_v, %p_vector) {
     %l_vector = "";
     %l_size = "";
     %l_points = "";
@@ -174,7 +174,7 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(%this_
         if (($jexc != 0)) {
             break;
         }
-        %l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(%this_v, %l_nextBasicArrayList);
+        %l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(%this_v, %l_nextBasicArrayList);
         if (($jexc != 0)) {
             break;
         }
@@ -212,7 +212,7 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(%this_
     return 0;
     return 0;
 }
-function VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(%this_v, %p_list) {
+function VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_points = "";
     %l_size = "";

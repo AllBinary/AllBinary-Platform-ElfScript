@@ -26,10 +26,10 @@ function GameAdStateFactory__clinit() {
     return 0;
 }
 function GameAdStateFactory__initFields(%this_v) {
-    %jtmp_1 = "";
-    %jtmp_1 = jr_newArray(1);
-    jr_aset(%jtmp_1, 0, GameAdState__new_1(AppNameLicensingAdConfiguration__new_0()));
-    GameAdStateFactory__uset_gameAdStateArray(%this_v, %jtmp_1);
+    %jtmp_N67265 = "";
+    %jtmp_N67265 = jr_newArray(1);
+    jr_aset(%jtmp_N67265, 0, GameAdState__new_1(AppNameLicensingAdConfiguration__new_0()));
+    GameAdStateFactory__uset_gameAdStateArray(%this_v, %jtmp_N67265);
     if (($jexc != 0)) {
         return 0;
     }
@@ -70,7 +70,7 @@ function GameAdStateFactory__m_getCurrentInstance_0(%this_v) {
     return 0;
     return 0;
 }
-function GameAdStateFactory__m_getInstanceForApp_1__pO(%this_v, %p_softwareInformation) {
+function GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation(%this_v, %p_softwareInformation) {
     %l_softwareInformation = "";
     %l_softwareInformation = %p_softwareInformation;
     GameAdStateFactory__uset_gameAdState(%this_v, jr_aget(GameAdStateFactory__uget_gameAdStateArray(%this_v), 0));

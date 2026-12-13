@@ -58,7 +58,7 @@ function OpenGLBitmapFactory__s_getInstance_0() {
     return 0;
     return 0;
 }
-function OpenGLBitmapFactory__m_createBitmap_3__pIIO(%this_v, %p_width, %p_height, %p_config) {
+function OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig(%this_v, %p_width, %p_height, %p_config) {
     %l_width = "";
     %l_height = "";
     %l_config = "";
@@ -69,14 +69,14 @@ function OpenGLBitmapFactory__m_createBitmap_3__pIIO(%this_v, %p_width, %p_heigh
     return 0;
     return 0;
 }
-function OpenGLBitmapFactory__m_decodeStream_1__pO(%this_v, %p_inputStream) {
+function OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream(%this_v, %p_inputStream) {
     %l_inputStream = "";
     %l_inputStream = %p_inputStream;
     return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
     return 0;
     return 0;
 }
-function OpenGLBitmapFactory__m_createBitmap_1__pO(%this_v, %p_image) {
+function OpenGLBitmapFactory__m_createBitmap_1__pO__xImage(%this_v, %p_image) {
     %l_image = "";
     %l_image = %p_image;
     return OpenGLBitmap__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));

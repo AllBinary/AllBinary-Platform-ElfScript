@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.form.item
 // jclass CustomTextBox extends GameCommandCanvas implements RawKeyEventListener
@@ -150,7 +150,7 @@ function CustomTextBox__m_keyPressedByDevice_2__pII(%this_v, %p_keyCode, %p_devi
     %l_keyCode = %p_keyCode;
     %l_deviceId = %p_deviceId;
     while (1) {
-        jm_putF_3__hSOU(CustomTextBox__uget_logUtil(%this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), %l_keyCode)), %this_v, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(%this_v)));
+        jm_putF_3__hSOU(CustomTextBox__uget_logUtil(%this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), %l_keyCode)), %this_v, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(%this_v)));
         if (($jexc != 0)) {
             break;
         }
@@ -162,7 +162,7 @@ function CustomTextBox__m_keyPressedByDevice_2__pII(%this_v, %p_keyCode, %p_devi
         if (($jexc != 0)) {
             break;
         }
-        if ((jm_isSubmission_1__hO(%l_platformKeyFactory, %l_input) != 0)) {
+        if ((jm_isSubmission_1__hO__xInput(%l_platformKeyFactory, %l_input) != 0)) {
             jm_submit_0(%this_v);
             if (($jexc != 0)) {
                 break;
@@ -175,7 +175,7 @@ function CustomTextBox__m_keyPressedByDevice_2__pII(%this_v, %p_keyCode, %p_devi
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOUU(CustomTextBox__uget_logUtil(%this_v), jgetf_EXCEPTION(CustomTextBox__uget_commonStrings(%this_v)), %this_v, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(%this_v)), %l_e);
@@ -197,7 +197,7 @@ function CustomTextBox__m_keyReleasedByDevice_2__pII(%this_v, %p_keyCode, %p_dev
     return 0;
     return 0;
 }
-function CustomTextBox__m_paint_1__pO(%this_v, %p_graphics) {
+function CustomTextBox__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     jm_setColor_1__hU(%l_graphics, CustomTextBox__uget_backgroundColor(%this_v));
@@ -218,25 +218,25 @@ function CustomTextBox__m_paint_1__pO(%this_v, %p_graphics) {
             return 0;
         }
     }
-    jm_paintXY_3__hOII(%this_v, %l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(%l_graphics)) + 2)));
+    jm_paintXY_3__hOII__xGraphics_int_int(%this_v, %l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(%l_graphics)) + 2)));
     if (($jexc != 0)) {
         return 0;
     }
-    GameCommandCanvas__m_paint_1__hO(%this_v, %l_graphics);
+    GameCommandCanvas__m_paint_1__hO__xGraphics(%this_v, %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function CustomTextBox__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
+function CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int(%this_v, %p_graphics, %p_x, %p_y) {
     %l_graphics = "";
     %l_x = "";
     %l_y = "";
     %l_graphics = %p_graphics;
     %l_x = %p_x;
     %l_y = %p_y;
-    jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(%this_v), %l_graphics, %l_x, %l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(%this_v), %l_graphics, %l_x, %l_y);
     if (($jexc != 0)) {
         return 0;
     }

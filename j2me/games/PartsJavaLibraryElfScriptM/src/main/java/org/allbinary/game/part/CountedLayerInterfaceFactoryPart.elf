@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.part
 // jclass CountedLayerInterfaceFactoryPart extends Object implements PartInterface UpdateMyFontInterface
@@ -77,7 +77,7 @@ function CountedLayerInterfaceFactoryPart__init_2(%this_v, %p_total, %p_countedP
     if (($jexc != 0)) {
         return 0;
     }
-    jm_init_2__hIO(%this_v, %l_total, %l_countedPickedUpLayerInterfaceFactory);
+    jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(%this_v, %l_total, %l_countedPickedUpLayerInterfaceFactory);
     if (($jexc != 0)) {
         return 0;
     }
@@ -95,7 +95,7 @@ function CountedLayerInterfaceFactoryPart__new_2(%p_total, %p_countedPickedUpLay
     return %this_v;
     return 0;
 }
-function CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_graphics = %p_graphics;
@@ -114,12 +114,12 @@ function CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(%this_v, %p
     return 0;
     return 0;
 }
-function CountedLayerInterfaceFactoryPart__m_init_2__pIO(%this_v, %p_total, %p_countedPickedUpLayerInterfaceFactory) {
+function CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory(%this_v, %p_total, %p_countedPickedUpLayerInterfaceFactory) {
     %l_total = "";
     %l_countedPickedUpLayerInterfaceFactory = "";
     %l_total = %p_total;
     %l_countedPickedUpLayerInterfaceFactory = %p_countedPickedUpLayerInterfaceFactory;
-    jm_setCountedPickedUpLayerInterfaceFactory_1__hO(%this_v, %l_countedPickedUpLayerInterfaceFactory);
+    jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(%this_v, %l_countedPickedUpLayerInterfaceFactory);
     if (($jexc != 0)) {
         return 0;
     }
@@ -127,7 +127,7 @@ function CountedLayerInterfaceFactoryPart__m_init_2__pIO(%this_v, %p_total, %p_c
     return 0;
     return 0;
 }
-function CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(%this_v, %p_hashtable, %p_x, %p_y, %p_z) {
+function CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int(%this_v, %p_hashtable, %p_x, %p_y, %p_z) {
     %l_hashtable = "";
     %l_x = "";
     %l_y = "";
@@ -141,7 +141,7 @@ function CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(%this_v, %p_ha
         if (($jexc != 0)) {
             return 0;
         }
-        return jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(%this_v), %l_hashtable, %l_x, %l_y, %l_z);
+        return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(%this_v), %l_hashtable, %l_x, %l_y, %l_z);
     } else {
         jthrow(Exception__new_1(jr_str(jr_lit("jls_041b17b5a75c10c9"))));
         if (($jexc != 0)) {
@@ -168,17 +168,17 @@ function CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(%this_v, %p_total) {
     return 0;
     return 0;
 }
-function CountedLayerInterfaceFactoryPart__m_paint_1__pO(%this_v, %p_graphics) {
+function CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
-    jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO(%this_v, %p_graphics) {
+function CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     return 0;
@@ -189,7 +189,7 @@ function CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO(%this_v, %p_animationInterface) {
+function CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation(%this_v, %p_animationInterface) {
     %l_animationInterface = "";
     %l_animationInterface = %p_animationInterface;
     CountedLayerInterfaceFactoryPart__uset_animationInterface(%this_v, %l_animationInterface);
@@ -218,7 +218,7 @@ function CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFac
     return 0;
     return 0;
 }
-function CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO(%this_v, %p_countedPickedUpLayerInterfaceFactory) {
+function CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory(%this_v, %p_countedPickedUpLayerInterfaceFactory) {
     %l_countedPickedUpLayerInterfaceFactory = "";
     %l_countedPickedUpLayerInterfaceFactory = %p_countedPickedUpLayerInterfaceFactory;
     CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory(%this_v, %l_countedPickedUpLayerInterfaceFactory);

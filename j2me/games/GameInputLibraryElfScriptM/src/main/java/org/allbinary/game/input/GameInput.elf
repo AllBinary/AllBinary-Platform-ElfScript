@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass GameInput extends Object
@@ -68,14 +68,14 @@ function GameInput__new_2(%p_gameKeyEventList, %p_removalGameKeyEventList) {
     return %this_v;
     return 0;
 }
-function GameInput__m_add_1__pO(%this_v, %p_gameKeyEvent) {
+function GameInput__m_add_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
-    if ((((GameInput__uget_isRemoveDuplicateKeyPresses(%this_v) != 0) && (jm_contains_1__hO(GameInput__uget_gameKeyEventList(%this_v), %l_gameKeyEvent) != 0)) != 0)) {
+    if ((((GameInput__uget_isRemoveDuplicateKeyPresses(%this_v) != 0) && (jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(%this_v), %l_gameKeyEvent) != 0)) != 0)) {
         return 0;
     }
     if (((%l_gameKeyEvent != 0) != 0)) {
-        jm_add_1__hO(GameInput__uget_gameKeyEventList(%this_v), %l_gameKeyEvent);
+        jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(%this_v), %l_gameKeyEvent);
         if (($jexc != 0)) {
             return 0;
         }
@@ -88,20 +88,20 @@ function GameInput__m_add_1__pO(%this_v, %p_gameKeyEvent) {
     return 0;
     return 0;
 }
-function GameInput__m_addForRemoval_1__pO(%this_v, %p_gameKeyEvent) {
+function GameInput__m_addForRemoval_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
-    jm_add_1__hO(GameInput__uget_removalGameKeyEventList(%this_v), %l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(%this_v), %l_gameKeyEvent);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function GameInput__m_isForRemoval_1__pO(%this_v, %p_gameKeyEvent) {
+function GameInput__m_isForRemoval_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
-    return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(%this_v), %l_gameKeyEvent);
+    return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(%this_v), %l_gameKeyEvent);
     return 0;
     return 0;
 }

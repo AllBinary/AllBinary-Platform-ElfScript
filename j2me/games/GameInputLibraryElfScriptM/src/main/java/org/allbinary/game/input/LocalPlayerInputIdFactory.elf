@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass LocalPlayerInputIdFactory extends Object
@@ -89,7 +89,7 @@ function LocalPlayerInputIdFactory__init_0(%this_v) {
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
-        jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(%this_v), %l_index, ((-1)));
+        jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(%this_v), %l_index, (-1));
         if (($jexc != 0)) {
             break;
         }
@@ -136,7 +136,7 @@ function LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(%this_v, %p_devic
         if (($jexc != 0)) {
             return 0;
         }
-        if (((%l_playerInputId != ((-1))) != 0)) {
+        if (((%l_playerInputId != (-1)) != 0)) {
             return %l_playerInputId;
         }
     } else {

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.canvas
 // jclass CustomGameMenuUtil extends Object
@@ -57,7 +57,7 @@ function CustomGameMenuUtil__s_add_1__pO(%p_canvas) {
     if (($jexc != 0)) {
         return 0;
     }
-    if ((AppletUtil__s_isAppletLoader_1__hO(%l_canvas) != 0)) {
+    if ((AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(%l_canvas) != 0)) {
     } else if ((J2MEUtil__s_isHTML_0() != 0)) {
     } else {
         jm_addCommand_1__hU(%l_canvas, jgetf_EXIT_COMMAND(%l_gameCommandsFactory));

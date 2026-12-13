@@ -54,7 +54,7 @@ function MultiPlayerGameFeatureFactory__new_0() {
     return %this_v;
     return 0;
 }
-function MultiPlayerGameFeatureFactory__m_addCommands_1__pO(%this_v, %p_anyType) {
+function MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny(%this_v, %p_anyType) {
     %l_anyType = "";
     %l_anyType = %p_anyType;
     return 0;

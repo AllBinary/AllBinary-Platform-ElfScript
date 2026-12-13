@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.configuration.feature
 // jclass GameFeatureItemStateListener extends Object implements ItemStateListener
@@ -111,8 +111,8 @@ function GameFeatureItemStateListener__s_add_1__pO(%p_gameFeature) {
     %l_gameFeature = "";
     GameFeatureItemStateListener__clinit();
     %l_gameFeature = %p_gameFeature;
-    if (((!(jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), %l_gameFeature) != 0)) != 0)) {
-        jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), %l_gameFeature);
+    if (((!(jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), %l_gameFeature) != 0)) != 0)) {
+        jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), %l_gameFeature);
         if (($jexc != 0)) {
             return 0;
         }
@@ -120,7 +120,7 @@ function GameFeatureItemStateListener__s_add_1__pO(%p_gameFeature) {
     return 0;
     return 0;
 }
-function GameFeatureItemStateListener__m_itemStateChanged_1__pO(%this_v, %p_item) {
+function GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem(%this_v, %p_item) {
     %l_item = "";
     %l_itemLabel = "";
     %l_gameFeatureUtil = "";
@@ -147,12 +147,12 @@ function GameFeatureItemStateListener__m_itemStateChanged_1__pO(%this_v, %p_item
                 break;
             }
             if ((jm_isExclusive_1__hS(%l_gameFeatureUtil, %l_itemLabel) != 0)) {
-                jm_updateExclusiveForChoiceGroup_1__hO(%l_gameFeatureUtil, %l_item);
+                jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(%l_gameFeatureUtil, %l_item);
                 if (($jexc != 0)) {
                     break;
                 }
             } else {
-                jm_updateMultiple_1__hO(%l_gameFeatureUtil, %l_item);
+                jm_updateMultiple_1__hO__xChoiceGroup(%l_gameFeatureUtil, %l_item);
                 if (($jexc != 0)) {
                     break;
                 }
@@ -160,7 +160,7 @@ function GameFeatureItemStateListener__m_itemStateChanged_1__pO(%this_v, %p_item
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.button
 // jclass BasicTouchInputFactory extends Object
@@ -144,7 +144,7 @@ function BasicTouchInputFactory__new_0() {
     return %this_v;
     return 0;
 }
-function BasicTouchInputFactory__m_init_1__pO(%this_v, %p_inputToGameKeyMapping) {
+function BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping(%this_v, %p_inputToGameKeyMapping) {
     %l_inputToGameKeyMapping = "";
     %l_inputToGameKeyMapping = %p_inputToGameKeyMapping;
     if (((!(BasicTouchInputFactory__uget_initialized(%this_v) != 0)) != 0)) {
@@ -209,7 +209,7 @@ function BasicTouchInputFactory__m_init_1__pO(%this_v, %p_inputToGameKeyMapping)
     return 0;
     return 0;
 }
-function BasicTouchInputFactory__m_updateAll_1__pO(%this_v, %p_inputToGameKeyMapping) {
+function BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping(%this_v, %p_inputToGameKeyMapping) {
     %l_inputToGameKeyMapping = "";
     %l_inputToGameKeyMapping = %p_inputToGameKeyMapping;
     jm_updateAllFromList_2__hOO(%this_v, BasicTouchInputFactory__uget_list(%this_v), %l_inputToGameKeyMapping);
@@ -219,7 +219,7 @@ function BasicTouchInputFactory__m_updateAll_1__pO(%this_v, %p_inputToGameKeyMap
     return 0;
     return 0;
 }
-function BasicTouchInputFactory__m_updateAllFromList_2__pOO(%this_v, %p_list, %p_inputToGameKeyMapping) {
+function BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping(%this_v, %p_list, %p_inputToGameKeyMapping) {
     %l_list = "";
     %l_inputToGameKeyMapping = "";
     %l_touchButtonInput = "";
@@ -246,7 +246,7 @@ function BasicTouchInputFactory__m_updateAllFromList_2__pOO(%this_v, %p_list, %p
         if (($jexc != 0)) {
             break;
         }
-        jm_update_1__hO(%l_touchButtonInput, %l_inputToGameKeyMapping);
+        jm_update_1__hO__xInputToGameKeyMapping(%l_touchButtonInput, %l_inputToGameKeyMapping);
         if (($jexc != 0)) {
             break;
         }

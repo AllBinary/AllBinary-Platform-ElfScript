@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.image
 // jclass ImageRotationUtil extends Object
@@ -73,7 +73,7 @@ function ImageRotationUtil__new_0() {
     return %this_v;
     return 0;
 }
-function ImageRotationUtil__m_createRotatedImage_2__pOI(%this_v, %p_originalImage, %p_rotationInDegrees) {
+function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(%this_v, %p_originalImage, %p_rotationInDegrees) {
     %l_originalImage = "";
     %l_rotationInDegrees = "";
     %l_originalImage = %p_originalImage;

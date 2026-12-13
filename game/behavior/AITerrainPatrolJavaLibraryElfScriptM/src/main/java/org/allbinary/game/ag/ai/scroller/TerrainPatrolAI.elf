@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.ai.scroller
 // jclass TerrainPatrolAI extends PacePatrolAI
@@ -54,7 +54,7 @@ function TerrainPatrolAI__init_3(%this_v, %p_hashtable, %p_ownerLayerInterface, 
         return 0;
     }
     TerrainPatrolAI__initFields(%this_v);
-    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(%l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(%this_v));
+    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(%l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
@@ -92,7 +92,7 @@ function TerrainPatrolAI__m_changeDirectionIfCliffReached_0(%this_v) {
     %l_list = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N71593 = "";
+    %jfirst_N71651 = "";
     %l_terrainEvent = "";
     %l_basicTerrainInfo = "";
     %l_angle = "";
@@ -105,12 +105,12 @@ function TerrainPatrolAI__m_changeDirectionIfCliffReached_0(%this_v) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N71593 = 1;
+    %jfirst_N71651 = 1;
     while (1) {
-        if ((!(%jfirst_N71593 != 0))) {
+        if ((!(%jfirst_N71651 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71593 = 0;
+        %jfirst_N71651 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

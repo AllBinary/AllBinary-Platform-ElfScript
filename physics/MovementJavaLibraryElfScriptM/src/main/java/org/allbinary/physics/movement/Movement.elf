@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.physics.movement
 // jclass Movement extends Object implements MovementInterface
@@ -49,7 +49,7 @@ function Movement__new_0() {
     return %this_v;
     return 0;
 }
-function Movement__m_init_3__pOII(%this_v, %p_speedBasicDecimal, %p_angle, %p_otherAngle) {
+function Movement__m_init_3__pOII__xBasicDecimal_int_int(%this_v, %p_speedBasicDecimal, %p_angle, %p_otherAngle) {
     %l_speedBasicDecimal = "";
     %l_angle = "";
     %l_otherAngle = "";
@@ -59,7 +59,7 @@ function Movement__m_init_3__pOII(%this_v, %p_speedBasicDecimal, %p_angle, %p_ot
     return 0;
     return 0;
 }
-function Movement__m_process_1__pO(%this_v, %p_layer) {
+function Movement__m_process_1__pO__xAllBinaryGameLayer(%this_v, %p_layer) {
     %l_layer = "";
     %l_layer = %p_layer;
     return 0;

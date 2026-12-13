@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.bounds
 // jclass TopULayerBounds extends LayerBounds
@@ -51,7 +51,7 @@ function TopULayerBounds__new_1(%p_rectangle) {
     return %this_v;
     return 0;
 }
-function TopULayerBounds__m_visit_1__pO(%this_v, %p_boundsVisitorInterface) {
+function TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface(%this_v, %p_boundsVisitorInterface) {
     %l_boundsVisitorInterface = "";
     %l_boundsVisitorInterface = %p_boundsVisitorInterface;
     if (((jm_getX_0(%l_boundsVisitorInterface) > jm_getMaxX_0(TopULayerBounds__uget_rectangle(%this_v))) != 0)) {

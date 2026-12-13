@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.business.init
 // jclass LicenseInitInfo extends Object
@@ -117,7 +117,7 @@ function LicenseInitInfo__m_getServerList_0(%this_v) {
     return 0;
     return 0;
 }
-function LicenseInitInfo__m_setServerList_1__pO(%this_v, %p_servers) {
+function LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList(%this_v, %p_servers) {
     %l_servers = "";
     %l_servers = %p_servers;
     if (((DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0()) != 0)) {

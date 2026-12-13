@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.image
 // jclass ImageModifierUtil extends Object
@@ -67,7 +67,7 @@ function ImageModifierUtil__s_getInstanceOrCreate_0() {
     return 0;
     return 0;
 }
-function ImageModifierUtil__m_setColor_4__pOOIO(%this_v, %p_unusedOriginalImage, %p_image, %p_imageIndex, %p_basicColor) {
+function ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(%this_v, %p_unusedOriginalImage, %p_image, %p_imageIndex, %p_basicColor) {
     %l_unusedOriginalImage = "";
     %l_image = "";
     %l_imageIndex = "";
@@ -79,7 +79,7 @@ function ImageModifierUtil__m_setColor_4__pOOIO(%this_v, %p_unusedOriginalImage,
     return 0;
     return 0;
 }
-function ImageModifierUtil__m_changeColor_4__pOOIO(%this_v, %p_unusedOriginalImage, %p_image, %p_imageIndex, %p_basicColor) {
+function ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(%this_v, %p_unusedOriginalImage, %p_image, %p_imageIndex, %p_basicColor) {
     %l_unusedOriginalImage = "";
     %l_image = "";
     %l_imageIndex = "";
@@ -91,7 +91,7 @@ function ImageModifierUtil__m_changeColor_4__pOOIO(%this_v, %p_unusedOriginalIma
     return 0;
     return 0;
 }
-function ImageModifierUtil__m_setAlpha_4__pOOII(%this_v, %p_originalImage, %p_image, %p_imageIndex, %p_alphaInt) {
+function ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(%this_v, %p_originalImage, %p_image, %p_imageIndex, %p_alphaInt) {
     %l_originalImage = "";
     %l_image = "";
     %l_imageIndex = "";
@@ -103,14 +103,14 @@ function ImageModifierUtil__m_setAlpha_4__pOOII(%this_v, %p_originalImage, %p_im
     return 0;
     return 0;
 }
-function ImageModifierUtil__m_getImageArray_1__pA(%this_v, %p_originalImageArray) {
+function ImageModifierUtil__m_getImageArray_1__pA__xImageA(%this_v, %p_originalImageArray) {
     %l_originalImageArray = "";
     %l_originalImageArray = %p_originalImageArray;
     return %l_originalImageArray;
     return 0;
     return 0;
 }
-function ImageModifierUtil__m_handleImage_3__pAIO(%this_v, %p_imageArray, %p_index, %p_image) {
+function ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(%this_v, %p_imageArray, %p_index, %p_image) {
     %l_imageArray = "";
     %l_index = "";
     %l_image = "";

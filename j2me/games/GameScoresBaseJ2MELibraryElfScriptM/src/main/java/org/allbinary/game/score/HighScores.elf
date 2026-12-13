@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.score
 // jclass HighScores extends Object implements HighScoresInterface
@@ -67,7 +67,7 @@ function HighScores__new_3(%p_name, %p_heading, %p_columnTwoHeading) {
     return %this_v;
     return 0;
 }
-function HighScores__m_setList_1__pO(%this_v, %p_orderedHighScoresList) {
+function HighScores__m_setList_1__pO__xBasicArrayList(%this_v, %p_orderedHighScoresList) {
     %l_orderedHighScoresList = "";
     %l_orderedHighScoresList = %p_orderedHighScoresList;
     HighScores__uset_orderedHighScoresList(%this_v, %l_orderedHighScoresList);
@@ -89,10 +89,10 @@ function HighScores__m_getTotal_0(%this_v) {
     return 0;
     return 0;
 }
-function HighScores__m_addHighScore_1__pO(%this_v, %p_newHighScore) {
+function HighScores__m_addHighScore_1__pO__xHighScore(%this_v, %p_newHighScore) {
     %l_newHighScore = "";
     %l_newHighScore = %p_newHighScore;
-    jm_add_1__hO(HighScores__uget_orderedHighScoresList(%this_v), %l_newHighScore);
+    jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(%this_v), %l_newHighScore);
     if (($jexc != 0)) {
         return 0;
     }
@@ -114,7 +114,7 @@ function HighScores__m_getColumnTwoHeading_0(%this_v) {
     return 0;
     return 0;
 }
-function HighScores__m_isBestScore_1__pO(%this_v, %p_newHighScore) {
+function HighScores__m_isBestScore_1__pO__xHighScore(%this_v, %p_newHighScore) {
     %l_newHighScore = "";
     %l_newHighScore = %p_newHighScore;
     return 0;

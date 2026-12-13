@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation
 // jclass VectorAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface
@@ -47,7 +47,7 @@ function VectorAnimationInterfaceFactory__init_3(%this_v, %p_currentPoints, %p_b
     }
     VectorAnimationInterfaceFactory__initFields(%this_v);
     VectorAnimationInterfaceFactory__uset_currentPoints(%this_v, %l_currentPoints);
-    jm_setBasicColorP_1__hO(%this_v, %l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(%this_v, %l_basicColor);
     if (($jexc != 0)) {
         return 0;
     }
@@ -73,7 +73,7 @@ function VectorAnimationInterfaceFactory__m_getInstance_1__pI(%this_v, %p_instan
     return 0;
     return 0;
 }
-function VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
+function VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_basicColor = %p_basicColor;
     VectorAnimationInterfaceFactory__uset_basicColor(%this_v, %l_basicColor);
@@ -85,7 +85,7 @@ function VectorAnimationInterfaceFactory__m_getBasicColorP_0(%this_v) {
     return 0;
     return 0;
 }
-function VectorAnimationInterfaceFactory__m_setInitialScale_1__pO(%this_v, %p_scaleProperties) {
+function VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(%this_v, %p_scaleProperties) {
     %l_scaleProperties = "";
     %l_scaleProperties = %p_scaleProperties;
     return 0;

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.configuration.persistance
 // jclass BasicPersitance extends Object
@@ -77,17 +77,17 @@ function BasicPersitance__new_1(%p_recordId) {
     return %this_v;
     return 0;
 }
-function BasicPersitance__m_deleteRecoreStore_1__pO(%this_v, %p_abeClientInformation) {
+function BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface(%this_v, %p_abeClientInformation) {
     %l_abeClientInformation = "";
     %l_abeClientInformation = %p_abeClientInformation;
-    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(%this_v, %l_abeClientInformation));
+    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(%this_v, %l_abeClientInformation));
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function BasicPersitance__m_deleteAll_1__pO(%this_v, %p_abeClientInformation) {
+function BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(%this_v, %p_abeClientInformation) {
     %l_abeClientInformation = "";
     %l_size = "";
     %l_index = "";
@@ -112,7 +112,7 @@ function BasicPersitance__m_deleteAll_1__pO(%this_v, %p_abeClientInformation) {
         if (($jexc != 0)) {
             break;
         }
-        jm_delete_2__hOI(%this_v, %l_abeClientInformation, jm_intValue_0(%l_integer));
+        jm_delete_2__hOI__xAbeClientInformationInterface_int(%this_v, %l_abeClientInformation, jm_intValue_0(%l_integer));
         if (($jexc != 0)) {
             break;
         }
@@ -127,7 +127,7 @@ function BasicPersitance__m_deleteAll_1__pO(%this_v, %p_abeClientInformation) {
     return 0;
     return 0;
 }
-function BasicPersitance__m_delete_2__pOI(%this_v, %p_abeClientInformation, %p_deleteId) {
+function BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(%this_v, %p_abeClientInformation, %p_deleteId) {
     %l_abeClientInformation = "";
     %l_deleteId = "";
     %l_recordStore = "";
@@ -141,7 +141,7 @@ function BasicPersitance__m_delete_2__pOI(%this_v, %p_abeClientInformation, %p_d
         if (($jexc != 0)) {
             break;
         }
-        %l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(%this_v, %l_abeClientInformation), 1);
+        %l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(%this_v, %l_abeClientInformation), 1);
         if (($jexc != 0)) {
             break;
         }
@@ -151,7 +151,7 @@ function BasicPersitance__m_delete_2__pOI(%this_v, %p_abeClientInformation, %p_d
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jthrow(%l_e);
@@ -180,10 +180,10 @@ function BasicPersitance__m_delete_2__pOI(%this_v, %p_abeClientInformation, %p_d
     return 0;
     return 0;
 }
-function BasicPersitance__m_getRecordId_1__pO(%this_v, %p_abeClientInformation) {
+function BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface(%this_v, %p_abeClientInformation) {
     %l_abeClientInformation = "";
     %l_abeClientInformation = %p_abeClientInformation;
-    return jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(%this_v), %l_abeClientInformation, BasicPersitance__uget_recordId(%this_v));
+    return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(%this_v), %l_abeClientInformation, BasicPersitance__uget_recordId(%this_v));
     return 0;
     return 0;
 }

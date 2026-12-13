@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.system.security.licensing
 // jclass ThirdPartyInApplicationPurchase extends Object implements ThirdPartyInApplicationPurchaseInterface
@@ -48,14 +48,14 @@ function ThirdPartyInApplicationPurchase__new_0() {
     return %this_v;
     return 0;
 }
-function ThirdPartyInApplicationPurchase__m_isPurchased_1__pO(%this_v, %p_lockableFeature) {
+function ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature(%this_v, %p_lockableFeature) {
     %l_lockableFeature = "";
     %l_lockableFeature = %p_lockableFeature;
     return 0;
     return 0;
     return 0;
 }
-function ThirdPartyInApplicationPurchase__m_onCreate_2__pOO(%this_v, %p_anyType, %p_stateObject) {
+function ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any(%this_v, %p_anyType, %p_stateObject) {
     %l_anyType = "";
     %l_stateObject = "";
     %l_anyType = %p_anyType;
@@ -71,7 +71,7 @@ function ThirdPartyInApplicationPurchase__m_onStart_0(%this_v) {
     return 0;
     return 0;
 }
-function ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO(%this_v, %p_requestCode, %p_resultCode, %p_dataObject) {
+function ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any(%this_v, %p_requestCode, %p_resultCode, %p_dataObject) {
     %l_requestCode = "";
     %l_resultCode = "";
     %l_dataObject = "";
@@ -81,7 +81,7 @@ function ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO(%this_v, %p
     return 0;
     return 0;
 }
-function ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO(%this_v, %p_anyType) {
+function ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny(%this_v, %p_anyType) {
     %l_anyType = "";
     %l_anyType = %p_anyType;
     return 0;
@@ -91,7 +91,7 @@ function ThirdPartyInApplicationPurchase__m_onStop_0(%this_v) {
     return 0;
     return 0;
 }
-function ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO(%this_v, %p_lockableFeature) {
+function ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature(%this_v, %p_lockableFeature) {
     %l_lockableFeature = "";
     %l_lockableFeature = %p_lockableFeature;
     return 0;
@@ -101,7 +101,7 @@ function ThirdPartyInApplicationPurchase__m_requestReceipts_0(%this_v) {
     return 0;
     return 0;
 }
-function ThirdPartyInApplicationPurchase__m_add_1__pO(%this_v, %p_lockableFeature) {
+function ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature(%this_v, %p_lockableFeature) {
     %l_lockableFeature = "";
     %l_lockableFeature = %p_lockableFeature;
     return 0;

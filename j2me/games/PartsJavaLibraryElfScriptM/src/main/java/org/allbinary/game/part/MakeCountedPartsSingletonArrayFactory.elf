@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.part
 // jclass MakeCountedPartsSingletonArrayFactory extends Object
@@ -76,7 +76,7 @@ function MakeCountedPartsSingletonArrayFactory__s_getInstance_0() {
     return 0;
     return 0;
 }
-function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(%this_v, %p_partInterfaceArray) {
+function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA(%this_v, %p_partInterfaceArray) {
     %l_partInterfaceArray = "";
     %l_index = "";
     %jfirst_N69594 = "";
@@ -135,7 +135,7 @@ function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(%this_v, %p_p
         if (($jexc != 0)) {
             break;
         }
-        jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(%this_v), CountedLayerInterfaceFactoryPart__new_2(0, %l_layerInterfaceFactoryInterface));
+        jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(%this_v), CountedLayerInterfaceFactoryPart__new_2(0, %l_layerInterfaceFactoryInterface));
         if (($jexc != 0)) {
             break;
         }

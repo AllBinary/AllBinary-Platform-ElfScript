@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass BasicPopupMenuPaintable extends Paintable implements UpdateMyFontInterface
@@ -81,7 +81,7 @@ function BasicPopupMenuPaintable__init_3(%this_v, %p_rectangle, %p_backgroundBas
             return 0;
         }
     }
-    jm_init_1__hO(%this_v, %l_rectangle);
+    jm_init_1__hO__xRectangle(%this_v, %l_rectangle);
     if (($jexc != 0)) {
         return 0;
     }
@@ -99,13 +99,13 @@ function BasicPopupMenuPaintable__new_3(%p_rectangle, %p_backgroundBasicColor, %
     return %this_v;
     return 0;
 }
-function BasicPopupMenuPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_features = "";
     %l_isOpenGL = "";
     %l_BORDER = "";
-    %jtmp_1 = "";
+    %jtmp_N78729 = "";
     %l_graphics = %p_graphics;
     %l_font = jm_getFont_0(%l_graphics);
     if (($jexc != 0)) {
@@ -119,23 +119,23 @@ function BasicPopupMenuPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics
     if (($jexc != 0)) {
         return 0;
     }
-    jm_updateMeasurement_2__hOS(BasicPopupMenuPaintable__uget_drawStringUtil(%this_v), %l_graphics, BasicPopupMenuPaintable__uget_label(%this_v));
+    jm_updateMeasurement_2__hOS__xGraphics_String(BasicPopupMenuPaintable__uget_drawStringUtil(%this_v), %l_graphics, BasicPopupMenuPaintable__uget_label(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
     %l_BORDER = 0;
     if ((((J2MEUtil__s_isHTML_0() != 0) || (%l_isOpenGL != 0)) != 0)) {
-        %l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO(%l_font), 2);
+        %l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(%l_font), 2);
         if (($jexc != 0)) {
             return 0;
         }
     } else if ((((((AndroidUtil__s_isAndroid_0() != 0) || (J2MEUtil__s_isJ2SE_0() != 0)) != 0) || (SWTUtil__sget_isSWT() != 0)) != 0)) {
-        %l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO(%l_font);
+        %l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO__xFont(%l_font);
         if (($jexc != 0)) {
             return 0;
         }
     } else {
-        %l_BORDER = ji(jr_imul(MyFontProcessor__s_defaultCharWidth_1__hO(%l_font), 2));
+        %l_BORDER = ji(jr_imul(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(%l_font), 2));
         if (($jexc != 0)) {
             return 0;
         }
@@ -163,11 +163,11 @@ function BasicPopupMenuPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics
         }
     }
     if ((jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) != 0)) {
-        %jtmp_1 = 4;
+        %jtmp_N78729 = 4;
     } else {
-        %jtmp_1 = 0;
+        %jtmp_N78729 = 0;
     }
-    BasicPopupMenuPaintable__uset_offset(%this_v, ji(((jishr(BasicPopupMenuPaintable__uget_heightOffset(%this_v), 1)) + (%jtmp_1))));
+    BasicPopupMenuPaintable__uset_offset(%this_v, ji(((jishr(BasicPopupMenuPaintable__uget_heightOffset(%this_v), 1)) + (%jtmp_N78729))));
     if (($jexc != 0)) {
         return 0;
     }
@@ -178,7 +178,7 @@ function BasicPopupMenuPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics
     return 0;
     return 0;
 }
-function BasicPopupMenuPaintable__m_init_1__pO(%this_v, %p_rectangle) {
+function BasicPopupMenuPaintable__m_init_1__pO__xRectangle(%this_v, %p_rectangle) {
     %l_rectangle = "";
     %l_width = "";
     %l_height = "";
@@ -208,7 +208,7 @@ function BasicPopupMenuPaintable__m_init_1__pO(%this_v, %p_rectangle) {
     return 0;
     return 0;
 }
-function BasicPopupMenuPaintable__m_paint_1__pO(%this_v, %p_graphics) {
+function BasicPopupMenuPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_point = "";
     %l_x = "";
@@ -216,7 +216,7 @@ function BasicPopupMenuPaintable__m_paint_1__pO(%this_v, %p_graphics) {
     %l_width = "";
     %l_height = "";
     %l_graphics = %p_graphics;
-    jm_process_1__hO(BasicPopupMenuPaintable__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -240,7 +240,7 @@ function BasicPopupMenuPaintable__m_paint_1__pO(%this_v, %p_graphics) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paintXY_3__hOII(BasicPopupMenuPaintable__uget_animationInterface(%this_v), %l_graphics, %l_x, %l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(BasicPopupMenuPaintable__uget_animationInterface(%this_v), %l_graphics, %l_x, %l_y);
     if (($jexc != 0)) {
         return 0;
     }
@@ -248,7 +248,7 @@ function BasicPopupMenuPaintable__m_paint_1__pO(%this_v, %p_graphics) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paintVerticle_5__hOSIII(BasicPopupMenuPaintable__uget_drawStringUtil(%this_v), %l_graphics, BasicPopupMenuPaintable__uget_label(%this_v), ji((%l_x + BasicPopupMenuPaintable__uget_BORDER(%this_v))), ji((%l_y + BasicPopupMenuPaintable__uget_offset(%this_v))), 0);
+    jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int(BasicPopupMenuPaintable__uget_drawStringUtil(%this_v), %l_graphics, BasicPopupMenuPaintable__uget_label(%this_v), ji((%l_x + BasicPopupMenuPaintable__uget_BORDER(%this_v))), ji((%l_y + BasicPopupMenuPaintable__uget_offset(%this_v))), 0);
     if (($jexc != 0)) {
         return 0;
     }

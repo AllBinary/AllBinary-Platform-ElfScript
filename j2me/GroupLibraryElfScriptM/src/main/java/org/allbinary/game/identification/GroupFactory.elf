@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.identification
 // jclass GroupFactory extends Object
@@ -111,7 +111,7 @@ function GroupFactory__m_getNextGroupByName_1__pS(%this_v, %p_name) {
     return 0;
     return 0;
 }
-function GroupFactory__m_init_2__pIA(%this_v, %p_groups, %p_nameArray) {
+function GroupFactory__m_init_2__pIA__xshort_StringA(%this_v, %p_groups, %p_nameArray) {
     %l_groups = "";
     %l_nameArray = "";
     %l_stringMaker = "";
@@ -157,7 +157,7 @@ function GroupFactory__m_init_2__pIA(%this_v, %p_groups, %p_nameArray) {
                 break;
             }
         }
-        jm_add_1__hO(GroupFactory__uget_list(%this_v), Group__new_2(%l_name, jr_i16((ji((%l_size + 3))))));
+        jm_add_1__hO__xGroup(GroupFactory__uget_list(%this_v), Group__new_2(%l_name, jr_i16((ji((%l_size + 3))))));
         if (($jexc != 0)) {
             break;
         }

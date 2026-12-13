@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation
 // jclass VectorAnimation extends IndexedAnimation implements VectorAnimationInterface
@@ -97,7 +97,7 @@ function VectorAnimation__init_3(%this_v, %p_currentPoints, %p_basicColor, %p_an
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(%this_v, %l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(%this_v, %l_basicColor);
     if (($jexc != 0)) {
         return 0;
     }
@@ -115,7 +115,7 @@ function VectorAnimation__new_3(%p_currentPoints, %p_basicColor, %p_animationBeh
     return %this_v;
     return 0;
 }
-function VectorAnimation__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
+function VectorAnimation__m_setBasicColorP_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_changed = "";
     %l_basicColor = %p_basicColor;
@@ -123,7 +123,7 @@ function VectorAnimation__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
     if (((((jm_getBasicColorP_0(%this_v) == 0) != 0) || ((jm_intValue_0(jm_getBasicColorP_0(%this_v)) != jm_intValue_0(%l_basicColor)) != 0)) != 0)) {
         %l_changed = 1;
     }
-    IndexedAnimation__m_setBasicColorP_1__hO(%this_v, %l_basicColor);
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(%this_v, %l_basicColor);
     if (($jexc != 0)) {
         return 0;
     }
@@ -136,7 +136,7 @@ function VectorAnimation__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
     return 0;
     return 0;
 }
-function VectorAnimation__m_changeBasicColor_1__pO(%this_v, %p_basicColor) {
+function VectorAnimation__m_changeBasicColor_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_changed = "";
     %l_basicColor = %p_basicColor;
@@ -144,7 +144,7 @@ function VectorAnimation__m_changeBasicColor_1__pO(%this_v, %p_basicColor) {
     if (((((jm_getChangeBasicColor_0(%this_v) == 0) != 0) || ((jm_intValue_0(jm_getChangeBasicColor_0(%this_v)) != jm_intValue_0(%l_basicColor)) != 0)) != 0)) {
         %l_changed = 1;
     }
-    IndexedAnimation__m_changeBasicColor_1__hO(%this_v, %l_basicColor);
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(%this_v, %l_basicColor);
     if (($jexc != 0)) {
         return 0;
     }
@@ -208,7 +208,7 @@ function VectorAnimation__m_getSize_0(%this_v) {
     return 0;
     return 0;
 }
-function VectorAnimation__m_setSequence_1__pA(%this_v, %p_sequence) {
+function VectorAnimation__m_setSequence_1__pA__xintA(%this_v, %p_sequence) {
     %l_sequence = "";
     %l_sequence = %p_sequence;
     return 0;
@@ -235,7 +235,7 @@ function VectorAnimation__m_previousFrame_0(%this_v) {
     return 0;
     return 0;
 }
-function VectorAnimation__m_paintVectors_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
+function VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int(%this_v, %p_graphics, %p_x, %p_y) {
     %l_graphics = "";
     %l_x = "";
     %l_y = "";
@@ -294,7 +294,7 @@ function VectorAnimation__m_paintVectors_3__pOII(%this_v, %p_graphics, %p_x, %p_
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(VectorAnimation__uget_logUtil(%this_v), jgetf_EXCEPTION(VectorAnimation__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_1364e55f4f22e7a5")), %l_e);
@@ -308,7 +308,7 @@ function VectorAnimation__m_paintVectors_3__pOII(%this_v, %p_graphics, %p_x, %p_
     return 0;
     return 0;
 }
-function VectorAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
+function VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(%this_v, %p_graphics, %p_x, %p_y) {
     %l_graphics = "";
     %l_x = "";
     %l_y = "";
@@ -319,7 +319,7 @@ function VectorAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paintVectors_3__hOII(%this_v, %l_graphics, %l_x, %l_y);
+    jm_paintVectors_3__hOII__xGraphics_int_int(%this_v, %l_graphics, %l_x, %l_y);
     if (($jexc != 0)) {
         return 0;
     }
@@ -348,7 +348,7 @@ function VectorAnimation__m_getPoints_1__pI(%this_v, %p_frame) {
     return 0;
     return 0;
 }
-function VectorAnimation__m_setPoints_1__pA(%this_v, %p_currentPoints) {
+function VectorAnimation__m_setPoints_1__pA__xintAAA(%this_v, %p_currentPoints) {
     %l_currentPoints = "";
     %l_currentPoints = %p_currentPoints;
     VectorAnimation__uset_currentPoints(%this_v, %l_currentPoints);

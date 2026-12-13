@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.image
 // jclass PreResourceImageUtil extends Object
@@ -67,14 +67,14 @@ function PreResourceImageUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function PreResourceImageUtil__m_encapsulate_1__pO(%this_v, %p_image) {
+function PreResourceImageUtil__m_encapsulate_1__pO__xImage(%this_v, %p_image) {
     %l_image = "";
     %l_image = %p_image;
     return %l_image;
     return 0;
     return 0;
 }
-function PreResourceImageUtil__m_updateGL_2__pOO(%this_v, %p_gl, %p_image) {
+function PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image(%this_v, %p_gl, %p_image) {
     %l_gl = "";
     %l_image = "";
     %l_gl = %p_gl;
@@ -82,7 +82,7 @@ function PreResourceImageUtil__m_updateGL_2__pOO(%this_v, %p_gl, %p_image) {
     return 0;
     return 0;
 }
-function PreResourceImageUtil__m_update_2__pOO(%this_v, %p_graphics, %p_image) {
+function PreResourceImageUtil__m_update_2__pOO__xGraphics_Image(%this_v, %p_graphics, %p_image) {
     %l_graphics = "";
     %l_image = "";
     %l_graphics = %p_graphics;

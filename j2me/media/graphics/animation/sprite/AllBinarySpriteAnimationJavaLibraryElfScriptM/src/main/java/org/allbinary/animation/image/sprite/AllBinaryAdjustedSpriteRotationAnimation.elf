@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.image.sprite
 // jclass AllBinaryAdjustedSpriteRotationAnimation extends AllBinarySpriteRotationAnimation
@@ -62,7 +62,7 @@ function AllBinaryAdjustedSpriteRotationAnimation__new_5(%p_sprite, %p_image, %p
     return %this_v;
     return 0;
 }
-function AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(%this_v, %p_g, %p_x, %p_y) {
+function AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(%this_v, %p_g, %p_x, %p_y) {
     %l_g = "";
     %l_x = "";
     %l_y = "";
@@ -73,7 +73,7 @@ function AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(%this_v, %p
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(%this_v, %l_g);
+    jm_paint_1__hO__xGraphics(%this_v, %l_g);
     if (($jexc != 0)) {
         return 0;
     }

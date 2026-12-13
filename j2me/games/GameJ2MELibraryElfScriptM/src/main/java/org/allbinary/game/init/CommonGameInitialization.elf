@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.init
 // jclass CommonGameInitialization extends BaseGameInitialization
@@ -58,7 +58,7 @@ function CommonGameInitialization__new_2(%p_resourceInitializationArray, %p_port
     return %this_v;
     return 0;
 }
-function CommonGameInitialization__m_init_3__pOOI(%this_v, %p_abeClientInformation, %p_commandListener, %p_level) {
+function CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(%this_v, %p_abeClientInformation, %p_commandListener, %p_level) {
     %l_abeClientInformation = "";
     %l_commandListener = "";
     %l_level = "";
@@ -67,7 +67,7 @@ function CommonGameInitialization__m_init_3__pOOI(%this_v, %p_abeClientInformati
     %l_abeClientInformation = %p_abeClientInformation;
     %l_commandListener = %p_commandListener;
     %l_level = %p_level;
-    BaseGameInitialization__m_init_3__hOOI(%this_v, %l_abeClientInformation, %l_commandListener, %l_level);
+    BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(%this_v, %l_abeClientInformation, %l_commandListener, %l_level);
     if (($jexc != 0)) {
         return 0;
     }

@@ -63,7 +63,7 @@
         <module>../../../../workelfscript/j2me/media/graphics/FormJSEJavaLibraryElfScriptM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryElfScriptM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryElfScriptM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryElfScriptM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryElfScriptM</module>-->
 

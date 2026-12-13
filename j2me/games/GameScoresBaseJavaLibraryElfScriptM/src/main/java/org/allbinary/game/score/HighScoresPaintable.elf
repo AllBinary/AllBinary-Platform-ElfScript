@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.score
 // jclass HighScoresPaintable extends Paintable implements ColorChangeListener UpdateMyFontInterface
@@ -70,7 +70,7 @@ function HighScoresPaintable__new_0() {
     return %this_v;
     return 0;
 }
-function HighScoresPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_graphics = %p_graphics;
@@ -89,7 +89,7 @@ function HighScoresPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
     return 0;
     return 0;
 }
-function HighScoresPaintable__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_colorChangeEvent = "";
     %l_eventObject = %p_eventObject;
@@ -101,7 +101,7 @@ function HighScoresPaintable__m_onEvent_1__pO(%this_v, %p_eventObject) {
     return 0;
     return 0;
 }
-function HighScoresPaintable__m_paint_1__pO(%this_v, %p_graphics) {
+function HighScoresPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_width = "";
     %l_height = "";
@@ -118,7 +118,7 @@ function HighScoresPaintable__m_paint_1__pO(%this_v, %p_graphics) {
     %l_highScore = "";
     %l_nextScoreWidth = "";
     %l_graphics = %p_graphics;
-    jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -215,7 +215,7 @@ function HighScoresPaintable__m_paint_1__pO(%this_v, %p_graphics) {
     return 0;
     return 0;
 }
-function HighScoresPaintable__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
+function HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_basicColor = %p_basicColor;
     HighScoresPaintable__uset_basicColor(%this_v, %l_basicColor);
@@ -227,7 +227,7 @@ function HighScoresPaintable__m_getBasicColorP_0(%this_v) {
     return 0;
     return 0;
 }
-function HighScoresPaintable__m_setHighScores_1__pO(%this_v, %p_highScores) {
+function HighScoresPaintable__m_setHighScores_1__pO__xHighScores(%this_v, %p_highScores) {
     %l_highScores = "";
     %l_highScores = %p_highScores;
     HighScoresPaintable__uset_highScores(%this_v, %l_highScores);

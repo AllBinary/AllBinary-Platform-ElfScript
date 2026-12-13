@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation
 // jclass VectorRotationAnimation extends VectorBaseRotationAnimation
@@ -59,25 +59,25 @@ function VectorRotationAnimation__new_3(%p_currentPoints, %p_basicColor, %p_anim
     return %this_v;
     return 0;
 }
-function VectorRotationAnimation__m_setFrameByDirection_1__pO(%this_v, %p_direction) {
+function VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection(%this_v, %p_direction) {
     %l_direction = "";
     %l_angle = "";
     %l_direction = %p_direction;
-    %l_angle = jm_getFrameAngle_1__hO(VectorRotationAnimation__uget_directionUtil(%this_v), %l_direction);
+    %l_angle = jm_getFrameAngle_1__hO__xDirection(VectorRotationAnimation__uget_directionUtil(%this_v), %l_direction);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_adjustFrameToAngle_1__hO(%this_v, %l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(%this_v, %l_angle);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function VectorRotationAnimation__m_setFrameToAngle_1__pO(%this_v, %p_angle) {
+function VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle(%this_v, %p_angle) {
     %l_angle = "";
     %l_angle = %p_angle;
-    jm_adjustFrameToAngle_1__hO(%this_v, %l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(%this_v, %l_angle);
     if (($jexc != 0)) {
         return 0;
     }
@@ -108,7 +108,7 @@ function VectorRotationAnimation__m_adjustFrame_1__pI(%this_v, %p_newAngle) {
     return 0;
     return 0;
 }
-function VectorRotationAnimation__m_adjustFrameToAngle_1__pO(%this_v, %p_newAngle) {
+function VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(%this_v, %p_newAngle) {
     %l_newAngle = "";
     %l_newAngle = %p_newAngle;
     jm_adjustFrame_1__hI(%this_v, jm_getValue_0(%l_newAngle));

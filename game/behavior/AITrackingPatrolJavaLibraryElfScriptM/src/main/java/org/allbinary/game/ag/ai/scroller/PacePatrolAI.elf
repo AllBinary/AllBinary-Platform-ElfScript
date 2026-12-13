@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.ai.scroller
 // jclass PacePatrolAI extends BasePatrolAI implements TrackingEventListenerInterface
@@ -68,7 +68,7 @@ function PacePatrolAI__new_3(%p_hashtable, %p_ownerLayerInterface, %p_gameInput)
     return %this_v;
     return 0;
 }
-function PacePatrolAI__m_processAI_1__pO(%this_v, %p_allBinaryLayerManager) {
+function PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_direction = "";
     %l_directionFactory = "";
@@ -131,7 +131,7 @@ function PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(%this_v) {
     %l_directionCompositeInterface = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N79276 = "";
+    %jfirst_N79412 = "";
     %l_x = "";
     %l_y = "";
     %l_yDistance = "";
@@ -155,12 +155,12 @@ function PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(%this_v) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N79276 = 1;
+    %jfirst_N79412 = 1;
     while (1) {
-        if ((!(%jfirst_N79276 != 0))) {
+        if ((!(%jfirst_N79412 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N79276 = 0;
+        %jfirst_N79412 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -221,7 +221,7 @@ function PacePatrolAI__m_disable_0(%this_v) {
     return 0;
     return 0;
 }
-function PacePatrolAI__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);
@@ -231,14 +231,14 @@ function PacePatrolAI__m_onEvent_1__pO(%this_v, %p_eventObject) {
     return 0;
     return 0;
 }
-function PacePatrolAI__m_onMovement_1__pO(%this_v, %p_trackingEvent) {
+function PacePatrolAI__m_onMovement_1__pO__xTrackingEvent(%this_v, %p_trackingEvent) {
     %l_trackingEvent = "";
     %l_trackingEvent = %p_trackingEvent;
     jm_clear_0(PacePatrolAI__uget_trackingList(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(PacePatrolAI__uget_trackingList(%this_v), %l_trackingEvent);
+    jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(%this_v), %l_trackingEvent);
     if (($jexc != 0)) {
         return 0;
     }

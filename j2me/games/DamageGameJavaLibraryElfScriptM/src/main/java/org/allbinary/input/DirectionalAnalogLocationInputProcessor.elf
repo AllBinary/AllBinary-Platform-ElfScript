@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input
 // jclass DirectionalAnalogLocationInputProcessor extends AnalogLocationInputProcessor implements GameKeyEventSourceInterface
@@ -100,7 +100,7 @@ function DirectionalAnalogLocationInputProcessor__init_1(%this_v, %p_inputProces
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();
@@ -129,7 +129,7 @@ function DirectionalAnalogLocationInputProcessor__new_1(%p_inputProcessorArray) 
     return %this_v;
     return 0;
 }
-function DirectionalAnalogLocationInputProcessor__m_process_2__pOO(%this_v, %p_allbinaryLayerManager, %p_analogLocationInput) {
+function DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(%this_v, %p_allbinaryLayerManager, %p_analogLocationInput) {
     %l_allbinaryLayerManager = "";
     %l_analogLocationInput = "";
     %l_customGPoint = "";
@@ -199,7 +199,7 @@ function DirectionalAnalogLocationInputProcessor__m_process_2__pOO(%this_v, %p_a
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();

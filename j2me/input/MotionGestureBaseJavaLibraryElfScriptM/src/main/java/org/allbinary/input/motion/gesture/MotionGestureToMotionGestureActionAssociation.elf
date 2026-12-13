@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.gesture
 // jclass MotionGestureToMotionGestureActionAssociation extends Object
@@ -61,7 +61,7 @@ function MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0(%th
     return 0;
     return 0;
 }
-function MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(%this_v, %p_list) {
+function MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_list = %p_list;
     MotionGestureToMotionGestureActionAssociation__uset_list(%this_v, %l_list);
@@ -73,14 +73,14 @@ function MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0(%th
     return 0;
     return 0;
 }
-function MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(%this_v, %p_commandAction) {
+function MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent(%this_v, %p_commandAction) {
     %l_commandAction = "";
     %l_commandAction = %p_commandAction;
     MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(%this_v, %l_commandAction);
     return 0;
     return 0;
 }
-function MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(%this_v, %p_aList) {
+function MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(%this_v, %p_aList) {
     %l_aList = "";
     %l_size = "";
     %l_i = "";

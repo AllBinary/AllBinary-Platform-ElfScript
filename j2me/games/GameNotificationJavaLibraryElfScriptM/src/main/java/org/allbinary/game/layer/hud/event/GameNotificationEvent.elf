@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.hud.event
 // jclass GameNotificationEvent extends AllBinaryEventObject
@@ -59,7 +59,7 @@ function GameNotificationEvent__init_5(%this_v, %p_anyType, %p_string, %p_second
         return 0;
     }
     GameNotificationEvent__uset_seconds(%this_v, %l_seconds);
-    jm_setBasicColorP_1__hO(%this_v, %l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(%this_v, %l_basicColor);
     if (($jexc != 0)) {
         return 0;
     }
@@ -105,7 +105,7 @@ function GameNotificationEvent__m_setString_1__pS(%this_v, %p_string) {
     return 0;
     return 0;
 }
-function GameNotificationEvent__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
+function GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_basicColor = %p_basicColor;
     GameNotificationEvent__uset_basicColor(%this_v, %l_basicColor);

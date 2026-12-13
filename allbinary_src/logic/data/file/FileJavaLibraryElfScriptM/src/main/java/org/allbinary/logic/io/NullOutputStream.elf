@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// * 
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// * 
-// * Created By: Travis Berthelot 
-// *  
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.io
 // jclass NullOutputStream extends OutputStream
@@ -67,7 +67,7 @@ function NullOutputStream__m_write_1__pI(%this_v, %p_b) {
     return 0;
     return 0;
 }
-function NullOutputStream__m_write_3__pAII(%this_v, %p_b, %p_off, %p_len) {
+function NullOutputStream__m_write_3__pAII__xbyteA_int_int(%this_v, %p_b, %p_off, %p_len) {
     %l_b = "";
     %l_off = "";
     %l_len = "";

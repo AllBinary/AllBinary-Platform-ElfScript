@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable
 // jclass GameLevelDisplayChangeEventListenersFactory extends Object
@@ -72,14 +72,14 @@ function GameLevelDisplayChangeEventListenersFactory__s_getInstance_0() {
     return 0;
     return 0;
 }
-function GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(%this_v, %p_displayChangeEventListener) {
+function GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener(%this_v, %p_displayChangeEventListener) {
     %l_displayChangeEventListener = "";
     %l_displayChangeEventListener = %p_displayChangeEventListener;
-    jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(%this_v), %l_displayChangeEventListener);
+    jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(%this_v), %l_displayChangeEventListener);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), %l_displayChangeEventListener);
+    jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), %l_displayChangeEventListener);
     if (($jexc != 0)) {
         return 0;
     }
@@ -108,7 +108,7 @@ function GameLevelDisplayChangeEventListenersFactory__m_clear_0(%this_v) {
         if (($jexc != 0)) {
             break;
         }
-        jm_removeListener_1__hO(%l_displayChangeEventHandler, %l_displayChangeEventListener);
+        jm_removeListener_1__hO__xDisplayChangeEventListener(%l_displayChangeEventHandler, %l_displayChangeEventListener);
         if (($jexc != 0)) {
             break;
         }

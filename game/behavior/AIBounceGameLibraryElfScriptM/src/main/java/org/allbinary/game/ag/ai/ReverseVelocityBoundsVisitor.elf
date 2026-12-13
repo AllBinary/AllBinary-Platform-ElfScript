@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.ai
 // jclass ReverseVelocityBoundsVisitor extends Object implements BoundsVisitorInterface
@@ -75,7 +75,7 @@ function ReverseVelocityBoundsVisitor__m_getY_0(%this_v) {
 }
 function ReverseVelocityBoundsVisitor__m_minX_0(%this_v) {
     if (((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(%this_v))) < 0) != 0)) {
-        jm_multiplyint_1__hI(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(%this_v)), ((-1)));
+        jm_multiplyint_1__hI(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(%this_v)), (-1));
         if (($jexc != 0)) {
             return 0;
         }
@@ -85,7 +85,7 @@ function ReverseVelocityBoundsVisitor__m_minX_0(%this_v) {
 }
 function ReverseVelocityBoundsVisitor__m_maxX_0(%this_v) {
     if (((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(%this_v))) > 0) != 0)) {
-        jm_multiplyint_1__hI(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(%this_v)), ((-1)));
+        jm_multiplyint_1__hI(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(%this_v)), (-1));
         if (($jexc != 0)) {
             return 0;
         }
@@ -95,7 +95,7 @@ function ReverseVelocityBoundsVisitor__m_maxX_0(%this_v) {
 }
 function ReverseVelocityBoundsVisitor__m_minY_0(%this_v) {
     if (((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(%this_v))) < 0) != 0)) {
-        jm_multiplyint_1__hI(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(%this_v)), ((-1)));
+        jm_multiplyint_1__hI(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(%this_v)), (-1));
         if (($jexc != 0)) {
             return 0;
         }
@@ -105,7 +105,7 @@ function ReverseVelocityBoundsVisitor__m_minY_0(%this_v) {
 }
 function ReverseVelocityBoundsVisitor__m_maxY_0(%this_v) {
     if (((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(%this_v))) > 0) != 0)) {
-        jm_multiplyint_1__hI(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(%this_v)), ((-1)));
+        jm_multiplyint_1__hI(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(%this_v)), (-1));
         if (($jexc != 0)) {
             return 0;
         }

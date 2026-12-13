@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass InputFactory extends Object
@@ -125,7 +125,7 @@ function InputFactory__new_0() {
     return %this_v;
     return 0;
 }
-function InputFactory__m_add_2__pIO(%this_v, %p_id, %p_input) {
+function InputFactory__m_add_2__pIO__xint_Input(%this_v, %p_id, %p_input) {
     %l_id = "";
     %l_input = "";
     %l_id = %p_id;

@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.platform.opengles
 // jclass PlatformTextureBaseFactory extends Object
@@ -66,7 +66,7 @@ function PlatformTextureBaseFactory__new_0() {
     return %this_v;
     return 0;
 }
-function PlatformTextureBaseFactory__m_load_6__pOIIOIZ(%this_v, %p_gl, %p_target, %p_level, %p_image, %p_border, %p_flip) {
+function PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean(%this_v, %p_gl, %p_target, %p_level, %p_image, %p_border, %p_flip) {
     %l_gl = "";
     %l_target = "";
     %l_level = "";

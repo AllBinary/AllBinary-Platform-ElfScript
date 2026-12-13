@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.layer.hud.basic.health
 // jclass HealthHudWidget extends BasicHud implements PaintableInterface HealthListenerInterface
@@ -164,12 +164,12 @@ function HealthHudWidget__m_onHealthChange_0(%this_v) {
     return 0;
     return 0;
 }
-function HealthHudWidget__m_paint_1__pO(%this_v, %p_graphics) {
+function HealthHudWidget__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_index = "";
     %jfirst_N71174 = "";
     %l_graphics = %p_graphics;
-    jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -184,7 +184,7 @@ function HealthHudWidget__m_paint_1__pO(%this_v, %p_graphics) {
             break;
         }
         if ((jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(%this_v), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(%this_v))) != 0)) {
-            jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(%this_v), %l_graphics, jr_aget(HealthHudWidget__uget_xArray(%this_v), %l_index), jm_getY_0(%this_v));
+            jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(%this_v), %l_graphics, jr_aget(HealthHudWidget__uget_xArray(%this_v), %l_index), jm_getY_0(%this_v));
             if (($jexc != 0)) {
                 break;
             }
@@ -196,7 +196,7 @@ function HealthHudWidget__m_paint_1__pO(%this_v, %p_graphics) {
     return 0;
     return 0;
 }
-function HealthHudWidget__m_paintThreed_1__pO(%this_v, %p_graphics) {
+function HealthHudWidget__m_paintThreed_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     return 0;

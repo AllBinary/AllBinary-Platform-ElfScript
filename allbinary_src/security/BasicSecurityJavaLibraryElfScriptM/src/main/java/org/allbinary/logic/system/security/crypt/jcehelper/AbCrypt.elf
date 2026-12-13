@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.system.security.crypt.jcehelper
 // jclass AbCrypt extends Object implements CryptInterface
@@ -77,13 +77,13 @@ function AbCrypt__m_init_1__pS(%this_v, %p_keyAsString) {
     }
     while (1) {
         while (1) {
-            Security__s_addProvider_1__hO(BouncyCastleProvider__new_0());
+            Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0());
             if (($jexc != 0)) {
                 break;
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(%l_commonStrings), %this_v, jgetf_INIT(%l_commonStrings), %l_e);
@@ -106,7 +106,7 @@ function AbCrypt__m_init_1__pS(%this_v, %p_keyAsString) {
         if (($jexc != 0)) {
             break;
         }
-        %l_secretKey = jm_generateSecret_1__hO(%l_keyFactory, %l_keySpec);
+        %l_secretKey = jm_generateSecret_1__hO__xKeySpec(%l_keyFactory, %l_keySpec);
         if (($jexc != 0)) {
             break;
         }
@@ -120,7 +120,7 @@ function AbCrypt__m_init_1__pS(%this_v, %p_keyAsString) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_37c08f585c17f5d1")), %this_v, jgetf_INIT(%l_commonStrings), %l_e);
@@ -134,7 +134,7 @@ function AbCrypt__m_init_1__pS(%this_v, %p_keyAsString) {
     return 0;
     return 0;
 }
-function AbCrypt__m_encrypt_1__pA(%this_v, %p_array) {
+function AbCrypt__m_encrypt_1__pA__xbyteA(%this_v, %p_array) {
     %l_array = "";
     %l_e = "";
     %l_array = %p_array;
@@ -142,7 +142,7 @@ function AbCrypt__m_encrypt_1__pA(%this_v, %p_array) {
         return jm_encrypt_1__hA(AbCrypt__uget_secretComposite(%this_v), %l_array);
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_dd73901c2fa68014")), %this_v, jr_str(jr_lit("jls_a20a03fd57c26623")), %l_e);
@@ -157,7 +157,7 @@ function AbCrypt__m_encrypt_1__pA(%this_v, %p_array) {
     return 0;
     return 0;
 }
-function AbCrypt__m_decrypt_1__pA(%this_v, %p_array) {
+function AbCrypt__m_decrypt_1__pA__xbyteA(%this_v, %p_array) {
     %l_array = "";
     %l_e = "";
     %l_array = %p_array;
@@ -165,7 +165,7 @@ function AbCrypt__m_decrypt_1__pA(%this_v, %p_array) {
         return jm_decrypt_1__hA(AbCrypt__uget_secretComposite(%this_v), %l_array);
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_22f660162dab4e66")), %this_v, jr_str(jr_lit("jls_e7f5efc7fcc17f95")), %l_e);

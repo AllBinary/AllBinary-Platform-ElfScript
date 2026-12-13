@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.form
 // jclass ScrollCurrentSelectionForm extends ScrollSelectionForm implements UpdateMyFontInterface
@@ -87,13 +87,13 @@ function ScrollCurrentSelectionForm__new_8(%p_title, %p_items, %p_formPaintableF
     return %this_v;
     return 0;
 }
-function ScrollCurrentSelectionForm__m_init_2__pOO(%this_v, %p_rectangle, %p_formType) {
+function ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType(%this_v, %p_rectangle, %p_formType) {
     %l_rectangle = "";
     %l_formType = "";
     %l_formTypeFactory = "";
     %l_rectangle = %p_rectangle;
     %l_formType = %p_formType;
-    ScrollSelectionForm__m_init_2__hOO(%this_v, %l_rectangle, %l_formType);
+    ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(%this_v, %l_rectangle, %l_formType);
     if (($jexc != 0)) {
         return 0;
     }
@@ -139,7 +139,7 @@ function ScrollCurrentSelectionForm__m_init_2__pOO(%this_v, %p_rectangle, %p_for
     return 0;
     return 0;
 }
-function ScrollCurrentSelectionForm__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     ScrollCurrentSelectionForm__uset_myFontProcessor(%this_v, MyFontProcessor__s_getInstance_0());
@@ -163,7 +163,7 @@ function ScrollCurrentSelectionForm__m_processHorizontalForm_0(%this_v) {
     %l_totalWidth = "";
     %l_item = "";
     %l_index = "";
-    %jfirst_N75084 = "";
+    %jfirst_N75104 = "";
     %l_maxTitleHeight = "";
     %l_size = jm_size_0(%this_v);
     if (($jexc != 0)) {
@@ -172,12 +172,12 @@ function ScrollCurrentSelectionForm__m_processHorizontalForm_0(%this_v) {
     %l_totalWidth = 0;
     %l_item = 0;
     %l_index = 0;
-    %jfirst_N75084 = 1;
+    %jfirst_N75104 = 1;
     while (1) {
-        if ((!(%jfirst_N75084 != 0))) {
+        if ((!(%jfirst_N75104 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N75084 = 0;
+        %jfirst_N75104 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -215,7 +215,7 @@ function ScrollCurrentSelectionForm__m_processVerticalForm_0(%this_v) {
     %l_size = "";
     %l_item2 = "";
     %l_index = "";
-    %jfirst_N75641 = "";
+    %jfirst_N75661 = "";
     %l_maxTitleHeight = "";
     %l_totalHeight = 0;
     %l_size = jm_size_0(%this_v);
@@ -224,12 +224,12 @@ function ScrollCurrentSelectionForm__m_processVerticalForm_0(%this_v) {
     }
     %l_item2 = 0;
     %l_index = 0;
-    %jfirst_N75641 = 1;
+    %jfirst_N75661 = 1;
     while (1) {
-        if ((!(%jfirst_N75641 != 0))) {
+        if ((!(%jfirst_N75661 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N75641 = 0;
+        %jfirst_N75661 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -272,7 +272,7 @@ function ScrollCurrentSelectionForm__m_processVerticalForm_0(%this_v) {
     return 0;
     return 0;
 }
-function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(%this_v, %p_index, %p_item, %p_dx, %p_dy) {
+function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(%this_v, %p_index, %p_item, %p_dx, %p_dy) {
     %l_index = "";
     %l_item = "";
     %l_dx = "";
@@ -281,11 +281,11 @@ function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(%this_v, 
     %l_item = %p_item;
     %l_dx = %p_dx;
     %l_dy = %p_dy;
-    return jm_getDiffX_1__hO(%this_v, %l_item);
+    return jm_getDiffX_1__hO__xABCustomItem(%this_v, %l_item);
     return 0;
     return 0;
 }
-function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(%this_v, %p_index, %p_item, %p_dx, %p_dy) {
+function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(%this_v, %p_index, %p_item, %p_dx, %p_dy) {
     %l_index = "";
     %l_item = "";
     %l_dx = "";
@@ -298,7 +298,7 @@ function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(%this_v, %p_i
     return 0;
     return 0;
 }
-function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(%this_v, %p_index, %p_item, %p_dx, %p_dy) {
+function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(%this_v, %p_index, %p_item, %p_dx, %p_dy) {
     %l_index = "";
     %l_item = "";
     %l_dx = "";
@@ -307,11 +307,11 @@ function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(%this_v, %p_ind
     %l_item = %p_item;
     %l_dx = %p_dx;
     %l_dy = %p_dy;
-    return ji((jm_getDiffX_1__hO(%this_v, %l_item) + ScrollCurrentSelectionForm__uget_halfBorder(%this_v)));
+    return ji((jm_getDiffX_1__hO__xABCustomItem(%this_v, %l_item) + ScrollCurrentSelectionForm__uget_halfBorder(%this_v)));
     return 0;
     return 0;
 }
-function ScrollCurrentSelectionForm__m_getDiffX_1__pO(%this_v, %p_item) {
+function ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem(%this_v, %p_item) {
     %l_item = "";
     %l_item = %p_item;
     return (jishr((ji((ScrollCurrentSelectionForm__uget_maxWidth(%this_v) - jm_getMinimumWidth_0(%l_item)))), 1));
@@ -328,7 +328,7 @@ function ScrollCurrentSelectionForm__m_getDy_0(%this_v) {
     return 0;
     return 0;
 }
-function ScrollCurrentSelectionForm__m_paint_1__pO(%this_v, %p_graphics) {
+function ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_delta = "";
     %l_deltaX = "";
@@ -337,7 +337,7 @@ function ScrollCurrentSelectionForm__m_paint_1__pO(%this_v, %p_graphics) {
     %l_formTypeFactory = "";
     %l_item = "";
     %l_index = "";
-    %jfirst_N77097 = "";
+    %jfirst_N77117 = "";
     %l_diffX = "";
     %l_e = "";
     %l_graphics = %p_graphics;
@@ -365,12 +365,12 @@ function ScrollCurrentSelectionForm__m_paint_1__pO(%this_v, %p_graphics) {
         }
         %l_item = 0;
         %l_index = 0;
-        %jfirst_N77097 = 1;
+        %jfirst_N77117 = 1;
         while (1) {
-            if ((!(%jfirst_N77097 != 0))) {
+            if ((!(%jfirst_N77117 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N77097 = 0;
+            %jfirst_N77117 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }
@@ -378,25 +378,25 @@ function ScrollCurrentSelectionForm__m_paint_1__pO(%this_v, %p_graphics) {
             if (($jexc != 0)) {
                 break;
             }
-            %l_diffX = jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(%this_v), %l_index, %l_item, ScrollCurrentSelectionForm__uget_dx(%this_v), ScrollCurrentSelectionForm__uget_dy(%this_v));
+            %l_diffX = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollCurrentSelectionForm__uget_preItemIndexDx(%this_v), %l_index, %l_item, ScrollCurrentSelectionForm__uget_dx(%this_v), ScrollCurrentSelectionForm__uget_dy(%this_v));
             if (($jexc != 0)) {
                 break;
             }
             if (((%l_index == jm_getSelectedIndex_0(%this_v)) != 0)) {
-                %l_delta = jm_paintItem_5__hOIOII(%this_v, %l_graphics, %l_index, %l_item, ji((%l_deltaX + %l_diffX)), %l_deltaY);
+                %l_delta = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(%this_v, %l_graphics, %l_index, %l_item, ji((%l_deltaX + %l_diffX)), %l_deltaY);
                 if (($jexc != 0)) {
                     break;
                 }
-                jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(%this_v), %l_graphics, %l_index, ji((%l_deltaX + %l_diffX)), %l_deltaY);
+                jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(%this_v), %l_graphics, %l_index, ji((%l_deltaX + %l_diffX)), %l_deltaY);
                 if (($jexc != 0)) {
                     break;
                 }
             } else {
-                %l_delta = jm_paintUnselectedItem_5__hOIOII(%this_v, %l_graphics, %l_index, %l_item, ji((%l_deltaX + %l_diffX)), %l_deltaY);
+                %l_delta = jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(%this_v, %l_graphics, %l_index, %l_item, ji((%l_deltaX + %l_diffX)), %l_deltaY);
                 if (($jexc != 0)) {
                     break;
                 }
-                jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(%this_v), %l_graphics, %l_index, ji((%l_deltaX + %l_diffX)), %l_deltaY);
+                jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(%this_v), %l_graphics, %l_index, ji((%l_deltaX + %l_diffX)), %l_deltaY);
                 if (($jexc != 0)) {
                     break;
                 }
@@ -418,7 +418,7 @@ function ScrollCurrentSelectionForm__m_paint_1__pO(%this_v, %p_graphics) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(ScrollCurrentSelectionForm__uget_logUtil(%this_v), jgetf_EXCEPTION(ScrollCurrentSelectionForm__uget_commonStrings(%this_v)), %this_v, jgetf_PAINT(ScrollCurrentSelectionForm__uget_canvasStrings(%this_v)), %l_e);

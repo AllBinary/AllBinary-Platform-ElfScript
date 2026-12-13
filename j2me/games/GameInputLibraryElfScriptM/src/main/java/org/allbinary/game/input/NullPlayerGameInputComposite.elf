@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass NullPlayerGameInputComposite extends Object implements PlayerGameInputCompositeInterface
@@ -66,7 +66,7 @@ function NullPlayerGameInputComposite__m_getName_0(%this_v) {
     return 0;
     return 0;
 }
-function NullPlayerGameInputComposite__m_processInput_1__pO(%this_v, %p_layerManager) {
+function NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager(%this_v, %p_layerManager) {
     %l_layerManager = "";
     %l_layerManager = %p_layerManager;
     return 0;

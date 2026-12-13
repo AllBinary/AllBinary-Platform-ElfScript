@@ -126,57 +126,57 @@ function MathUtil__m_sqrtd_1__pI(%this_v, %p_x) {
 }
 function MathUtil__m_abs_1__pI(%this_v, %p_value) {
     %l_value = "";
-    %jtmp_1 = "";
+    %jtmp_N66654 = "";
     %l_value = %p_value;
     if ((((%l_value < 0)) != 0)) {
-        %jtmp_1 = ji((0 - %l_value));
+        %jtmp_N66654 = ji((0 - %l_value));
     } else {
-        %jtmp_1 = %l_value;
+        %jtmp_N66654 = %l_value;
     }
-    return %jtmp_1;
+    return %jtmp_N66654;
     return 0;
     return 0;
 }
 function MathUtil__m_abslong_1__pL(%this_v, %p_value) {
     %l_value = "";
-    %jtmp_1 = "";
+    %jtmp_N66746 = "";
     %l_value = %p_value;
     if ((((%l_value < 0)) != 0)) {
-        %jtmp_1 = jlneg(%l_value);
+        %jtmp_N66746 = jlneg(%l_value);
     } else {
-        %jtmp_1 = %l_value;
+        %jtmp_N66746 = %l_value;
     }
-    return %jtmp_1;
+    return %jtmp_N66746;
     return 0;
     return 0;
 }
 function MathUtil__m_min_2__pII(%this_v, %p_value, %p_value2) {
     %l_value = "";
     %l_value2 = "";
-    %jtmp_1 = "";
+    %jtmp_N66838 = "";
     %l_value = %p_value;
     %l_value2 = %p_value2;
     if ((((%l_value <= %l_value2)) != 0)) {
-        %jtmp_1 = %l_value;
+        %jtmp_N66838 = %l_value;
     } else {
-        %jtmp_1 = %l_value2;
+        %jtmp_N66838 = %l_value2;
     }
-    return %jtmp_1;
+    return %jtmp_N66838;
     return 0;
     return 0;
 }
 function MathUtil__m_max_2__pII(%this_v, %p_value, %p_value2) {
     %l_value = "";
     %l_value2 = "";
-    %jtmp_1 = "";
+    %jtmp_N66942 = "";
     %l_value = %p_value;
     %l_value2 = %p_value2;
     if ((((%l_value >= %l_value2)) != 0)) {
-        %jtmp_1 = %l_value;
+        %jtmp_N66942 = %l_value;
     } else {
-        %jtmp_1 = %l_value2;
+        %jtmp_N66942 = %l_value2;
     }
-    return %jtmp_1;
+    return %jtmp_N66942;
     return 0;
     return 0;
 }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass CheatGameInputProcessor extends PlayerGameInput
@@ -54,7 +54,7 @@ function CheatGameInputProcessor__initFields(%this_v) {
 function CheatGameInputProcessor__init_1(%this_v, %p_gameCanvas) {
     %l_gameCanvas = "";
     %l_gameCanvas = %p_gameCanvas;
-    PlayerGameInput__init_3(%this_v, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)));
+    PlayerGameInput__init_3(%this_v, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1));
     if (($jexc != 0)) {
         return 0;
     }
@@ -79,7 +79,7 @@ function CheatGameInputProcessor__m_update_0(%this_v) {
     %l_list = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N83136 = "";
+    %jfirst_N83214 = "";
     %l_anyType = "";
     %l_key = "";
     %l_e = "";
@@ -97,12 +97,12 @@ function CheatGameInputProcessor__m_update_0(%this_v) {
             break;
         }
         %l_index = 0;
-        %jfirst_N83136 = 1;
+        %jfirst_N83214 = 1;
         while (1) {
-            if ((!(%jfirst_N83136 != 0))) {
+            if ((!(%jfirst_N83214 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N83136 = 0;
+            %jfirst_N83214 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }
@@ -110,7 +110,7 @@ function CheatGameInputProcessor__m_update_0(%this_v) {
             if (($jexc != 0)) {
                 break;
             }
-            %l_key = GameKeyEventUtil__s_getKey_1__hO(%l_anyType);
+            %l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(%l_anyType);
             if (($jexc != 0)) {
                 break;
             }
@@ -174,7 +174,7 @@ function CheatGameInputProcessor__m_update_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(CheatGameInputProcessor__uget_logUtil(%this_v), jgetf_EXCEPTION(CheatGameInputProcessor__uget_commonStrings(%this_v)), %this_v, jgetf_UPDATE(CheatGameInputProcessor__uget_commonStrings(%this_v)), %l_e);

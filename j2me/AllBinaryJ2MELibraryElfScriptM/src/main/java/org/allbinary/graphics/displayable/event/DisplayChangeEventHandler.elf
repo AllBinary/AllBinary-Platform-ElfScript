@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.displayable.event
 // jclass DisplayChangeEventHandler extends BasicEventHandler
@@ -68,14 +68,14 @@ function DisplayChangeEventHandler__new_0() {
     return %this_v;
     return 0;
 }
-function DisplayChangeEventHandler__m_process_2__pOO(%this_v, %p_eventObject, %p_eventListenerInterface) {
+function DisplayChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(%this_v, %p_eventObject, %p_eventListenerInterface) {
     %l_eventObject = "";
     %l_eventListenerInterface = "";
     %l_displayChangeEventListener = "";
     %l_eventObject = %p_eventObject;
     %l_eventListenerInterface = %p_eventListenerInterface;
     %l_displayChangeEventListener = (%l_eventListenerInterface);
-    jm_onDisplayChangeEvent_1__hO(%l_displayChangeEventListener, %l_eventObject);
+    jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(%l_displayChangeEventListener, %l_eventObject);
     if (($jexc != 0)) {
         return 0;
     }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.init
 // jclass GameInitializationUtil extends Object
@@ -66,7 +66,7 @@ function GameInitializationUtil__new_0() {
     return %this_v;
     return 0;
 }
-function GameInitializationUtil__m_initDemo_3__pOOO(%this_v, %p_abeClientInformation, %p_canvas, %p_gameInitializationInterfaceFactoryInterface) {
+function GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(%this_v, %p_abeClientInformation, %p_canvas, %p_gameInitializationInterfaceFactoryInterface) {
     %l_abeClientInformation = "";
     %l_canvas = "";
     %l_gameInitializationInterfaceFactoryInterface = "";
@@ -91,7 +91,7 @@ function GameInitializationUtil__m_initDemo_3__pOOO(%this_v, %p_abeClientInforma
             return 0;
         }
         if ((jm_isFeature_1__hU(%l_features, jgetf_LOAD_ALL(%l_mainFeatureFactory)) != 0)) {
-            jm_initGame_3__hOOO(%this_v, %l_abeClientInformation, %l_canvas, %l_gameInitializationInterfaceFactoryInterface);
+            jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(%this_v, %l_abeClientInformation, %l_canvas, %l_gameInitializationInterfaceFactoryInterface);
             if (($jexc != 0)) {
                 return 0;
             }
@@ -122,7 +122,7 @@ function GameInitializationUtil__m_initDemo_3__pOOO(%this_v, %p_abeClientInforma
     return 0;
     return 0;
 }
-function GameInitializationUtil__m_initGame_3__pOOO(%this_v, %p_abeClientInformation, %p_canvas, %p_gameInitializationInterfaceFactoryInterface) {
+function GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(%this_v, %p_abeClientInformation, %p_canvas, %p_gameInitializationInterfaceFactoryInterface) {
     %l_abeClientInformation = "";
     %l_canvas = "";
     %l_gameInitializationInterfaceFactoryInterface = "";

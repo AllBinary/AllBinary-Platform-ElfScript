@@ -47,7 +47,7 @@ function NullCommandListener__new_0() {
     return %this_v;
     return 0;
 }
-function NullCommandListener__m_commandAction_2__pOO(%this_v, %p_c, %p_d) {
+function NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable(%this_v, %p_c, %p_d) {
     %l_c = "";
     %l_d = "";
     %l_c = %p_c;

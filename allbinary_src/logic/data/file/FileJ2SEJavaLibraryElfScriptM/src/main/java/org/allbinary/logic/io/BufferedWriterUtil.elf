@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.io
 // jclass BufferedWriterUtil extends Object
@@ -140,14 +140,14 @@ function BufferedWriterUtil__m_overwrite_2__pSS(%this_v, %p_path, %p_data) {
             }
         }
     }
-    jm_write_2__hOS(%this_v, %l_abFile, %l_data);
+    jm_write_2__hOS__xAbFile_String(%this_v, %l_abFile, %l_data);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function BufferedWriterUtil__m_overwrite_2__pOS(%this_v, %p_abFile, %p_data) {
+function BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String(%this_v, %p_abFile, %p_data) {
     %l_abFile = "";
     %l_data = "";
     %l_name = "";
@@ -198,20 +198,20 @@ function BufferedWriterUtil__m_overwrite_2__pOS(%this_v, %p_abFile, %p_data) {
             }
         }
     }
-    jm_write_2__hOS(%this_v, %l_abFile, %l_data);
+    jm_write_2__hOS__xAbFile_String(%this_v, %l_abFile, %l_data);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function BufferedWriterUtil__m_write_2__pOS(%this_v, %p_abFile, %p_data) {
+function BufferedWriterUtil__m_write_2__pOS__xAbFile_String(%this_v, %p_abFile, %p_data) {
     %l_abFile = "";
     %l_data = "";
     %l_fileOut = "";
     %l_abFile = %p_abFile;
     %l_data = %p_data;
-    %l_fileOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(%l_abFile)));
+    %l_fileOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(%l_abFile)));
     if (($jexc != 0)) {
         return 0;
     }

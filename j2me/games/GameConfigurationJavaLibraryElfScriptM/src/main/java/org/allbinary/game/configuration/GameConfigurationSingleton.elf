@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.configuration
 // jclass GameConfigurationSingleton extends Object
@@ -89,10 +89,10 @@ function GameConfigurationSingleton__m_getOptionsBasicArrayList_0(%this_v) {
     return 0;
     return 0;
 }
-function GameConfigurationSingleton__m_add_1__pO(%this_v, %p_gameConfiguration) {
+function GameConfigurationSingleton__m_add_1__pO__xGameConfiguration(%this_v, %p_gameConfiguration) {
     %l_gameConfiguration = "";
     %l_gameConfiguration = %p_gameConfiguration;
-    jm_add_1__hO(GameConfigurationSingleton__uget_list(%this_v), %l_gameConfiguration);
+    jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(%this_v), %l_gameConfiguration);
     if (($jexc != 0)) {
         return 0;
     }

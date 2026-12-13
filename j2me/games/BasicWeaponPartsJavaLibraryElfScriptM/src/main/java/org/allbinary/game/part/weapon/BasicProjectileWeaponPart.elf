@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.part.weapon
 // jclass BasicProjectileWeaponPart extends BasicWeaponPart
@@ -73,7 +73,7 @@ function BasicProjectileWeaponPart__new_6(%p_animationInterface, %p_sourceLayerI
     return %this_v;
     return 0;
 }
-function BasicProjectileWeaponPart__m_processScore_5__pOIIOO(%this_v, %p_allbinaryLayerManager, %p_angle, %p_otherAngle, %p_weaponProperties, %p_scoreableInterface) {
+function BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(%this_v, %p_allbinaryLayerManager, %p_angle, %p_otherAngle, %p_weaponProperties, %p_scoreableInterface) {
     %l_allbinaryLayerManager = "";
     %l_angle = "";
     %l_otherAngle = "";
@@ -89,7 +89,7 @@ function BasicProjectileWeaponPart__m_processScore_5__pOIIOO(%this_v, %p_allbina
     if (($jexc != 0)) {
         return 0;
     }
-    jm_append_1(%l_allbinaryLayerManager, jr_strOf(%l_weaponLayer));
+    jm_append_1__hO__xWeaponLayer(%l_allbinaryLayerManager, %l_weaponLayer);
     if (($jexc != 0)) {
         return 0;
     }

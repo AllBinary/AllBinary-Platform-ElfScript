@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.ai
 // jclass DiveAndDirectionalTrackingAI extends BasicAI implements TrackingEventListenerInterface DestroyedEventListenerInterface
@@ -27,7 +27,7 @@ function DiveAndDirectionalTrackingAI__clinit() {
     return 0;
 }
 function DiveAndDirectionalTrackingAI__initFields(%this_v) {
-    %jtmp_1 = "";
+    %jtmp_N82577 = "";
     DiveAndDirectionalTrackingAI__uset_mathUtil(%this_v, MathUtil__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
@@ -48,12 +48,12 @@ function DiveAndDirectionalTrackingAI__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = jr_newArray(4);
-    jr_aset(%jtmp_1, 0, Canvas__sget_LEFT());
-    jr_aset(%jtmp_1, 1, Canvas__sget_DOWN());
-    jr_aset(%jtmp_1, 2, Canvas__sget_UP());
-    jr_aset(%jtmp_1, 3, Canvas__sget_RIGHT());
-    DiveAndDirectionalTrackingAI__uset_directionToKeyMap(%this_v, %jtmp_1);
+    %jtmp_N82577 = jr_newArray(4);
+    jr_aset(%jtmp_N82577, 0, Canvas__sget_LEFT());
+    jr_aset(%jtmp_N82577, 1, Canvas__sget_DOWN());
+    jr_aset(%jtmp_N82577, 2, Canvas__sget_UP());
+    jr_aset(%jtmp_N82577, 3, Canvas__sget_RIGHT());
+    DiveAndDirectionalTrackingAI__uset_directionToKeyMap(%this_v, %jtmp_N82577);
     if (($jexc != 0)) {
         return 0;
     }
@@ -132,7 +132,7 @@ function DiveAndDirectionalTrackingAI__new_4(%p_ownerLayerInterface, %p_artifici
     return %this_v;
     return 0;
 }
-function DiveAndDirectionalTrackingAI__m_processAI_1__pO(%this_v, %p_allBinaryLayerManager) {
+function DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     if ((jm_isBeyondTarget_0(%this_v) != 0)) {
@@ -146,7 +146,7 @@ function DiveAndDirectionalTrackingAI__m_processAI_1__pO(%this_v, %p_allBinaryLa
         }
     }
     if (((!(DiveAndDirectionalTrackingAI__uget_diveP(%this_v) != 0)) != 0)) {
-        jm_target_1__hO(%this_v, %l_allBinaryLayerManager);
+        jm_target_1__hO__xAllBinaryLayerManager(%this_v, %l_allBinaryLayerManager);
         if (($jexc != 0)) {
             return 0;
         }
@@ -180,7 +180,7 @@ function DiveAndDirectionalTrackingAI__m_init_0(%this_v) {
     return 0;
     return 0;
 }
-function DiveAndDirectionalTrackingAI__m_target_1__pO(%this_v, %p_allBinaryLayerManager) {
+function DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_lastTrackingEvent = "";
     %l_layerInterface = "";
@@ -271,7 +271,7 @@ function DiveAndDirectionalTrackingAI__m_target_1__pO(%this_v, %p_allBinaryLayer
                 return 0;
             }
         } else {
-            jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(%this_v), %l_allBinaryLayerManager);
+            jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(%this_v), %l_allBinaryLayerManager);
             if (($jexc != 0)) {
                 return 0;
             }
@@ -477,7 +477,7 @@ function DiveAndDirectionalTrackingAI__m_isBeyondTarget_0(%this_v) {
     return 0;
     return 0;
 }
-function DiveAndDirectionalTrackingAI__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);
@@ -487,17 +487,17 @@ function DiveAndDirectionalTrackingAI__m_onEvent_1__pO(%this_v, %p_eventObject) 
     return 0;
     return 0;
 }
-function DiveAndDirectionalTrackingAI__m_onMovement_1__pO(%this_v, %p_trackingEvent) {
+function DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent(%this_v, %p_trackingEvent) {
     %l_trackingEvent = "";
     %l_trackingEvent = %p_trackingEvent;
-    jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(%this_v), %l_trackingEvent);
+    jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(%this_v), %l_trackingEvent);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(%this_v, %p_destroyedEvent) {
+function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(%this_v, %p_destroyedEvent) {
     %l_destroyedEvent = "";
     %l_destroyedEvent = %p_destroyedEvent;
     if (((jm_getOwnerLayerInterface_0(%this_v) == jm_getLayerInterface_0(%l_destroyedEvent)) != 0)) {
@@ -513,7 +513,7 @@ function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(%this_v, %p_destroyed
     return 0;
     return 0;
 }
-function DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO(%this_v, %p_lastDirection) {
+function DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection(%this_v, %p_lastDirection) {
     %l_lastDirection = "";
     %l_value = "";
     %l_lastDirection = %p_lastDirection;

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2023 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.image
 // jclass ImageJ2MEScaleUtil extends Object
@@ -68,13 +68,13 @@ function ImageJ2MEScaleUtil__new_0() {
     return %this_v;
     return 0;
 }
-function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(%this_v, %p_images, %p_width, %p_height) {
+function ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(%this_v, %p_images, %p_width, %p_height) {
     %l_images = "";
     %l_width = "";
     %l_height = "";
     %l_scaledImages = "";
     %l_index = "";
-    %jfirst_N70315 = "";
+    %jfirst_N70342 = "";
     %l_images = %p_images;
     %l_width = %p_width;
     %l_height = %p_height;
@@ -83,9 +83,9 @@ function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(%this_v, %p_images, %p_width, 
         return 0;
     }
     %l_index = jr_alen(%l_images);
-    %jfirst_N70315 = 1;
+    %jfirst_N70342 = 1;
     while (1) {
-        %jfirst_N70315 = 0;
+        %jfirst_N70342 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -102,7 +102,7 @@ function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(%this_v, %p_images, %p_width, 
     return 0;
     return 0;
 }
-function ImageJ2MEScaleUtil__m_scale_3__pOII(%this_v, %p_image, %p_width, %p_height) {
+function ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(%this_v, %p_image, %p_width, %p_height) {
     %l_image = "";
     %l_width = "";
     %l_height = "";
@@ -116,10 +116,10 @@ function ImageJ2MEScaleUtil__m_scale_3__pOII(%this_v, %p_image, %p_width, %p_hei
     %l_dx = "";
     %l_dy = "";
     %l_index = "";
-    %jfirst_N71158 = "";
+    %jfirst_N71185 = "";
     %l_index2 = "";
-    %jfirst_N71217 = "";
-    %jtmp_1 = "";
+    %jfirst_N71244 = "";
+    %jtmp_N71313 = "";
     %l_scaledImage = "";
     %l_image = %p_image;
     %l_width = %p_width;
@@ -150,26 +150,26 @@ function ImageJ2MEScaleUtil__m_scale_3__pOII(%this_v, %p_image, %p_width, %p_hei
     %l_dx = 0;
     %l_dy = 0;
     %l_index = %l_height;
-    %jfirst_N71158 = 1;
+    %jfirst_N71185 = 1;
     while (1) {
-        %jfirst_N71158 = 0;
+        %jfirst_N71185 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
         %l_dy = jishr((ji(jr_imul(%l_index, %l_heightRatioFactor))), 3);
         %l_index2 = %l_width;
-        %jfirst_N71217 = 1;
+        %jfirst_N71244 = 1;
         while (1) {
-            %jfirst_N71217 = 0;
+            %jfirst_N71244 = 0;
             %l_index2 = ji(%l_index2 - 1);
             if ((!((%l_index2 >= 0) != 0))) {
                 break;
             }
             %l_dx = jishr((ji(jr_imul(%l_index2, %l_widthRatioFactor))), 3);
-            %jtmp_1 = %l_scaledIndex;
+            %jtmp_N71313 = %l_scaledIndex;
             %l_scaledIndex = ji(%l_scaledIndex - 1);
-            jr_aset(%l_scaledData, %jtmp_1, jr_aget(%l_originalData, ji(((ji(jr_imul(%l_sourceWidth, %l_dy))) + %l_dx))));
+            jr_aset(%l_scaledData, %jtmp_N71313, jr_aget(%l_originalData, ji(((ji(jr_imul(%l_sourceWidth, %l_dy))) + %l_dx))));
             if (($jexc != 0)) {
                 break;
             }

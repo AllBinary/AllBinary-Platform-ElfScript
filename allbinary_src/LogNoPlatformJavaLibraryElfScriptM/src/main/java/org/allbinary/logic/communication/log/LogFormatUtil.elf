@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.communication.log
 // jclass LogFormatUtil extends Object
@@ -68,7 +68,7 @@ function LogFormatUtil__new_0() {
     return %this_v;
     return 0;
 }
-function LogFormatUtil__m_get_4__pSSSO(%this_v, %p_className, %p_functionName, %p_specialMessage, %p_exception) {
+function LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(%this_v, %p_className, %p_functionName, %p_specialMessage, %p_exception) {
     %l_className = "";
     %l_functionName = "";
     %l_specialMessage = "";
@@ -98,7 +98,7 @@ function LogFormatUtil__m_getS_3__pSSS(%this_v, %p_className, %p_functionName, %
     return 0;
     return 0;
 }
-function LogFormatUtil__m_getO_1__pO(%this_v, %p_exception) {
+function LogFormatUtil__m_getO_1__pO__xAny(%this_v, %p_exception) {
     %l_exception = "";
     %l_exception = %p_exception;
     jthrow(RuntimeException__new_0());

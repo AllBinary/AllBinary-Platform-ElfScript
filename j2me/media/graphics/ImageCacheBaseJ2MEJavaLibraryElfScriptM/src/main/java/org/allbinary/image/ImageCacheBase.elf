@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.image
 // jclass ImageCacheBase extends Object
@@ -72,20 +72,20 @@ function ImageCacheBase__initFields(%this_v) {
 }
 function ImageCacheBase__init_0(%this_v) {
     %l_index = "";
-    %jfirst_N74824 = "";
-    %jfirst_N74966 = "";
+    %jfirst_N74894 = "";
+    %jfirst_N75036 = "";
     Object__init_0(%this_v);
     if (($jexc != 0)) {
         return 0;
     }
     ImageCacheBase__initFields(%this_v);
     %l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(%this_v)) - 1));
-    %jfirst_N74824 = 1;
+    %jfirst_N74894 = 1;
     while (1) {
-        if ((!(%jfirst_N74824 != 0))) {
+        if ((!(%jfirst_N74894 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N74824 = 0;
+        %jfirst_N74894 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -98,12 +98,12 @@ function ImageCacheBase__init_0(%this_v) {
         return 0;
     }
     %l_index = ji((jr_alen(ImageCacheBase__uget_availableListOfList(%this_v)) - 1));
-    %jfirst_N74966 = 1;
+    %jfirst_N75036 = 1;
     while (1) {
-        if ((!(%jfirst_N74966 != 0))) {
+        if ((!(%jfirst_N75036 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N74966 = 0;
+        %jfirst_N75036 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -129,11 +129,11 @@ function ImageCacheBase__new_0() {
     return %this_v;
     return 0;
 }
-function ImageCacheBase__m_getImage_1__pO(%this_v, %p_resourceId) {
+function ImageCacheBase__m_getImage_1__pO__xAny(%this_v, %p_resourceId) {
     %l_resourceId = "";
     %l_imageCanBeNull = "";
     %l_resourceId = %p_resourceId;
-    %l_imageCanBeNull = jm_get_1__hO(ImageCacheBase__uget_hashtable(%this_v), %l_resourceId);
+    %l_imageCanBeNull = jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(%this_v), %l_resourceId);
     if (($jexc != 0)) {
         return 0;
     }
@@ -146,14 +146,14 @@ function ImageCacheBase__m_getImage_1__pO(%this_v, %p_resourceId) {
 }
 function ImageCacheBase__m_releaseAll_0(%this_v) {
     %l_index = "";
-    %jfirst_N75322 = "";
+    %jfirst_N75392 = "";
     %l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(%this_v)) - 1));
-    %jfirst_N75322 = 1;
+    %jfirst_N75392 = 1;
     while (1) {
-        if ((!(%jfirst_N75322 != 0))) {
+        if ((!(%jfirst_N75392 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N75322 = 0;
+        %jfirst_N75392 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -182,18 +182,18 @@ function ImageCacheBase__m_getIndexWH_2__pII(%this_v, %p_width, %p_height) {
     %l_foundIndex = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N75701 = "";
+    %jfirst_N75771 = "";
     %l_width = %p_width;
     %l_height = %p_height;
-    %l_foundIndex = ((-1));
+    %l_foundIndex = (-1);
     %l_size = jr_alen(ImageCacheBase__uget_widths(%this_v));
     %l_index = 0;
-    %jfirst_N75701 = 1;
+    %jfirst_N75771 = 1;
     while (1) {
-        if ((!(%jfirst_N75701 != 0))) {
+        if ((!(%jfirst_N75771 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N75701 = 0;
+        %jfirst_N75771 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -217,7 +217,7 @@ function ImageCacheBase__m_getFromAvailable_3__pIII(%this_v, %p_foundIndex, %p_w
     %l_foundIndex = %p_foundIndex;
     %l_width = %p_width;
     %l_height = %p_height;
-    if (((%l_foundIndex != ((-1))) != 0)) {
+    if (((%l_foundIndex != (-1)) != 0)) {
         if (((jm_size_0(jr_aget(ImageCacheBase__uget_availableListOfList(%this_v), %l_foundIndex)) > 0) != 0)) {
             %l_list = jr_aget(ImageCacheBase__uget_availableListOfList(%this_v), %l_foundIndex);
             if (($jexc != 0)) {
@@ -244,7 +244,7 @@ function ImageCacheBase__m_get_3__pSII(%this_v, %p_caller, %p_width, %p_height) 
     return 0;
     return 0;
 }
-function ImageCacheBase__m_getWithKey_1__pO(%this_v, %p_key) {
+function ImageCacheBase__m_getWithKey_1__pO__xAny(%this_v, %p_key) {
     %l_key = "";
     %l_key = %p_key;
     jthrow(RuntimeException__new_0());
@@ -265,19 +265,19 @@ function ImageCacheBase__m_createImage_3__pSII(%this_v, %p_caller, %p_width, %p_
     return 0;
     return 0;
 }
-function ImageCacheBase__m_createImageFromInputStream_2__pOO(%this_v, %p_key, %p_inputStream) {
+function ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream(%this_v, %p_key, %p_inputStream) {
     %l_key = "";
     %l_inputStream = "";
     %l_key = %p_key;
     %l_inputStream = %p_inputStream;
-    return jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(%this_v), %l_key, %l_inputStream);
+    return jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(%this_v), %l_key, %l_inputStream);
     return 0;
     return 0;
 }
 function ImageCacheBase__m_toString_0(%this_v) {
     %l_stringBuffer = "";
     %l_index = "";
-    %jfirst_N76842 = "";
+    %jfirst_N76912 = "";
     %l_width = "";
     %l_height = "";
     %l_total = "";
@@ -287,12 +287,12 @@ function ImageCacheBase__m_toString_0(%this_v) {
         return 0;
     }
     %l_index = ji((ImageCacheBase__uget_nextIndex(%this_v) - 1));
-    %jfirst_N76842 = 1;
+    %jfirst_N76912 = 1;
     while (1) {
-        if ((!(%jfirst_N76842 != 0))) {
+        if ((!(%jfirst_N76912 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N76842 = 0;
+        %jfirst_N76912 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -361,7 +361,7 @@ function ImageCacheBase__m_getHashtableP_0(%this_v) {
     return 0;
     return 0;
 }
-function ImageCacheBase__m_init_1__pO(%this_v, %p_image) {
+function ImageCacheBase__m_init_1__pO__xImage(%this_v, %p_image) {
     %l_image = "";
     %l_image = %p_image;
     return 0;

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.collision
 // jclass CollisionHelper extends Object
@@ -53,7 +53,7 @@ function CollisionHelper__new_1(%p_sourceLayerInterface) {
     return %this_v;
     return 0;
 }
-function CollisionHelper__m_isCollidable_1__pO(%this_v, %p_layerInterface) {
+function CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(%this_v, %p_layerInterface) {
     %l_layerInterface = "";
     %l_layerInterface = %p_layerInterface;
     return 1;
@@ -65,7 +65,7 @@ function CollisionHelper__m_getOwnerLayerInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function CollisionHelper__m_setOwnerLayerInterface_1__pO(%this_v, %p_sourceLayerInterface) {
+function CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(%this_v, %p_sourceLayerInterface) {
     %l_sourceLayerInterface = "";
     %l_sourceLayerInterface = %p_sourceLayerInterface;
     CollisionHelper__uset_sourceLayerInterface(%this_v, %l_sourceLayerInterface);

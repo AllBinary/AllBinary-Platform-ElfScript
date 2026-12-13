@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass BasicPaintablesCanvas extends GameCommandCanvas
@@ -63,12 +63,12 @@ function BasicPaintablesCanvas__new_4(%p_cmdListener, %p_name, %p_allBinaryGameL
     return %this_v;
     return 0;
 }
-function BasicPaintablesCanvas__m_paint_1__pO(%this_v, %p_graphics) {
+function BasicPaintablesCanvas__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_index = "";
-    %jfirst_N78999 = "";
+    %jfirst_N79104 = "";
     %l_graphics = %p_graphics;
-    jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -77,16 +77,16 @@ function BasicPaintablesCanvas__m_paint_1__pO(%this_v, %p_graphics) {
         return 0;
     }
     %l_index = ji((jr_alen(BasicPaintablesCanvas__uget_paintableArray(%this_v)) - 1));
-    %jfirst_N78999 = 1;
+    %jfirst_N79104 = 1;
     while (1) {
-        if ((!(%jfirst_N78999 != 0))) {
+        if ((!(%jfirst_N79104 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N78999 = 0;
+        %jfirst_N79104 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
-        jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(%this_v), %l_index), %l_graphics);
+        jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(%this_v), %l_index), %l_graphics);
         if (($jexc != 0)) {
             break;
         }
@@ -94,7 +94,7 @@ function BasicPaintablesCanvas__m_paint_1__pO(%this_v, %p_graphics) {
     if (($jexc != 0)) {
         return 0;
     }
-    GameCommandCanvas__m_paint_1__hO(%this_v, %l_graphics);
+    GameCommandCanvas__m_paint_1__hO__xGraphics(%this_v, %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }

@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.opengles
 // jclass OpenGLVUtilBase extends Object
@@ -48,7 +48,7 @@ function OpenGLVUtilBase__new_0() {
     return %this_v;
     return 0;
 }
-function OpenGLVUtilBase__m_glTexEnvix_4__pOIII(%this_v, %p_gl, %p_target, %p_pname, %p_param) {
+function OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int(%this_v, %p_gl, %p_target, %p_pname, %p_param) {
     %l_gl = "";
     %l_target = "";
     %l_pname = "";
@@ -60,7 +60,7 @@ function OpenGLVUtilBase__m_glTexEnvix_4__pOIII(%this_v, %p_gl, %p_target, %p_pn
     return 0;
     return 0;
 }
-function OpenGLVUtilBase__m_glTexParameterix_4__pOIII(%this_v, %p_gl, %p_target, %p_pname, %p_param) {
+function OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int(%this_v, %p_gl, %p_target, %p_pname, %p_param) {
     %l_gl = "";
     %l_target = "";
     %l_pname = "";
@@ -72,7 +72,7 @@ function OpenGLVUtilBase__m_glTexParameterix_4__pOIII(%this_v, %p_gl, %p_target,
     return 0;
     return 0;
 }
-function OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(%this_v, %p_gl, %p_textureId, %p_target, %p_generateMipMap) {
+function OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean(%this_v, %p_gl, %p_textureId, %p_target, %p_generateMipMap) {
     %l_gl = "";
     %l_textureId = "";
     %l_target = "";

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.paint
 // jclass PressStartMenuPaintable extends Paintable implements UpdateMyFontInterface
@@ -89,7 +89,7 @@ function PressStartMenuPaintable__new_0() {
     return %this_v;
     return 0;
 }
-function PressStartMenuPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_graphics = %p_graphics;
@@ -101,7 +101,7 @@ function PressStartMenuPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics
     if (($jexc != 0)) {
         return 0;
     }
-    PressStartMenuPaintable__uset_line(%this_v, ji(((ji(jr_imul(4, MyFontProcessor__s_defaultCharWidth_1__hO(%l_font)))) + (jishr(jm_getHeight_0(%l_font), 1)))));
+    PressStartMenuPaintable__uset_line(%this_v, ji(((ji(jr_imul(4, MyFontProcessor__s_defaultCharWidth_1__hO__xFont(%l_font)))) + (jishr(jm_getHeight_0(%l_font), 1)))));
     if (($jexc != 0)) {
         return 0;
     }
@@ -112,7 +112,7 @@ function PressStartMenuPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics
     return 0;
     return 0;
 }
-function PressStartMenuPaintable__m_paint_1__pO(%this_v, %p_graphics) {
+function PressStartMenuPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     if ((jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(%this_v)) != 0)) {
@@ -129,7 +129,7 @@ function PressStartMenuPaintable__m_paint_1__pO(%this_v, %p_graphics) {
         }
     }
     if ((jm_isFlash_0(%this_v) != 0)) {
-        jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(%this_v), %l_graphics);
+        jm_process_1__hO__xGraphics(PressStartMenuPaintable__uget_myFontProcessor(%this_v), %l_graphics);
         if (($jexc != 0)) {
             return 0;
         }

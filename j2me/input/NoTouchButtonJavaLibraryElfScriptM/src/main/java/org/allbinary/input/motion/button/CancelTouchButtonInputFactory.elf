@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.button
 // jclass CancelTouchButtonInputFactory extends Object
@@ -120,7 +120,7 @@ function CancelTouchButtonInputFactory__new_0() {
     return %this_v;
     return 0;
 }
-function CancelTouchButtonInputFactory__m_getCancel_1__pO(%this_v, %p_touchButtonInput) {
+function CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput(%this_v, %p_touchButtonInput) {
     %l_touchButtonInput = "";
     %l_touchButtonInput = %p_touchButtonInput;
     return jr_aget(CancelTouchButtonInputFactory__uget_cancelInputArray(%this_v), jm_getId_0(%l_touchButtonInput));

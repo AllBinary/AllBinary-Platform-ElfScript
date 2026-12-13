@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.color
 // jclass BasicColorSetUtil extends Object
@@ -68,7 +68,7 @@ function BasicColorSetUtil__new_0() {
     return %this_v;
     return 0;
 }
-function BasicColorSetUtil__m_setBasicColorP_2__pOO(%this_v, %p_graphics, %p_basicColor) {
+function BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor(%this_v, %p_graphics, %p_basicColor) {
     %l_graphics = "";
     %l_basicColor = "";
     %l_graphics = %p_graphics;
@@ -80,7 +80,7 @@ function BasicColorSetUtil__m_setBasicColorP_2__pOO(%this_v, %p_graphics, %p_bas
     return 0;
     return 0;
 }
-function BasicColorSetUtil__m_setBasicColorP3_3__pOOI(%this_v, %p_graphics, %p_basicColor, %p_value) {
+function BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int(%this_v, %p_graphics, %p_basicColor, %p_value) {
     %l_graphics = "";
     %l_basicColor = "";
     %l_value = "";

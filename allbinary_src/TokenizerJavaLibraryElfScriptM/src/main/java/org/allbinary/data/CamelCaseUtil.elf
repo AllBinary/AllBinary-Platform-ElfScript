@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.data
 // jclass CamelCaseUtil extends Object
@@ -72,7 +72,7 @@ function CamelCaseUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function CamelCaseUtil__m_getAsCamelCase_2__pSO(%this_v, %p_string, %p_stringBuilder) {
+function CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker(%this_v, %p_string, %p_stringBuilder) {
     %l_string = "";
     %l_stringBuilder = "";
     %l_stringValidationUtil = "";
@@ -81,8 +81,8 @@ function CamelCaseUtil__m_getAsCamelCase_2__pSO(%this_v, %p_string, %p_stringBui
     %l_size = "";
     %l_word = "";
     %l_i = "";
-    %jfirst_N68086 = "";
-    %jtmp_1 = "";
+    %jfirst_N69269 = "";
+    %jtmp_N69352 = "";
     %l_string = %p_string;
     %l_stringBuilder = %p_stringBuilder;
     %l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
@@ -101,7 +101,7 @@ function CamelCaseUtil__m_getAsCamelCase_2__pSO(%this_v, %p_string, %p_stringBui
     if (($jexc != 0)) {
         return 0;
     }
-    jm_getTokensFromString_2__hSO(%l_tokenizer, %l_string, %l_list);
+    jm_getTokensFromString_2__hSO__xString_BasicArrayList(%l_tokenizer, %l_string, %l_list);
     if (($jexc != 0)) {
         return 0;
     }
@@ -111,12 +111,12 @@ function CamelCaseUtil__m_getAsCamelCase_2__pSO(%this_v, %p_string, %p_stringBui
     }
     %l_word = 0;
     %l_i = 0;
-    %jfirst_N68086 = 1;
+    %jfirst_N69269 = 1;
     while (1) {
-        if ((!(%jfirst_N68086 != 0))) {
+        if ((!(%jfirst_N69269 != 0))) {
             %l_i = ji((%l_i + 1));
         }
-        %jfirst_N68086 = 0;
+        %jfirst_N69269 = 0;
         if ((!((%l_i < %l_size) != 0))) {
             break;
         }
@@ -125,11 +125,11 @@ function CamelCaseUtil__m_getAsCamelCase_2__pSO(%this_v, %p_string, %p_stringBui
             break;
         }
         if ((jm_isEmpty_1__hS(%l_stringValidationUtil, %l_word) != 0)) {
-            %jtmp_1 = %l_word;
+            %jtmp_N69352 = %l_word;
         } else {
-            %jtmp_1 = jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(%l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(%l_word, 1))));
+            %jtmp_N69352 = jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(%l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(%l_word, 1))));
         }
-        %l_word = %jtmp_1;
+        %l_word = %jtmp_N69352;
         if (($jexc != 0)) {
             break;
         }

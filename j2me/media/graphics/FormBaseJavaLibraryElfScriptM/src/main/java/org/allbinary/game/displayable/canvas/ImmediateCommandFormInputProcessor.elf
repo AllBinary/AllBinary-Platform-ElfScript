@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass ImmediateCommandFormInputProcessor extends CommandFormInputProcessor
@@ -63,12 +63,12 @@ function ImmediateCommandFormInputProcessor__new_4(%p_gameKeyEventList, %p_playe
     return %this_v;
     return 0;
 }
-function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_e = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
     while (1) {
-        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(%this_v, %l_gameKeyEvent);
+        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(%this_v, %l_gameKeyEvent);
         if (($jexc != 0)) {
             break;
         }
@@ -84,7 +84,7 @@ function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(%this_v
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(%this_v), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(%this_v)), %this_v, jgetf_ON_PRESS_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(%this_v)), %l_e);
@@ -98,12 +98,12 @@ function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(%this_v
     return 0;
     return 0;
 }
-function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_e = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
     while (1) {
-        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(%this_v, %l_gameKeyEvent);
+        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(%this_v, %l_gameKeyEvent);
         if (($jexc != 0)) {
             break;
         }
@@ -119,7 +119,7 @@ function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(%this_v,
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(%this_v), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(%this_v)), %this_v, jgetf_ON_DOWN_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(%this_v)), %l_e);
@@ -133,12 +133,12 @@ function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(%this_v,
     return 0;
     return 0;
 }
-function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_e = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
     while (1) {
-        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(%this_v, %l_gameKeyEvent);
+        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(%this_v, %l_gameKeyEvent);
         if (($jexc != 0)) {
             break;
         }
@@ -154,7 +154,7 @@ function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(%this_v, %
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(%this_v), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(%this_v)), %this_v, jgetf_ON_UP_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(%this_v)), %l_e);
@@ -168,12 +168,12 @@ function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(%this_v, %
     return 0;
     return 0;
 }
-function ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(%this_v, %p_motionGestureEvent) {
+function ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(%this_v, %p_motionGestureEvent) {
     %l_motionGestureEvent = "";
     %l_e = "";
     %l_motionGestureEvent = %p_motionGestureEvent;
     while (1) {
-        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(%this_v, %l_motionGestureEvent);
+        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(%this_v, %l_motionGestureEvent);
         if (($jexc != 0)) {
             break;
         }
@@ -189,7 +189,7 @@ function ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(%this_
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(%this_v), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_954246a088ceb8b6")), %l_e);

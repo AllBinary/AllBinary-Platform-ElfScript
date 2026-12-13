@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.pipeline
 // jclass BasicGraphicsPipeline extends Object
@@ -57,7 +57,7 @@ function BasicGraphicsPipeline__new_1(%p_points) {
     return %this_v;
     return 0;
 }
-function BasicGraphicsPipeline__m_setInitMatrix_1__pO(%this_v, %p_points) {
+function BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList(%this_v, %p_points) {
     %l_points = "";
     %l_points = %p_points;
     BasicGraphicsPipeline__uset_pointBasicArrayList(%this_v, %l_points);
@@ -112,7 +112,7 @@ function BasicGraphicsPipeline__m_translate_2__pII(%this_v, %p_x, %p_y) {
                 break;
             }
         } else {
-            jm_add_1__hO(%l_newBasicArrayList, %l_secondPoint);
+            jm_add_1__hO__xGPoint(%l_newBasicArrayList, %l_secondPoint);
             if (($jexc != 0)) {
                 break;
             }
@@ -125,7 +125,7 @@ function BasicGraphicsPipeline__m_translate_2__pII(%this_v, %p_x, %p_y) {
     return 0;
     return 0;
 }
-function BasicGraphicsPipeline__m_rotateToAngle_1__pO(%this_v, %p_angle) {
+function BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(%this_v, %p_angle) {
     %l_angle = "";
     %l_angle = %p_angle;
     jm_rotate_1__hI(%this_v, jm_getValue_0(%l_angle));
@@ -208,12 +208,12 @@ function BasicGraphicsPipeline__m_rotate_1__pI(%this_v, %p_angle) {
             if (($jexc != 0)) {
                 break;
             }
-            jm_add_1__hO(%l_newBasicArrayList, %l_point);
+            jm_add_1__hO__xGPoint(%l_newBasicArrayList, %l_point);
             if (($jexc != 0)) {
                 break;
             }
         } else {
-            jm_add_1__hO(%l_newBasicArrayList, %l_secondPoint);
+            jm_add_1__hO__xGPoint(%l_newBasicArrayList, %l_secondPoint);
             if (($jexc != 0)) {
                 break;
             }
@@ -285,12 +285,12 @@ function BasicGraphicsPipeline__m_mirror_1__pI(%this_v, %p_width) {
             if (($jexc != 0)) {
                 break;
             }
-            jm_add_1__hO(%l_newBasicArrayList, %l_point);
+            jm_add_1__hO__xGPoint(%l_newBasicArrayList, %l_point);
             if (($jexc != 0)) {
                 break;
             }
         } else {
-            jm_add_1__hO(%l_newBasicArrayList, %l_secondPoint);
+            jm_add_1__hO__xGPoint(%l_newBasicArrayList, %l_secondPoint);
             if (($jexc != 0)) {
                 break;
             }

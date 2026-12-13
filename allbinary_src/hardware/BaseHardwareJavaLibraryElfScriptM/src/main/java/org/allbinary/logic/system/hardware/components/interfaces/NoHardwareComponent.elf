@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.system.hardware.components.interfaces
 // jclass NoHardwareComponent extends Object implements HardwareComponentInterface
@@ -67,7 +67,7 @@ function NoHardwareComponent__s_getInstance_0() {
     return 0;
     return 0;
 }
-function NoHardwareComponent__m_compareTo_1__pO(%this_v, %p_componentInterface) {
+function NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface(%this_v, %p_componentInterface) {
     %l_componentInterface = "";
     %l_componentInterface = %p_componentInterface;
     if (((%this_v == %l_componentInterface) != 0)) {

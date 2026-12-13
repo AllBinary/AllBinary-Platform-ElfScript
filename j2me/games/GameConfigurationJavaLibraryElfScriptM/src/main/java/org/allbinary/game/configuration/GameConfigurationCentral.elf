@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.configuration
 // jclass GameConfigurationCentral extends Object
@@ -148,7 +148,7 @@ function GameConfigurationCentral__new_0() {
     return %this_v;
     return 0;
 }
-function GameConfigurationCentral__m_load_1__pO(%this_v, %p_abeClientInformation) {
+function GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface(%this_v, %p_abeClientInformation) {
     %l_abeClientInformation = "";
     %l_commonStrings = "";
     %l_smallIntegerSingletonFactory = "";
@@ -176,7 +176,7 @@ function GameConfigurationCentral__m_load_1__pO(%this_v, %p_abeClientInformation
         if (($jexc != 0)) {
             break;
         }
-        jm_loadAll_1__hO(%l_keyValuePersistance, %l_abeClientInformation);
+        jm_loadAll_1__hO__xAbeClientInformationInterface(%l_keyValuePersistance, %l_abeClientInformation);
         if (($jexc != 0)) {
             break;
         }
@@ -193,7 +193,7 @@ function GameConfigurationCentral__m_load_1__pO(%this_v, %p_abeClientInformation
             if (($jexc != 0)) {
                 break;
             }
-            %l_value = jm_get_1__hO(%l_hashtable, %l_anyType);
+            %l_value = jm_get_1__hO__xAny(%l_hashtable, %l_anyType);
             if (($jexc != 0)) {
                 break;
             }
@@ -209,7 +209,7 @@ function GameConfigurationCentral__m_load_1__pO(%this_v, %p_abeClientInformation
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(GameConfigurationCentral__uget_logUtil(%this_v), jgetf_EXCEPTION(%l_commonStrings), %this_v, jgetf_LOAD(%l_commonStrings), %l_e);

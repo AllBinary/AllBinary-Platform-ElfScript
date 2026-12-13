@@ -13,7 +13,7 @@ function TempExplosionWeaponLayer__clinit() {
     return 0;
 }
 function TempExplosionWeaponLayer__initFields(%this_v) {
-    TempExplosionWeaponLayer__uset_weaponProperties(%this_v, WeaponProperties__new_5(((-1)), ((-1)), 0, 1000, jr_i16(0)));
+    TempExplosionWeaponLayer__uset_weaponProperties(%this_v, WeaponProperties__new_5((-1), (-1), 0, 1000, jr_i16(0)));
     if (($jexc != 0)) {
         return 0;
     }
@@ -37,7 +37,7 @@ function TempExplosionWeaponLayer__init_6(%this_v, %p_name, %p_movement, %p_anim
     %l_rectangle = %p_rectangle;
     %l_viewPosition = %p_viewPosition;
     %l_timeDelay = %p_timeDelay;
-    SimpleWeaponLayer__init_8(%this_v, %l_name, RemoteInfo__sget_REMOTE_INFO(), ((-1)), %l_movement, %l_animationInterface, SimpleWeaponLayer__s_createDestroyed_0(), %l_rectangle, %l_viewPosition);
+    SimpleWeaponLayer__init_8(%this_v, %l_name, RemoteInfo__sget_REMOTE_INFO(), (-1), %l_movement, %l_animationInterface, SimpleWeaponLayer__s_createDestroyed_0(), %l_rectangle, %l_viewPosition);
     if (($jexc != 0)) {
         return 0;
     }
@@ -57,7 +57,7 @@ function TempExplosionWeaponLayer__new_6(%p_name, %p_movement, %p_animationInter
     return %this_v;
     return 0;
 }
-function TempExplosionWeaponLayer__m_processTick_1__pO(%this_v, %p_allBinaryLayerManager) {
+function TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     if ((jm_isTime_1__hL(TempExplosionWeaponLayer__uget_timeDelayHelper(%this_v), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0)) {
@@ -70,7 +70,7 @@ function TempExplosionWeaponLayer__m_processTick_1__pO(%this_v, %p_allBinaryLaye
             return 0;
         }
     }
-    SimpleWeaponLayer__m_processTick_1__hO(%this_v, %l_allBinaryLayerManager);
+    SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(%this_v, %l_allBinaryLayerManager);
     if (($jexc != 0)) {
         return 0;
     }

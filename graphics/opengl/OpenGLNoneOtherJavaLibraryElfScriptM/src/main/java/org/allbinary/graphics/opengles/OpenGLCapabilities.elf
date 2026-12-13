@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.opengles
 // jclass OpenGLCapabilities extends Object
@@ -122,7 +122,7 @@ function OpenGLCapabilities__m_isInitialized_0(%this_v) {
     return 0;
     return 0;
 }
-function OpenGLCapabilities__m_initCapabilities_1__pO(%this_v, %p_gl) {
+function OpenGLCapabilities__m_initCapabilities_1__pO__xAny(%this_v, %p_gl) {
     %l_gl = "";
     %l_gl = %p_gl;
     return 0;

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.java.bool
 // jclass BooleanUtil extends Object
@@ -127,7 +127,7 @@ function BooleanUtil__m_isStringBoolean_1__pS(%this_v, %p_booleanString) {
     return 0;
     return 0;
 }
-function BooleanUtil__m_toStringFromBooleanArray_1__pA(%this_v, %p_booleanArray) {
+function BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(%this_v, %p_booleanArray) {
     %l_booleanArray = "";
     %l_stringMaker = "";
     %l_size = "";

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.drop
 // jclass DropLayerProcessor extends BasicLayerProcessor
@@ -68,14 +68,14 @@ function DropLayerProcessor__s_getInstance_0() {
     return 0;
     return 0;
 }
-function DropLayerProcessor__m_process_1__pO(%this_v, %p_allBinaryLayerManager) {
+function DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_list = "";
     %l_size = "";
     %l_layerInterface = "";
     %l_dropLayerInterface = "";
     %l_index = "";
-    %jfirst_N70131 = "";
+    %jfirst_N70146 = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     %l_list = jm_getList_0(%this_v);
     if (($jexc != 0)) {
@@ -88,12 +88,12 @@ function DropLayerProcessor__m_process_1__pO(%this_v, %p_allBinaryLayerManager) 
     %l_layerInterface = 0;
     %l_dropLayerInterface = 0;
     %l_index = 0;
-    %jfirst_N70131 = 1;
+    %jfirst_N70146 = 1;
     while (1) {
-        if ((!(%jfirst_N70131 != 0))) {
+        if ((!(%jfirst_N70146 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70131 = 0;
+        %jfirst_N70146 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -106,7 +106,7 @@ function DropLayerProcessor__m_process_1__pO(%this_v, %p_allBinaryLayerManager) 
         if (($jexc != 0)) {
             break;
         }
-        jm_append_1(%l_allBinaryLayerManager, jr_strOf(%l_layerInterface));
+        jm_append_1__hO__xAllBinaryLayer(%l_allBinaryLayerManager, %l_layerInterface);
         if (($jexc != 0)) {
             break;
         }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.util.event
 // jclass AllBinaryEventCircularPool extends BaseCircularPool
@@ -59,7 +59,7 @@ function AllBinaryEventCircularPool__new_1(%p_max) {
     return %this_v;
     return 0;
 }
-function AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(%this_v, %p_allBinaryEventObjectFactoryInterface) {
+function AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface(%this_v, %p_allBinaryEventObjectFactoryInterface) {
     %l_allBinaryEventObjectFactoryInterface = "";
     %l_size = "";
     %l_index = "";

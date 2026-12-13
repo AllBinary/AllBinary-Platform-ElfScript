@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2002 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2002 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.displayable.screen
 // jclass CommandForm extends Form implements MyCommandInterface MenuListener
@@ -93,7 +93,7 @@ function CommandForm__init_4(%this_v, %p_commandListener, %p_formTitle, %p_backg
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(CommandForm__uget_logUtil(%this_v), jgetf_EXCEPTION(CommandForm__uget_commonStrings(%this_v)), %this_v, jgetf_CONSTRUCTOR(CommandForm__uget_commonStrings(%this_v)), %l_e);
@@ -118,7 +118,7 @@ function CommandForm__new_4(%p_commandListener, %p_formTitle, %p_backgrounBasicC
     return %this_v;
     return 0;
 }
-function CommandForm__m_initCommands_1__pO(%this_v, %p_cmdListener) {
+function CommandForm__m_initCommands_1__pO__xCommandListener(%this_v, %p_cmdListener) {
     %l_cmdListener = "";
     %l_cmdListener = %p_cmdListener;
     return 0;
@@ -153,14 +153,14 @@ function CommandForm__m_getSourceId_0(%this_v) {
     return 0;
     return 0;
 }
-function CommandForm__m_addCommand_1__pO(%this_v, %p_command) {
+function CommandForm__m_addCommand_1__pO__xCommand(%this_v, %p_command) {
     %l_command = "";
     %l_command = %p_command;
-    jm_push_1__hO(CommandForm__uget_commandStack(%this_v), %l_command);
+    jm_push_1__hO__xCommand(CommandForm__uget_commandStack(%this_v), %l_command);
     if (($jexc != 0)) {
         return 0;
     }
-    Form__m_addCommand_1__hO(%this_v, %l_command);
+    Form__m_addCommand_1__hO__xCommand(%this_v, %l_command);
     if (($jexc != 0)) {
         return 0;
     }
@@ -170,22 +170,22 @@ function CommandForm__m_addCommand_1__pO(%this_v, %p_command) {
 function CommandForm__m_removeAllCommands_0(%this_v) {
     %l_size = "";
     %l_index = "";
-    %jfirst_N77903 = "";
+    %jfirst_N78666 = "";
     %l_size = jm_size_0(CommandForm__uget_commandStack(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N77903 = 1;
+    %jfirst_N78666 = 1;
     while (1) {
-        if ((!(%jfirst_N77903 != 0))) {
+        if ((!(%jfirst_N78666 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N77903 = 0;
+        %jfirst_N78666 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
-        Form__m_removeCommand_1__hO(%this_v, jm_pop_0(CommandForm__uget_commandStack(%this_v)));
+        Form__m_removeCommand_1__hO__xCommand(%this_v, jm_pop_0(CommandForm__uget_commandStack(%this_v)));
         if (($jexc != 0)) {
             break;
         }

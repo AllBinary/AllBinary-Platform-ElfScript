@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass FormInputProcessor extends InputProcessor
@@ -90,7 +90,7 @@ function FormInputProcessor__m_keyPressedByDevice_2__pII(%this_v, %p_keyCode, %p
     %l_keyCode = %p_keyCode;
     %l_deviceId = %p_deviceId;
     while (1) {
-        PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(%this_v))), %l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(%this_v))), %l_deviceId)), %this_v, jgetf_KEY_PRESSED(FormInputProcessor__uget_gameInputStrings(%this_v)));
+        PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(%this_v))), %l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(%this_v))), %l_deviceId)), %this_v, jgetf_KEY_PRESSED(FormInputProcessor__uget_gameInputStrings(%this_v)));
         if (($jexc != 0)) {
             break;
         }
@@ -102,13 +102,13 @@ function FormInputProcessor__m_keyPressedByDevice_2__pII(%this_v, %p_keyCode, %p
         if (($jexc != 0)) {
             break;
         }
-        jm_fireEventForGameKeyEvent_1__hO(FormInputProcessor__uget_downKeyEventHandler(%this_v), %l_gameKeyEvent);
+        jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent(FormInputProcessor__uget_downKeyEventHandler(%this_v), %l_gameKeyEvent);
         if (($jexc != 0)) {
             break;
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(FormInputProcessor__uget_logUtil(%this_v), jgetf_EXCEPTION(FormInputProcessor__uget_commonStrings(%this_v)), %this_v, jgetf_ADD_KEY_EVENT(FormInputProcessor__uget_gameInputStrings(%this_v)), %l_e);
@@ -122,7 +122,7 @@ function FormInputProcessor__m_keyPressedByDevice_2__pII(%this_v, %p_keyCode, %p
     return 0;
     return 0;
 }
-function FormInputProcessor__m_keyReleasedByDevice_3__pOII(%this_v, %p_canvas, %p_keyCode, %p_deviceId) {
+function FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(%this_v, %p_canvas, %p_keyCode, %p_deviceId) {
     %l_canvas = "";
     %l_keyCode = "";
     %l_deviceId = "";
@@ -139,8 +139,8 @@ function FormInputProcessor__m_keyReleasedByDevice_3__pOII(%this_v, %p_canvas, %
         if (($jexc != 0)) {
             break;
         }
-        if ((jm_isEnter_1__hO(FormInputProcessor__uget_platformKeyFactory(%this_v), %l_input) != 0)) {
-            PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(%this_v))), %l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(%this_v))), %l_deviceId)), %this_v, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(%this_v)));
+        if ((jm_isEnter_1__hO__xInput(FormInputProcessor__uget_platformKeyFactory(%this_v), %l_input) != 0)) {
+            PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(%this_v))), %l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(%this_v))), %l_deviceId)), %this_v, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(%this_v)));
             if (($jexc != 0)) {
                 break;
             }
@@ -149,22 +149,22 @@ function FormInputProcessor__m_keyReleasedByDevice_3__pOII(%this_v, %p_canvas, %
                 break;
             }
             %l_gameKeyEventSourceInterface = %l_canvas;
-            %l_gameKeyEvent = jm_getInstanceForInput_2__hOO(FormInputProcessor__uget_gameKeyEventFactory(%this_v), %l_gameKeyEventSourceInterface, %l_gameKey);
+            %l_gameKeyEvent = jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(FormInputProcessor__uget_gameKeyEventFactory(%this_v), %l_gameKeyEventSourceInterface, %l_gameKey);
             if (($jexc != 0)) {
                 break;
             }
-            jm_fireEvent_1__hO(FormInputProcessor__uget_upGameKeyEventHandler(%this_v), %l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(FormInputProcessor__uget_upGameKeyEventHandler(%this_v), %l_gameKeyEvent);
             if (($jexc != 0)) {
                 break;
             }
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(FormInputProcessor__uget_upGameKeyEventHandler(%this_v), %l_deviceId), %l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(FormInputProcessor__uget_upGameKeyEventHandler(%this_v), %l_deviceId), %l_gameKeyEvent);
             if (($jexc != 0)) {
                 break;
             }
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(FormInputProcessor__uget_logUtil(%this_v), jgetf_EXCEPTION(FormInputProcessor__uget_commonStrings(%this_v)), %this_v, jgetf_ADD_KEY_EVENT(FormInputProcessor__uget_gameInputStrings(%this_v)), %l_e);

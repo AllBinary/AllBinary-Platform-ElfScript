@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// * 
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.layer
 // jclass LayerManagerLogging extends LayerManagerLoggingBase
@@ -121,7 +121,7 @@ function LayerManagerLogging__s_getInstance_0() {
     return 0;
     return 0;
 }
-function LayerManagerLogging__m_append_1__pO(%this_v, %p_layerInterface) {
+function LayerManagerLogging__m_append_1__pO__xAllBinaryLayer(%this_v, %p_layerInterface) {
     %l_layerInterface = "";
     %l_layerInterface = %p_layerInterface;
     jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(%this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(%this_v)));
@@ -135,7 +135,7 @@ function LayerManagerLogging__m_append_1__pO(%this_v, %p_layerInterface) {
     return 0;
     return 0;
 }
-function LayerManagerLogging__m_appendAt_2__pOI(%this_v, %p_layerInterface, %p_index) {
+function LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int(%this_v, %p_layerInterface, %p_index) {
     %l_layerInterface = "";
     %l_index = "";
     %l_layerInterface = %p_layerInterface;
@@ -151,7 +151,7 @@ function LayerManagerLogging__m_appendAt_2__pOI(%this_v, %p_layerInterface, %p_i
     return 0;
     return 0;
 }
-function LayerManagerLogging__m_remove_1__pO(%this_v, %p_layerInterface) {
+function LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer(%this_v, %p_layerInterface) {
     %l_layerInterface = "";
     %l_layerInterface = %p_layerInterface;
     if (((%l_layerInterface == 0) != 0)) {
@@ -159,7 +159,7 @@ function LayerManagerLogging__m_remove_1__pO(%this_v, %p_layerInterface) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(%this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), %this_v)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(%this_v)), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_layerInterface))), %this_v, LayerManagerLogging__uget_REMOVE(%this_v));
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(%this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), %this_v)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(%this_v)), jm_toString_1__hO__xAllBinaryLayer(StringUtil__s_getInstance_0(), %l_layerInterface))), %this_v, LayerManagerLogging__uget_REMOVE(%this_v));
         if (($jexc != 0)) {
             return 0;
         }
@@ -176,7 +176,7 @@ function LayerManagerLogging__m_remove_1__pO(%this_v, %p_layerInterface) {
     return 0;
     return 0;
 }
-function LayerManagerLogging__m_removeResult_3__pOOZ(%this_v, %p_layerManager, %p_layerInterface, %p_result) {
+function LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean(%this_v, %p_layerManager, %p_layerInterface, %p_result) {
     %l_layerManager = "";
     %l_layerInterface = "";
     %l_result = "";
@@ -188,7 +188,7 @@ function LayerManagerLogging__m_removeResult_3__pOOZ(%this_v, %p_layerManager, %
         if (($jexc != 0)) {
             return 0;
         }
-        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(%this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), %this_v)), LayerManagerLogging__uget_REMOVE_(%this_v)), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_layerInterface))), %this_v, LayerManagerLogging__uget_REMOVE(%this_v));
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(%this_v), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), %this_v)), LayerManagerLogging__uget_REMOVE_(%this_v)), jm_toString_1__hO__xAllBinaryLayer(StringUtil__s_getInstance_0(), %l_layerInterface))), %this_v, LayerManagerLogging__uget_REMOVE(%this_v));
         if (($jexc != 0)) {
             return 0;
         }
@@ -217,13 +217,13 @@ function LayerManagerLogging__m_removeResult_3__pOOZ(%this_v, %p_layerManager, %
     return 0;
     return 0;
 }
-function LayerManagerLogging__m_log_1__pO(%this_v, %p_layerManager) {
+function LayerManagerLogging__m_log_1__pO__xLayerManager(%this_v, %p_layerManager) {
     %l_layerManager = "";
     %l_size = "";
     %l_commonSeps = "";
     %l_allBinaryLayer = "";
     %l_index = "";
-    %jfirst_N72931 = "";
+    %jfirst_N72946 = "";
     %l_layerManager = %p_layerManager;
     jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(%this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(%this_v)));
     if (($jexc != 0)) {
@@ -237,7 +237,7 @@ function LayerManagerLogging__m_log_1__pO(%this_v, %p_layerManager) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(%this_v), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), %l_layerManager))), jgetf_COLON_SEP(%l_commonSeps));
+    jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(%this_v), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xLayerManager(TsUtil__s_getInstance_0(), %l_layerManager))), jgetf_COLON_SEP(%l_commonSeps));
     if (($jexc != 0)) {
         return 0;
     }
@@ -247,12 +247,12 @@ function LayerManagerLogging__m_log_1__pO(%this_v, %p_layerManager) {
     }
     %l_allBinaryLayer = 0;
     %l_index = 0;
-    %jfirst_N72931 = 1;
+    %jfirst_N72946 = 1;
     while (1) {
-        if ((!(%jfirst_N72931 != 0))) {
+        if ((!(%jfirst_N72946 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N72931 = 0;
+        %jfirst_N72946 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

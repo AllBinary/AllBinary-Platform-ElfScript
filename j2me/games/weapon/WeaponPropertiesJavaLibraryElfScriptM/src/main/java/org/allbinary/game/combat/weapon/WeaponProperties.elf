@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.combat.weapon
 // jclass WeaponProperties extends SimpleWeaponProperties
@@ -156,7 +156,7 @@ function WeaponProperties__init_5(%this_v, %p_reloadTime, %p_targetingTime, %p_s
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setSpeed_1__hO(%this_v, BasicDecimal__new_1(%l_speed));
+    jm_setSpeed_1__hO__xBasicDecimal(%this_v, BasicDecimal__new_1(%l_speed));
     if (($jexc != 0)) {
         return 0;
     }
@@ -218,7 +218,7 @@ function WeaponProperties__m_getSpeed_0(%this_v) {
     return 0;
     return 0;
 }
-function WeaponProperties__m_setSpeed_1__pO(%this_v, %p_speed) {
+function WeaponProperties__m_setSpeed_1__pO__xBasicDecimal(%this_v, %p_speed) {
     %l_speed = "";
     %l_speed = %p_speed;
     WeaponProperties__uset_speed(%this_v, %l_speed);
@@ -236,9 +236,9 @@ function WeaponProperties__m_toStringArray_0(%this_v) {
     %l_index = "";
     %l_stringArray = "";
     %l_stringBuffer = "";
-    %jtmp_1 = "";
-    %jtmp_2 = "";
-    %jtmp_3 = "";
+    %jtmp_N68799 = "";
+    %jtmp_N68941 = "";
+    %jtmp_N69087 = "";
     %l_index = 0;
     %l_stringArray = jr_newArray(3);
     if (($jexc != 0)) {
@@ -248,9 +248,9 @@ function WeaponProperties__m_toStringArray_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = %l_index;
+    %jtmp_N68799 = %l_index;
     %l_index = ji(%l_index + 1);
-    jr_aset(%l_stringArray, %jtmp_1, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(%l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(%this_v))));
+    jr_aset(%l_stringArray, %jtmp_N68799, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(%l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(%this_v))));
     if (($jexc != 0)) {
         return 0;
     }
@@ -258,9 +258,9 @@ function WeaponProperties__m_toStringArray_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_2 = %l_index;
+    %jtmp_N68941 = %l_index;
     %l_index = ji(%l_index + 1);
-    jr_aset(%l_stringArray, %jtmp_2, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(%l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(%this_v))));
+    jr_aset(%l_stringArray, %jtmp_N68941, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(%l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(%this_v))));
     if (($jexc != 0)) {
         return 0;
     }
@@ -268,9 +268,9 @@ function WeaponProperties__m_toStringArray_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_3 = %l_index;
+    %jtmp_N69087 = %l_index;
     %l_index = ji(%l_index + 1);
-    jr_aset(%l_stringArray, %jtmp_3, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(%l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(%this_v))));
+    jr_aset(%l_stringArray, %jtmp_N69087, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(%l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(%this_v))));
     if (($jexc != 0)) {
         return 0;
     }

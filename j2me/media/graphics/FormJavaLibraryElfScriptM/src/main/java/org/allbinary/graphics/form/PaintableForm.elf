@@ -85,7 +85,7 @@ function PaintableForm__new_4(%p_title, %p_items, %p_backgroundBasicColor, %p_fo
     return %this_v;
     return 0;
 }
-function PaintableForm__m_init_2__pOO(%this_v, %p_rectangle, %p_formType) {
+function PaintableForm__m_init_2__pOO__xRectangle_FormType(%this_v, %p_rectangle, %p_formType) {
     %l_rectangle = "";
     %l_formType = "";
     %l_point = "";

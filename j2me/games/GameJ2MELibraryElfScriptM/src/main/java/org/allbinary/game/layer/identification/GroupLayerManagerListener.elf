@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.identification
 // jclass GroupLayerManagerListener extends LayerManagerEventListener
@@ -85,19 +85,19 @@ function GroupLayerManagerListener__m_clear_0(%this_v) {
     %l_groupList = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N71357 = "";
+    %jfirst_N72567 = "";
     %l_groupList = 0;
     %l_size = jm_size_0(GroupLayerManagerListener__uget_list(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = ji((%l_size - 1));
-    %jfirst_N71357 = 1;
+    %jfirst_N72567 = 1;
     while (1) {
-        if ((!(%jfirst_N71357 != 0))) {
+        if ((!(%jfirst_N72567 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N71357 = 0;
+        %jfirst_N72567 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -116,7 +116,7 @@ function GroupLayerManagerListener__m_clear_0(%this_v) {
     return 0;
     return 0;
 }
-function GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO(%this_v, %p_groupInterfaceCompositeInterface) {
+function GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface(%this_v, %p_groupInterfaceCompositeInterface) {
     %l_groupInterfaceCompositeInterface = "";
     %l_groupInterfaceArray = "";
     %l_groupInterfaceCompositeInterface = %p_groupInterfaceCompositeInterface;
@@ -128,7 +128,7 @@ function GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO(%this_v, %
     return 0;
     return 0;
 }
-function GroupLayerManagerListener__m_getGroupSize_1__pO(%this_v, %p_groupInterface) {
+function GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup(%this_v, %p_groupInterface) {
     %l_groupInterface = "";
     %l_id = "";
     %l_groupInterface = %p_groupInterface;
@@ -140,7 +140,7 @@ function GroupLayerManagerListener__m_getGroupSize_1__pO(%this_v, %p_groupInterf
     return 0;
     return 0;
 }
-function GroupLayerManagerListener__m_getList_1__pO(%this_v, %p_groupInterface) {
+function GroupLayerManagerListener__m_getList_1__pO__xGroup(%this_v, %p_groupInterface) {
     %l_groupInterface = "";
     %l_id = "";
     %l_groupInterface = %p_groupInterface;
@@ -181,12 +181,12 @@ function GroupLayerManagerListener__m_getGroupSizeById_1__pI(%this_v, %p_groupId
     return 0;
     return 0;
 }
-function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(%this_v, %p_groupInterface) {
+function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup(%this_v, %p_groupInterface) {
     %l_groupInterface = "";
     %l_id = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N72390 = "";
+    %jfirst_N73600 = "";
     %l_groupSize = "";
     %l_groupInterface = %p_groupInterface;
     %l_id = jm_getGroupId_0(%l_groupInterface);
@@ -198,12 +198,12 @@ function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(%this_v, %p_g
         return 0;
     }
     %l_index = ji((%l_size - 1));
-    %jfirst_N72390 = 1;
+    %jfirst_N73600 = 1;
     while (1) {
-        if ((!(%jfirst_N72390 != 0))) {
+        if ((!(%jfirst_N73600 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N72390 = 0;
+        %jfirst_N73600 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -228,7 +228,7 @@ function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(%this_v, %p_g
     return 0;
     return 0;
 }
-function GroupLayerManagerListener__m_isIdInList_2__pIO(%this_v, %p_id, %p_excludeGroupList) {
+function GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList(%this_v, %p_id, %p_excludeGroupList) {
     %l_id = "";
     %l_excludeGroupList = "";
     %l_size = "";
@@ -236,10 +236,10 @@ function GroupLayerManagerListener__m_isIdInList_2__pIO(%this_v, %p_id, %p_exclu
     %l_groupInterface = "";
     %l_groupId = "";
     %l_index = "";
-    %jfirst_N72862 = "";
+    %jfirst_N74072 = "";
     %l_size2 = "";
     %l_index2 = "";
-    %jfirst_N72978 = "";
+    %jfirst_N74188 = "";
     %l_id = %p_id;
     %l_excludeGroupList = %p_excludeGroupList;
     %l_size = jm_size_0(%l_excludeGroupList);
@@ -250,12 +250,12 @@ function GroupLayerManagerListener__m_isIdInList_2__pIO(%this_v, %p_id, %p_exclu
     %l_groupInterface = 0;
     %l_groupId = 0;
     %l_index = ji((%l_size - 1));
-    %jfirst_N72862 = 1;
+    %jfirst_N74072 = 1;
     while (1) {
-        if ((!(%jfirst_N72862 != 0))) {
+        if ((!(%jfirst_N74072 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N72862 = 0;
+        %jfirst_N74072 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -265,12 +265,12 @@ function GroupLayerManagerListener__m_isIdInList_2__pIO(%this_v, %p_id, %p_exclu
         }
         %l_size2 = jr_alen(%l_groupInterfaceArray);
         %l_index2 = 0;
-        %jfirst_N72978 = 1;
+        %jfirst_N74188 = 1;
         while (1) {
-            if ((!(%jfirst_N72978 != 0))) {
+            if ((!(%jfirst_N74188 != 0))) {
                 %l_index2 = ji((%l_index2 + 1));
             }
-            %jfirst_N72978 = 0;
+            %jfirst_N74188 = 0;
             if ((!((%l_index2 < %l_size2) != 0))) {
                 break;
             }
@@ -297,12 +297,12 @@ function GroupLayerManagerListener__m_isIdInList_2__pIO(%this_v, %p_id, %p_exclu
     return 0;
     return 0;
 }
-function GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(%this_v, %p_excludeGroupList, %p_maxSize) {
+function GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int(%this_v, %p_excludeGroupList, %p_maxSize) {
     %l_excludeGroupList = "";
     %l_maxSize = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N73379 = "";
+    %jfirst_N74589 = "";
     %l_groupSize = "";
     %l_excludeGroupList = %p_excludeGroupList;
     %l_maxSize = %p_maxSize;
@@ -311,16 +311,16 @@ function GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(%this_v, 
         return 0;
     }
     %l_index = ji((%l_size - 1));
-    %jfirst_N73379 = 1;
+    %jfirst_N74589 = 1;
     while (1) {
-        if ((!(%jfirst_N73379 != 0))) {
+        if ((!(%jfirst_N74589 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N73379 = 0;
+        %jfirst_N74589 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
-        if (((!(jm_isIdInList_2__hIO(%this_v, %l_index, %l_excludeGroupList) != 0)) != 0)) {
+        if (((!(jm_isIdInList_2__hIO__xint_BasicArrayList(%this_v, %l_index, %l_excludeGroupList) != 0)) != 0)) {
             %l_groupSize = jm_getGroupSizeById_1__hI(%this_v, %l_index);
             if (($jexc != 0)) {
                 break;
@@ -341,7 +341,7 @@ function GroupLayerManagerListener__m_init_1__pI(%this_v, %p_total) {
     %l_total = "";
     %l_total = %p_total;
     while (((jm_size_0(GroupLayerManagerListener__uget_list(%this_v)) <= ji((%l_total + 1))) != 0)) {
-        jm_add_1__hO(GroupLayerManagerListener__uget_list(%this_v), BasicArrayListD__new_0());
+        jm_add_1__hO__xBasicArrayListD(GroupLayerManagerListener__uget_list(%this_v), BasicArrayListD__new_0());
         if (($jexc != 0)) {
             break;
         }
@@ -352,7 +352,7 @@ function GroupLayerManagerListener__m_init_1__pI(%this_v, %p_total) {
     return 0;
     return 0;
 }
-function GroupLayerManagerListener__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);
@@ -362,7 +362,7 @@ function GroupLayerManagerListener__m_onEvent_1__pO(%this_v, %p_eventObject) {
     return 0;
     return 0;
 }
-function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(%this_v, %p_layerManagerEvent) {
+function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(%this_v, %p_layerManagerEvent) {
     %l_layerManagerEvent = "";
     %l_layerInterface = "";
     %l_groupInterfaceArray = "";
@@ -370,7 +370,7 @@ function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(%this_v, %
     %l_id = "";
     %l_groupList = "";
     %l_index = "";
-    %jfirst_N74131 = "";
+    %jfirst_N75341 = "";
     %l_layerManagerEvent = %p_layerManagerEvent;
     %l_layerInterface = jm_getLayerInterface_0(%l_layerManagerEvent);
     if (($jexc != 0)) {
@@ -384,12 +384,12 @@ function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(%this_v, %
     %l_id = 0;
     %l_groupList = 0;
     %l_index = 0;
-    %jfirst_N74131 = 1;
+    %jfirst_N75341 = 1;
     while (1) {
-        if ((!(%jfirst_N74131 != 0))) {
+        if ((!(%jfirst_N75341 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N74131 = 0;
+        %jfirst_N75341 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -407,8 +407,8 @@ function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(%this_v, %
                 break;
             }
         }
-        if (((!(jm_contains_1__hO(%l_groupList, %l_layerInterface) != 0)) != 0)) {
-            jm_add_1__hO(%l_groupList, %l_layerInterface);
+        if (((!(jm_contains_1__hO__xAllBinaryLayer(%l_groupList, %l_layerInterface) != 0)) != 0)) {
+            jm_add_1__hO__xAllBinaryLayer(%l_groupList, %l_layerInterface);
             if (($jexc != 0)) {
                 break;
             }
@@ -421,7 +421,7 @@ function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(%this_v, %
     return 0;
     return 0;
 }
-function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(%this_v, %p_layerManagerEvent) {
+function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(%this_v, %p_layerManagerEvent) {
     %l_layerManagerEvent = "";
     %l_layerInterface = "";
     %l_groupInterfaceArray = "";
@@ -429,7 +429,7 @@ function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(%this_v, %
     %l_id = "";
     %l_groupList = "";
     %l_index = "";
-    %jfirst_N74796 = "";
+    %jfirst_N76006 = "";
     %l_layerManagerEvent = %p_layerManagerEvent;
     %l_layerInterface = jm_getLayerInterface_0(%l_layerManagerEvent);
     if (($jexc != 0)) {
@@ -443,12 +443,12 @@ function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(%this_v, %
     %l_id = 0;
     %l_groupList = 0;
     %l_index = 0;
-    %jfirst_N74796 = 1;
+    %jfirst_N76006 = 1;
     while (1) {
-        if ((!(%jfirst_N74796 != 0))) {
+        if ((!(%jfirst_N76006 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N74796 = 0;
+        %jfirst_N76006 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -460,7 +460,7 @@ function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(%this_v, %
         if (($jexc != 0)) {
             break;
         }
-        jm_remove_1__hO(%l_groupList, %l_layerInterface);
+        jm_remove_1__hO__xAllBinaryLayer(%l_groupList, %l_layerInterface);
         if (($jexc != 0)) {
             break;
         }
@@ -478,7 +478,7 @@ function GroupLayerManagerListener__m_log_0(%this_v) {
     %l_TOTAL_LABEL = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N75334 = "";
+    %jfirst_N76544 = "";
     %l_groupList = "";
     %l_stringBuffer = StringMaker__new_0();
     if (($jexc != 0)) {
@@ -498,12 +498,12 @@ function GroupLayerManagerListener__m_log_0(%this_v) {
         return 0;
     }
     %l_index = ji((%l_size - 1));
-    %jfirst_N75334 = 1;
+    %jfirst_N76544 = 1;
     while (1) {
-        if ((!(%jfirst_N75334 != 0))) {
+        if ((!(%jfirst_N76544 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N75334 = 0;
+        %jfirst_N76544 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }

@@ -44,7 +44,7 @@ function PreciseConstantVelocityMovement__new_2(%p_basicDecimal, %p_velocityProp
     return %this_v;
     return 0;
 }
-function PreciseConstantVelocityMovement__m_init_3__pOII(%this_v, %p_speedBasicDecimal, %p_angle, %p_otherAngle) {
+function PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(%this_v, %p_speedBasicDecimal, %p_angle, %p_otherAngle) {
     %l_speedBasicDecimal = "";
     %l_angle = "";
     %l_otherAngle = "";
@@ -54,7 +54,7 @@ function PreciseConstantVelocityMovement__m_init_3__pOII(%this_v, %p_speedBasicD
     return 0;
     return 0;
 }
-function PreciseConstantVelocityMovement__m_process_1__pO(%this_v, %p_layer) {
+function PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(%this_v, %p_layer) {
     %l_layer = "";
     %l_mathUtil = "";
     %l_velocityProperties = "";

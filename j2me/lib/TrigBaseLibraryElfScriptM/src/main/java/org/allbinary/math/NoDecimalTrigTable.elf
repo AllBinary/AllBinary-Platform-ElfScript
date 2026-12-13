@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.math
 // jclass NoDecimalTrigTable extends Object
@@ -806,719 +806,719 @@ function NoDecimalTrigTable__init_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 181, ((-174)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 181, (-174));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 182, ((-348)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 182, (-348));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 183, ((-523)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 183, (-523));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 184, ((-697)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 184, (-697));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 185, ((-871)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 185, (-871));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 186, ((-1045)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 186, (-1045));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 187, ((-1218)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 187, (-1218));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 188, ((-1391)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 188, (-1391));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 189, ((-1564)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 189, (-1564));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 190, ((-1736)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 190, (-1736));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 191, ((-1908)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 191, (-1908));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 192, ((-2079)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 192, (-2079));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 193, ((-2249)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 193, (-2249));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 194, ((-2419)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 194, (-2419));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 195, ((-2588)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 195, (-2588));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 196, ((-2756)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 196, (-2756));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 197, ((-2923)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 197, (-2923));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 198, ((-3090)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 198, (-3090));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 199, ((-3255)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 199, (-3255));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 200, ((-3420)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 200, (-3420));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 201, ((-3583)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 201, (-3583));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 202, ((-3746)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 202, (-3746));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 203, ((-3907)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 203, (-3907));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 204, ((-4067)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 204, (-4067));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 205, ((-4226)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 205, (-4226));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 206, ((-4383)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 206, (-4383));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 207, ((-4539)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 207, (-4539));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 208, ((-4694)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 208, (-4694));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 209, ((-4848)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 209, (-4848));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 210, ((-5000)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 210, (-5000));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 211, ((-5150)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 211, (-5150));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 212, ((-5299)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 212, (-5299));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 213, ((-5446)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 213, (-5446));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 214, ((-5591)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 214, (-5591));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 215, ((-5735)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 215, (-5735));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 216, ((-5877)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 216, (-5877));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 217, ((-6018)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 217, (-6018));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 218, ((-6156)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 218, (-6156));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 219, ((-6293)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 219, (-6293));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 220, ((-6427)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 220, (-6427));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 221, ((-6560)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 221, (-6560));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 222, ((-6691)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 222, (-6691));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 223, ((-6819)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 223, (-6819));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 224, ((-6946)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 224, (-6946));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 225, ((-7071)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 225, (-7071));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 226, ((-7193)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 226, (-7193));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 227, ((-7313)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 227, (-7313));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 228, ((-7431)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 228, (-7431));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 229, ((-7547)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 229, (-7547));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 230, ((-7660)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 230, (-7660));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 231, ((-7771)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 231, (-7771));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 232, ((-7880)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 232, (-7880));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 233, ((-7986)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 233, (-7986));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 234, ((-8090)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 234, (-8090));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 235, ((-8191)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 235, (-8191));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 236, ((-8290)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 236, (-8290));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 237, ((-8386)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 237, (-8386));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 238, ((-8480)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 238, (-8480));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 239, ((-8571)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 239, (-8571));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 240, ((-8660)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 240, (-8660));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 241, ((-8746)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 241, (-8746));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 242, ((-8829)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 242, (-8829));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 243, ((-8910)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 243, (-8910));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 244, ((-8987)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 244, (-8987));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 245, ((-9063)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 245, (-9063));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 246, ((-9135)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 246, (-9135));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 247, ((-9205)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 247, (-9205));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 248, ((-9271)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 248, (-9271));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 249, ((-9335)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 249, (-9335));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 250, ((-9396)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 250, (-9396));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 251, ((-9455)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 251, (-9455));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 252, ((-9510)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 252, (-9510));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 253, ((-9563)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 253, (-9563));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 254, ((-9612)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 254, (-9612));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 255, ((-9659)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 255, (-9659));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 256, ((-9702)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 256, (-9702));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 257, ((-9743)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 257, (-9743));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 258, ((-9781)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 258, (-9781));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 259, ((-9816)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 259, (-9816));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 260, ((-9848)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 260, (-9848));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 261, ((-9876)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 261, (-9876));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 262, ((-9902)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 262, (-9902));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 263, ((-9925)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 263, (-9925));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 264, ((-9945)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 264, (-9945));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 265, ((-9961)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 265, (-9961));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 266, ((-9975)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 266, (-9975));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 267, ((-9986)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 267, (-9986));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 268, ((-9993)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 268, (-9993));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 269, ((-9998)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 269, (-9998));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 270, ((-10000)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 270, (-10000));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 271, ((-9998)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 271, (-9998));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 272, ((-9993)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 272, (-9993));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 273, ((-9986)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 273, (-9986));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 274, ((-9975)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 274, (-9975));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 275, ((-9961)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 275, (-9961));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 276, ((-9945)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 276, (-9945));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 277, ((-9925)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 277, (-9925));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 278, ((-9902)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 278, (-9902));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 279, ((-9876)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 279, (-9876));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 280, ((-9848)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 280, (-9848));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 281, ((-9816)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 281, (-9816));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 282, ((-9781)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 282, (-9781));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 283, ((-9743)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 283, (-9743));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 284, ((-9702)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 284, (-9702));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 285, ((-9659)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 285, (-9659));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 286, ((-9612)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 286, (-9612));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 287, ((-9563)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 287, (-9563));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 288, ((-9510)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 288, (-9510));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 289, ((-9455)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 289, (-9455));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 290, ((-9396)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 290, (-9396));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 291, ((-9335)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 291, (-9335));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 292, ((-9271)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 292, (-9271));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 293, ((-9205)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 293, (-9205));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 294, ((-9135)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 294, (-9135));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 295, ((-9063)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 295, (-9063));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 296, ((-8987)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 296, (-8987));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 297, ((-8910)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 297, (-8910));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 298, ((-8829)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 298, (-8829));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 299, ((-8746)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 299, (-8746));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 300, ((-8660)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 300, (-8660));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 301, ((-8571)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 301, (-8571));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 302, ((-8480)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 302, (-8480));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 303, ((-8386)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 303, (-8386));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 304, ((-8290)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 304, (-8290));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 305, ((-8191)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 305, (-8191));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 306, ((-8090)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 306, (-8090));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 307, ((-7986)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 307, (-7986));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 308, ((-7880)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 308, (-7880));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 309, ((-7771)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 309, (-7771));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 310, ((-7660)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 310, (-7660));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 311, ((-7547)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 311, (-7547));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 312, ((-7431)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 312, (-7431));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 313, ((-7313)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 313, (-7313));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 314, ((-7193)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 314, (-7193));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 315, ((-7071)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 315, (-7071));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 316, ((-6946)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 316, (-6946));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 317, ((-6819)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 317, (-6819));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 318, ((-6691)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 318, (-6691));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 319, ((-6560)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 319, (-6560));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 320, ((-6427)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 320, (-6427));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 321, ((-6293)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 321, (-6293));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 322, ((-6156)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 322, (-6156));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 323, ((-6018)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 323, (-6018));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 324, ((-5877)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 324, (-5877));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 325, ((-5735)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 325, (-5735));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 326, ((-5591)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 326, (-5591));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 327, ((-5446)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 327, (-5446));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 328, ((-5299)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 328, (-5299));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 329, ((-5150)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 329, (-5150));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 330, ((-5000)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 330, (-5000));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 331, ((-4848)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 331, (-4848));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 332, ((-4694)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 332, (-4694));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 333, ((-4539)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 333, (-4539));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 334, ((-4383)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 334, (-4383));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 335, ((-4226)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 335, (-4226));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 336, ((-4067)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 336, (-4067));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 337, ((-3907)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 337, (-3907));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 338, ((-3746)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 338, (-3746));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 339, ((-3583)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 339, (-3583));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 340, ((-3420)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 340, (-3420));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 341, ((-3255)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 341, (-3255));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 342, ((-3090)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 342, (-3090));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 343, ((-2923)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 343, (-2923));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 344, ((-2756)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 344, (-2756));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 345, ((-2588)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 345, (-2588));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 346, ((-2419)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 346, (-2419));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 347, ((-2249)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 347, (-2249));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 348, ((-2079)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 348, (-2079));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 349, ((-1908)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 349, (-1908));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 350, ((-1736)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 350, (-1736));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 351, ((-1564)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 351, (-1564));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 352, ((-1391)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 352, (-1391));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 353, ((-1218)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 353, (-1218));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 354, ((-1045)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 354, (-1045));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 355, ((-871)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 355, (-871));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 356, ((-697)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 356, (-697));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 357, ((-523)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 357, (-523));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 358, ((-348)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 358, (-348));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 359, ((-174)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(%this_v), 359, (-174));
     if (($jexc != 0)) {
         return 0;
     }
@@ -1886,719 +1886,719 @@ function NoDecimalTrigTable__init_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 91, ((-174)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 91, (-174));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 92, ((-348)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 92, (-348));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 93, ((-523)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 93, (-523));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 94, ((-697)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 94, (-697));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 95, ((-871)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 95, (-871));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 96, ((-1045)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 96, (-1045));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 97, ((-1218)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 97, (-1218));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 98, ((-1391)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 98, (-1391));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 99, ((-1564)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 99, (-1564));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 100, ((-1736)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 100, (-1736));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 101, ((-1908)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 101, (-1908));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 102, ((-2079)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 102, (-2079));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 103, ((-2249)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 103, (-2249));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 104, ((-2419)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 104, (-2419));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 105, ((-2588)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 105, (-2588));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 106, ((-2756)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 106, (-2756));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 107, ((-2923)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 107, (-2923));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 108, ((-3090)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 108, (-3090));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 109, ((-3255)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 109, (-3255));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 110, ((-3420)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 110, (-3420));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 111, ((-3583)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 111, (-3583));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 112, ((-3746)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 112, (-3746));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 113, ((-3907)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 113, (-3907));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 114, ((-4067)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 114, (-4067));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 115, ((-4226)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 115, (-4226));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 116, ((-4383)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 116, (-4383));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 117, ((-4539)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 117, (-4539));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 118, ((-4694)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 118, (-4694));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 119, ((-4848)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 119, (-4848));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 120, ((-4999)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 120, (-4999));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 121, ((-5150)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 121, (-5150));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 122, ((-5299)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 122, (-5299));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 123, ((-5446)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 123, (-5446));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 124, ((-5591)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 124, (-5591));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 125, ((-5735)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 125, (-5735));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 126, ((-5877)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 126, (-5877));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 127, ((-6018)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 127, (-6018));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 128, ((-6156)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 128, (-6156));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 129, ((-6293)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 129, (-6293));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 130, ((-6427)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 130, (-6427));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 131, ((-6560)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 131, (-6560));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 132, ((-6691)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 132, (-6691));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 133, ((-6819)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 133, (-6819));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 134, ((-6946)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 134, (-6946));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 135, ((-7071)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 135, (-7071));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 136, ((-7193)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 136, (-7193));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 137, ((-7313)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 137, (-7313));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 138, ((-7431)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 138, (-7431));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 139, ((-7547)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 139, (-7547));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 140, ((-7660)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 140, (-7660));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 141, ((-7771)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 141, (-7771));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 142, ((-7880)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 142, (-7880));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 143, ((-7986)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 143, (-7986));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 144, ((-8090)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 144, (-8090));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 145, ((-8191)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 145, (-8191));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 146, ((-8290)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 146, (-8290));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 147, ((-8386)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 147, (-8386));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 148, ((-8480)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 148, (-8480));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 149, ((-8571)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 149, (-8571));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 150, ((-8660)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 150, (-8660));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 151, ((-8746)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 151, (-8746));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 152, ((-8829)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 152, (-8829));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 153, ((-8910)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 153, (-8910));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 154, ((-8987)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 154, (-8987));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 155, ((-9063)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 155, (-9063));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 156, ((-9135)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 156, (-9135));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 157, ((-9205)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 157, (-9205));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 158, ((-9271)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 158, (-9271));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 159, ((-9335)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 159, (-9335));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 160, ((-9396)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 160, (-9396));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 161, ((-9455)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 161, (-9455));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 162, ((-9510)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 162, (-9510));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 163, ((-9563)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 163, (-9563));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 164, ((-9612)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 164, (-9612));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 165, ((-9659)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 165, (-9659));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 166, ((-9702)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 166, (-9702));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 167, ((-9743)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 167, (-9743));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 168, ((-9781)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 168, (-9781));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 169, ((-9816)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 169, (-9816));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 170, ((-9848)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 170, (-9848));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 171, ((-9876)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 171, (-9876));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 172, ((-9902)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 172, (-9902));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 173, ((-9925)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 173, (-9925));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 174, ((-9945)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 174, (-9945));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 175, ((-9961)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 175, (-9961));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 176, ((-9975)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 176, (-9975));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 177, ((-9986)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 177, (-9986));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 178, ((-9993)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 178, (-9993));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 179, ((-9998)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 179, (-9998));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 180, ((-10000)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 180, (-10000));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 181, ((-9998)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 181, (-9998));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 182, ((-9993)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 182, (-9993));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 183, ((-9986)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 183, (-9986));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 184, ((-9975)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 184, (-9975));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 185, ((-9961)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 185, (-9961));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 186, ((-9945)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 186, (-9945));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 187, ((-9925)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 187, (-9925));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 188, ((-9902)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 188, (-9902));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 189, ((-9876)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 189, (-9876));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 190, ((-9848)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 190, (-9848));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 191, ((-9816)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 191, (-9816));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 192, ((-9781)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 192, (-9781));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 193, ((-9743)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 193, (-9743));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 194, ((-9702)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 194, (-9702));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 195, ((-9659)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 195, (-9659));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 196, ((-9612)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 196, (-9612));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 197, ((-9563)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 197, (-9563));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 198, ((-9510)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 198, (-9510));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 199, ((-9455)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 199, (-9455));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 200, ((-9396)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 200, (-9396));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 201, ((-9335)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 201, (-9335));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 202, ((-9271)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 202, (-9271));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 203, ((-9205)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 203, (-9205));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 204, ((-9135)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 204, (-9135));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 205, ((-9063)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 205, (-9063));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 206, ((-8987)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 206, (-8987));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 207, ((-8910)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 207, (-8910));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 208, ((-8829)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 208, (-8829));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 209, ((-8746)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 209, (-8746));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 210, ((-8660)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 210, (-8660));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 211, ((-8571)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 211, (-8571));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 212, ((-8480)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 212, (-8480));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 213, ((-8386)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 213, (-8386));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 214, ((-8290)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 214, (-8290));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 215, ((-8191)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 215, (-8191));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 216, ((-8090)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 216, (-8090));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 217, ((-7986)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 217, (-7986));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 218, ((-7880)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 218, (-7880));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 219, ((-7771)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 219, (-7771));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 220, ((-7660)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 220, (-7660));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 221, ((-7547)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 221, (-7547));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 222, ((-7431)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 222, (-7431));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 223, ((-7313)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 223, (-7313));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 224, ((-7193)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 224, (-7193));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 225, ((-7071)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 225, (-7071));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 226, ((-6946)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 226, (-6946));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 227, ((-6819)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 227, (-6819));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 228, ((-6691)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 228, (-6691));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 229, ((-6560)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 229, (-6560));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 230, ((-6427)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 230, (-6427));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 231, ((-6293)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 231, (-6293));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 232, ((-6156)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 232, (-6156));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 233, ((-6018)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 233, (-6018));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 234, ((-5877)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 234, (-5877));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 235, ((-5735)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 235, (-5735));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 236, ((-5591)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 236, (-5591));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 237, ((-5446)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 237, (-5446));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 238, ((-5299)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 238, (-5299));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 239, ((-5150)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 239, (-5150));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 240, ((-5000)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 240, (-5000));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 241, ((-4848)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 241, (-4848));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 242, ((-4694)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 242, (-4694));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 243, ((-4539)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 243, (-4539));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 244, ((-4383)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 244, (-4383));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 245, ((-4226)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 245, (-4226));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 246, ((-4067)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 246, (-4067));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 247, ((-3907)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 247, (-3907));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 248, ((-3746)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 248, (-3746));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 249, ((-3583)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 249, (-3583));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 250, ((-3420)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 250, (-3420));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 251, ((-3255)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 251, (-3255));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 252, ((-3090)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 252, (-3090));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 253, ((-2923)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 253, (-2923));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 254, ((-2756)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 254, (-2756));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 255, ((-2588)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 255, (-2588));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 256, ((-2419)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 256, (-2419));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 257, ((-2249)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 257, (-2249));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 258, ((-2079)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 258, (-2079));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 259, ((-1908)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 259, (-1908));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 260, ((-1736)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 260, (-1736));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 261, ((-1564)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 261, (-1564));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 262, ((-1391)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 262, (-1391));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 263, ((-1218)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 263, (-1218));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 264, ((-1045)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 264, (-1045));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 265, ((-871)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 265, (-871));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 266, ((-697)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 266, (-697));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 267, ((-523)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 267, (-523));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 268, ((-348)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 268, (-348));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 269, ((-174)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(%this_v), 269, (-174));
     if (($jexc != 0)) {
         return 0;
     }
@@ -3326,359 +3326,359 @@ function NoDecimalTrigTable__init_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 91, ((-572899)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 91, (-572899));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 92, ((-286362)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 92, (-286362));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 93, ((-190811)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 93, (-190811));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 94, ((-143006)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 94, (-143006));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 95, ((-114300)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 95, (-114300));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 96, ((-95143)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 96, (-95143));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 97, ((-81443)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 97, (-81443));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 98, ((-71153)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 98, (-71153));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 99, ((-63137)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 99, (-63137));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 100, ((-56712)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 100, (-56712));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 101, ((-51445)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 101, (-51445));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 102, ((-47046)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 102, (-47046));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 103, ((-43314)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 103, (-43314));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 104, ((-40107)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 104, (-40107));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 105, ((-37320)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 105, (-37320));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 106, ((-34874)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 106, (-34874));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 107, ((-32708)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 107, (-32708));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 108, ((-30776)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 108, (-30776));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 109, ((-29042)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 109, (-29042));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 110, ((-27474)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 110, (-27474));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 111, ((-26050)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 111, (-26050));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 112, ((-24750)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 112, (-24750));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 113, ((-23558)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 113, (-23558));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 114, ((-22460)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 114, (-22460));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 115, ((-21445)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 115, (-21445));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 116, ((-20503)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 116, (-20503));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 117, ((-19626)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 117, (-19626));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 118, ((-18807)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 118, (-18807));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 119, ((-18040)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 119, (-18040));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 120, ((-17320)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 120, (-17320));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 121, ((-16642)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 121, (-16642));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 122, ((-16003)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 122, (-16003));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 123, ((-15398)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 123, (-15398));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 124, ((-14825)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 124, (-14825));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 125, ((-14281)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 125, (-14281));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 126, ((-13763)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 126, (-13763));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 127, ((-13270)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 127, (-13270));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 128, ((-12799)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 128, (-12799));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 129, ((-12348)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 129, (-12348));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 130, ((-11917)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 130, (-11917));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 131, ((-11503)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 131, (-11503));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 132, ((-11106)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 132, (-11106));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 133, ((-10723)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 133, (-10723));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 134, ((-10355)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 134, (-10355));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 135, ((-10000)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 135, (-10000));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 136, ((-9656)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 136, (-9656));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 137, ((-9325)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 137, (-9325));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 138, ((-9004)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 138, (-9004));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 139, ((-8692)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 139, (-8692));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 140, ((-8390)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 140, (-8390));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 141, ((-8097)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 141, (-8097));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 142, ((-7812)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 142, (-7812));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 143, ((-7535)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 143, (-7535));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 144, ((-7265)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 144, (-7265));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 145, ((-7002)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 145, (-7002));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 146, ((-6745)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 146, (-6745));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 147, ((-6494)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 147, (-6494));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 148, ((-6248)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 148, (-6248));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 149, ((-6008)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 149, (-6008));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 150, ((-5773)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 150, (-5773));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 151, ((-5543)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 151, (-5543));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 152, ((-5317)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 152, (-5317));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 153, ((-5095)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 153, (-5095));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 154, ((-4877)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 154, (-4877));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 155, ((-4663)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 155, (-4663));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 156, ((-4452)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 156, (-4452));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 157, ((-4244)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 157, (-4244));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 158, ((-4040)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 158, (-4040));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 159, ((-3838)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 159, (-3838));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 160, ((-3639)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 160, (-3639));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 161, ((-3443)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 161, (-3443));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 162, ((-3249)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 162, (-3249));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 163, ((-3057)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 163, (-3057));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 164, ((-2867)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 164, (-2867));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 165, ((-2679)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 165, (-2679));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 166, ((-2493)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 166, (-2493));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 167, ((-2308)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 167, (-2308));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 168, ((-2125)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 168, (-2125));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 169, ((-1943)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 169, (-1943));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 170, ((-1763)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 170, (-1763));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 171, ((-1583)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 171, (-1583));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 172, ((-1405)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 172, (-1405));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 173, ((-1227)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 173, (-1227));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 174, ((-1051)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 174, (-1051));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 175, ((-874)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 175, (-874));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 176, ((-699)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 176, (-699));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 177, ((-524)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 177, (-524));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 178, ((-349)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 178, (-349));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 179, ((-174)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 179, (-174));
     if (($jexc != 0)) {
         return 0;
     }
@@ -4046,363 +4046,363 @@ function NoDecimalTrigTable__init_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 271, ((-572899)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 271, (-572899));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 272, ((-286362)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 272, (-286362));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 273, ((-190811)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 273, (-190811));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 274, ((-143006)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 274, (-143006));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 275, ((-114300)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 275, (-114300));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 276, ((-95143)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 276, (-95143));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 277, ((-81443)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 277, (-81443));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 278, ((-71153)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 278, (-71153));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 279, ((-63137)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 279, (-63137));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 280, ((-56712)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 280, (-56712));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 281, ((-51445)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 281, (-51445));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 282, ((-47046)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 282, (-47046));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 283, ((-43314)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 283, (-43314));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 284, ((-40107)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 284, (-40107));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 285, ((-37320)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 285, (-37320));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 286, ((-34874)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 286, (-34874));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 287, ((-32708)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 287, (-32708));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 288, ((-30776)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 288, (-30776));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 289, ((-29042)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 289, (-29042));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 290, ((-27474)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 290, (-27474));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 291, ((-26050)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 291, (-26050));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 292, ((-24750)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 292, (-24750));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 293, ((-23558)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 293, (-23558));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 294, ((-22460)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 294, (-22460));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 295, ((-21445)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 295, (-21445));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 296, ((-20503)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 296, (-20503));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 297, ((-19626)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 297, (-19626));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 298, ((-18807)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 298, (-18807));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 299, ((-18040)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 299, (-18040));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 300, ((-17320)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 300, (-17320));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 301, ((-16642)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 301, (-16642));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 302, ((-16003)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 302, (-16003));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 303, ((-15398)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 303, (-15398));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 304, ((-14825)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 304, (-14825));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 305, ((-14281)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 305, (-14281));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 306, ((-13763)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 306, (-13763));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 307, ((-13270)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 307, (-13270));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 308, ((-12799)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 308, (-12799));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 309, ((-12348)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 309, (-12348));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 310, ((-11917)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 310, (-11917));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 311, ((-11503)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 311, (-11503));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 312, ((-11106)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 312, (-11106));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 313, ((-10723)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 313, (-10723));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 314, ((-10355)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 314, (-10355));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 315, ((-10000)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 315, (-10000));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 316, ((-9656)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 316, (-9656));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 317, ((-9325)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 317, (-9325));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 318, ((-9004)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 318, (-9004));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 319, ((-8692)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 319, (-8692));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 320, ((-8390)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 320, (-8390));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 321, ((-8097)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 321, (-8097));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 322, ((-7812)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 322, (-7812));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 323, ((-7535)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 323, (-7535));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 324, ((-7265)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 324, (-7265));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 325, ((-7002)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 325, (-7002));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 326, ((-6745)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 326, (-6745));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 327, ((-6494)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 327, (-6494));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 328, ((-6248)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 328, (-6248));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 329, ((-6008)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 329, (-6008));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 330, ((-5773)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 330, (-5773));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 331, ((-5543)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 331, (-5543));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 332, ((-5317)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 332, (-5317));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 333, ((-5095)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 333, (-5095));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 334, ((-4877)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 334, (-4877));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 335, ((-4663)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 335, (-4663));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 336, ((-4452)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 336, (-4452));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 337, ((-4244)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 337, (-4244));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 338, ((-4040)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 338, (-4040));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 339, ((-3838)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 339, (-3838));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 340, ((-3639)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 340, (-3639));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 341, ((-3443)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 341, (-3443));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 342, ((-3249)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 342, (-3249));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 343, ((-3057)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 343, (-3057));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 344, ((-2867)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 344, (-2867));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 345, ((-2679)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 345, (-2679));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 346, ((-2493)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 346, (-2493));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 347, ((-2308)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 347, (-2308));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 348, ((-2125)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 348, (-2125));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 349, ((-1943)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 349, (-1943));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 350, ((-1763)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 350, (-1763));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 351, ((-1583)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 351, (-1583));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 352, ((-1405)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 352, (-1405));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 353, ((-1227)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 353, (-1227));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 354, ((-1051)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 354, (-1051));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 355, ((-874)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 355, (-874));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 356, ((-699)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 356, (-699));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 357, ((-524)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 357, (-524));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 358, ((-349)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 358, (-349));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 359, ((-174)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 359, (-174));
     if (($jexc != 0)) {
         return 0;
     }
-    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 0, ((-174)));
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(%this_v), 0, (-174));
     if (($jexc != 0)) {
         return 0;
     }

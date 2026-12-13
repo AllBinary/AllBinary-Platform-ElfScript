@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.math
 // jclass LayerDistanceUtil extends Object
@@ -72,7 +72,7 @@ function LayerDistanceUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function LayerDistanceUtil__m_getDistance_2__pOO(%this_v, %p_layerInterface, %p_layerInterface2) {
+function LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer(%this_v, %p_layerInterface, %p_layerInterface2) {
     %l_layerInterface = "";
     %l_layerInterface2 = "";
     %l_dx = "";
@@ -91,7 +91,7 @@ function LayerDistanceUtil__m_getDistance_2__pOO(%this_v, %p_layerInterface, %p_
     return 0;
     return 0;
 }
-function LayerDistanceUtil__m_getDistance3D_2__pOO(%this_v, %p_layerInterface, %p_layerInterface2) {
+function LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer(%this_v, %p_layerInterface, %p_layerInterface2) {
     %l_layerInterface = "";
     %l_layerInterface2 = "";
     %l_dx = "";
@@ -115,7 +115,7 @@ function LayerDistanceUtil__m_getDistance3D_2__pOO(%this_v, %p_layerInterface, %
     return 0;
     return 0;
 }
-function LayerDistanceUtil__m_getDistanceAt_2__pOO(%this_v, %p_layerInterface, %p_point) {
+function LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint(%this_v, %p_layerInterface, %p_point) {
     %l_layerInterface = "";
     %l_point = "";
     %l_dx = "";

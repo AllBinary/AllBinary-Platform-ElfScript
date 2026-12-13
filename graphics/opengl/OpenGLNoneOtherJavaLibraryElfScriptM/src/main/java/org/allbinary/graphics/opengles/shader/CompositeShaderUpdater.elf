@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.opengles.shader
 // jclass CompositeShaderUpdater extends ShaderUpdater
@@ -81,7 +81,7 @@ function CompositeShaderUpdater__new_4(%p_uniformBlockArray, %p_uniformArray, %p
     return %this_v;
     return 0;
 }
-function CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(%this_v, %p_gl, %p_eglConfig, %p_programHandle) {
+function CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int(%this_v, %p_gl, %p_eglConfig, %p_programHandle) {
     %l_gl = "";
     %l_eglConfig = "";
     %l_programHandle = "";
@@ -91,7 +91,7 @@ function CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(%this_v, %p_gl, %p_e
     return 0;
     return 0;
 }
-function CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO(%this_v, %p_gl) {
+function CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10(%this_v, %p_gl) {
     %l_gl = "";
     %l_gl = %p_gl;
     return 0;

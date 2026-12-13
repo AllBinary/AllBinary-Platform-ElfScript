@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.image
 // jclass ImageArrayRotationAnimationInfo extends Object
@@ -65,7 +65,7 @@ function ImageArrayRotationAnimationInfo__new_5(%p_imageArray, %p_angleIncrement
     return %this_v;
     return 0;
 }
-function ImageArrayRotationAnimationInfo__m_setImageArray_1__pA(%this_v, %p_imageArray) {
+function ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA(%this_v, %p_imageArray) {
     %l_imageArray = "";
     %l_imageArray = %p_imageArray;
     ImageArrayRotationAnimationInfo__uset_imageArray(%this_v, %l_imageArray);

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input.motion.action
 // jclass GameKeyCompleteMotionGestureInputEventFactory extends Object
@@ -76,10 +76,10 @@ function GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0() {
     return 0;
     return 0;
 }
-function GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(%this_v, %p_gameKeyCompleteMotionGestureInputEvent) {
+function GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent(%this_v, %p_gameKeyCompleteMotionGestureInputEvent) {
     %l_gameKeyCompleteMotionGestureInputEvent = "";
     %l_gameKeyCompleteMotionGestureInputEvent = %p_gameKeyCompleteMotionGestureInputEvent;
-    jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(%this_v), %l_gameKeyCompleteMotionGestureInputEvent);
+    jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(%this_v), %l_gameKeyCompleteMotionGestureInputEvent);
     if (($jexc != 0)) {
         return 0;
     }

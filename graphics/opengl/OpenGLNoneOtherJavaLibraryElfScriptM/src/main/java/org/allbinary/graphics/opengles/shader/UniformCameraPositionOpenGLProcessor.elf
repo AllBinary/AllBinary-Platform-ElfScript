@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.opengles.shader
 // jclass UniformCameraPositionOpenGLProcessor extends OpenGLObject3dProcessor
@@ -53,7 +53,7 @@ function UniformCameraPositionOpenGLProcessor__new_2(%p_shaderComposite, %p_hand
     return %this_v;
     return 0;
 }
-function UniformCameraPositionOpenGLProcessor__m_process_2__pOO(%this_v, %p_gl, %p_anyType) {
+function UniformCameraPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any(%this_v, %p_gl, %p_anyType) {
     %l_gl = "";
     %l_anyType = "";
     %l_gl = %p_gl;

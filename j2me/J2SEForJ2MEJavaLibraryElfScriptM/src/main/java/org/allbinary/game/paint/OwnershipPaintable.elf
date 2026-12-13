@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.paint
 // jclass OwnershipPaintable extends Paintable implements UpdateMyFontInterface
@@ -84,7 +84,7 @@ function OwnershipPaintable__new_0() {
     return %this_v;
     return 0;
 }
-function OwnershipPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_graphics = %p_graphics;
@@ -107,7 +107,7 @@ function OwnershipPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
     return 0;
     return 0;
 }
-function OwnershipPaintable__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
+function OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_basicColor = %p_basicColor;
     OwnershipPaintable__uset_basicColor(%this_v, %l_basicColor);
@@ -123,12 +123,12 @@ function OwnershipPaintable__m_getBasicColorP_0(%this_v) {
     return 0;
     return 0;
 }
-function OwnershipPaintable__m_paint_1__pO(%this_v, %p_graphics) {
+function OwnershipPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_halfWidth = "";
     %l_height = "";
     %l_graphics = %p_graphics;
-    jm_process_1__hO(OwnershipPaintable__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }

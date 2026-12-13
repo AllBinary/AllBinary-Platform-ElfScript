@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.form
 // jclass CommandCurrentSelectionFormFactory extends Object
@@ -72,7 +72,7 @@ function CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO(%p_title
         if (($jexc != 0)) {
             return 0;
         }
-        jm_init_2__hOO(%l_scrollSelectionForm, %l_rectangle, %l_formType);
+        jm_init_2__hOO__xRectangle_FormType(%l_scrollSelectionForm, %l_rectangle, %l_formType);
         if (($jexc != 0)) {
             return 0;
         }

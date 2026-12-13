@@ -21,7 +21,7 @@ function AnalogLocationInput__clinit() {
     }
     $AnalogLocationInput__sinit = 1;
     Object__clinit();
-    $AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = AnalogLocationInput__new_1(((-1)));
+    $AnalogLocationInput__sv_NULL_ANALOG_LOCATION_INPUT = AnalogLocationInput__new_1((-1));
     return 0;
     return 0;
 }

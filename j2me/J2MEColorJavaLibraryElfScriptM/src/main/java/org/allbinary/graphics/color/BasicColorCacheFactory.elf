@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.color
 // jclass BasicColorCacheFactory extends Object
@@ -73,21 +73,21 @@ function BasicColorCacheFactory__new_0() {
     return %this_v;
     return 0;
 }
-function BasicColorCacheFactory__m_add_1__pO(%this_v, %p_basicDefaultColor) {
+function BasicColorCacheFactory__m_add_1__pO__xBasicColor(%this_v, %p_basicDefaultColor) {
     %l_basicDefaultColor = "";
     %l_basicDefaultColor = %p_basicDefaultColor;
-    jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(%this_v), Integer__new_1(jm_intValue_0(%l_basicDefaultColor)), %l_basicDefaultColor);
+    jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(%this_v), Integer__new_1(jm_intValue_0(%l_basicDefaultColor)), %l_basicDefaultColor);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function BasicColorCacheFactory__m_getAndOrCreate_1__pO(%this_v, %p_integer) {
+function BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger(%this_v, %p_integer) {
     %l_integer = "";
     %l_basicColor = "";
     %l_integer = %p_integer;
-    %l_basicColor = jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(%this_v), %l_integer);
+    %l_basicColor = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(%this_v), %l_integer);
     if (($jexc != 0)) {
         return 0;
     }
@@ -96,7 +96,7 @@ function BasicColorCacheFactory__m_getAndOrCreate_1__pO(%this_v, %p_integer) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(%this_v), %l_integer, %l_basicColor);
+        jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(%this_v), %l_integer, %l_basicColor);
         if (($jexc != 0)) {
             return 0;
         }

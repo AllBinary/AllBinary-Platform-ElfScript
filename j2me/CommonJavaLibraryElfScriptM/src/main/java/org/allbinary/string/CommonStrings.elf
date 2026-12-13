@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.string
 // jclass CommonStrings extends Object
@@ -40,7 +40,7 @@ function CommonStrings__clinit() {
     return 0;
 }
 function CommonStrings__initFields(%this_v) {
-    %jtmp_1 = "";
+    %jtmp_N67242 = "";
     CommonStrings__uset_EMPTY(%this_v, jr_str(jr_lit("jls_e17d8a419d2c1e18")));
     if (($jexc != 0)) {
         return 0;
@@ -113,12 +113,12 @@ function CommonStrings__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = jr_newArray(4);
-    jr_aset(%jtmp_1, 0, CommonStrings__uget_DOWN(%this_v));
-    jr_aset(%jtmp_1, 1, CommonStrings__uget_LEFT(%this_v));
-    jr_aset(%jtmp_1, 2, CommonStrings__uget_RIGHT(%this_v));
-    jr_aset(%jtmp_1, 3, CommonStrings__uget_UP(%this_v));
-    CommonStrings__uset_DIRECTION_NAME(%this_v, %jtmp_1);
+    %jtmp_N67242 = jr_newArray(4);
+    jr_aset(%jtmp_N67242, 0, CommonStrings__uget_DOWN(%this_v));
+    jr_aset(%jtmp_N67242, 1, CommonStrings__uget_LEFT(%this_v));
+    jr_aset(%jtmp_N67242, 2, CommonStrings__uget_RIGHT(%this_v));
+    jr_aset(%jtmp_N67242, 3, CommonStrings__uget_UP(%this_v));
+    CommonStrings__uset_DIRECTION_NAME(%this_v, %jtmp_N67242);
     if (($jexc != 0)) {
         return 0;
     }

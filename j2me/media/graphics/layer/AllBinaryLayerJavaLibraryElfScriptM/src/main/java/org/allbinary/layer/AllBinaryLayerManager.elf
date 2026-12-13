@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2011 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.layer
 // jclass AllBinaryLayerManager extends LayerManager
@@ -71,7 +71,7 @@ function AllBinaryLayerManager__m_getLayerProcessorArray_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryLayerManager__m_setLayerProcessorArray_1__pA(%this_v, %p_layerProcessorArray) {
+function AllBinaryLayerManager__m_setLayerProcessorArray_1__pA__xLayerProcessorA(%this_v, %p_layerProcessorArray) {
     %l_layerProcessorArray = "";
     %l_layerProcessorArray = %p_layerProcessorArray;
     AllBinaryLayerManager__uset_basicLayerProcessorArray(%this_v, %l_layerProcessorArray);
@@ -81,16 +81,16 @@ function AllBinaryLayerManager__m_setLayerProcessorArray_1__pA(%this_v, %p_layer
 function AllBinaryLayerManager__m_log_0(%this_v) {
     %l_size = "";
     %l_index = "";
-    %jfirst_N70008 = "";
+    %jfirst_N70023 = "";
     %l_layerProcessorInterface = "";
     %l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(%this_v));
     %l_index = 0;
-    %jfirst_N70008 = 1;
+    %jfirst_N70023 = 1;
     while (1) {
-        if ((!(%jfirst_N70008 != 0))) {
+        if ((!(%jfirst_N70023 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70008 = 0;
+        %jfirst_N70023 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -105,15 +105,15 @@ function AllBinaryLayerManager__m_log_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryLayerManager__m_append_1__pO(%this_v, %p_layerInterface) {
+function AllBinaryLayerManager__m_append_1__pO__xAllBinaryLayer(%this_v, %p_layerInterface) {
     %l_layerInterface = "";
     %l_layerInterface = %p_layerInterface;
-    if (((!(jm_contains_1__hO(%this_v, %l_layerInterface) != 0)) != 0)) {
-        jm_appendProcessors_1__hO(%this_v, %l_layerInterface);
+    if (((!(jm_contains_1__hO__xAllBinaryLayer(%this_v, %l_layerInterface) != 0)) != 0)) {
+        jm_appendProcessors_1__hO__xAllBinaryLayer(%this_v, %l_layerInterface);
         if (($jexc != 0)) {
             return 0;
         }
-        LayerManager__m_append_1__hO(%this_v, %l_layerInterface);
+        LayerManager__m_append_1__hO__xAllBinaryLayer(%this_v, %l_layerInterface);
         if (($jexc != 0)) {
             return 0;
         }
@@ -121,17 +121,17 @@ function AllBinaryLayerManager__m_append_1__pO(%this_v, %p_layerInterface) {
     return 0;
     return 0;
 }
-function AllBinaryLayerManager__m_appendAt_2__pOI(%this_v, %p_layerInterface, %p_index) {
+function AllBinaryLayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(%this_v, %p_layerInterface, %p_index) {
     %l_layerInterface = "";
     %l_index = "";
     %l_layerInterface = %p_layerInterface;
     %l_index = %p_index;
-    if (((!(jm_contains_1__hO(%this_v, %l_layerInterface) != 0)) != 0)) {
-        jm_appendProcessors_1__hO(%this_v, %l_layerInterface);
+    if (((!(jm_contains_1__hO__xAllBinaryLayer(%this_v, %l_layerInterface) != 0)) != 0)) {
+        jm_appendProcessors_1__hO__xAllBinaryLayer(%this_v, %l_layerInterface);
         if (($jexc != 0)) {
             return 0;
         }
-        LayerManager__m_appendAt_2__hOI(%this_v, %l_layerInterface, %l_index);
+        LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int(%this_v, %l_layerInterface, %l_index);
         if (($jexc != 0)) {
             return 0;
         }
@@ -139,13 +139,13 @@ function AllBinaryLayerManager__m_appendAt_2__pOI(%this_v, %p_layerInterface, %p
     return 0;
     return 0;
 }
-function AllBinaryLayerManager__m_appendProcessors_1__pO(%this_v, %p_layerInterface) {
+function AllBinaryLayerManager__m_appendProcessors_1__pO__xAllBinaryLayer(%this_v, %p_layerInterface) {
     %l_layerInterface = "";
     %l_layerProcessorInterface = "";
     %l_index = "";
-    %jfirst_N70619 = "";
+    %jfirst_N70634 = "";
     %l_layerInterface = %p_layerInterface;
-    jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_createLayerManagerEvent(%this_v), %l_layerInterface);
+    jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_createLayerManagerEvent(%this_v), %l_layerInterface);
     if (($jexc != 0)) {
         return 0;
     }
@@ -155,9 +155,9 @@ function AllBinaryLayerManager__m_appendProcessors_1__pO(%this_v, %p_layerInterf
     }
     %l_layerProcessorInterface = 0;
     %l_index = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(%this_v));
-    %jfirst_N70619 = 1;
+    %jfirst_N70634 = 1;
     while (1) {
-        %jfirst_N70619 = 0;
+        %jfirst_N70634 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -166,8 +166,8 @@ function AllBinaryLayerManager__m_appendProcessors_1__pO(%this_v, %p_layerInterf
         if (($jexc != 0)) {
             break;
         }
-        if ((jm_isProcessorLayer_1__hO(%l_layerProcessorInterface, %l_layerInterface) != 0)) {
-            jm_append_1__hO(jm_getLayerManager_0(%l_layerProcessorInterface), %l_layerInterface);
+        if ((jm_isProcessorLayer_1__hO__xAllBinaryLayer(%l_layerProcessorInterface, %l_layerInterface) != 0)) {
+            jm_append_1__hO__xAllBinaryLayer(jm_getLayerManager_0(%l_layerProcessorInterface), %l_layerInterface);
             if (($jexc != 0)) {
                 break;
             }
@@ -179,13 +179,13 @@ function AllBinaryLayerManager__m_appendProcessors_1__pO(%this_v, %p_layerInterf
     return 0;
     return 0;
 }
-function AllBinaryLayerManager__m_remove_1__pO(%this_v, %p_layerInterface) {
+function AllBinaryLayerManager__m_remove_1__pO__xAllBinaryLayer(%this_v, %p_layerInterface) {
     %l_layerInterface = "";
     %l_layerProcessorInterface = "";
     %l_index = "";
-    %jfirst_N70987 = "";
+    %jfirst_N71002 = "";
     %l_layerInterface = %p_layerInterface;
-    jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_deleteLayerManagerEvent(%this_v), %l_layerInterface);
+    jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_deleteLayerManagerEvent(%this_v), %l_layerInterface);
     if (($jexc != 0)) {
         return 0;
     }
@@ -195,9 +195,9 @@ function AllBinaryLayerManager__m_remove_1__pO(%this_v, %p_layerInterface) {
     }
     %l_layerProcessorInterface = 0;
     %l_index = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(%this_v));
-    %jfirst_N70987 = 1;
+    %jfirst_N71002 = 1;
     while (1) {
-        %jfirst_N70987 = 0;
+        %jfirst_N71002 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -206,7 +206,7 @@ function AllBinaryLayerManager__m_remove_1__pO(%this_v, %p_layerInterface) {
         if (($jexc != 0)) {
             break;
         }
-        jm_remove_1__hO(jm_getLayerManager_0(%l_layerProcessorInterface), %l_layerInterface);
+        jm_remove_1__hO__xAllBinaryLayer(jm_getLayerManager_0(%l_layerProcessorInterface), %l_layerInterface);
         if (($jexc != 0)) {
             break;
         }
@@ -214,7 +214,7 @@ function AllBinaryLayerManager__m_remove_1__pO(%this_v, %p_layerInterface) {
     if (($jexc != 0)) {
         return 0;
     }
-    LayerManager__m_remove_1__hO(%this_v, %l_layerInterface);
+    LayerManager__m_remove_1__hO__xAllBinaryLayer(%this_v, %l_layerInterface);
     if (($jexc != 0)) {
         return 0;
     }
@@ -225,16 +225,16 @@ function AllBinaryLayerManager__m_process_0(%this_v) {
     %l_layerProcessorInterface = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N71317 = "";
+    %jfirst_N71332 = "";
     %l_layerProcessorInterface = 0;
     %l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(%this_v));
     %l_index = 0;
-    %jfirst_N71317 = 1;
+    %jfirst_N71332 = 1;
     while (1) {
-        if ((!(%jfirst_N71317 != 0))) {
+        if ((!(%jfirst_N71332 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71317 = 0;
+        %jfirst_N71332 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -257,16 +257,16 @@ function AllBinaryLayerManager__m_cleanup_0(%this_v) {
     %l_layerProcessorInterface = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N71574 = "";
+    %jfirst_N71589 = "";
     %l_layerProcessorInterface = 0;
     %l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(%this_v));
     %l_index = 0;
-    %jfirst_N71574 = 1;
+    %jfirst_N71589 = 1;
     while (1) {
-        if ((!(%jfirst_N71574 != 0))) {
+        if ((!(%jfirst_N71589 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71574 = 0;
+        %jfirst_N71589 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

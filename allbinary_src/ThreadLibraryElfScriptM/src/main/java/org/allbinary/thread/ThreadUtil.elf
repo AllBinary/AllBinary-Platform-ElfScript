@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.thread
 // jclass ThreadUtil extends Object
@@ -76,7 +76,7 @@ function ThreadUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function ThreadUtil__m_isRunning_1__pO(%this_v, %p_thread) {
+function ThreadUtil__m_isRunning_1__pO__xThread(%this_v, %p_thread) {
     %l_thread = "";
     %l_thread = %p_thread;
     if (((((%l_thread != 0) != 0) && (jm_isAlive_0(%l_thread) != 0)) != 0)) {
@@ -87,10 +87,10 @@ function ThreadUtil__m_isRunning_1__pO(%this_v, %p_thread) {
     return 0;
     return 0;
 }
-function ThreadUtil__m_join_1__pO(%this_v, %p_thread) {
+function ThreadUtil__m_join_1__pO__xThread(%this_v, %p_thread) {
     %l_thread = "";
     %l_thread = %p_thread;
-    if ((jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), %l_thread) != 0)) {
+    if ((jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), %l_thread) != 0)) {
         jm_putF_3__hSOS(ThreadUtil__uget_logUtil(%this_v), jr_str(jr_lit("jls_2c3e22031e8f6cc5")), %this_v, ThreadUtil__uget_JOIN(%this_v));
         if (($jexc != 0)) {
             return 0;

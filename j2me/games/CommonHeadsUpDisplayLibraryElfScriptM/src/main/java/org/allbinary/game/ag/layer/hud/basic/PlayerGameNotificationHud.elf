@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.layer.hud.basic
 // jclass PlayerGameNotificationHud extends GameNotificationHud implements UpdateMyFontInterface
@@ -127,7 +127,7 @@ function PlayerGameNotificationHud__new_4(%p_location, %p_direction, %p_bufferZo
     return %this_v;
     return 0;
 }
-function PlayerGameNotificationHud__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_e = "";
@@ -135,7 +135,7 @@ function PlayerGameNotificationHud__m_updateMeasurement_1__pO(%this_v, %p_graphi
     %l_commonStrings = "";
     %l_graphics = %p_graphics;
     while (1) {
-        GameNotificationHud__m_updateMeasurement_1__hO(%this_v, %l_graphics);
+        GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(%this_v, %l_graphics);
         if (($jexc != 0)) {
             break;
         }
@@ -157,7 +157,7 @@ function PlayerGameNotificationHud__m_updateMeasurement_1__pO(%this_v, %p_graphi
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_logUtil = LogUtil__s_getInstance_0();
@@ -200,7 +200,7 @@ function PlayerGameNotificationHud__m_getPoint_2__pII(%this_v, %p_x, %p_y) {
     return 0;
     return 0;
 }
-function PlayerGameNotificationHud__m_add_4__pSOOO(%this_v, %p_string, %p_seconds, %p_basicColor, %p_permanent) {
+function PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(%this_v, %p_string, %p_seconds, %p_basicColor, %p_permanent) {
     %l_string = "";
     %l_seconds = "";
     %l_basicColor = "";
@@ -217,7 +217,7 @@ function PlayerGameNotificationHud__m_add_4__pSOOO(%this_v, %p_string, %p_second
                 return 0;
             }
         }
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_permanentGameNotification(%this_v), %l_string, %l_seconds, %l_basicColor);
+        jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_permanentGameNotification(%this_v), %l_string, %l_seconds, %l_basicColor);
         if (($jexc != 0)) {
             return 0;
         }
@@ -226,7 +226,7 @@ function PlayerGameNotificationHud__m_add_4__pSOOO(%this_v, %p_string, %p_second
             return 0;
         }
     } else {
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_gameNotification(%this_v), %l_string, %l_seconds, %l_basicColor);
+        jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_gameNotification(%this_v), %l_string, %l_seconds, %l_basicColor);
         if (($jexc != 0)) {
             return 0;
         }
@@ -242,7 +242,7 @@ function PlayerGameNotificationHud__m_processTick_0(%this_v) {
             return 0;
         }
         if ((jm_isShowingAtLocation_1__hI(%l_gameAdState, jm_getLocation_0(%this_v)) != 0)) {
-            PlayerGameNotificationHud__uset_offsetY(%this_v, ((-54)));
+            PlayerGameNotificationHud__uset_offsetY(%this_v, (-54));
         } else {
             PlayerGameNotificationHud__uset_offsetY(%this_v, 0);
         }
@@ -299,7 +299,7 @@ function PlayerGameNotificationHud__m_setAndRemoveProcess_0(%this_v) {
         %l_iTime = 500;
     }
     jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(%this_v), %l_iTime);
-    jm_setBasicColorP_1__hO(%this_v, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(%this_v)), 0));
+    jm_setBasicColorP_1__hO__xBasicColor(%this_v, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(%this_v)), 0));
     if (($jexc != 0)) {
         return 0;
     }
@@ -347,7 +347,7 @@ function PlayerGameNotificationHud__m_setNextUnremoveableProcess_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(%this_v, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(%this_v))), %l_index));
+    jm_setBasicColorP_1__hO__xBasicColor(%this_v, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(%this_v))), %l_index));
     if (($jexc != 0)) {
         return 0;
     }
@@ -370,14 +370,14 @@ function PlayerGameNotificationHud__m_clear_0(%this_v) {
     return 0;
     return 0;
 }
-function PlayerGameNotificationHud__m_paint_1__pO(%this_v, %p_graphics) {
+function PlayerGameNotificationHud__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
-    jm_process_1__hO(PlayerGameNotificationHud__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    GameNotificationHud__m_paintString_2__hOS(%this_v, %l_graphics, PlayerGameNotificationHud__uget_string(%this_v));
+    GameNotificationHud__m_paintString_2__hOS__xGraphics_String(%this_v, %l_graphics, PlayerGameNotificationHud__uget_string(%this_v));
     if (($jexc != 0)) {
         return 0;
     }

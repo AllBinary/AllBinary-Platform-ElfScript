@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.layer.hud.basic.time
 // jclass HudTimer extends Object
@@ -27,8 +27,8 @@ function HudTimer__clinit() {
     return 0;
 }
 function HudTimer__initFields(%this_v) {
-    %jtmp_1 = "";
-    HudTimer__uset_startTime(%this_v, ((-1)));
+    %jtmp_N66369 = "";
+    HudTimer__uset_startTime(%this_v, (-1));
     if (($jexc != 0)) {
         return 0;
     }
@@ -40,11 +40,11 @@ function HudTimer__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = jr_newArray(3);
-    jr_aset(%jtmp_1, 0, 76);
-    jr_aset(%jtmp_1, 1, 79);
-    jr_aset(%jtmp_1, 2, 76);
-    HudTimer__uset_MAX(%this_v, %jtmp_1);
+    %jtmp_N66369 = jr_newArray(3);
+    jr_aset(%jtmp_N66369, 0, 76);
+    jr_aset(%jtmp_N66369, 1, 79);
+    jr_aset(%jtmp_N66369, 2, 76);
+    HudTimer__uset_MAX(%this_v, %jtmp_N66369);
     if (($jexc != 0)) {
         return 0;
     }

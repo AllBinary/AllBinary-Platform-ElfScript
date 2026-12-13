@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.button
 // jclass TouchButtonsMappingPaintable extends Paintable
@@ -82,7 +82,7 @@ function TouchButtonsMappingPaintable__m_init_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();
@@ -107,9 +107,9 @@ function TouchButtonsMappingPaintable__m_createPaintableTable_0(%this_v) {
     %l_cellPositionFactory = "";
     %l_commonButtons = "";
     %l_index = "";
-    %jfirst_N70377 = "";
+    %jfirst_N70404 = "";
     %l_rowIndex = "";
-    %jfirst_N70385 = "";
+    %jfirst_N70412 = "";
     %l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(%this_v));
     if (($jexc != 0)) {
         return 0;
@@ -131,22 +131,22 @@ function TouchButtonsMappingPaintable__m_createPaintableTable_0(%this_v) {
         return 0;
     }
     %l_index = ji((%l_totalColumns - 1));
-    %jfirst_N70377 = 1;
+    %jfirst_N70404 = 1;
     while (1) {
-        if ((!(%jfirst_N70377 != 0))) {
+        if ((!(%jfirst_N70404 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N70377 = 0;
+        %jfirst_N70404 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
         %l_rowIndex = ji((%l_totalRows - 1));
-        %jfirst_N70385 = 1;
+        %jfirst_N70412 = 1;
         while (1) {
-            if ((!(%jfirst_N70385 != 0))) {
+            if ((!(%jfirst_N70412 != 0))) {
                 %l_rowIndex = ji((%l_rowIndex - 1));
             }
-            %jfirst_N70385 = 0;
+            %jfirst_N70412 = 0;
             if ((!((%l_rowIndex >= 0) != 0))) {
                 break;
             }
@@ -166,14 +166,14 @@ function TouchButtonsMappingPaintable__m_createPaintableTable_0(%this_v) {
     return 0;
     return 0;
 }
-function TouchButtonsMappingPaintable__m_paint_1__pO(%this_v, %p_graphics) {
+function TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_totalColumns = "";
     %l_totalRows = "";
     %l_index = "";
-    %jfirst_N70882 = "";
+    %jfirst_N70909 = "";
     %l_rowIndex = "";
-    %jfirst_N70890 = "";
+    %jfirst_N70917 = "";
     %l_graphics = %p_graphics;
     %l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(%this_v));
     if (($jexc != 0)) {
@@ -184,26 +184,26 @@ function TouchButtonsMappingPaintable__m_paint_1__pO(%this_v, %p_graphics) {
         return 0;
     }
     %l_index = ji((%l_totalColumns - 1));
-    %jfirst_N70882 = 1;
+    %jfirst_N70909 = 1;
     while (1) {
-        if ((!(%jfirst_N70882 != 0))) {
+        if ((!(%jfirst_N70909 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N70882 = 0;
+        %jfirst_N70909 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
         %l_rowIndex = ji((%l_totalRows - 1));
-        %jfirst_N70890 = 1;
+        %jfirst_N70917 = 1;
         while (1) {
-            if ((!(%jfirst_N70890 != 0))) {
+            if ((!(%jfirst_N70917 != 0))) {
                 %l_rowIndex = ji((%l_rowIndex - 1));
             }
-            %jfirst_N70890 = 0;
+            %jfirst_N70917 = 0;
             if ((!((%l_rowIndex >= 0) != 0))) {
                 break;
             }
-            jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(%this_v), %l_index), %l_rowIndex), %l_graphics);
+            jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(%this_v), %l_index), %l_rowIndex), %l_graphics);
             if (($jexc != 0)) {
                 break;
             }

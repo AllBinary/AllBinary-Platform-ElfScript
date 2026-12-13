@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.vector
 // jclass MineVectorData extends Object
@@ -29,107 +29,107 @@ function MineVectorData__sset_points(%v) {
     return 0;
 }
 function MineVectorData__clinit() {
-    %jtmp_1 = "";
-    %jtmp_2 = "";
-    %jtmp_3 = "";
-    %jtmp_4 = "";
-    %jtmp_5 = "";
-    %jtmp_6 = "";
-    %jtmp_7 = "";
-    %jtmp_8 = "";
-    %jtmp_9 = "";
-    %jtmp_10 = "";
-    %jtmp_11 = "";
-    %jtmp_12 = "";
-    %jtmp_13 = "";
-    %jtmp_14 = "";
-    %jtmp_15 = "";
-    %jtmp_16 = "";
-    %jtmp_17 = "";
-    %jtmp_18 = "";
-    %jtmp_19 = "";
-    %jtmp_20 = "";
+    %jtmp_N65649 = "";
+    %jtmp_N65664 = "";
+    %jtmp_N65679 = "";
+    %jtmp_N65694 = "";
+    %jtmp_N65709 = "";
+    %jtmp_N65724 = "";
+    %jtmp_N65739 = "";
+    %jtmp_N65754 = "";
+    %jtmp_N65769 = "";
+    %jtmp_N65784 = "";
+    %jtmp_N65799 = "";
+    %jtmp_N65814 = "";
+    %jtmp_N65829 = "";
+    %jtmp_N65844 = "";
+    %jtmp_N65859 = "";
+    %jtmp_N65874 = "";
+    %jtmp_N65889 = "";
+    %jtmp_N65904 = "";
+    %jtmp_N65644 = "";
+    %jtmp_N65639 = "";
     if (($MineVectorData__sinit != 0)) {
         return 0;
     }
     $MineVectorData__sinit = 1;
     Object__clinit();
-    %jtmp_1 = jr_newArray(2);
-    jr_aset(%jtmp_1, 0, 10);
-    jr_aset(%jtmp_1, 1, 5);
-    %jtmp_2 = jr_newArray(2);
-    jr_aset(%jtmp_2, 0, 2);
-    jr_aset(%jtmp_2, 1, 6);
-    %jtmp_3 = jr_newArray(2);
-    jr_aset(%jtmp_3, 0, 1000);
-    jr_aset(%jtmp_3, 1, 1000);
-    %jtmp_4 = jr_newArray(2);
-    jr_aset(%jtmp_4, 0, 2);
-    jr_aset(%jtmp_4, 1, 2);
-    %jtmp_5 = jr_newArray(2);
-    jr_aset(%jtmp_5, 0, 10);
-    jr_aset(%jtmp_5, 1, 9);
-    %jtmp_6 = jr_newArray(2);
-    jr_aset(%jtmp_6, 0, 1000);
-    jr_aset(%jtmp_6, 1, 1000);
-    %jtmp_7 = jr_newArray(2);
-    jr_aset(%jtmp_7, 0, 10);
-    jr_aset(%jtmp_7, 1, 2);
-    %jtmp_8 = jr_newArray(2);
-    jr_aset(%jtmp_8, 0, 2);
-    jr_aset(%jtmp_8, 1, 9);
-    %jtmp_9 = jr_newArray(2);
-    jr_aset(%jtmp_9, 0, 1000);
-    jr_aset(%jtmp_9, 1, 1000);
-    %jtmp_10 = jr_newArray(2);
-    jr_aset(%jtmp_10, 0, 2);
-    jr_aset(%jtmp_10, 1, 5);
-    %jtmp_11 = jr_newArray(2);
-    jr_aset(%jtmp_11, 0, 10);
-    jr_aset(%jtmp_11, 1, 6);
-    %jtmp_12 = jr_newArray(2);
-    jr_aset(%jtmp_12, 0, 1000);
-    jr_aset(%jtmp_12, 1, 1000);
-    %jtmp_13 = jr_newArray(2);
-    jr_aset(%jtmp_13, 0, 7);
-    jr_aset(%jtmp_13, 1, 9);
-    %jtmp_14 = jr_newArray(2);
-    jr_aset(%jtmp_14, 0, 5);
-    jr_aset(%jtmp_14, 1, 2);
-    %jtmp_15 = jr_newArray(2);
-    jr_aset(%jtmp_15, 0, 1000);
-    jr_aset(%jtmp_15, 1, 1000);
-    %jtmp_16 = jr_newArray(2);
-    jr_aset(%jtmp_16, 0, 7);
-    jr_aset(%jtmp_16, 1, 2);
-    %jtmp_17 = jr_newArray(2);
-    jr_aset(%jtmp_17, 0, 5);
-    jr_aset(%jtmp_17, 1, 9);
-    %jtmp_18 = jr_newArray(2);
-    jr_aset(%jtmp_18, 0, 1000);
-    jr_aset(%jtmp_18, 1, 1000);
-    %jtmp_19 = jr_newArray(18);
-    jr_aset(%jtmp_19, 0, %jtmp_1);
-    jr_aset(%jtmp_19, 1, %jtmp_2);
-    jr_aset(%jtmp_19, 2, %jtmp_3);
-    jr_aset(%jtmp_19, 3, %jtmp_4);
-    jr_aset(%jtmp_19, 4, %jtmp_5);
-    jr_aset(%jtmp_19, 5, %jtmp_6);
-    jr_aset(%jtmp_19, 6, %jtmp_7);
-    jr_aset(%jtmp_19, 7, %jtmp_8);
-    jr_aset(%jtmp_19, 8, %jtmp_9);
-    jr_aset(%jtmp_19, 9, %jtmp_10);
-    jr_aset(%jtmp_19, 10, %jtmp_11);
-    jr_aset(%jtmp_19, 11, %jtmp_12);
-    jr_aset(%jtmp_19, 12, %jtmp_13);
-    jr_aset(%jtmp_19, 13, %jtmp_14);
-    jr_aset(%jtmp_19, 14, %jtmp_15);
-    jr_aset(%jtmp_19, 15, %jtmp_16);
-    jr_aset(%jtmp_19, 16, %jtmp_17);
-    jr_aset(%jtmp_19, 17, %jtmp_18);
-    %jtmp_20 = jr_newArray(1);
-    jr_aset(%jtmp_20, 0, %jtmp_19);
-    $MineVectorData__sv_points = %jtmp_20;
+    %jtmp_N65649 = jr_newArray(2);
+    jr_aset(%jtmp_N65649, 0, 10);
+    jr_aset(%jtmp_N65649, 1, 5);
+    %jtmp_N65664 = jr_newArray(2);
+    jr_aset(%jtmp_N65664, 0, 2);
+    jr_aset(%jtmp_N65664, 1, 6);
+    %jtmp_N65679 = jr_newArray(2);
+    jr_aset(%jtmp_N65679, 0, 1000);
+    jr_aset(%jtmp_N65679, 1, 1000);
+    %jtmp_N65694 = jr_newArray(2);
+    jr_aset(%jtmp_N65694, 0, 2);
+    jr_aset(%jtmp_N65694, 1, 2);
+    %jtmp_N65709 = jr_newArray(2);
+    jr_aset(%jtmp_N65709, 0, 10);
+    jr_aset(%jtmp_N65709, 1, 9);
+    %jtmp_N65724 = jr_newArray(2);
+    jr_aset(%jtmp_N65724, 0, 1000);
+    jr_aset(%jtmp_N65724, 1, 1000);
+    %jtmp_N65739 = jr_newArray(2);
+    jr_aset(%jtmp_N65739, 0, 10);
+    jr_aset(%jtmp_N65739, 1, 2);
+    %jtmp_N65754 = jr_newArray(2);
+    jr_aset(%jtmp_N65754, 0, 2);
+    jr_aset(%jtmp_N65754, 1, 9);
+    %jtmp_N65769 = jr_newArray(2);
+    jr_aset(%jtmp_N65769, 0, 1000);
+    jr_aset(%jtmp_N65769, 1, 1000);
+    %jtmp_N65784 = jr_newArray(2);
+    jr_aset(%jtmp_N65784, 0, 2);
+    jr_aset(%jtmp_N65784, 1, 5);
+    %jtmp_N65799 = jr_newArray(2);
+    jr_aset(%jtmp_N65799, 0, 10);
+    jr_aset(%jtmp_N65799, 1, 6);
+    %jtmp_N65814 = jr_newArray(2);
+    jr_aset(%jtmp_N65814, 0, 1000);
+    jr_aset(%jtmp_N65814, 1, 1000);
+    %jtmp_N65829 = jr_newArray(2);
+    jr_aset(%jtmp_N65829, 0, 7);
+    jr_aset(%jtmp_N65829, 1, 9);
+    %jtmp_N65844 = jr_newArray(2);
+    jr_aset(%jtmp_N65844, 0, 5);
+    jr_aset(%jtmp_N65844, 1, 2);
+    %jtmp_N65859 = jr_newArray(2);
+    jr_aset(%jtmp_N65859, 0, 1000);
+    jr_aset(%jtmp_N65859, 1, 1000);
+    %jtmp_N65874 = jr_newArray(2);
+    jr_aset(%jtmp_N65874, 0, 7);
+    jr_aset(%jtmp_N65874, 1, 2);
+    %jtmp_N65889 = jr_newArray(2);
+    jr_aset(%jtmp_N65889, 0, 5);
+    jr_aset(%jtmp_N65889, 1, 9);
+    %jtmp_N65904 = jr_newArray(2);
+    jr_aset(%jtmp_N65904, 0, 1000);
+    jr_aset(%jtmp_N65904, 1, 1000);
+    %jtmp_N65644 = jr_newArray(18);
+    jr_aset(%jtmp_N65644, 0, %jtmp_N65649);
+    jr_aset(%jtmp_N65644, 1, %jtmp_N65664);
+    jr_aset(%jtmp_N65644, 2, %jtmp_N65679);
+    jr_aset(%jtmp_N65644, 3, %jtmp_N65694);
+    jr_aset(%jtmp_N65644, 4, %jtmp_N65709);
+    jr_aset(%jtmp_N65644, 5, %jtmp_N65724);
+    jr_aset(%jtmp_N65644, 6, %jtmp_N65739);
+    jr_aset(%jtmp_N65644, 7, %jtmp_N65754);
+    jr_aset(%jtmp_N65644, 8, %jtmp_N65769);
+    jr_aset(%jtmp_N65644, 9, %jtmp_N65784);
+    jr_aset(%jtmp_N65644, 10, %jtmp_N65799);
+    jr_aset(%jtmp_N65644, 11, %jtmp_N65814);
+    jr_aset(%jtmp_N65644, 12, %jtmp_N65829);
+    jr_aset(%jtmp_N65644, 13, %jtmp_N65844);
+    jr_aset(%jtmp_N65644, 14, %jtmp_N65859);
+    jr_aset(%jtmp_N65644, 15, %jtmp_N65874);
+    jr_aset(%jtmp_N65644, 16, %jtmp_N65889);
+    jr_aset(%jtmp_N65644, 17, %jtmp_N65904);
+    %jtmp_N65639 = jr_newArray(1);
+    jr_aset(%jtmp_N65639, 0, %jtmp_N65644);
+    $MineVectorData__sv_points = %jtmp_N65639;
     return 0;
     return 0;
 }

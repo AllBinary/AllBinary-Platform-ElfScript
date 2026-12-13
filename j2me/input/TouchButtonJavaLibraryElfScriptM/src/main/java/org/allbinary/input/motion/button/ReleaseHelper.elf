@@ -10,8 +10,8 @@
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
 // *
 // * Created By: Travis Berthelot
-// * 
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.button
 // jclass ReleaseHelper extends Object
@@ -53,7 +53,7 @@ function ReleaseHelper__new_1(%p_touchButtonRecognizer) {
     return %this_v;
     return 0;
 }
-function ReleaseHelper__m_release_2__pOI(%this_v, %p_touchButtonInput, %p_deviceId) {
+function ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int(%this_v, %p_touchButtonInput, %p_deviceId) {
     %l_touchButtonInput = "";
     %l_deviceId = "";
     %l_nextTouchButtonInput = "";
@@ -82,11 +82,11 @@ function ReleaseHelper__m_release_2__pOI(%this_v, %p_touchButtonInput, %p_device
         if (($jexc != 0)) {
             break;
         }
-        jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(%this_v)), %l_gameKeyEvent);
+        jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(%this_v)), %l_gameKeyEvent);
         if (($jexc != 0)) {
             break;
         }
-        jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(%this_v)), %l_deviceId), %l_gameKeyEvent);
+        jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(%this_v)), %l_deviceId), %l_gameKeyEvent);
         if (($jexc != 0)) {
             break;
         }

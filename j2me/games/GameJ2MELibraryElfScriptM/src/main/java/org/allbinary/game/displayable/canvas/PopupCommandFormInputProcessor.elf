@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass PopupCommandFormInputProcessor extends CommandFormInputProcessor
@@ -66,10 +66,10 @@ function PopupCommandFormInputProcessor__m_processInput_1__pI(%this_v, %p_key) {
     return 0;
     return 0;
 }
-function PopupCommandFormInputProcessor__m_processMotionInput_1__pO(%this_v, %p_motionGestureEvent) {
+function PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(%this_v, %p_motionGestureEvent) {
     %l_motionGestureEvent = "";
     %l_motionGestureEvent = %p_motionGestureEvent;
-    CommandFormInputProcessor__m_processMotionInput_1__hO(%this_v, %l_motionGestureEvent);
+    CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(%this_v, %l_motionGestureEvent);
     if (($jexc != 0)) {
         return 0;
     }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.layer.pickup
 // jclass FallingPickupLayer extends PickupLayer implements TickableInterface
@@ -64,7 +64,7 @@ function FallingPickupLayer__new_1(%p_remoteInfo) {
     return %this_v;
     return 0;
 }
-function FallingPickupLayer__m_processTick_1__pO(%this_v, %p_allBinaryLayerManager) {
+function FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     jm_setPosition_3__hUUU(%this_v, FallingPickupLayer__uget_x(%this_v), ji((FallingPickupLayer__uget_y(%this_v) + 1)), FallingPickupLayer__uget_z(%this_v));

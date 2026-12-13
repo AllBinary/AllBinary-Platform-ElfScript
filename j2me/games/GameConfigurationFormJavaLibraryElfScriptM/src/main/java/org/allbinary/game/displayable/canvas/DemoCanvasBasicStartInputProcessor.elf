@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass DemoCanvasBasicStartInputProcessor extends BasicMenuInputProcessor
@@ -34,7 +34,7 @@ function DemoCanvasBasicStartInputProcessor__init_2(%this_v, %p_gameKeyEventList
     %l_gameCanvas = "";
     %l_gameKeyEventList = %p_gameKeyEventList;
     %l_gameCanvas = %p_gameCanvas;
-    BasicMenuInputProcessor__init_3(%this_v, %l_gameKeyEventList, ((-1)), %l_gameCanvas);
+    BasicMenuInputProcessor__init_3(%this_v, %l_gameKeyEventList, (-1), %l_gameCanvas);
     if (($jexc != 0)) {
         return 0;
     }
@@ -58,7 +58,7 @@ function DemoCanvasBasicStartInputProcessor__m_processInputList_0(%this_v) {
     %l_size = "";
     %l_gameKeyEvent = "";
     %l_index = "";
-    %jfirst_N76742 = "";
+    %jfirst_N76820 = "";
     %l_list = jm_getGameKeyEventList_0(%this_v);
     if (($jexc != 0)) {
         return 0;
@@ -69,12 +69,12 @@ function DemoCanvasBasicStartInputProcessor__m_processInputList_0(%this_v) {
     }
     %l_gameKeyEvent = 0;
     %l_index = 0;
-    %jfirst_N76742 = 1;
+    %jfirst_N76820 = 1;
     while (1) {
-        if ((!(%jfirst_N76742 != 0))) {
+        if ((!(%jfirst_N76820 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N76742 = 0;
+        %jfirst_N76820 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -82,7 +82,7 @@ function DemoCanvasBasicStartInputProcessor__m_processInputList_0(%this_v) {
         if (($jexc != 0)) {
             break;
         }
-        jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a4f2ceaccb466e7b"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_gameKeyEvent))), %this_v, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()));
+        jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a4f2ceaccb466e7b"))), jm_toString_1__hO__xGameKeyEvent(StringUtil__s_getInstance_0(), %l_gameKeyEvent))), %this_v, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()));
         if (($jexc != 0)) {
             break;
         }

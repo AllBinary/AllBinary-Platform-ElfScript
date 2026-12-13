@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.midlet
 // jclass AllBinaryMidlet extends MIDlet implements CommandListener
@@ -107,7 +107,7 @@ function AllBinaryMidlet__new_0() {
     return %this_v;
     return 0;
 }
-function AllBinaryMidlet__m_setDisplay_1__pO(%this_v, %p_newDisplay) {
+function AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(%this_v, %p_newDisplay) {
     %l_newDisplay = "";
     %l_title = "";
     %l_display = "";
@@ -121,7 +121,7 @@ function AllBinaryMidlet__m_setDisplay_1__pO(%this_v, %p_newDisplay) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(%this_v)), %l_title), AllBinaryMidlet__uget__DISPLAY_(%this_v)), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_newDisplay))), %this_v, AllBinaryMidlet__uget_SET_DISPLAY(%this_v));
+        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(%this_v)), %l_title), AllBinaryMidlet__uget__DISPLAY_(%this_v)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), %l_newDisplay))), %this_v, AllBinaryMidlet__uget_SET_DISPLAY(%this_v));
         if (($jexc != 0)) {
             return 0;
         }
@@ -130,7 +130,7 @@ function AllBinaryMidlet__m_setDisplay_1__pO(%this_v, %p_newDisplay) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setCurrent_1__hO(%l_display, %l_newDisplay);
+    jm_setCurrent_1__hO__xDisplayable(%l_display, %l_newDisplay);
     if (($jexc != 0)) {
         return 0;
     }
@@ -204,7 +204,7 @@ function AllBinaryMidlet__m_destroyApp_1__pZ(%this_v, %p_unconditional) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(AllBinaryMidlet__uget_logUtil(%this_v), jgetf_EXCEPTION(AllBinaryMidlet__uget_commonStrings(%this_v)), %this_v, %l_METHOD_NAME, %l_e);
@@ -218,10 +218,10 @@ function AllBinaryMidlet__m_destroyApp_1__pZ(%this_v, %p_unconditional) {
     return 0;
     return 0;
 }
-function AllBinaryMidlet__m_setStartStateHashtable_1__pO(%this_v, %p_hashtable) {
+function AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(%this_v, %p_hashtable) {
     %l_hashtable = "";
     %l_hashtable = %p_hashtable;
-    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), %l_hashtable))), %this_v, jr_str(jr_lit("jls_f66077772872247b")));
+    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), %l_hashtable))), %this_v, jr_str(jr_lit("jls_f66077772872247b")));
     if (($jexc != 0)) {
         return 0;
     }
@@ -247,7 +247,7 @@ function AllBinaryMidlet__m_getCurrentStateHashtable_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinaryMidlet__m_commandAction_2__pOO(%this_v, %p_command, %p_displayable) {
+function AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(%this_v, %p_command, %p_displayable) {
     %l_command = "";
     %l_displayable = "";
     %l_command = %p_command;

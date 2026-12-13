@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary
 // jclass TsUtil extends Object
@@ -81,14 +81,14 @@ function TsUtil__m_intBitsToFloat_1__pI(%this_v, %p_bits) {
     return 0;
     return 0;
 }
-function TsUtil__m_hashCode_1__pO(%this_v, %p_anyType) {
+function TsUtil__m_hashCode_1__pO__xAny(%this_v, %p_anyType) {
     %l_anyType = "";
     %l_anyType = %p_anyType;
     return jm_hashCode_0(%l_anyType);
     return 0;
     return 0;
 }
-function TsUtil__m_waitFor_2__pOL(%this_v, %p_any, %p_timeoutMillis) {
+function TsUtil__m_waitFor_2__pOL__xAny_long(%this_v, %p_any, %p_timeoutMillis) {
     %l_any = "";
     %l_timeoutMillis = "";
     %l_anyType = "";

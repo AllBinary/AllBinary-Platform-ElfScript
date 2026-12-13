@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.draw
 // jclass KeyValueDrawCharArray extends Object implements UpdateMyFontInterface
@@ -64,7 +64,7 @@ function KeyValueDrawCharArray__new_2(%p_label, %p_x) {
     return %this_v;
     return 0;
 }
-function KeyValueDrawCharArray__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_labelWidth = "";
     %l_graphics = %p_graphics;
@@ -80,12 +80,12 @@ function KeyValueDrawCharArray__m_updateMeasurement_1__pO(%this_v, %p_graphics) 
     return 0;
     return 0;
 }
-function KeyValueDrawCharArray__m_paint_2__pOI(%this_v, %p_graphics, %p_y) {
+function KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int(%this_v, %p_graphics, %p_y) {
     %l_graphics = "";
     %l_y = "";
     %l_graphics = %p_graphics;
     %l_y = %p_y;
-    jm_process_1__hO(KeyValueDrawCharArray__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(KeyValueDrawCharArray__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -100,7 +100,7 @@ function KeyValueDrawCharArray__m_paint_2__pOI(%this_v, %p_graphics, %p_y) {
     return 0;
     return 0;
 }
-function KeyValueDrawCharArray__m_update_2__pAI(%this_v, %p_value, %p_len) {
+function KeyValueDrawCharArray__m_update_2__pAI__xcharA_int(%this_v, %p_value, %p_len) {
     %l_value = "";
     %l_len = "";
     %l_value = %p_value;

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.resources
 // jclass KeyValueFactory extends Object
@@ -75,10 +75,10 @@ function KeyValueFactory__s_getInstance_0() {
 function KeyValueFactory__m_get_1__pS(%this_v, %p_key) {
     %l_key = "";
     %l_key = %p_key;
-    if (((!(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(%this_v), %l_key) != 0)) != 0)) {
+    if (((!(jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(%this_v), %l_key) != 0)) != 0)) {
         return %l_key;
     }
-    return jm_get_1__hO(KeyValueFactory__uget_MAP(%this_v), %l_key);
+    return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(%this_v), %l_key);
     return 0;
     return 0;
 }

@@ -39,7 +39,7 @@ function TerrainEventListener__new_0() {
     return %this_v;
     return 0;
 }
-function TerrainEventListener__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);
@@ -49,14 +49,14 @@ function TerrainEventListener__m_onEvent_1__pO(%this_v, %p_eventObject) {
     return 0;
     return 0;
 }
-function TerrainEventListener__m_onTerrainEvent_1__pO(%this_v, %p_terrainEvent) {
+function TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent(%this_v, %p_terrainEvent) {
     %l_terrainEvent = "";
     %l_terrainEvent = %p_terrainEvent;
     jm_clear_0(TerrainEventListener__uget_list(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(TerrainEventListener__uget_list(%this_v), %l_terrainEvent);
+    jm_add_1__hO__xTerrainEvent(TerrainEventListener__uget_list(%this_v), %l_terrainEvent);
     if (($jexc != 0)) {
         return 0;
     }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.android.input.motion
 // jclass AllAnalogControllerVisitor extends AnalogControllerVisitor
@@ -48,7 +48,7 @@ function AllAnalogControllerVisitor__new_0() {
     return %this_v;
     return 0;
 }
-function AllAnalogControllerVisitor__m_process_2__pOO(%this_v, %p_allbinaryLayerManager, %p_analogLocationInputProcessor) {
+function AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(%this_v, %p_allbinaryLayerManager, %p_analogLocationInputProcessor) {
     %l_allbinaryLayerManager = "";
     %l_analogLocationInputProcessor = "";
     %l_analogLocationInputList = "";
@@ -76,7 +76,7 @@ function AllAnalogControllerVisitor__m_process_2__pOO(%this_v, %p_allbinaryLayer
         if (($jexc != 0)) {
             break;
         }
-        jm_process_2__hOO(%l_analogLocationInputProcessor, %l_allbinaryLayerManager, %l_analogLocationInput);
+        jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(%l_analogLocationInputProcessor, %l_allbinaryLayerManager, %l_analogLocationInput);
         if (($jexc != 0)) {
             break;
         }

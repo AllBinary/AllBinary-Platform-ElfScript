@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.audio
 // jclass EarlySoundsFactory extends BaseSoundsFactory
@@ -64,22 +64,22 @@ function EarlySoundsFactory__new_0() {
 function EarlySoundsFactory__m_getSoundInterfaceArray_0(%this_v) {
     %l_soundInterfaceArray = "";
     %l_index = "";
-    %jtmp_1 = "";
-    %jtmp_2 = "";
+    %jtmp_N66527 = "";
+    %jtmp_N66577 = "";
     %l_soundInterfaceArray = jr_newArray(2);
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = 0;
-    %jtmp_1 = %l_index;
+    %jtmp_N66527 = %l_index;
     %l_index = ji(%l_index + 1);
-    jr_aset(%l_soundInterfaceArray, %jtmp_1, SelectSound__s_getInstance_0());
+    jr_aset(%l_soundInterfaceArray, %jtmp_N66527, SelectSound__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_2 = %l_index;
+    %jtmp_N66577 = %l_index;
     %l_index = ji(%l_index + 1);
-    jr_aset(%l_soundInterfaceArray, %jtmp_2, ErrorSound__s_getInstance_0());
+    jr_aset(%l_soundInterfaceArray, %jtmp_N66577, ErrorSound__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }

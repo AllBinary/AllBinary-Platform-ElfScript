@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input.event
 // jclass DownGameKeyEventHandler extends DownGameKeyEventHandlerBase
@@ -42,21 +42,21 @@ function DownGameKeyEventHandler__sset_instanceArray(%v) {
     return 0;
 }
 function DownGameKeyEventHandler__clinit() {
-    %jtmp_1 = "";
+    %jtmp_N66979 = "";
     if (($DownGameKeyEventHandler__sinit != 0)) {
         return 0;
     }
     $DownGameKeyEventHandler__sinit = 1;
     DownGameKeyEventHandlerBase__clinit();
     $DownGameKeyEventHandler__sv_instance = DownGameKeyEventHandler__new_0();
-    %jtmp_1 = jr_newArray(6);
-    jr_aset(%jtmp_1, 0, DownGameKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_1, 1, DownGameKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_1, 2, DownGameKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_1, 3, DownGameKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_1, 4, DownGameKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_1, 5, DownGameKeyEventHandlerBase__new_0());
-    $DownGameKeyEventHandler__sv_instanceArray = %jtmp_1;
+    %jtmp_N66979 = jr_newArray(6);
+    jr_aset(%jtmp_N66979, 0, DownGameKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66979, 1, DownGameKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66979, 2, DownGameKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66979, 3, DownGameKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66979, 4, DownGameKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66979, 5, DownGameKeyEventHandlerBase__new_0());
+    $DownGameKeyEventHandler__sv_instanceArray = %jtmp_N66979;
     return 0;
     return 0;
 }
@@ -141,12 +141,12 @@ function DownGameKeyEventHandler__m_removeAllListeners_0(%this_v) {
     return 0;
     return 0;
 }
-function DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(%this_v, %p_eventListenerInterface) {
+function DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_index = "";
     %jfirst_N67640 = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
-    DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(%this_v, %l_eventListenerInterface);
+    DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(%this_v, %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
@@ -160,7 +160,7 @@ function DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(%this_v, 
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
-        jm_removeListenerSingleThreaded_1__hO(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), %l_index), %l_eventListenerInterface);
+        jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), %l_index), %l_eventListenerInterface);
         if (($jexc != 0)) {
             break;
         }
@@ -171,12 +171,12 @@ function DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(%this_v, 
     return 0;
     return 0;
 }
-function DownGameKeyEventHandler__m_removeListener_1__pO(%this_v, %p_eventListenerInterface) {
+function DownGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_index = "";
     %jfirst_N67872 = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
-    DownGameKeyEventHandlerBase__m_removeListener_1__hO(%this_v, %l_eventListenerInterface);
+    DownGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(%this_v, %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
@@ -190,7 +190,7 @@ function DownGameKeyEventHandler__m_removeListener_1__pO(%this_v, %p_eventListen
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
-        jm_removeListener_1__hO(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), %l_index), %l_eventListenerInterface);
+        jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), %l_index), %l_eventListenerInterface);
         if (($jexc != 0)) {
             break;
         }

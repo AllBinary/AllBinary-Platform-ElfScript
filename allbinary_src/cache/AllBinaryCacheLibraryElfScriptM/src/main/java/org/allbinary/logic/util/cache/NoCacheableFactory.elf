@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.util.cache
 // jclass NoCacheableFactory extends Object implements CacheableInterfaceFactoryInterface
@@ -49,7 +49,7 @@ function NoCacheableFactory__new_0() {
     return %this_v;
     return 0;
 }
-function NoCacheableFactory__m_getInstance_1__pO(%this_v, %p_key) {
+function NoCacheableFactory__m_getInstance_1__pO__xAny(%this_v, %p_key) {
     %l_key = "";
     %l_key = %p_key;
     jthrow(Exception__new_1(jr_str(jr_lit("jls_f9f5b0c7570a42cd"))));

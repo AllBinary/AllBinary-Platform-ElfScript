@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.audio
 // jclass BasicPlayer extends Object implements Player Controllable2
@@ -100,11 +100,11 @@ function BasicPlayer__m_close_0(%this_v) {
     return 0;
     return 0;
 }
-function BasicPlayer__m_addPlayerListener_1__pO(%this_v, %p_playerListener) {
+function BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener(%this_v, %p_playerListener) {
     %l_playerListener = "";
     %l_playerListener = %p_playerListener;
-    if (((!(jm_contains_1__hO(BasicPlayer__uget_listenersList(%this_v), %l_playerListener) != 0)) != 0)) {
-        jm_add_1__hO(BasicPlayer__uget_listenersList(%this_v), %l_playerListener);
+    if (((!(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(%this_v), %l_playerListener) != 0)) != 0)) {
+        jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(%this_v), %l_playerListener);
         if (($jexc != 0)) {
             return 0;
         }
@@ -112,10 +112,10 @@ function BasicPlayer__m_addPlayerListener_1__pO(%this_v, %p_playerListener) {
     return 0;
     return 0;
 }
-function BasicPlayer__m_removePlayerListener_1__pO(%this_v, %p_playerListener) {
+function BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener(%this_v, %p_playerListener) {
     %l_playerListener = "";
     %l_playerListener = %p_playerListener;
-    jm_remove_1__hO(BasicPlayer__uget_listenersList(%this_v), %l_playerListener);
+    jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(%this_v), %l_playerListener);
     if (($jexc != 0)) {
         return 0;
     }

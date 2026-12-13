@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass BaseGameBehavior extends DemoGameBehavior
@@ -80,7 +80,7 @@ function BaseGameBehavior__m_init_0(%this_v) {
     return 0;
     return 0;
 }
-function BaseGameBehavior__m_pause_1__pO(%this_v, %p_allBinaryGameCanvas) {
+function BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas(%this_v, %p_allBinaryGameCanvas) {
     %l_allBinaryGameCanvas = "";
     %l_features = "";
     %l_currentDisplayableFactory = "";
@@ -102,7 +102,7 @@ function BaseGameBehavior__m_pause_1__pO(%this_v, %p_allBinaryGameCanvas) {
     return 0;
     return 0;
 }
-function BaseGameBehavior__m_unPause_1__pO(%this_v, %p_allBinaryGameCanvas) {
+function BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas(%this_v, %p_allBinaryGameCanvas) {
     %l_allBinaryGameCanvas = "";
     %l_currentDisplayableFactory = "";
     %l_allBinaryGameCanvas = %p_allBinaryGameCanvas;
@@ -115,7 +115,7 @@ function BaseGameBehavior__m_unPause_1__pO(%this_v, %p_allBinaryGameCanvas) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_setDisplayable_1__hO(%l_currentDisplayableFactory, %l_allBinaryGameCanvas);
+        jm_setDisplayable_1__hO__xAllBinaryGameCanvas(%l_currentDisplayableFactory, %l_allBinaryGameCanvas);
         if (($jexc != 0)) {
             return 0;
         }
@@ -123,7 +123,7 @@ function BaseGameBehavior__m_unPause_1__pO(%this_v, %p_allBinaryGameCanvas) {
     return 0;
     return 0;
 }
-function BaseGameBehavior__m_updateTouch_1__pO(%this_v, %p_allBinaryGameCanvas) {
+function BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas(%this_v, %p_allBinaryGameCanvas) {
     %l_allBinaryGameCanvas = "";
     %l_allBinaryGameCanvas = %p_allBinaryGameCanvas;
     jm_updateTouch2_0(%l_allBinaryGameCanvas);
@@ -133,7 +133,7 @@ function BaseGameBehavior__m_updateTouch_1__pO(%this_v, %p_allBinaryGameCanvas) 
     return 0;
     return 0;
 }
-function BaseGameBehavior__m_updateScreenButtonPaintable_1__pO(%this_v, %p_allBinaryGameCanvas) {
+function BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas(%this_v, %p_allBinaryGameCanvas) {
     %l_allBinaryGameCanvas = "";
     %l_allBinaryGameCanvas = %p_allBinaryGameCanvas;
     jm_updateScreenButtonPaintable2_0(%l_allBinaryGameCanvas);
@@ -143,7 +143,7 @@ function BaseGameBehavior__m_updateScreenButtonPaintable_1__pO(%this_v, %p_allBi
     return 0;
     return 0;
 }
-function BaseGameBehavior__m_setGameState_1__pO(%this_v, %p_allBinaryGameCanvas) {
+function BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas(%this_v, %p_allBinaryGameCanvas) {
     %l_allBinaryGameCanvas = "";
     %l_allBinaryGameCanvas = %p_allBinaryGameCanvas;
     jm_updateGameState_0(%l_allBinaryGameCanvas);
@@ -153,7 +153,7 @@ function BaseGameBehavior__m_setGameState_1__pO(%this_v, %p_allBinaryGameCanvas)
     return 0;
     return 0;
 }
-function BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO(%this_v, %p_allBinaryGameCanvas) {
+function BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas(%this_v, %p_allBinaryGameCanvas) {
     %l_allBinaryGameCanvas = "";
     %l_allBinaryGameCanvas = %p_allBinaryGameCanvas;
     jm_removeAllGameKeyInputListeners2_0(%l_allBinaryGameCanvas);
@@ -163,7 +163,7 @@ function BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO(%this_v, %p_al
     return 0;
     return 0;
 }
-function BaseGameBehavior__m_updateEndGameProcessor_1__pO(%this_v, %p_allBinaryGameCanvas) {
+function BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas(%this_v, %p_allBinaryGameCanvas) {
     %l_allBinaryGameCanvas = "";
     %l_allBinaryGameCanvas = %p_allBinaryGameCanvas;
     jm_updateEndGameProcessor2_0(%l_allBinaryGameCanvas);
@@ -173,7 +173,7 @@ function BaseGameBehavior__m_updateEndGameProcessor_1__pO(%this_v, %p_allBinaryG
     return 0;
     return 0;
 }
-function BaseGameBehavior__m_buildGame_1__pO(%this_v, %p_allBinaryGameCanvas) {
+function BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas(%this_v, %p_allBinaryGameCanvas) {
     %l_allBinaryGameCanvas = "";
     %l_allBinaryGameCanvas = %p_allBinaryGameCanvas;
     jm_buildGame2_0(%l_allBinaryGameCanvas);
@@ -183,7 +183,7 @@ function BaseGameBehavior__m_buildGame_1__pO(%this_v, %p_allBinaryGameCanvas) {
     return 0;
     return 0;
 }
-function BaseGameBehavior__m_run_1__pO(%this_v, %p_allBinaryGameCanvas) {
+function BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas(%this_v, %p_allBinaryGameCanvas) {
     %l_allBinaryGameCanvas = "";
     %l_allBinaryGameCanvas = %p_allBinaryGameCanvas;
     jm_run2_0(%l_allBinaryGameCanvas);
@@ -193,7 +193,7 @@ function BaseGameBehavior__m_run_1__pO(%this_v, %p_allBinaryGameCanvas) {
     return 0;
     return 0;
 }
-function BaseGameBehavior__m_setHighScore_6__pOOSLZZ(%this_v, %p_abeClientInformation, %p_allBinaryGameCanvas, %p_name, %p_score, %p_autoSubmit, %p_isLast) {
+function BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean(%this_v, %p_abeClientInformation, %p_allBinaryGameCanvas, %p_name, %p_score, %p_autoSubmit, %p_isLast) {
     %l_abeClientInformation = "";
     %l_allBinaryGameCanvas = "";
     %l_name = "";
@@ -206,7 +206,7 @@ function BaseGameBehavior__m_setHighScore_6__pOOSLZZ(%this_v, %p_abeClientInform
     %l_score = %p_score;
     %l_autoSubmit = %p_autoSubmit;
     %l_isLast = %p_isLast;
-    jm_setHighScore2_5__hOSLZZ(%l_allBinaryGameCanvas, %l_abeClientInformation, %l_name, %l_score, %l_autoSubmit, %l_isLast);
+    jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(%l_allBinaryGameCanvas, %l_abeClientInformation, %l_name, %l_score, %l_autoSubmit, %l_isLast);
     if (($jexc != 0)) {
         return 0;
     }

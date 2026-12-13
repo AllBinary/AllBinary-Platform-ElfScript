@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.layer.pickup.life
 // jclass LifeLayerCircularStaticPool extends AllBinaryLayerCircularPool
@@ -39,7 +39,7 @@ function LifeLayerCircularStaticPool__init_2(%this_v, %p_allbinaryLayerFactoryIn
         return 0;
     }
     LifeLayerCircularStaticPool__initFields(%this_v);
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(%this_v, %l_allbinaryLayerFactoryInterface, %l_total);
+    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(%this_v, %l_allbinaryLayerFactoryInterface, %l_total);
     if (($jexc != 0)) {
         return 0;
     }
@@ -57,7 +57,7 @@ function LifeLayerCircularStaticPool__new_2(%p_allbinaryLayerFactoryInterface, %
     return %this_v;
     return 0;
 }
-function LifeLayerCircularStaticPool__m_visit_1__pO(%this_v, %p_sourceLayerInterface) {
+function LifeLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(%this_v, %p_sourceLayerInterface) {
     %l_sourceLayerInterface = "";
     %l_lifeLayer = "";
     %l_lifeInterfaceCompositeInterface = "";
@@ -72,7 +72,7 @@ function LifeLayerCircularStaticPool__m_visit_1__pO(%this_v, %p_sourceLayerInter
     if (($jexc != 0)) {
         return 0;
     }
-    jm_visit_1__hO(%l_lifeLayer, %l_lifeInterface);
+    jm_visit_1__hO__xLife(%l_lifeLayer, %l_lifeInterface);
     if (($jexc != 0)) {
         return 0;
     }

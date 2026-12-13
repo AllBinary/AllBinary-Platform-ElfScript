@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.util
 // jclass EnumerationUtil extends Object
@@ -67,21 +67,21 @@ function EnumerationUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function EnumerationUtil__m_hasMoreElements_1__pO(%this_v, %p_enumeration) {
+function EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration(%this_v, %p_enumeration) {
     %l_enumeration = "";
     %l_enumeration = %p_enumeration;
     return jm_hasMoreElements_0(%l_enumeration);
     return 0;
     return 0;
 }
-function EnumerationUtil__m_nextElement_1__pO(%this_v, %p_enumeration) {
+function EnumerationUtil__m_nextElement_1__pO__xEnumeration(%this_v, %p_enumeration) {
     %l_enumeration = "";
     %l_enumeration = %p_enumeration;
     return jm_nextElement_0(%l_enumeration);
     return 0;
     return 0;
 }
-function EnumerationUtil__m_getAsArray_1__pO(%this_v, %p_enumeration) {
+function EnumerationUtil__m_getAsArray_1__pO__xEnumeration(%this_v, %p_enumeration) {
     %l_enumeration = "";
     %l_basicArrayList = "";
     %l_enumeration = %p_enumeration;
@@ -89,8 +89,8 @@ function EnumerationUtil__m_getAsArray_1__pO(%this_v, %p_enumeration) {
     if (($jexc != 0)) {
         return 0;
     }
-    while ((jm_hasMoreElements_1__hO(%this_v, %l_enumeration) != 0)) {
-        jm_add_1__hO(%l_basicArrayList, jm_nextElement_1__hO(%this_v, %l_enumeration));
+    while ((jm_hasMoreElements_1__hO__xEnumeration(%this_v, %l_enumeration) != 0)) {
+        jm_add_1__hO(%l_basicArrayList, jm_nextElement_1__hO__xEnumeration(%this_v, %l_enumeration));
         if (($jexc != 0)) {
             break;
         }

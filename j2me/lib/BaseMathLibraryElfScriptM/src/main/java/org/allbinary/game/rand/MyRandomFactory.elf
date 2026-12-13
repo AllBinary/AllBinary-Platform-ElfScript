@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.rand
 // jclass MyRandomFactory extends Object
@@ -114,7 +114,7 @@ function MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI(%this_v, %p_range)
     return 0;
     return 0;
 }
-function MyRandomFactory__m_shuffle_1__pA(%this_v, %p_intArray) {
+function MyRandomFactory__m_shuffle_1__pA__xintA(%this_v, %p_intArray) {
     %l_intArray = "";
     %l_intArray = %p_intArray;
     jm_shuffleTotal_2__hAI(%this_v, %l_intArray, ji(jr_imul(jr_alen(%l_intArray), 7)));
@@ -124,7 +124,7 @@ function MyRandomFactory__m_shuffle_1__pA(%this_v, %p_intArray) {
     return 0;
     return 0;
 }
-function MyRandomFactory__m_shuffleTotal_2__pAI(%this_v, %p_intArray, %p_shuffleTotal) {
+function MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(%this_v, %p_intArray, %p_shuffleTotal) {
     %l_intArray = "";
     %l_shuffleTotal = "";
     %l_size = "";
@@ -132,7 +132,7 @@ function MyRandomFactory__m_shuffleTotal_2__pAI(%this_v, %p_intArray, %p_shuffle
     %l_randomIndex2 = "";
     %l_value = "";
     %l_index = "";
-    %jfirst_N68052 = "";
+    %jfirst_N68038 = "";
     %l_intArray = %p_intArray;
     %l_shuffleTotal = %p_shuffleTotal;
     %l_size = jr_alen(%l_intArray);
@@ -140,12 +140,12 @@ function MyRandomFactory__m_shuffleTotal_2__pAI(%this_v, %p_intArray, %p_shuffle
     %l_randomIndex2 = 0;
     %l_value = 0;
     %l_index = 0;
-    %jfirst_N68052 = 1;
+    %jfirst_N68038 = 1;
     while (1) {
-        if ((!(%jfirst_N68052 != 0))) {
+        if ((!(%jfirst_N68038 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N68052 = 0;
+        %jfirst_N68038 = 0;
         if ((!((%l_index < %l_shuffleTotal) != 0))) {
             break;
         }
@@ -176,7 +176,7 @@ function MyRandomFactory__m_shuffleTotal_2__pAI(%this_v, %p_intArray, %p_shuffle
     return 0;
     return 0;
 }
-function MyRandomFactory__m_shuffle2_2__pAA(%this_v, %p_intArray, %p_intArray2) {
+function MyRandomFactory__m_shuffle2_2__pAA__xintA_intA(%this_v, %p_intArray, %p_intArray2) {
     %l_intArray = "";
     %l_intArray2 = "";
     %l_intArray = %p_intArray;
@@ -188,7 +188,7 @@ function MyRandomFactory__m_shuffle2_2__pAA(%this_v, %p_intArray, %p_intArray2) 
     return 0;
     return 0;
 }
-function MyRandomFactory__m_shuffle2Total_3__pAAI(%this_v, %p_intArray, %p_intArray2, %p_shuffleTotal) {
+function MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(%this_v, %p_intArray, %p_intArray2, %p_shuffleTotal) {
     %l_intArray = "";
     %l_intArray2 = "";
     %l_shuffleTotal = "";
@@ -198,7 +198,7 @@ function MyRandomFactory__m_shuffle2Total_3__pAAI(%this_v, %p_intArray, %p_intAr
     %l_value = "";
     %l_value2 = "";
     %l_index = "";
-    %jfirst_N68697 = "";
+    %jfirst_N68683 = "";
     %l_intArray = %p_intArray;
     %l_intArray2 = %p_intArray2;
     %l_shuffleTotal = %p_shuffleTotal;
@@ -208,12 +208,12 @@ function MyRandomFactory__m_shuffle2Total_3__pAAI(%this_v, %p_intArray, %p_intAr
     %l_value = 0;
     %l_value2 = 0;
     %l_index = 0;
-    %jfirst_N68697 = 1;
+    %jfirst_N68683 = 1;
     while (1) {
-        if ((!(%jfirst_N68697 != 0))) {
+        if ((!(%jfirst_N68683 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N68697 = 0;
+        %jfirst_N68683 = 0;
         if ((!((%l_index < %l_shuffleTotal) != 0))) {
             break;
         }
@@ -263,17 +263,17 @@ function MyRandomFactory__s_main_1__pA(%p_args) {
     %l_commonSeps = "";
     %l_size2 = "";
     %l_index = "";
-    %jfirst_N69384 = "";
+    %jfirst_N69370 = "";
     %l_intArray = "";
     %l_intArray2 = "";
     %l_size = "";
-    %jfirst_N69775 = "";
-    %jfirst_N69962 = "";
-    %jfirst_N70196 = "";
+    %jfirst_N69761 = "";
+    %jfirst_N69948 = "";
+    %jfirst_N70182 = "";
     %l_found = "";
-    %jfirst_N70414 = "";
+    %jfirst_N70400 = "";
     %l_index2 = "";
-    %jfirst_N70443 = "";
+    %jfirst_N70429 = "";
     MyRandomFactory__clinit();
     %l_args = %p_args;
     %l_randomFactory = MyRandomFactory__s_getInstance_0();
@@ -290,12 +290,12 @@ function MyRandomFactory__s_main_1__pA(%p_args) {
     }
     %l_size2 = 100;
     %l_index = 0;
-    %jfirst_N69384 = 1;
+    %jfirst_N69370 = 1;
     while (1) {
-        if ((!(%jfirst_N69384 != 0))) {
+        if ((!(%jfirst_N69370 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69384 = 0;
+        %jfirst_N69370 = 0;
         if ((!((%l_index < %l_size2) != 0))) {
             break;
         }
@@ -325,12 +325,12 @@ function MyRandomFactory__s_main_1__pA(%p_args) {
     }
     %l_size = jr_alen(%l_intArray);
     %l_index = 0;
-    %jfirst_N69775 = 1;
+    %jfirst_N69761 = 1;
     while (1) {
-        if ((!(%jfirst_N69775 != 0))) {
+        if ((!(%jfirst_N69761 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69775 = 0;
+        %jfirst_N69761 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -351,12 +351,12 @@ function MyRandomFactory__s_main_1__pA(%p_args) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N69962 = 1;
+    %jfirst_N69948 = 1;
     while (1) {
-        if ((!(%jfirst_N69962 != 0))) {
+        if ((!(%jfirst_N69948 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69962 = 0;
+        %jfirst_N69948 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -377,12 +377,12 @@ function MyRandomFactory__s_main_1__pA(%p_args) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N70196 = 1;
+    %jfirst_N70182 = 1;
     while (1) {
-        if ((!(%jfirst_N70196 != 0))) {
+        if ((!(%jfirst_N70182 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70196 = 0;
+        %jfirst_N70182 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -400,23 +400,23 @@ function MyRandomFactory__s_main_1__pA(%p_args) {
     }
     %l_found = 0;
     %l_index = 0;
-    %jfirst_N70414 = 1;
+    %jfirst_N70400 = 1;
     while (1) {
-        if ((!(%jfirst_N70414 != 0))) {
+        if ((!(%jfirst_N70400 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70414 = 0;
+        %jfirst_N70400 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
         %l_found = 0;
         %l_index2 = 0;
-        %jfirst_N70443 = 1;
+        %jfirst_N70429 = 1;
         while (1) {
-            if ((!(%jfirst_N70443 != 0))) {
+            if ((!(%jfirst_N70429 != 0))) {
                 %l_index2 = ji((%l_index2 + 1));
             }
-            %jfirst_N70443 = 0;
+            %jfirst_N70429 = 0;
             if ((!((%l_index2 < %l_size) != 0))) {
                 break;
             }

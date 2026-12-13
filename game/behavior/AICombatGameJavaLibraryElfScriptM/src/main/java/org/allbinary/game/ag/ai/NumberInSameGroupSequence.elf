@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.ai
 // jclass NumberInSameGroupSequence extends Object
@@ -38,7 +38,7 @@ function NumberInSameGroupSequence__s_getInstance_0() {
 }
 function NumberInSameGroupSequence__init_0(%this_v) {
     %l_smallIntegerSingletonFactory = "";
-    %jtmp_1 = "";
+    %jtmp_N67090 = "";
     Object__init_0(%this_v);
     if (($jexc != 0)) {
         return 0;
@@ -88,17 +88,17 @@ function NumberInSameGroupSequence__init_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = jr_newArray(9);
-    jr_aset(%jtmp_1, 0, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_ZERO(%this_v));
-    jr_aset(%jtmp_1, 1, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_ONE(%this_v));
-    jr_aset(%jtmp_1, 2, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_THREE(%this_v));
-    jr_aset(%jtmp_1, 3, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_FOUR(%this_v));
-    jr_aset(%jtmp_1, 4, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_FIVE(%this_v));
-    jr_aset(%jtmp_1, 5, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_SIX(%this_v));
-    jr_aset(%jtmp_1, 6, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_SEVEN(%this_v));
-    jr_aset(%jtmp_1, 7, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_EIGHT(%this_v));
-    jr_aset(%jtmp_1, 8, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_NINE(%this_v));
-    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE(%this_v, %jtmp_1);
+    %jtmp_N67090 = jr_newArray(9);
+    jr_aset(%jtmp_N67090, 0, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_ZERO(%this_v));
+    jr_aset(%jtmp_N67090, 1, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_ONE(%this_v));
+    jr_aset(%jtmp_N67090, 2, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_THREE(%this_v));
+    jr_aset(%jtmp_N67090, 3, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_FOUR(%this_v));
+    jr_aset(%jtmp_N67090, 4, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_FIVE(%this_v));
+    jr_aset(%jtmp_N67090, 5, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_SIX(%this_v));
+    jr_aset(%jtmp_N67090, 6, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_SEVEN(%this_v));
+    jr_aset(%jtmp_N67090, 7, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_EIGHT(%this_v));
+    jr_aset(%jtmp_N67090, 8, NumberInSameGroupSequence__uget_NUMBER_ON_SAME_TEAM_SEQUENCE_NINE(%this_v));
+    NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE(%this_v, %jtmp_N67090);
     if (($jexc != 0)) {
         return 0;
     }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.score
 // jclass HighScoreCommandsFactory extends HighScoreCommandsBaseFactory
@@ -49,11 +49,11 @@ function HighScoreCommandsFactory__s_getInstance_0() {
     return 0;
 }
 function HighScoreCommandsFactory__init_0(%this_v) {
-    %jtmp_1 = "";
-    %jtmp_1 = jr_newArray(2);
-    jr_aset(%jtmp_1, 0, jgetf_PERSONAL(HighScoreCommands__s_getInstance_0()));
-    jr_aset(%jtmp_1, 1, jgetf_WORLD(HighScoreCommands__s_getInstance_0()));
-    HighScoreCommandsBaseFactory__init_1(%this_v, %jtmp_1);
+    %jtmp_N68233 = "";
+    %jtmp_N68233 = jr_newArray(2);
+    jr_aset(%jtmp_N68233, 0, jgetf_PERSONAL(HighScoreCommands__s_getInstance_0()));
+    jr_aset(%jtmp_N68233, 1, jgetf_WORLD(HighScoreCommands__s_getInstance_0()));
+    HighScoreCommandsBaseFactory__init_1(%this_v, %jtmp_N68233);
     if (($jexc != 0)) {
         return 0;
     }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.graphics.hud
 // jclass HudGraphicsPosition extends Object
@@ -61,7 +61,7 @@ function HudGraphicsPosition__init_2(%this_v, %p_point, %p_anchor) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setPoint_1__hO(%this_v, %l_point);
+    jm_setPoint_1__hO__xGPoint(%this_v, %l_point);
     if (($jexc != 0)) {
         return 0;
     }
@@ -96,7 +96,7 @@ function HudGraphicsPosition__m_getPoint_0(%this_v) {
     return 0;
     return 0;
 }
-function HudGraphicsPosition__m_setPoint_1__pO(%this_v, %p_point) {
+function HudGraphicsPosition__m_setPoint_1__pO__xGPoint(%this_v, %p_point) {
     %l_point = "";
     %l_point = %p_point;
     HudGraphicsPosition__uset_point(%this_v, %l_point);

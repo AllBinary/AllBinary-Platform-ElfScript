@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2026 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2026 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic
 // jclass VectorUtil extends Object
@@ -67,7 +67,7 @@ function VectorUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function VectorUtil__m_getSize_1__pO(%this_v, %p_anyType) {
+function VectorUtil__m_getSize_1__pO__xAny(%this_v, %p_anyType) {
     %l_anyType = "";
     %l_vector = "";
     %l_anyType = %p_anyType;
@@ -76,7 +76,7 @@ function VectorUtil__m_getSize_1__pO(%this_v, %p_anyType) {
     return 0;
     return 0;
 }
-function VectorUtil__m_elementAt_2__pOI(%this_v, %p_anyType, %p_index) {
+function VectorUtil__m_elementAt_2__pOI__xAny_int(%this_v, %p_anyType, %p_index) {
     %l_anyType = "";
     %l_index = "";
     %l_vector = "";

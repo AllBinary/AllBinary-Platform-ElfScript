@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass TestingInputSingleton extends AllBinaryGameLayer implements GameInputInterface
@@ -85,7 +85,7 @@ function TestingInputSingleton__m_initInputProcessors_0(%this_v) {
     return 0;
     return 0;
 }
-function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(%this_v, %p_aTestInputInterface) {
+function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface(%this_v, %p_aTestInputInterface) {
     %l_aTestInputInterface = "";
     %l_testInputInterface = "";
     %l_aTestInputInterface = %p_aTestInputInterface;
@@ -122,14 +122,14 @@ function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(%this_v,
     return 0;
     return 0;
 }
-function TestingInputSingleton__m_processInputList_2__pOO(%this_v, %p_allbinaryLayerManager, %p_list) {
+function TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList(%this_v, %p_allbinaryLayerManager, %p_list) {
     %l_allbinaryLayerManager = "";
     %l_list = "";
     %l_key = "";
     %l_gameKeyEvent = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N79115 = "";
+    %jfirst_N79235 = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;
     %l_list = %p_list;
     %l_key = 0;
@@ -139,12 +139,12 @@ function TestingInputSingleton__m_processInputList_2__pOO(%this_v, %p_allbinaryL
         return 0;
     }
     %l_index = 0;
-    %jfirst_N79115 = 1;
+    %jfirst_N79235 = 1;
     while (1) {
-        if ((!(%jfirst_N79115 != 0))) {
+        if ((!(%jfirst_N79235 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N79115 = 0;
+        %jfirst_N79235 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -167,7 +167,7 @@ function TestingInputSingleton__m_processInputList_2__pOO(%this_v, %p_allbinaryL
     return 0;
     return 0;
 }
-function TestingInputSingleton__m_processInput_1__pO(%this_v, %p_allbinaryLayerManager) {
+function TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager(%this_v, %p_allbinaryLayerManager) {
     %l_allbinaryLayerManager = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;
     jm_processInputList_2__hOU(%this_v, %l_allbinaryLayerManager, jm_getGameKeyEventList_0(%this_v));
@@ -181,10 +181,10 @@ function TestingInputSingleton__m_processInput_1__pO(%this_v, %p_allbinaryLayerM
     return 0;
     return 0;
 }
-function TestingInputSingleton__m_paint_1__pO(%this_v, %p_graphics) {
+function TestingInputSingleton__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
-    jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -223,7 +223,7 @@ function TestingInputSingleton_1__new_2(%p_jouter, %p_c_testInputInterface) {
     return %this_v;
     return 0;
 }
-function TestingInputSingleton_1__m_processEvent_2__pOO(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
+function TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
     %l_allbinaryLayerManager = "";
     %l_gameKeyEvent = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;
@@ -262,7 +262,7 @@ function TestingInputSingleton_2__new_2(%p_jouter, %p_c_testInputInterface) {
     return %this_v;
     return 0;
 }
-function TestingInputSingleton_2__m_processEvent_2__pOO(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
+function TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
     %l_allbinaryLayerManager = "";
     %l_gameKeyEvent = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;
@@ -301,7 +301,7 @@ function TestingInputSingleton_3__new_2(%p_jouter, %p_c_testInputInterface) {
     return %this_v;
     return 0;
 }
-function TestingInputSingleton_3__m_processEvent_2__pOO(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
+function TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
     %l_allbinaryLayerManager = "";
     %l_gameKeyEvent = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;
@@ -340,7 +340,7 @@ function TestingInputSingleton_4__new_2(%p_jouter, %p_c_testInputInterface) {
     return %this_v;
     return 0;
 }
-function TestingInputSingleton_4__m_processEvent_2__pOO(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
+function TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
     %l_allbinaryLayerManager = "";
     %l_gameKeyEvent = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;
@@ -379,7 +379,7 @@ function TestingInputSingleton_5__new_2(%p_jouter, %p_c_testInputInterface) {
     return %this_v;
     return 0;
 }
-function TestingInputSingleton_5__m_processEvent_2__pOO(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
+function TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
     %l_allbinaryLayerManager = "";
     %l_gameKeyEvent = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;
@@ -418,7 +418,7 @@ function TestingInputSingleton_6__new_2(%p_jouter, %p_c_testInputInterface) {
     return %this_v;
     return 0;
 }
-function TestingInputSingleton_6__m_processEvent_2__pOO(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
+function TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
     %l_allbinaryLayerManager = "";
     %l_gameKeyEvent = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;

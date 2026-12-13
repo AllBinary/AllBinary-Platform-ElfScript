@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.platform.graphics
 // jclass PlatformBitmapBaseFactory extends Object
@@ -61,7 +61,7 @@ function PlatformBitmapBaseFactory__new_0() {
     return %this_v;
     return 0;
 }
-function PlatformBitmapBaseFactory__m_createBitmap_1__pO(%this_v, %p_image) {
+function PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage(%this_v, %p_image) {
     %l_image = "";
     %l_image = %p_image;
     return PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE();

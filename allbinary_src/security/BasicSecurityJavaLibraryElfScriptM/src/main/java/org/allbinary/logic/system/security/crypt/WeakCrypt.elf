@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.system.security.crypt
 // jclass WeakCrypt extends Object
@@ -42,37 +42,37 @@ function WeakCrypt__sset_KEYMAX(%v) {
     return 0;
 }
 function WeakCrypt__clinit() {
-    %jtmp_1 = "";
+    %jtmp_N67043 = "";
     if (($WeakCrypt__sinit != 0)) {
         return 0;
     }
     $WeakCrypt__sinit = 1;
     Object__clinit();
-    %jtmp_1 = jr_newArray(23);
-    jr_aset(%jtmp_1, 0, jr_str(jr_lit("jls_884ae974e6fc5453")));
-    jr_aset(%jtmp_1, 1, jr_str(jr_lit("jls_cb0c4b6a6ebfe6ae")));
-    jr_aset(%jtmp_1, 2, jr_str(jr_lit("jls_621707af5f020854")));
-    jr_aset(%jtmp_1, 3, jr_str(jr_lit("jls_bbb7118df9a5aa5a")));
-    jr_aset(%jtmp_1, 4, jr_str(jr_lit("jls_ddcc4f43456723e3")));
-    jr_aset(%jtmp_1, 5, jr_str(jr_lit("jls_9637d9abb47884c1")));
-    jr_aset(%jtmp_1, 6, jr_str(jr_lit("jls_b8c14b5ffe7242ac")));
-    jr_aset(%jtmp_1, 7, jr_str(jr_lit("jls_26c7e06e3a76216d")));
-    jr_aset(%jtmp_1, 8, jr_str(jr_lit("jls_2614a16605da1481")));
-    jr_aset(%jtmp_1, 9, jr_str(jr_lit("jls_9009171414d87977")));
-    jr_aset(%jtmp_1, 10, jr_str(jr_lit("jls_3205918cbdced88f")));
-    jr_aset(%jtmp_1, 11, jr_str(jr_lit("jls_2bc446a6a5122b3c")));
-    jr_aset(%jtmp_1, 12, jr_str(jr_lit("jls_280b62886ee23bde")));
-    jr_aset(%jtmp_1, 13, jr_str(jr_lit("jls_78fbe3948ab4eccf")));
-    jr_aset(%jtmp_1, 14, jr_str(jr_lit("jls_32960ead9f04ccc4")));
-    jr_aset(%jtmp_1, 15, jr_str(jr_lit("jls_3d8863feaa4af3af")));
-    jr_aset(%jtmp_1, 16, jr_str(jr_lit("jls_856bf5180c42b7f2")));
-    jr_aset(%jtmp_1, 17, jr_str(jr_lit("jls_4b77195b2a2cded3")));
-    jr_aset(%jtmp_1, 18, jr_str(jr_lit("jls_f91c0e50fa67b6e1")));
-    jr_aset(%jtmp_1, 19, jr_str(jr_lit("jls_7a8e3d9e477c80cb")));
-    jr_aset(%jtmp_1, 20, jr_str(jr_lit("jls_c3126ae14ffc8e65")));
-    jr_aset(%jtmp_1, 21, jr_str(jr_lit("jls_4c557b4c15667373")));
-    jr_aset(%jtmp_1, 22, jr_str(jr_lit("jls_4f86110412619edf")));
-    $WeakCrypt__sv_keys = %jtmp_1;
+    %jtmp_N67043 = jr_newArray(23);
+    jr_aset(%jtmp_N67043, 0, jr_str(jr_lit("jls_884ae974e6fc5453")));
+    jr_aset(%jtmp_N67043, 1, jr_str(jr_lit("jls_cb0c4b6a6ebfe6ae")));
+    jr_aset(%jtmp_N67043, 2, jr_str(jr_lit("jls_621707af5f020854")));
+    jr_aset(%jtmp_N67043, 3, jr_str(jr_lit("jls_bbb7118df9a5aa5a")));
+    jr_aset(%jtmp_N67043, 4, jr_str(jr_lit("jls_ddcc4f43456723e3")));
+    jr_aset(%jtmp_N67043, 5, jr_str(jr_lit("jls_9637d9abb47884c1")));
+    jr_aset(%jtmp_N67043, 6, jr_str(jr_lit("jls_b8c14b5ffe7242ac")));
+    jr_aset(%jtmp_N67043, 7, jr_str(jr_lit("jls_26c7e06e3a76216d")));
+    jr_aset(%jtmp_N67043, 8, jr_str(jr_lit("jls_2614a16605da1481")));
+    jr_aset(%jtmp_N67043, 9, jr_str(jr_lit("jls_9009171414d87977")));
+    jr_aset(%jtmp_N67043, 10, jr_str(jr_lit("jls_3205918cbdced88f")));
+    jr_aset(%jtmp_N67043, 11, jr_str(jr_lit("jls_2bc446a6a5122b3c")));
+    jr_aset(%jtmp_N67043, 12, jr_str(jr_lit("jls_280b62886ee23bde")));
+    jr_aset(%jtmp_N67043, 13, jr_str(jr_lit("jls_78fbe3948ab4eccf")));
+    jr_aset(%jtmp_N67043, 14, jr_str(jr_lit("jls_32960ead9f04ccc4")));
+    jr_aset(%jtmp_N67043, 15, jr_str(jr_lit("jls_3d8863feaa4af3af")));
+    jr_aset(%jtmp_N67043, 16, jr_str(jr_lit("jls_856bf5180c42b7f2")));
+    jr_aset(%jtmp_N67043, 17, jr_str(jr_lit("jls_4b77195b2a2cded3")));
+    jr_aset(%jtmp_N67043, 18, jr_str(jr_lit("jls_f91c0e50fa67b6e1")));
+    jr_aset(%jtmp_N67043, 19, jr_str(jr_lit("jls_7a8e3d9e477c80cb")));
+    jr_aset(%jtmp_N67043, 20, jr_str(jr_lit("jls_c3126ae14ffc8e65")));
+    jr_aset(%jtmp_N67043, 21, jr_str(jr_lit("jls_4c557b4c15667373")));
+    jr_aset(%jtmp_N67043, 22, jr_str(jr_lit("jls_4f86110412619edf")));
+    $WeakCrypt__sv_keys = %jtmp_N67043;
     $WeakCrypt__sv_KEYMAX = jr_alen(WeakCrypt__sget_keys());
     return 0;
     return 0;
@@ -106,7 +106,7 @@ function WeakCrypt__init_1(%this_v, %p_key) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();
@@ -148,7 +148,7 @@ function WeakCrypt__m_encrypt_1__pS(%this_v, %p_value) {
         return DatabaseEncoder__s_encode_1__hA(%l_crypted);
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_dd73901c2fa68014")), %this_v, jr_str(jr_lit("jls_a20a03fd57c26623")), %l_e);
@@ -176,7 +176,7 @@ function WeakCrypt__m_decrypt_1__pS(%this_v, %p_value) {
         return jr_newString1(%l_decrypted);
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit("jls_22f660162dab4e66")), %this_v, jr_str(jr_lit("jls_e7f5efc7fcc17f95")), %l_e);

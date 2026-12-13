@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.image.opengles
 // jclass OpenGLESImageTranslate extends Object
@@ -67,7 +67,7 @@ function OpenGLESImageTranslate__s_getInstance_0() {
     return 0;
     return 0;
 }
-function OpenGLESImageTranslate__m_translate_4__pOODD(%this_v, %p_gl, %p_openGLESImage, %p_x, %p_y) {
+function OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(%this_v, %p_gl, %p_openGLESImage, %p_x, %p_y) {
     %l_gl = "";
     %l_openGLESImage = "";
     %l_x = "";
@@ -79,7 +79,7 @@ function OpenGLESImageTranslate__m_translate_4__pOODD(%this_v, %p_gl, %p_openGLE
     return 0;
     return 0;
 }
-function OpenGLESImageTranslate__m_translate2_2__pOO(%this_v, %p_gl, %p_openGLESImage) {
+function OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(%this_v, %p_gl, %p_openGLESImage) {
     %l_gl = "";
     %l_openGLESImage = "";
     %l_gl = %p_gl;

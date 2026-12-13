@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass BasicLayerPlacement extends Object
@@ -74,7 +74,7 @@ function BasicLayerPlacement__m_getLayerType_0(%this_v) {
     return 0;
     return 0;
 }
-function BasicLayerPlacement__m_setLayerType_1__pO(%this_v, %p_layerType) {
+function BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType(%this_v, %p_layerType) {
     %l_layerType = "";
     %l_layerType = %p_layerType;
     BasicLayerPlacement__uset_layerType(%this_v, %l_layerType);

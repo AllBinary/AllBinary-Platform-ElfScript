@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.health
 // jclass HealthBarAnimation extends Animation
@@ -126,7 +126,7 @@ function HealthBarAnimation__m_getY_0(%this_v) {
     } else if (((HealthBarAnimation__uget_location(%this_v) == jgetf_BOTTOMLEFT(%l_basicHudFactory)) != 0)) {
         return ji((jm_getY2_0(jm_getViewPosition_0(HealthBarAnimation__uget_allbinaryLayer(%this_v))) + 4));
     }
-    return ((-1));
+    return (-1);
     return 0;
     return 0;
 }

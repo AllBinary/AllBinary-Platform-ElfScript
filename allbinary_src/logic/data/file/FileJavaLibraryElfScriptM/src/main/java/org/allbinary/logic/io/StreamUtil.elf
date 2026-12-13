@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.io
 // jclass StreamUtil extends Object
@@ -73,7 +73,7 @@ function StreamUtil__new_0() {
     return %this_v;
     return 0;
 }
-function StreamUtil__m_get_3__pOOA(%this_v, %p_inputStream, %p_outputStream, %p_buffer) {
+function StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA(%this_v, %p_inputStream, %p_outputStream, %p_buffer) {
     %l_inputStream = "";
     %l_outputStream = "";
     %l_buffer = "";
@@ -87,7 +87,7 @@ function StreamUtil__m_get_3__pOOA(%this_v, %p_inputStream, %p_outputStream, %p_
         if (($jexc != 0)) {
             break;
         }
-        if (((%l_len != ((-1))) != 0)) {
+        if (((%l_len != (-1)) != 0)) {
         } else {
             break;
         }
@@ -103,7 +103,7 @@ function StreamUtil__m_get_3__pOOA(%this_v, %p_inputStream, %p_outputStream, %p_
     return 0;
     return 0;
 }
-function StreamUtil__m_getByteArray_3__pOOA(%this_v, %p_inputStream, %p_outputStream2, %p_byteArray) {
+function StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA(%this_v, %p_inputStream, %p_outputStream2, %p_byteArray) {
     %l_inputStream = "";
     %l_outputStream2 = "";
     %l_byteArray = "";
@@ -122,7 +122,7 @@ function StreamUtil__m_getByteArray_3__pOOA(%this_v, %p_inputStream, %p_outputSt
         return jm_toByteArray_0(%l_outputStream);
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jthrow(%l_e);
@@ -132,7 +132,7 @@ function StreamUtil__m_getByteArray_3__pOOA(%this_v, %p_inputStream, %p_outputSt
     }
     %jsave_N69233 = $jexc;
     $jexc = 0;
-    jm_close_1__hO(%this_v, %l_outputStream);
+    jm_close_1__hO__xByteArrayOutputStream(%this_v, %l_outputStream);
     if (($jexc != 0)) {
         return 0;
     }
@@ -145,7 +145,7 @@ function StreamUtil__m_getByteArray_3__pOOA(%this_v, %p_inputStream, %p_outputSt
     return 0;
     return 0;
 }
-function StreamUtil__m_close_1__pO(%this_v, %p_closeable) {
+function StreamUtil__m_close_1__pO__xCloseable(%this_v, %p_closeable) {
     %l_closeable = "";
     %l_e = "";
     %l_commonStrings = "";
@@ -160,7 +160,7 @@ function StreamUtil__m_close_1__pO(%this_v, %p_closeable) {
         return 1;
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();

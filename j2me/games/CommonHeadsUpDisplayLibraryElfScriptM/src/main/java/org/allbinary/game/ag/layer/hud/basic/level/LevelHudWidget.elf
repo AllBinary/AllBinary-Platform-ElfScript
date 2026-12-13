@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.layer.hud.basic.level
 // jclass LevelHudWidget extends BasicHud implements PaintableInterface
@@ -89,7 +89,7 @@ function LevelHudWidget__new_3(%p_maxlevel, %p_location, %p_direction) {
     return %this_v;
     return 0;
 }
-function LevelHudWidget__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function LevelHudWidget__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_graphics = %p_graphics;
@@ -105,7 +105,7 @@ function LevelHudWidget__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
     if (($jexc != 0)) {
         return 0;
     }
-    BasicHud__m_updateMeasurement_1__hO(%this_v, %l_graphics);
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(%this_v, %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -165,7 +165,7 @@ function LevelHudWidget__m_isComplete_0(%this_v) {
     return 0;
     return 0;
 }
-function LevelHudWidget__m_paint_1__pO(%this_v, %p_graphics) {
+function LevelHudWidget__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     BasicHud__m_paintDX_8__hOAIIAIII(%this_v, %l_graphics, LevelHudWidget__uget_levelString(%this_v), 0, jr_alen(LevelHudWidget__uget_levelString(%this_v)), LevelHudWidget__uget_levelNumberCharArray(%this_v), 0, LevelHudWidget__uget_levelNumberTotalDigits(%this_v), LevelHudWidget__uget_offset(%this_v));
@@ -175,7 +175,7 @@ function LevelHudWidget__m_paint_1__pO(%this_v, %p_graphics) {
     return 0;
     return 0;
 }
-function LevelHudWidget__m_paintThreed_1__pO(%this_v, %p_graphics) {
+function LevelHudWidget__m_paintThreed_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     return 0;

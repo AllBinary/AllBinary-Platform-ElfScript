@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.image.sprite
 // jclass AllBinarySpriteRotationAnimation extends HackRotationSpriteIndexedAnimation
@@ -83,25 +83,25 @@ function AllBinarySpriteRotationAnimation__m_previousRotation_0(%this_v) {
     return 0;
     return 0;
 }
-function AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(%this_v, %p_direction) {
+function AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection(%this_v, %p_direction) {
     %l_direction = "";
     %l_angle = "";
     %l_direction = %p_direction;
-    %l_angle = jm_getFrameAngle_1__hO(AllBinarySpriteRotationAnimation__uget_directionUtil(%this_v), %l_direction);
+    %l_angle = jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(%this_v), %l_direction);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_adjustFrameToAngle_1__hO(%this_v, %l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(%this_v, %l_angle);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO(%this_v, %p_angle) {
+function AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle(%this_v, %p_angle) {
     %l_angle = "";
     %l_angle = %p_angle;
-    jm_adjustFrameToAngle_1__hO(%this_v, %l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(%this_v, %l_angle);
     if (($jexc != 0)) {
         return 0;
     }
@@ -122,7 +122,7 @@ function AllBinarySpriteRotationAnimation__m_setFrame_1__pI(%this_v, %p_index) {
     return 0;
     return 0;
 }
-function AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO(%this_v, %p_angle) {
+function AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(%this_v, %p_angle) {
     %l_angle = "";
     %l_angle = %p_angle;
     jm_adjustFrame_1__hI(%this_v, jm_getValue_0(%l_angle));

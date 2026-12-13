@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.image
 // jclass ImageArrayRotationAnimation extends ImageArrayBaseRotationAnimation
@@ -74,7 +74,7 @@ function ImageArrayRotationAnimation__new_4(%p_imageArray, %p_angleInfo, %p_tota
     return %this_v;
     return 0;
 }
-function ImageArrayRotationAnimation__m_initImageArray_3__pAOI(%this_v, %p_imageArray, %p_angleInfo, %p_totalAngle) {
+function ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int(%this_v, %p_imageArray, %p_angleInfo, %p_totalAngle) {
     %l_imageArray = "";
     %l_angleInfo = "";
     %l_totalAngle = "";
@@ -98,7 +98,7 @@ function ImageArrayRotationAnimation__m_initImageArray_3__pAOI(%this_v, %p_image
     return 0;
     return 0;
 }
-function ImageArrayRotationAnimation__m_setImageArray_1__pA(%this_v, %p_imageArray) {
+function ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA(%this_v, %p_imageArray) {
     %l_imageArray = "";
     %l_imageArray = %p_imageArray;
     ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(%this_v, %l_imageArray);

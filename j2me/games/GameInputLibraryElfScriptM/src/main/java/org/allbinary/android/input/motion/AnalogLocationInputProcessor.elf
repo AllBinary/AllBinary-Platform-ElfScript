@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.android.input.motion
 // jclass AnalogLocationInputProcessor extends Object
@@ -48,7 +48,7 @@ function AnalogLocationInputProcessor__new_0() {
     return %this_v;
     return 0;
 }
-function AnalogLocationInputProcessor__m_process_2__pOO(%this_v, %p_allbinaryLayerManager, %p_analogLocationInput) {
+function AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(%this_v, %p_allbinaryLayerManager, %p_analogLocationInput) {
     %l_allbinaryLayerManager = "";
     %l_analogLocationInput = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;

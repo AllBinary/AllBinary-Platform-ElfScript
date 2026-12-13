@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.system.security.licensing
 // jclass LockedFeatureNotificationUtil extends Object
@@ -84,14 +84,14 @@ function LockedFeatureNotificationUtil__m_fire_0(%this_v) {
     return 0;
     return 0;
 }
-function LockedFeatureNotificationUtil__m_fireWithColor_1__pO(%this_v, %p_basicColor) {
+function LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_basicColor = %p_basicColor;
     jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(%this_v), %l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(LockedFeatureNotificationUtil__uget_gameNotificationEvent(%this_v), %l_basicColor);
     if (($jexc != 0)) {
         return 0;
     }

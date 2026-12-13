@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.android.view
 // jclass AllBinaryRenderer extends Object
@@ -67,7 +67,7 @@ function AllBinaryRenderer__s_getInstance_0() {
     return 0;
     return 0;
 }
-function AllBinaryRenderer__m_setRunnable_1__pO(%this_v, %p_runnable) {
+function AllBinaryRenderer__m_setRunnable_1__pO__xRunnable(%this_v, %p_runnable) {
     %l_runnable = "";
     %l_runnable = %p_runnable;
     return 0;

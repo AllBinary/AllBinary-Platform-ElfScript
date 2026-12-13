@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.image
 // jclass AnimationFrameToImageUtil extends Object
@@ -67,7 +67,7 @@ function AnimationFrameToImageUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(%this_v, %p_width, %p_height, %p_animationInterface) {
+function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(%this_v, %p_width, %p_height, %p_animationInterface) {
     %l_width = "";
     %l_height = "";
     %l_animationInterface = "";
@@ -92,7 +92,7 @@ function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(%this_v, %p_w
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paintXY_3__hOII(%l_animationInterface, %l_graphics, 0, 0);
+    jm_paintXY_3__hOII__xGraphics_int_int(%l_animationInterface, %l_graphics, 0, 0);
     if (($jexc != 0)) {
         return 0;
     }
@@ -104,7 +104,7 @@ function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(%this_v, %p_w
     return 0;
     return 0;
 }
-function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(%this_v, %p_width, %p_height, %p_animationInterface) {
+function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(%this_v, %p_width, %p_height, %p_animationInterface) {
     %l_width = "";
     %l_height = "";
     %l_animationInterface = "";
@@ -121,7 +121,7 @@ function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(%this_v, %p_width, %
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paintXY_3__hOII(%l_animationInterface, %l_graphics, 0, 0);
+    jm_paintXY_3__hOII__xGraphics_int_int(%l_animationInterface, %l_graphics, 0, 0);
     if (($jexc != 0)) {
         return 0;
     }

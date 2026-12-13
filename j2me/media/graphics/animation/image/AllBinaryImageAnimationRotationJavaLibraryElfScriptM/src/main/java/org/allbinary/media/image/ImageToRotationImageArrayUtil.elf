@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.image
 // jclass ImageToRotationImageArrayUtil extends Object
@@ -68,7 +68,7 @@ function ImageToRotationImageArrayUtil__new_0() {
     return %this_v;
     return 0;
 }
-function ImageToRotationImageArrayUtil__m_generate_3__pOII(%this_v, %p_image, %p_angleIncrement, %p_totalAngle) {
+function ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int(%this_v, %p_image, %p_angleIncrement, %p_totalAngle) {
     %l_image = "";
     %l_angleIncrement = "";
     %l_totalAngle = "";
@@ -76,7 +76,7 @@ function ImageToRotationImageArrayUtil__m_generate_3__pOII(%this_v, %p_image, %p
     %l_totalFrames = "";
     %l_imageArray = "";
     %l_index = "";
-    %jfirst_N70815 = "";
+    %jfirst_N70842 = "";
     %l_image = %p_image;
     %l_angleIncrement = %p_angleIncrement;
     %l_totalAngle = %p_totalAngle;
@@ -94,16 +94,16 @@ function ImageToRotationImageArrayUtil__m_generate_3__pOII(%this_v, %p_image, %p
         return 0;
     }
     %l_index = 1;
-    %jfirst_N70815 = 1;
+    %jfirst_N70842 = 1;
     while (1) {
-        if ((!(%jfirst_N70815 != 0))) {
+        if ((!(%jfirst_N70842 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70815 = 0;
+        %jfirst_N70842 = 0;
         if ((!((%l_index < %l_totalFrames) != 0))) {
             break;
         }
-        jr_aset(%l_imageArray, %l_index, jm_createRotatedImage_2__hOI(%l_imageRotationUtil, %l_image, ji(jr_imul(%l_index, %l_angleIncrement))));
+        jr_aset(%l_imageArray, %l_index, jm_createRotatedImage_2__hOI__xImage_int(%l_imageRotationUtil, %l_image, ji(jr_imul(%l_index, %l_angleIncrement))));
         if (($jexc != 0)) {
             break;
         }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.configuration
 // jclass GameConfiguration extends Object
@@ -85,7 +85,7 @@ function GameConfiguration__init_4(%this_v, %p_name, %p_defaultValue, %p_minValu
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setDefaultValue_1__hO(%this_v, %l_defaultValue);
+    jm_setDefaultValue_1__hO__xInteger(%this_v, %l_defaultValue);
     if (($jexc != 0)) {
         return 0;
     }
@@ -93,11 +93,11 @@ function GameConfiguration__init_4(%this_v, %p_name, %p_defaultValue, %p_minValu
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setMinValue_1__hO(%this_v, %l_minValue);
+    jm_setMinValue_1__hO__xInteger(%this_v, %l_minValue);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setMaxValue_1__hO(%this_v, %l_maxValue);
+    jm_setMaxValue_1__hO__xInteger(%this_v, %l_maxValue);
     if (($jexc != 0)) {
         return 0;
     }
@@ -119,14 +119,14 @@ function GameConfiguration__new_4(%p_name, %p_defaultValue, %p_minValue, %p_maxV
     return %this_v;
     return 0;
 }
-function GameConfiguration__m_setValue_1__pO(%this_v, %p_value) {
+function GameConfiguration__m_setValue_1__pO__xInteger(%this_v, %p_value) {
     %l_value = "";
     %l_oldValue = "";
     %l_value = %p_value;
     if (((GameConfiguration__uget_value(%this_v) != %l_value) != 0)) {
         %l_oldValue = GameConfiguration__uget_value(%this_v);
         GameConfiguration__uset_value(%this_v, %l_value);
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(%this_v, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(%this_v)), jr_str(jr_lit("jls_c76950d2e53b2665"))), jm_intValue_0(%l_oldValue)), jr_str(jr_lit("jls_f26fca850d38662b"))), jm_intValue_0(GameConfiguration__uget_value(%this_v))))));
+        jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(%this_v, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(%this_v)), jr_str(jr_lit("jls_c76950d2e53b2665"))), jm_intValue_0(%l_oldValue)), jr_str(jr_lit("jls_f26fca850d38662b"))), jm_intValue_0(GameConfiguration__uget_value(%this_v))))));
         if (($jexc != 0)) {
             return 0;
         }
@@ -139,7 +139,7 @@ function GameConfiguration__m_getValue_0(%this_v) {
     return 0;
     return 0;
 }
-function GameConfiguration__m_setMaxValue_1__pO(%this_v, %p_maxValue) {
+function GameConfiguration__m_setMaxValue_1__pO__xInteger(%this_v, %p_maxValue) {
     %l_maxValue = "";
     %l_maxValue = %p_maxValue;
     GameConfiguration__uset_maxValue(%this_v, %l_maxValue);
@@ -151,7 +151,7 @@ function GameConfiguration__m_getMaxValue_0(%this_v) {
     return 0;
     return 0;
 }
-function GameConfiguration__m_setMinValue_1__pO(%this_v, %p_minValue) {
+function GameConfiguration__m_setMinValue_1__pO__xInteger(%this_v, %p_minValue) {
     %l_minValue = "";
     %l_minValue = %p_minValue;
     GameConfiguration__uset_minValue(%this_v, %l_minValue);
@@ -175,7 +175,7 @@ function GameConfiguration__m_getName_0(%this_v) {
     return 0;
     return 0;
 }
-function GameConfiguration__m_setDefaultValue_1__pO(%this_v, %p_defaultValue) {
+function GameConfiguration__m_setDefaultValue_1__pO__xInteger(%this_v, %p_defaultValue) {
     %l_defaultValue = "";
     %l_defaultValue = %p_defaultValue;
     GameConfiguration__uset_defaultValue(%this_v, %l_defaultValue);
@@ -253,7 +253,7 @@ function GameConfiguration__m_toString_0(%this_v) {
     return 0;
     return 0;
 }
-function GameConfiguration__m_setModifiable_1__pO(%this_v, %p_modifiable) {
+function GameConfiguration__m_setModifiable_1__pO__xBoolean(%this_v, %p_modifiable) {
     %l_modifiable = "";
     %l_modifiable = %p_modifiable;
     GameConfiguration__uset_modifiable(%this_v, %l_modifiable);

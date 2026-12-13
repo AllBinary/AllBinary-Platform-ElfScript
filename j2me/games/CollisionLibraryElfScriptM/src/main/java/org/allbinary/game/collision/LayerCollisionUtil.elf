@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.collision
 // jclass LayerCollisionUtil extends Object
@@ -90,12 +90,12 @@ function LayerCollisionUtil__new_0() {
     return %this_v;
     return 0;
 }
-function LayerCollisionUtil__m_isCollision_2__pOO(%this_v, %p_myLayer, %p_myLayer2) {
+function LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(%this_v, %p_myLayer, %p_myLayer2) {
     %l_myLayer = "";
     %l_myLayer2 = "";
     %l_myLayer = %p_myLayer;
     %l_myLayer2 = %p_myLayer2;
-    return jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(%this_v), %l_myLayer, %l_myLayer2);
+    return jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(%this_v), %l_myLayer, %l_myLayer2);
     return 0;
     return 0;
 }

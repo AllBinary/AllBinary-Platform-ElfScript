@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.combat.damage
 // jclass AnimationDamageFloaters extends DamageFloaters
@@ -40,7 +40,7 @@ function AnimationDamageFloaters__init_4(%this_v, %p_layerInterface, %p_animatio
     %l_dx = "";
     %l_dy = "";
     %l_index = "";
-    %jfirst_N71420 = "";
+    %jfirst_N71435 = "";
     %l_layerInterface = %p_layerInterface;
     %l_animationInterfaceArray = %p_animationInterfaceArray;
     %l_dx = %p_dx;
@@ -52,12 +52,12 @@ function AnimationDamageFloaters__init_4(%this_v, %p_layerInterface, %p_animatio
     AnimationDamageFloaters__initFields(%this_v);
     AnimationDamageFloaters__uset_animationInterfaceArray(%this_v, %l_animationInterfaceArray);
     %l_index = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(%this_v)) - 1));
-    %jfirst_N71420 = 1;
+    %jfirst_N71435 = 1;
     while (1) {
-        if ((!(%jfirst_N71420 != 0))) {
+        if ((!(%jfirst_N71435 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N71420 = 0;
+        %jfirst_N71435 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -109,13 +109,13 @@ function AnimationDamageFloaters__m_add_1__pI(%this_v, %p_damage) {
     return 0;
     return 0;
 }
-function AnimationDamageFloaters__m_paint_1__pO(%this_v, %p_graphics) {
+function AnimationDamageFloaters__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_viewPosition = "";
     %l_x = "";
     %l_y = "";
     %l_index = "";
-    %jfirst_N72148 = "";
+    %jfirst_N72163 = "";
     %l_animationInterface = "";
     %l_delta = "";
     %l_e = "";
@@ -136,12 +136,12 @@ function AnimationDamageFloaters__m_paint_1__pO(%this_v, %p_graphics) {
             break;
         }
         %l_index = 0;
-        %jfirst_N72148 = 1;
+        %jfirst_N72163 = 1;
         while (1) {
-            if ((!(%jfirst_N72148 != 0))) {
+            if ((!(%jfirst_N72163 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N72148 = 0;
+            %jfirst_N72163 = 0;
             if ((!((%l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(%this_v))) != 0))) {
                 break;
             }
@@ -154,7 +154,7 @@ function AnimationDamageFloaters__m_paint_1__pO(%this_v, %p_graphics) {
                 if (($jexc != 0)) {
                     break;
                 }
-                jm_paintXY_3__hOII(%l_animationInterface, %l_graphics, ji((%l_x + AnimationDamageFloaters__uget_dx(%this_v))), ji((ji((%l_y - %l_delta)) + AnimationDamageFloaters__uget_dy(%this_v))));
+                jm_paintXY_3__hOII__xGraphics_int_int(%l_animationInterface, %l_graphics, ji((%l_x + AnimationDamageFloaters__uget_dx(%this_v))), ji((ji((%l_y - %l_delta)) + AnimationDamageFloaters__uget_dy(%this_v))));
                 if (($jexc != 0)) {
                     break;
                 }
@@ -169,7 +169,7 @@ function AnimationDamageFloaters__m_paint_1__pO(%this_v, %p_graphics) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();

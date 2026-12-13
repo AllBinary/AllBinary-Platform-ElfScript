@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.part.weapon
 // jclass ArcedMultiBeamWeaponPart extends BasicWeaponPart
@@ -70,7 +70,7 @@ function ArcedMultiBeamWeaponPart__new_7(%p_animationInterface, %p_sourceLayerIn
     return %this_v;
     return 0;
 }
-function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(%this_v, %p_allbinaryLayerManager, %p_angle, %p_otherAngle, %p_weaponProperties, %p_scoreableInterface) {
+function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(%this_v, %p_allbinaryLayerManager, %p_angle, %p_otherAngle, %p_weaponProperties, %p_scoreableInterface) {
     %l_allbinaryLayerManager = "";
     %l_angle = "";
     %l_otherAngle = "";
@@ -81,7 +81,7 @@ function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(%this_v, %p_allbinar
     %l_next = "";
     %l_weaponLayer = "";
     %l_index = "";
-    %jfirst_N73847 = "";
+    %jfirst_N73862 = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;
     %l_angle = %p_angle;
     %l_otherAngle = %p_otherAngle;
@@ -92,12 +92,12 @@ function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(%this_v, %p_allbinar
     %l_next = 0;
     %l_weaponLayer = 0;
     %l_index = 0;
-    %jfirst_N73847 = 1;
+    %jfirst_N73862 = 1;
     while (1) {
-        if ((!(%jfirst_N73847 != 0))) {
+        if ((!(%jfirst_N73862 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N73847 = 0;
+        %jfirst_N73862 = 0;
         if ((!((%l_index < ArcedMultiBeamWeaponPart__uget_total(%this_v)) != 0))) {
             break;
         }
@@ -105,7 +105,7 @@ function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(%this_v, %p_allbinar
         if (($jexc != 0)) {
             break;
         }
-        jm_append_1(%l_allbinaryLayerManager, jr_strOf(%l_weaponLayer));
+        jm_append_1__hO__xWeaponLayer(%l_allbinaryLayerManager, %l_weaponLayer);
         if (($jexc != 0)) {
             break;
         }

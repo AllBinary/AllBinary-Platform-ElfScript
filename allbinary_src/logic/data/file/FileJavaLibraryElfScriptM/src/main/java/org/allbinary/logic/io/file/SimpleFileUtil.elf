@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.io.file
 // jclass SimpleFileUtil extends Object
@@ -110,7 +110,7 @@ function SimpleFileUtil__s_nullReader_0() {
     return 0;
     return 0;
 }
-function SimpleFileUtil__m_loadFileAsList_3__pOIA(%this_v, %p_inputStream, %p_max, %p_byteArray1) {
+function SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA(%this_v, %p_inputStream, %p_max, %p_byteArray1) {
     %l_inputStream = "";
     %l_max = "";
     %l_byteArray1 = "";
@@ -121,7 +121,7 @@ function SimpleFileUtil__m_loadFileAsList_3__pOIA(%this_v, %p_inputStream, %p_ma
     return 0;
     return 0;
 }
-function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(%this_v, %p_inputStream, %p_max, %p_byteArray1, %p_includeReturnLine) {
+function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(%this_v, %p_inputStream, %p_max, %p_byteArray1, %p_includeReturnLine) {
     %l_inputStream = "";
     %l_max = "";
     %l_byteArray1 = "";
@@ -156,16 +156,16 @@ function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(%this_v, %p_inputSt
         if (($jexc != 0)) {
             break;
         }
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(%this_v), %l_inputStream);
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(%this_v), %l_inputStream);
         if (($jexc != 0)) {
             break;
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(%this_v), %l_inputStream);
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(%this_v), %l_inputStream);
         if (($jexc != 0)) {
             return 0;
         }
@@ -216,12 +216,12 @@ function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(%this_v, %p_inputSt
     return 0;
     return 0;
 }
-function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(%this_v, %p_stringArray) {
+function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(%this_v, %p_stringArray) {
     %l_stringArray = "";
     %l_stringMaker = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N71858 = "";
+    %jfirst_N73413 = "";
     %l_stringArray = %p_stringArray;
     %l_stringMaker = StringMaker__new_0();
     if (($jexc != 0)) {
@@ -229,12 +229,12 @@ function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(%this_v, %p_stri
     }
     %l_size = jr_alen(%l_stringArray);
     %l_index = 0;
-    %jfirst_N71858 = 1;
+    %jfirst_N73413 = 1;
     while (1) {
-        if ((!(%jfirst_N71858 != 0))) {
+        if ((!(%jfirst_N73413 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71858 = 0;
+        %jfirst_N73413 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

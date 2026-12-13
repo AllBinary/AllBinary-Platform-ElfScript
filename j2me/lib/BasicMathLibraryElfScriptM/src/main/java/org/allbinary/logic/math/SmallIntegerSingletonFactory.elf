@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.math
 // jclass SmallIntegerSingletonFactory extends Object
@@ -278,7 +278,7 @@ function SmallIntegerSingletonFactory__m_getAtNoThrow_1__pI(%this_v, %p_index) {
     %l_index = "";
     %l_index = %p_index;
     if (((ji((%l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(%this_v))) > ji((jr_alen(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(%this_v)) - 1))) != 0)) {
-        return jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(%this_v), ji((((-1)) + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(%this_v))));
+        return jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(%this_v), ji(((-1) + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(%this_v))));
     }
     return jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(%this_v), ji((%l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(%this_v))));
     return 0;

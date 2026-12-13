@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation
 // jclass VectorExplosionAnimationFactory extends Object implements ProceduralAnimationInterfaceFactoryInterface
@@ -49,7 +49,7 @@ function VectorExplosionAnimationFactory__init_2(%this_v, %p_basicColor, %p_anim
     }
     VectorExplosionAnimationFactory__initFields(%this_v);
     VectorExplosionAnimationFactory__uset_animationBehaviorFactory(%this_v, %l_animationBehaviorFactory);
-    jm_setBasicColorP_1__hO(%this_v, %l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(%this_v, %l_basicColor);
     if (($jexc != 0)) {
         return 0;
     }
@@ -67,7 +67,7 @@ function VectorExplosionAnimationFactory__new_2(%p_basicColor, %p_animationBehav
     return %this_v;
     return 0;
 }
-function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(%this_v, %p_animationInterface) {
+function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(%this_v, %p_animationInterface) {
     %l_animationInterface = "";
     %l_vectorRotationAnimationInterface = "";
     %l_frame = "";
@@ -91,7 +91,7 @@ function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(%this_v, 
     return 0;
     return 0;
 }
-function VectorExplosionAnimationFactory__m_setBasicColorP_1__pO(%this_v, %p_basicColor) {
+function VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_basicColor = %p_basicColor;
     VectorExplosionAnimationFactory__uset_basicColor(%this_v, %l_basicColor);

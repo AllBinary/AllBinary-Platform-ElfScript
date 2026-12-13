@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.image.sprite
 // jclass AdjustedSpriteIndexedAnimation extends SpriteIndexedAnimation
@@ -64,7 +64,7 @@ function AdjustedSpriteIndexedAnimation__new_6(%p_sprite, %p_image, %p_basicColo
     return %this_v;
     return 0;
 }
-function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(%this_v, %p_graphics, %p_frame, %p_x, %p_y) {
+function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(%this_v, %p_graphics, %p_frame, %p_x, %p_y) {
     %l_graphics = "";
     %l_frame = "";
     %l_x = "";
@@ -81,14 +81,14 @@ function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(%this_v, %p_graph
     if (($jexc != 0)) {
         return 0;
     }
-    SpriteIndexedAnimation__m_paint_1__hO(%this_v, %l_graphics);
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(%this_v, %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(%this_v, %p_g, %p_x, %p_y) {
+function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(%this_v, %p_g, %p_x, %p_y) {
     %l_g = "";
     %l_x = "";
     %l_y = "";
@@ -99,21 +99,21 @@ function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(%this_v, %p_g, %p_x, 
     if (($jexc != 0)) {
         return 0;
     }
-    SpriteIndexedAnimation__m_paint_1__hO(%this_v, %l_g);
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(%this_v, %l_g);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AdjustedSpriteIndexedAnimation__m_paint_1__pO(%this_v, %p_g) {
+function AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics(%this_v, %p_g) {
     %l_g = "";
     %l_g = %p_g;
     jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(%this_v), AdjustedSpriteIndexedAnimation__uget_dx(%this_v), AdjustedSpriteIndexedAnimation__uget_dy(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
-    SpriteIndexedAnimation__m_paint_1__hO(%this_v, %l_g);
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(%this_v, %l_g);
     if (($jexc != 0)) {
         return 0;
     }

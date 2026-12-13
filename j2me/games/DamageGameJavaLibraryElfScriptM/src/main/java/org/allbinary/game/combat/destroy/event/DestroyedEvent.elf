@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.combat.destroy.event
 // jclass DestroyedEvent extends AllBinaryEventObject
@@ -46,7 +46,7 @@ function DestroyedEvent__init_1(%this_v, %p_combatGameCanvas) {
         return 0;
     }
     DestroyedEvent__initFields(%this_v);
-    jm_setAllBinaryGameCanvas_1__hO(%this_v, %l_combatGameCanvas);
+    jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(%this_v, %l_combatGameCanvas);
     if (($jexc != 0)) {
         return 0;
     }
@@ -74,14 +74,14 @@ function DestroyedEvent__m_getLayerInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function DestroyedEvent__m_setAllBinaryGameCanvas_1__pO(%this_v, %p_allBinaryGameCanvas) {
+function DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas(%this_v, %p_allBinaryGameCanvas) {
     %l_allBinaryGameCanvas = "";
     %l_allBinaryGameCanvas = %p_allBinaryGameCanvas;
     DestroyedEvent__uset_allBinaryGameCanvas(%this_v, %l_allBinaryGameCanvas);
     return 0;
     return 0;
 }
-function DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(%this_v, %p_allBinaryLayerInterface) {
+function DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(%this_v, %p_allBinaryLayerInterface) {
     %l_allBinaryLayerInterface = "";
     %l_allBinaryLayerInterface = %p_allBinaryLayerInterface;
     DestroyedEvent__uset_allBinaryLayerInterface(%this_v, %l_allBinaryLayerInterface);

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.gesture.observer
 // jclass MotionGestureEvent extends AllBinaryEventObject
@@ -85,7 +85,7 @@ function MotionGestureEvent__init_3(%this_v, %p_source, %p_id, %p_motionGesture)
     }
     MotionGestureEvent__initFields(%this_v);
     MotionGestureEvent__uset_id(%this_v, %l_id);
-    jm_setMotionGesture_1__hO(%this_v, %l_motionGesture);
+    jm_setMotionGesture_1__hO__xMotionGestureInput(%this_v, %l_motionGesture);
     if (($jexc != 0)) {
         return 0;
     }
@@ -108,7 +108,7 @@ function MotionGestureEvent__m_getMotionGesture_0(%this_v) {
     return 0;
     return 0;
 }
-function MotionGestureEvent__m_setMotionGesture_1__pO(%this_v, %p_motionGesture) {
+function MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput(%this_v, %p_motionGesture) {
     %l_motionGesture = "";
     %l_motionGesture = %p_motionGesture;
     MotionGestureEvent__uset_motionGesture(%this_v, %l_motionGesture);
@@ -120,7 +120,7 @@ function MotionGestureEvent__m_getPreviousPoint_0(%this_v) {
     return 0;
     return 0;
 }
-function MotionGestureEvent__m_setPreviousPoint_1__pO(%this_v, %p_previousPoint) {
+function MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint(%this_v, %p_previousPoint) {
     %l_previousPoint = "";
     %l_previousPoint = %p_previousPoint;
     MotionGestureEvent__uset_previousPoint(%this_v, %l_previousPoint);
@@ -132,7 +132,7 @@ function MotionGestureEvent__m_getCurrentPoint_0(%this_v) {
     return 0;
     return 0;
 }
-function MotionGestureEvent__m_setCurrentPoint_1__pO(%this_v, %p_currentPoint) {
+function MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint(%this_v, %p_currentPoint) {
     %l_currentPoint = "";
     %l_currentPoint = %p_currentPoint;
     MotionGestureEvent__uset_currentPoint(%this_v, %l_currentPoint);

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.ai
 // jclass DiveAndDirectionalTrackingAICompositeVisitorFactory extends Object
@@ -48,7 +48,7 @@ function DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0() {
     return %this_v;
     return 0;
 }
-function DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO(%this_v, %p_diveBombAI) {
+function DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI(%this_v, %p_diveBombAI) {
     %l_diveBombAI = "";
     %l_diveBombAI = %p_diveBombAI;
     return Visitor__s_getInstance_0();

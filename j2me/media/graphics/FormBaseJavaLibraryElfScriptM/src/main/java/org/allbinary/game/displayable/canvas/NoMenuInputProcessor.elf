@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass NoMenuInputProcessor extends BasicMenuInputProcessor
@@ -49,7 +49,7 @@ function NoMenuInputProcessor__s_getInstance_0() {
     return 0;
 }
 function NoMenuInputProcessor__init_0(%this_v) {
-    BasicMenuInputProcessor__init_3(%this_v, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), ((-1)), NullCanvas__sget_NULL_CANVAS());
+    BasicMenuInputProcessor__init_3(%this_v, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), (-1), NullCanvas__sget_NULL_CANVAS());
     if (($jexc != 0)) {
         return 0;
     }
@@ -68,19 +68,19 @@ function NoMenuInputProcessor__new_0() {
     return %this_v;
     return 0;
 }
-function NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
     return 0;
     return 0;
 }
-function NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
     return 0;
     return 0;
 }
-function NoMenuInputProcessor__m_onMotionGestureEvent_1__pO(%this_v, %p_motionGestureEvent) {
+function NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(%this_v, %p_motionGestureEvent) {
     %l_motionGestureEvent = "";
     %l_motionGestureEvent = %p_motionGestureEvent;
     return 0;

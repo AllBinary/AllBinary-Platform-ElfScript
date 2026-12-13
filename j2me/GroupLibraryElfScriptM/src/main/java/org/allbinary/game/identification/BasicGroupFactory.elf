@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.identification
 // jclass BasicGroupFactory extends Object
@@ -40,10 +40,10 @@ function BasicGroupFactory__clinit() {
     return 0;
 }
 function BasicGroupFactory__initFields(%this_v) {
-    %jtmp_1 = "";
-    %jtmp_2 = "";
-    %jtmp_3 = "";
-    %jtmp_4 = "";
+    %jtmp_N68924 = "";
+    %jtmp_N68981 = "";
+    %jtmp_N69038 = "";
+    %jtmp_N69106 = "";
     BasicGroupFactory__uset_NAME(%this_v, jr_str(jr_lit("jls_282250c5b3201919")));
     if (($jexc != 0)) {
         return 0;
@@ -68,28 +68,28 @@ function BasicGroupFactory__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = jr_newArray(1);
-    jr_aset(%jtmp_1, 0, BasicGroupFactory__uget_GOOD(%this_v));
-    BasicGroupFactory__uset_GOOD_ARRAY(%this_v, %jtmp_1);
+    %jtmp_N68924 = jr_newArray(1);
+    jr_aset(%jtmp_N68924, 0, BasicGroupFactory__uget_GOOD(%this_v));
+    BasicGroupFactory__uset_GOOD_ARRAY(%this_v, %jtmp_N68924);
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_2 = jr_newArray(1);
-    jr_aset(%jtmp_2, 0, BasicGroupFactory__uget_ENEMY(%this_v));
-    BasicGroupFactory__uset_ENEMY_ARRAY(%this_v, %jtmp_2);
+    %jtmp_N68981 = jr_newArray(1);
+    jr_aset(%jtmp_N68981, 0, BasicGroupFactory__uget_ENEMY(%this_v));
+    BasicGroupFactory__uset_ENEMY_ARRAY(%this_v, %jtmp_N68981);
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_3 = jr_newArray(2);
-    jr_aset(%jtmp_3, 0, BasicGroupFactory__uget_ENEMY(%this_v));
-    jr_aset(%jtmp_3, 1, BasicGroupFactory__uget_ENEMY_ON_LEVEL(%this_v));
-    BasicGroupFactory__uset_ENEMY_ON_LEVEL_ARRAY(%this_v, %jtmp_3);
+    %jtmp_N69038 = jr_newArray(2);
+    jr_aset(%jtmp_N69038, 0, BasicGroupFactory__uget_ENEMY(%this_v));
+    jr_aset(%jtmp_N69038, 1, BasicGroupFactory__uget_ENEMY_ON_LEVEL(%this_v));
+    BasicGroupFactory__uset_ENEMY_ON_LEVEL_ARRAY(%this_v, %jtmp_N69038);
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_4 = jr_newArray(1);
-    jr_aset(%jtmp_4, 0, BasicGroupFactory__uget_NONE(%this_v));
-    BasicGroupFactory__uset_NONE_ARRAY(%this_v, %jtmp_4);
+    %jtmp_N69106 = jr_newArray(1);
+    jr_aset(%jtmp_N69106, 0, BasicGroupFactory__uget_NONE(%this_v));
+    BasicGroupFactory__uset_NONE_ARRAY(%this_v, %jtmp_N69106);
     if (($jexc != 0)) {
         return 0;
     }

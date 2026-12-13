@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.configuration
 // jclass LoadGameForm extends CommandForm
@@ -56,7 +56,7 @@ function LoadGameForm__init_4(%this_v, %p_commandListener, %p_title, %p_backgrou
     if (($jexc != 0)) {
         return 0;
     }
-    jm_initCommands_1__hO(%this_v, %l_commandListener);
+    jm_initCommands_1__hO__xCommandListener(%this_v, %l_commandListener);
     if (($jexc != 0)) {
         return 0;
     }
@@ -74,7 +74,7 @@ function LoadGameForm__new_4(%p_commandListener, %p_title, %p_backgrounBasicColo
     return %this_v;
     return 0;
 }
-function LoadGameForm__m_initCommands_1__pO(%this_v, %p_cmdListener) {
+function LoadGameForm__m_initCommands_1__pO__xCommandListener(%this_v, %p_cmdListener) {
     %l_cmdListener = "";
     %l_gameCommandsFactory = "";
     %l_cmdListener = %p_cmdListener;
@@ -98,7 +98,7 @@ function LoadGameForm__m_initCommands_1__pO(%this_v, %p_cmdListener) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setCommandListener_1__hO(%this_v, %l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(%this_v, %l_cmdListener);
     if (($jexc != 0)) {
         return 0;
     }
@@ -116,7 +116,7 @@ function LoadGameForm__m_update_0(%this_v) {
         return 0;
     }
     if (((jm_size_0(%l_list) > 0) != 0)) {
-        jm_add_3__hOSI(%this_v, %l_list, jr_str(jr_lit("jls_42f6c435eac3d83b")), Choice__sget_EXCLUSIVE());
+        jm_add_3__hOSI__xBasicArrayList_String_int(%this_v, %l_list, jr_str(jr_lit("jls_42f6c435eac3d83b")), Choice__sget_EXCLUSIVE());
         if (($jexc != 0)) {
             return 0;
         }
@@ -135,7 +135,7 @@ function LoadGameForm__m_update_0(%this_v) {
     return 0;
     return 0;
 }
-function LoadGameForm__m_add_3__pOSI(%this_v, %p_list, %p_name, %p_option) {
+function LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int(%this_v, %p_list, %p_name, %p_option) {
     %l_list = "";
     %l_name = "";
     %l_option = "";
@@ -143,7 +143,7 @@ function LoadGameForm__m_add_3__pOSI(%this_v, %p_list, %p_name, %p_option) {
     %l_list = %p_list;
     %l_name = %p_name;
     %l_option = %p_option;
-    %l_choiceGroup = jm_getChoiceGroup_3__hOSI(%this_v, %l_list, %l_name, %l_option);
+    %l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(%this_v, %l_list, %l_name, %l_option);
     if (($jexc != 0)) {
         return 0;
     }
@@ -160,7 +160,7 @@ function LoadGameForm__m_add_3__pOSI(%this_v, %p_list, %p_name, %p_option) {
     return 0;
     return 0;
 }
-function LoadGameForm__m_getChoiceGroup_3__pOSI(%this_v, %p_list, %p_name, %p_option) {
+function LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(%this_v, %p_list, %p_name, %p_option) {
     %l_list = "";
     %l_name = "";
     %l_option = "";
@@ -169,7 +169,7 @@ function LoadGameForm__m_getChoiceGroup_3__pOSI(%this_v, %p_list, %p_name, %p_op
     %l_choiceGroup = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N80747 = "";
+    %jfirst_N81226 = "";
     %l_anyType = "";
     %l_list = %p_list;
     %l_name = %p_name;
@@ -185,12 +185,12 @@ function LoadGameForm__m_getChoiceGroup_3__pOSI(%this_v, %p_list, %p_name, %p_op
         return 0;
     }
     %l_index = 0;
-    %jfirst_N80747 = 1;
+    %jfirst_N81226 = 1;
     while (1) {
-        if ((!(%jfirst_N80747 != 0))) {
+        if ((!(%jfirst_N81226 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N80747 = 0;
+        %jfirst_N81226 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -223,7 +223,7 @@ function LoadGameForm__m_getSelectedId_0(%this_v) {
         }
         return jm_getSelectedIndex_0(%l_choiceGroup);
     } else {
-        return ((-1));
+        return (-1);
     }
     return 0;
     return 0;
@@ -242,7 +242,7 @@ function LoadGameForm__m_getSelectedText_0(%this_v) {
         }
         return %l_value;
     } else {
-        return ((-1));
+        return (-1);
     }
     return 0;
     return 0;

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.business.user.role
 // jclass BasicUserRole extends Object implements Serializable
@@ -113,7 +113,7 @@ function BasicUserRole__m_getSessionInactivityTimeout_0(%this_v) {
     return 0;
     return 0;
 }
-function BasicUserRole__m_equals_1__pO(%this_v, %p_basicUserRole) {
+function BasicUserRole__m_equals_1__pO__xBasicUserRole(%this_v, %p_basicUserRole) {
     %l_basicUserRole = "";
     %l_basicUserRole = %p_basicUserRole;
     if (((jm_getRoleId_0(%this_v) == jm_getRoleId_0(%l_basicUserRole)) != 0)) {

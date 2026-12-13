@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.weapon
 // jclass CollidableWeaponBehavior extends CollidableDestroyableDamageableBehavior
@@ -89,40 +89,40 @@ function CollidableWeaponBehavior__new_1(%p_collidable) {
     return %this_v;
     return 0;
 }
-function CollidableWeaponBehavior__m_init_1__pO(%this_v, %p_sourceLayerInterface) {
+function CollidableWeaponBehavior__m_init_1__pO__xAllBinaryLayer(%this_v, %p_sourceLayerInterface) {
     %l_sourceLayerInterface = "";
     %l_sourceLayerInterface = %p_sourceLayerInterface;
     jm_setCollided_1__hZ(%this_v, 0);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setOwnerLayerInterface_1__hO(CollidableWeaponBehavior__uget_collisionHelper(%this_v), %l_sourceLayerInterface);
+    jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(CollidableWeaponBehavior__uget_collisionHelper(%this_v), %l_sourceLayerInterface);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function CollidableWeaponBehavior__m_isCollision_2__pOO(%this_v, %p_ownerLayer, %p_collisionLayer) {
+function CollidableWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(%this_v, %p_ownerLayer, %p_collisionLayer) {
     %l_ownerLayer = "";
     %l_collisionLayer = "";
     %l_ownerLayer = %p_ownerLayer;
     %l_collisionLayer = %p_collisionLayer;
-    if ((jm_isCollidable_1__hO(CollidableWeaponBehavior__uget_collisionHelper(%this_v), %l_collisionLayer) != 0)) {
+    if ((jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(%this_v), %l_collisionLayer) != 0)) {
         if (((jr_aget(jm_getGroupInterface_0(%l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(%l_collisionLayer), 0)) != 0)) {
-            return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(%this_v, %l_ownerLayer, %l_collisionLayer);
+            return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(%this_v, %l_ownerLayer, %l_collisionLayer);
         }
     }
     return 0;
     return 0;
     return 0;
 }
-function CollidableWeaponBehavior__m_collide_2__pOO(%this_v, %p_ownerLayer, %p_collisionLayer) {
+function CollidableWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(%this_v, %p_ownerLayer, %p_collisionLayer) {
     %l_ownerLayer = "";
     %l_collisionLayer = "";
     %l_ownerLayer = %p_ownerLayer;
     %l_collisionLayer = %p_collisionLayer;
-    CollidableDestroyableDamageableBehavior__m_collide_2__hOO(%this_v, %l_ownerLayer, %l_collisionLayer);
+    CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(%this_v, %l_ownerLayer, %l_collisionLayer);
     if (($jexc != 0)) {
         return 0;
     }
@@ -130,16 +130,16 @@ function CollidableWeaponBehavior__m_collide_2__pOO(%this_v, %p_ownerLayer, %p_c
     return 0;
     return 0;
 }
-function CollidableWeaponBehavior__m_isCollisionInterface_2__pOO(%this_v, %p_ownerLayer, %p_collidableInterfaceCompositeInterface) {
+function CollidableWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(%this_v, %p_ownerLayer, %p_collidableInterfaceCompositeInterface) {
     %l_ownerLayer = "";
     %l_collidableInterfaceCompositeInterface = "";
     %l_layerInterface = "";
     %l_ownerLayer = %p_ownerLayer;
     %l_collidableInterfaceCompositeInterface = %p_collidableInterfaceCompositeInterface;
-    if ((jm_isCollidable_1__hO(CollidableWeaponBehavior__uget_collisionHelper(%this_v), %l_collidableInterfaceCompositeInterface) != 0)) {
+    if ((jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(%this_v), %l_collidableInterfaceCompositeInterface) != 0)) {
         %l_layerInterface = %l_collidableInterfaceCompositeInterface;
         if (((jr_aget(jm_getGroupInterface_0(%l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(%l_layerInterface), 0)) != 0)) {
-            if ((jm_isCollision_2__hOO(CollidableWeaponBehavior__uget_layerCollisionUtil(%this_v), %l_ownerLayer, %l_layerInterface) != 0)) {
+            if ((jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableWeaponBehavior__uget_layerCollisionUtil(%this_v), %l_ownerLayer, %l_layerInterface) != 0)) {
                 return 1;
             }
         }
@@ -148,7 +148,7 @@ function CollidableWeaponBehavior__m_isCollisionInterface_2__pOO(%this_v, %p_own
     return 0;
     return 0;
 }
-function CollidableWeaponBehavior__m_collideInterface_2__pOO(%this_v, %p_ownerLayer, %p_collidableInterfaceCompositeInterface) {
+function CollidableWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(%this_v, %p_ownerLayer, %p_collidableInterfaceCompositeInterface) {
     %l_ownerLayer = "";
     %l_collidableInterfaceCompositeInterface = "";
     %l_ownerDamageableInterface = "";
@@ -157,7 +157,7 @@ function CollidableWeaponBehavior__m_collideInterface_2__pOO(%this_v, %p_ownerLa
     %l_collidableInterfaceCompositeInterface = %p_collidableInterfaceCompositeInterface;
     %l_ownerDamageableInterface = %l_ownerLayer;
     %l_damageableInterface = %l_collidableInterfaceCompositeInterface;
-    jm_process_2__hOO(CollidableWeaponBehavior__uget_damageUtil(%this_v), %l_ownerDamageableInterface, %l_damageableInterface);
+    jm_process_2__hOO__xDamageableInterface_DamageableInterface(CollidableWeaponBehavior__uget_damageUtil(%this_v), %l_ownerDamageableInterface, %l_damageableInterface);
     if (($jexc != 0)) {
         return 0;
     }
@@ -165,7 +165,7 @@ function CollidableWeaponBehavior__m_collideInterface_2__pOO(%this_v, %p_ownerLa
     return 0;
     return 0;
 }
-function CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO(%this_v, %p_layerInterface) {
+function CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(%this_v, %p_layerInterface) {
     %l_layerInterface = "";
     %l_layerInterface = %p_layerInterface;
     return jgetf_COLLISION(CollisionTypeFactory__s_getInstance_0());

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass GamePerformanceInitUpdatePaintable extends InitUpdatePaintable implements UpdateMyFontInterface
@@ -27,21 +27,21 @@ function GamePerformanceInitUpdatePaintable__clinit() {
     return 0;
 }
 function GamePerformanceInitUpdatePaintable__initFields(%this_v) {
-    %jtmp_1 = "";
+    %jtmp_N70248 = "";
     GamePerformanceInitUpdatePaintable__uset_halfHeight(%this_v, jm_getLastHalfHeight_0(DisplayInfoSingleton__s_getInstance_0()));
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = jr_newArray(8);
-    jr_aset(%jtmp_1, 0, ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)));
-    jr_aset(%jtmp_1, 1, ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)));
-    jr_aset(%jtmp_1, 2, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)) + 15)));
-    jr_aset(%jtmp_1, 3, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)) + 15)));
-    jr_aset(%jtmp_1, 4, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)) + 30)));
-    jr_aset(%jtmp_1, 5, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)) + 30)));
-    jr_aset(%jtmp_1, 6, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)) + 45)));
-    jr_aset(%jtmp_1, 7, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)) + 45)));
-    GamePerformanceInitUpdatePaintable__uset_yArray(%this_v, %jtmp_1);
+    %jtmp_N70248 = jr_newArray(8);
+    jr_aset(%jtmp_N70248, 0, ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)));
+    jr_aset(%jtmp_N70248, 1, ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)));
+    jr_aset(%jtmp_N70248, 2, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)) + 15)));
+    jr_aset(%jtmp_N70248, 3, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)) + 15)));
+    jr_aset(%jtmp_N70248, 4, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)) + 30)));
+    jr_aset(%jtmp_N70248, 5, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)) + 30)));
+    jr_aset(%jtmp_N70248, 6, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)) + 45)));
+    jr_aset(%jtmp_N70248, 7, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(%this_v) + 30)) + 45)));
+    GamePerformanceInitUpdatePaintable__uset_yArray(%this_v, %jtmp_N70248);
     if (($jexc != 0)) {
         return 0;
     }
@@ -79,7 +79,7 @@ function GamePerformanceInitUpdatePaintable__new_0() {
     return %this_v;
     return 0;
 }
-function GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_graphics = %p_graphics;
@@ -87,7 +87,7 @@ function GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(%this_v, 
     if (($jexc != 0)) {
         return 0;
     }
-    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(%this_v, MyFontProcessor__s_defaultStringWidth_2__hOI(%l_font, 2));
+    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(%this_v, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(%l_font, 2));
     if (($jexc != 0)) {
         return 0;
     }
@@ -110,7 +110,7 @@ function GamePerformanceInitUpdatePaintable__m_update_0(%this_v) {
     return 0;
     return 0;
 }
-function GamePerformanceInitUpdatePaintable__m_paint_1__pO(%this_v, %p_graphics) {
+function GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_charArray = "";
     %l_charArray2 = "";
@@ -120,7 +120,7 @@ function GamePerformanceInitUpdatePaintable__m_paint_1__pO(%this_v, %p_graphics)
     %l_index = "";
     %jfirst_N71240 = "";
     %l_graphics = %p_graphics;
-    jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }

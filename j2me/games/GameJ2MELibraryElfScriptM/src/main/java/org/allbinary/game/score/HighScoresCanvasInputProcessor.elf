@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.score
 // jclass HighScoresCanvasInputProcessor extends PlayerGameInput
@@ -33,7 +33,7 @@ function HighScoresCanvasInputProcessor__initFields(%this_v) {
 function HighScoresCanvasInputProcessor__init_1(%this_v, %p_highScoresCanvas) {
     %l_highScoresCanvas = "";
     %l_highScoresCanvas = %p_highScoresCanvas;
-    PlayerGameInput__init_3(%this_v, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)));
+    PlayerGameInput__init_3(%this_v, BasicArrayListD__new_0(), BasicArrayListD__new_0(), (-1));
     if (($jexc != 0)) {
         return 0;
     }
@@ -61,10 +61,10 @@ function HighScoresCanvasInputProcessor__m_close_0(%this_v) {
     return 0;
     return 0;
 }
-function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
-    PlayerGameInput__m_onPressGameKeyEvent_1__hO(%this_v, %l_gameKeyEvent);
+    PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(%this_v, %l_gameKeyEvent);
     if (($jexc != 0)) {
         return 0;
     }
@@ -75,10 +75,10 @@ function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(%this_v, %p
     return 0;
     return 0;
 }
-function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
-    PlayerGameInput__m_onDownGameKeyEvent_1__hO(%this_v, %l_gameKeyEvent);
+    PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(%this_v, %l_gameKeyEvent);
     if (($jexc != 0)) {
         return 0;
     }
@@ -89,10 +89,10 @@ function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(%this_v, %p_
     return 0;
     return 0;
 }
-function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(%this_v, %p_gameKeyEvent) {
+function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(%this_v, %p_gameKeyEvent) {
     %l_gameKeyEvent = "";
     %l_gameKeyEvent = %p_gameKeyEvent;
-    PlayerGameInput__m_onUpGameKeyEvent_1__hO(%this_v, %l_gameKeyEvent);
+    PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(%this_v, %l_gameKeyEvent);
     if (($jexc != 0)) {
         return 0;
     }
@@ -103,7 +103,7 @@ function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(%this_v, %p_ga
     return 0;
     return 0;
 }
-function HighScoresCanvasInputProcessor__m_paint_1__pO(%this_v, %p_graphics) {
+function HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     return 0;

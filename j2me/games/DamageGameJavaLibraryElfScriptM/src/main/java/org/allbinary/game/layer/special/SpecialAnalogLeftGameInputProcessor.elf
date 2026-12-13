@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.special
 // jclass SpecialAnalogLeftGameInputProcessor extends SpecialGameInputProcessor
@@ -51,7 +51,7 @@ function SpecialAnalogLeftGameInputProcessor__new_1(%p_collidableDestroyableDama
     return %this_v;
     return 0;
 }
-function SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent, %p_xAnalogValue) {
+function SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent, %p_xAnalogValue) {
     %l_allbinaryLayerManager = "";
     %l_gameKeyEvent = "";
     %l_xAnalogValue = "";

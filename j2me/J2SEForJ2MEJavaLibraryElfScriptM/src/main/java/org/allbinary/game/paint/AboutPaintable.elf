@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.paint
 // jclass AboutPaintable extends Paintable implements UpdateMyFontInterface
@@ -27,7 +27,7 @@ function AboutPaintable__clinit() {
     return 0;
 }
 function AboutPaintable__initFields(%this_v) {
-    %jtmp_1 = "";
+    %jtmp_N69710 = "";
     AboutPaintable__uset_displayInfoSingleton(%this_v, DisplayInfoSingleton__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
@@ -36,9 +36,9 @@ function AboutPaintable__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = jr_newArray(1);
-    jr_aset(%jtmp_1, 0, %this_v);
-    AboutPaintable__uset_paintableArray(%this_v, %jtmp_1);
+    %jtmp_N69710 = jr_newArray(1);
+    jr_aset(%jtmp_N69710, 0, %this_v);
+    AboutPaintable__uset_paintableArray(%this_v, %jtmp_N69710);
     if (($jexc != 0)) {
         return 0;
     }
@@ -97,7 +97,7 @@ function AboutPaintable__new_2(%p_info, %p_developers) {
     return %this_v;
     return 0;
 }
-function AboutPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function AboutPaintable__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_infoSize = "";
@@ -168,7 +168,7 @@ function AboutPaintable__m_getPaintableArrayInstance_0(%this_v) {
     return 0;
     return 0;
 }
-function AboutPaintable__m_paint_1__pO(%this_v, %p_graphics) {
+function AboutPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_halfWidth = "";
     %l_infoSize = "";
@@ -177,7 +177,7 @@ function AboutPaintable__m_paint_1__pO(%this_v, %p_graphics) {
     %l_size = "";
     %jfirst_N71377 = "";
     %l_graphics = %p_graphics;
-    jm_process_1__hO(AboutPaintable__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }

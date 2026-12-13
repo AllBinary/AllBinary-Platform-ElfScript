@@ -10,8 +10,8 @@
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
 // *
 // * Created By: Travis Berthelot
-// * 
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary
 // jclass MIDPUtil extends Object
@@ -76,7 +76,7 @@ function MIDPUtil__m_createImageWH_2__pII(%this_v, %p_width, %p_height) {
     return 0;
     return 0;
 }
-function MIDPUtil__m_createImageFromByteArray_3__pAII(%this_v, %p_imageData, %p_imageOffset, %p_imageLength) {
+function MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int(%this_v, %p_imageData, %p_imageOffset, %p_imageLength) {
     %l_imageData = "";
     %l_imageOffset = "";
     %l_imageLength = "";
@@ -87,14 +87,14 @@ function MIDPUtil__m_createImageFromByteArray_3__pAII(%this_v, %p_imageData, %p_
     return 0;
     return 0;
 }
-function MIDPUtil__m_createImageFromInputStream_1__pO(%this_v, %p_inputStream) {
+function MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream(%this_v, %p_inputStream) {
     %l_inputStream = "";
     %l_inputStream = %p_inputStream;
     return Image__s_createImageFromInputStream_1(%l_inputStream);
     return 0;
     return 0;
 }
-function MIDPUtil__m_createPlayerFromInputStream_2__pOS(%this_v, %p_inputStream, %p_type) {
+function MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String(%this_v, %p_inputStream, %p_type) {
     %l_inputStream = "";
     %l_type = "";
     %l_inputStream = %p_inputStream;
@@ -103,7 +103,7 @@ function MIDPUtil__m_createPlayerFromInputStream_2__pOS(%this_v, %p_inputStream,
     return 0;
     return 0;
 }
-function MIDPUtil__m_appendItem_2__pOO(%this_v, %p_form, %p_item) {
+function MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem(%this_v, %p_form, %p_item) {
     %l_form = "";
     %l_item = "";
     %l_form = %p_form;

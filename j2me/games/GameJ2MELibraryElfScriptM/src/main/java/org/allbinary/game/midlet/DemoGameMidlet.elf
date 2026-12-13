@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.midlet
 // jclass DemoGameMidlet extends GameMidlet
@@ -79,7 +79,7 @@ function DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function DemoGameMidlet__m_createGameCanvasRunnable_1__pO(%this_v, %p_allBinaryGameLayerManager) {
+function DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager(%this_v, %p_allBinaryGameLayerManager) {
     %l_allBinaryGameLayerManager = "";
     %l_allBinaryGameLayerManager = %p_allBinaryGameLayerManager;
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoGameMidlet__uget_commonStrings(%this_v))));
@@ -116,7 +116,7 @@ function DemoGameMidlet__m_setDemo_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(%this_v));
+    jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
@@ -148,7 +148,7 @@ function DemoGameMidlet__m_createGame_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(%this_v, %l_hashtable));
+    jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(%this_v, %l_hashtable));
     if (($jexc != 0)) {
         return 0;
     }

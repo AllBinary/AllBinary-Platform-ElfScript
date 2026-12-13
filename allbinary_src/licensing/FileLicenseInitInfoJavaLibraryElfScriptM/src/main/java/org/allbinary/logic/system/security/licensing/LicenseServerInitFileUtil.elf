@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.system.security.licensing
 // jclass LicenseServerInitFileUtil extends Object
@@ -86,7 +86,7 @@ function LicenseServerInitFileUtil__m_init_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(LicenseServerInitFileUtil__uget_logUtil(%this_v), jgetf_EXCEPTION(LicenseServerInitFileUtil__uget_commonStrings(%this_v)), %this_v, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(%this_v)), %l_e);
@@ -109,7 +109,7 @@ function LicenseServerInitFileUtil__m_write_0(%this_v) {
     %l_b = "";
     %l_index = "";
     %l_e = "";
-    %jsave_N71670 = "";
+    %jsave_N72461 = "";
     %l_fileOutputStream = LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(%this_v);
     while (1) {
         %l_resourceUtil = ResourceUtil__s_getInstance_0();
@@ -143,7 +143,7 @@ function LicenseServerInitFileUtil__m_write_0(%this_v) {
             if (($jexc != 0)) {
                 break;
             }
-            if (((%l_b == ((-1))) != 0)) {
+            if (((%l_b == (-1)) != 0)) {
                 break;
             }
             jm_write_1__hI(%l_fileOutputStream, %l_b);
@@ -165,7 +165,7 @@ function LicenseServerInitFileUtil__m_write_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(LicenseServerInitFileUtil__uget_logUtil(%this_v), jgetf_EXCEPTION(LicenseServerInitFileUtil__uget_commonStrings(%this_v)), %this_v, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(%this_v)), %l_e);
@@ -173,14 +173,14 @@ function LicenseServerInitFileUtil__m_write_0(%this_v) {
             return 0;
         }
     }
-    %jsave_N71670 = $jexc;
+    %jsave_N72461 = $jexc;
     $jexc = 0;
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), %l_fileOutputStream);
+    jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), %l_fileOutputStream);
     if (($jexc != 0)) {
         return 0;
     }
     if (($jexc == 0)) {
-        $jexc = %jsave_N71670;
+        $jexc = %jsave_N72461;
     }
     if (($jexc != 0)) {
         return 0;

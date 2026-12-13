@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.thirdparty.store
 // jclass ThirdPartyStore extends Object
@@ -53,7 +53,7 @@ function ThirdPartyStore__new_1(%p_name) {
     return %this_v;
     return 0;
 }
-function ThirdPartyStore__m_authorize_1__pO(%this_v, %p_clientInformationInterface) {
+function ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(%this_v, %p_clientInformationInterface) {
     %l_clientInformationInterface = "";
     %l_clientInformationInterface = %p_clientInformationInterface;
     return 0;

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input.event
 // jclass GameKeyEventFactory extends Object
@@ -141,7 +141,7 @@ function GameKeyEventFactory__m_init_0(%this_v) {
     return 0;
     return 0;
 }
-function GameKeyEventFactory__m_getInstanceForKey_2__pOI(%this_v, %p_anyType, %p_key) {
+function GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int(%this_v, %p_anyType, %p_key) {
     %l_anyType = "";
     %l_key = "";
     %l_gameKeyEvent = "";
@@ -155,7 +155,7 @@ function GameKeyEventFactory__m_getInstanceForKey_2__pOI(%this_v, %p_anyType, %p
     return 0;
     return 0;
 }
-function GameKeyEventFactory__m_getInstanceForInput_2__pOO(%this_v, %p_anyType, %p_input) {
+function GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input(%this_v, %p_anyType, %p_input) {
     %l_anyType = "";
     %l_input = "";
     %l_gameKeyEvent = "";

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass CompleteMotionGestureInputEventHandler extends BasicEventHandler
@@ -73,11 +73,11 @@ function CompleteMotionGestureInputEventHandler__new_0() {
     return %this_v;
     return 0;
 }
-function CompleteMotionGestureInputEventHandler__m_addListener_1__pO(%this_v, %p_completeMotionGestureInputEventListener) {
+function CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener(%this_v, %p_completeMotionGestureInputEventListener) {
     %l_completeMotionGestureInputEventListener = "";
     %l_completeMotionGestureInputEventListener = %p_completeMotionGestureInputEventListener;
-    if (((!(jm_contains_1__hO(CompleteMotionGestureInputEventHandler__uget_list(%this_v), %l_completeMotionGestureInputEventListener) != 0)) != 0)) {
-        jm_add_1__hO(CompleteMotionGestureInputEventHandler__uget_list(%this_v), %l_completeMotionGestureInputEventListener);
+    if (((!(jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(%this_v), %l_completeMotionGestureInputEventListener) != 0)) != 0)) {
+        jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(%this_v), %l_completeMotionGestureInputEventListener);
         if (($jexc != 0)) {
             return 0;
         }
@@ -97,21 +97,21 @@ function CompleteMotionGestureInputEventHandler__m_removeAllListeners_0(%this_v)
     return 0;
     return 0;
 }
-function CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(%this_v, %p_eventListenerInterface) {
+function CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
-    jm_remove_1__hO(CompleteMotionGestureInputEventHandler__uget_list(%this_v), %l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(CompleteMotionGestureInputEventHandler__uget_list(%this_v), %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(%this_v, %l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(%this_v, %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(%this_v, %p_eventObject) {
+function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_index = "";
     %jfirst_N67801 = "";
@@ -131,13 +131,13 @@ function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(%this_v, %p_e
             if (($jexc != 0)) {
                 break;
             }
-            jm_onCompleteMotionGestureInputEvent_1__hO(%l_completeMotionGestureInputEventListener, %l_eventObject);
+            jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(%l_completeMotionGestureInputEventListener, %l_eventObject);
             if (($jexc != 0)) {
                 break;
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             jm_put_4__hSOSU(CompleteMotionGestureInputEventHandler__uget_logUtil(%this_v), jgetf_EXCEPTION(CompleteMotionGestureInputEventHandler__uget_commonStrings(%this_v)), %this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), %l_e);
@@ -152,21 +152,21 @@ function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(%this_v, %p_e
     if (($jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_fireEvent_1__hO(%this_v, %l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(%this_v, %l_eventObject);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function CompleteMotionGestureInputEventHandler__m_process_2__pOO(%this_v, %p_eventObject, %p_eventListenerInterface) {
+function CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(%this_v, %p_eventObject, %p_eventListenerInterface) {
     %l_eventObject = "";
     %l_eventListenerInterface = "";
     %l_completeMotionGestureInputEventListenerInterface = "";
     %l_eventObject = %p_eventObject;
     %l_eventListenerInterface = %p_eventListenerInterface;
     %l_completeMotionGestureInputEventListenerInterface = %l_eventListenerInterface;
-    jm_onCompleteMotionGestureInputEvent_1__hO(%l_completeMotionGestureInputEventListenerInterface, %l_eventObject);
+    jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(%l_completeMotionGestureInputEventListenerInterface, %l_eventObject);
     if (($jexc != 0)) {
         return 0;
     }

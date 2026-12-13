@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.math
 // jclass BasicDecimal extends Object
@@ -108,7 +108,7 @@ function BasicDecimal__m_setlong_1__pL(%this_v, %p_value) {
     return 0;
     return 0;
 }
-function BasicDecimal__m_set_1__pO(%this_v, %p_bigDecimal) {
+function BasicDecimal__m_set_1__pO__xBasicDecimal(%this_v, %p_bigDecimal) {
     %l_bigDecimal = "";
     %l_bigDecimal = %p_bigDecimal;
     BasicDecimal__uset_units(%this_v, jm_getUnscaled_0(%l_bigDecimal));
@@ -144,7 +144,7 @@ function BasicDecimal__m_addlong_1__pL(%this_v, %p_value) {
     return 0;
     return 0;
 }
-function BasicDecimal__m_add_1__pO(%this_v, %p_bigDecimal) {
+function BasicDecimal__m_add_1__pO__xBasicDecimal(%this_v, %p_bigDecimal) {
     %l_bigDecimal = "";
     %l_bigDecimal = %p_bigDecimal;
     BasicDecimal__uset_units(%this_v, jladd(BasicDecimal__uget_units(%this_v), jm_getUnscaled_0(%l_bigDecimal)));
@@ -180,7 +180,7 @@ function BasicDecimal__m_subtractlong_1__pL(%this_v, %p_value) {
     return 0;
     return 0;
 }
-function BasicDecimal__m_subtract_1__pO(%this_v, %p_bigDecimal) {
+function BasicDecimal__m_subtract_1__pO__xBasicDecimal(%this_v, %p_bigDecimal) {
     %l_bigDecimal = "";
     %l_bigDecimal = %p_bigDecimal;
     BasicDecimal__uset_units(%this_v, jlsub(BasicDecimal__uget_units(%this_v), jm_getUnscaled_0(%l_bigDecimal)));
@@ -216,7 +216,7 @@ function BasicDecimal__m_multiplylong_1__pL(%this_v, %p_value) {
     return 0;
     return 0;
 }
-function BasicDecimal__m_multiply_1__pO(%this_v, %p_bigDecimal) {
+function BasicDecimal__m_multiply_1__pO__xBasicDecimal(%this_v, %p_bigDecimal) {
     %l_bigDecimal = "";
     %l_bigDecimal = %p_bigDecimal;
     BasicDecimal__uset_units(%this_v, jlmul(BasicDecimal__uget_units(%this_v), jm_getUnscaled_0(%l_bigDecimal)));
@@ -252,7 +252,7 @@ function BasicDecimal__m_dividelong_1__pL(%this_v, %p_value) {
     return 0;
     return 0;
 }
-function BasicDecimal__m_divide_1__pO(%this_v, %p_bigDecimal) {
+function BasicDecimal__m_divide_1__pO__xBasicDecimal(%this_v, %p_bigDecimal) {
     %l_bigDecimal = "";
     %l_bigDecimal = %p_bigDecimal;
     BasicDecimal__uset_units(%this_v, jldiv(BasicDecimal__uget_units(%this_v), jm_getUnscaled_0(%l_bigDecimal)));

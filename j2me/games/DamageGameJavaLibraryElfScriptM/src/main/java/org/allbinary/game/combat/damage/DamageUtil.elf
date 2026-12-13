@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.combat.damage
 // jclass DamageUtil extends Object
@@ -77,7 +77,7 @@ function DamageUtil__new_0() {
     return %this_v;
     return 0;
 }
-function DamageUtil__m_process_2__pOO(%this_v, %p_damageableInterface, %p_damageableInterface2) {
+function DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface(%this_v, %p_damageableInterface, %p_damageableInterface2) {
     %l_damageableInterface = "";
     %l_damageableInterface2 = "";
     %l_damageableInterface = %p_damageableInterface;
@@ -89,7 +89,7 @@ function DamageUtil__m_process_2__pOO(%this_v, %p_damageableInterface, %p_damage
     return 0;
     return 0;
 }
-function DamageUtil__m_debugDamage_2__pOO(%this_v, %p_collidableInterfaceCompositeInterface1, %p_collidableInterfaceCompositeInterface) {
+function DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(%this_v, %p_collidableInterfaceCompositeInterface1, %p_collidableInterfaceCompositeInterface) {
     %l_collidableInterfaceCompositeInterface1 = "";
     %l_collidableInterfaceCompositeInterface = "";
     %l_collidableDestroyableDamageableLayer = "";
@@ -131,7 +131,7 @@ function DamageUtil__m_debugDamage_2__pOO(%this_v, %p_collidableInterfaceComposi
         if (($jexc != 0)) {
             return 0;
         }
-        jm_putF_3__hSOS(DamageUtil__uget_logUtil(%this_v), jm_toString_0(%l_stringBuffer), %l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(%this_v));
+        jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(%this_v), jm_toString_0(%l_stringBuffer), %l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(%this_v));
         if (($jexc != 0)) {
             return 0;
         }

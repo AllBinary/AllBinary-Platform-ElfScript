@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.audio
 // jclass PlayerComposite extends Object implements Controllable Player
@@ -72,20 +72,20 @@ function PlayerComposite__new_2(%p_player, %p_repeatTime) {
     return %this_v;
     return 0;
 }
-function PlayerComposite__m_addPlayerListener_1__pO(%this_v, %p_playerListener) {
+function PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener(%this_v, %p_playerListener) {
     %l_playerListener = "";
     %l_playerListener = %p_playerListener;
-    jm_addPlayerListener_1__hO(PlayerComposite__uget_player(%this_v), %l_playerListener);
+    jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(%this_v), %l_playerListener);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function PlayerComposite__m_removePlayerListener_1__pO(%this_v, %p_playerListener) {
+function PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener(%this_v, %p_playerListener) {
     %l_playerListener = "";
     %l_playerListener = %p_playerListener;
-    jm_removePlayerListener_1__hO(PlayerComposite__uget_player(%this_v), %l_playerListener);
+    jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(%this_v), %l_playerListener);
     if (($jexc != 0)) {
         return 0;
     }
@@ -128,10 +128,10 @@ function PlayerComposite__m_getTimeBase_0(%this_v) {
     return 0;
     return 0;
 }
-function PlayerComposite__m_setTimeBase_1__pO(%this_v, %p_timeBase) {
+function PlayerComposite__m_setTimeBase_1__pO__xTimeBase(%this_v, %p_timeBase) {
     %l_timeBase = "";
     %l_timeBase = %p_timeBase;
-    jm_setTimeBase_1__hO((PlayerComposite__uget_player(%this_v)), %l_timeBase);
+    jm_setTimeBase_1__hO__xTimeBase((PlayerComposite__uget_player(%this_v)), %l_timeBase);
     if (($jexc != 0)) {
         return 0;
     }
@@ -147,7 +147,7 @@ function PlayerComposite__m_prefetch_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(PlayerComposite__uget_logUtil(%this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_75a73dbeccb6cb97")), %l_e);
@@ -170,7 +170,7 @@ function PlayerComposite__m_realize_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(PlayerComposite__uget_logUtil(%this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_27b24142d80f9e6f")), %l_e);
@@ -207,14 +207,14 @@ function PlayerComposite__m_setMediaTime_1__pL(%this_v, %p_now) {
         return jm_setMediaTime_1__hL(PlayerComposite__uget_player(%this_v), %l_now);
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(PlayerComposite__uget_logUtil(%this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_b3087d441e8445fc")), %l_e);
         if (($jexc != 0)) {
             return 0;
         }
-        return ((-1));
+        return (-1);
     }
     if (($jexc != 0)) {
         return 0;
@@ -233,7 +233,7 @@ function PlayerComposite__m_start_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(PlayerComposite__uget_logUtil(%this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(%this_v)), %this_v, jgetf_START_METHOD_NAME(PlayerComposite__uget_commonStrings(%this_v)), %l_e);
@@ -256,7 +256,7 @@ function PlayerComposite__m_stop_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(PlayerComposite__uget_logUtil(%this_v), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_b907083bd5ad1fd2")), %l_e);

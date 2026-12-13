@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.init
 // jclass BaseGameInitialization extends Object implements GameInitializationInterface
@@ -91,13 +91,13 @@ function BaseGameInitialization__m_initKey_1__pI(%this_v, %p_portion) {
     return 0;
     return 0;
 }
-function BaseGameInitialization__m_initKeyMapping_2__pOI(%this_v, %p_abeClientInformation, %p_portion) {
+function BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int(%this_v, %p_abeClientInformation, %p_portion) {
     %l_abeClientInformation = "";
     %l_portion = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_portion = %p_portion;
     if ((jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())) != 0)) {
-        jm_init_1__hO(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), %l_abeClientInformation);
+        jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), %l_abeClientInformation);
         if (($jexc != 0)) {
             return 0;
         }
@@ -113,7 +113,7 @@ function BaseGameInitialization__m_initKeyMapping_2__pOI(%this_v, %p_abeClientIn
     return 0;
     return 0;
 }
-function BaseGameInitialization__m_init_3__pOOI(%this_v, %p_abeClientInformation, %p_commandListener, %p_level) {
+function BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(%this_v, %p_abeClientInformation, %p_commandListener, %p_level) {
     %l_abeClientInformation = "";
     %l_commandListener = "";
     %l_level = "";
@@ -140,7 +140,7 @@ function BaseGameInitialization__m_init_3__pOOI(%this_v, %p_abeClientInformation
         if (($jexc != 0)) {
             return 0;
         }
-        jm_initKeyMapping_2__hOI(%this_v, %l_abeClientInformation, jm_getPortion_0(%this_v));
+        jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(%this_v, %l_abeClientInformation, jm_getPortion_0(%this_v));
         if (($jexc != 0)) {
             return 0;
         }

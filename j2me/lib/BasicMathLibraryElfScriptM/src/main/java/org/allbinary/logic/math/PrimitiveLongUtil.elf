@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.math
 // jclass PrimitiveLongUtil extends Object
@@ -58,7 +58,7 @@ function PrimitiveLongUtil__s_createPowerOfTen_1__pI(%p_powerOfTen) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_put_4__hSOSO(%l_logUtil, jgetf_EXCEPTION(%l_commonStrings), %l_primitiveLongUtil, jgetf_CONSTRUCTOR(%l_commonStrings), Exception__new_1(jr_str(jr_lit("jls_5562642738f2d11f"))));
+        jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception(%l_logUtil, jgetf_EXCEPTION(%l_commonStrings), %l_primitiveLongUtil, jgetf_CONSTRUCTOR(%l_commonStrings), Exception__new_1(jr_str(jr_lit("jls_5562642738f2d11f"))));
         if (($jexc != 0)) {
             return 0;
         }
@@ -107,7 +107,7 @@ function PrimitiveLongUtil__m_getCharArray_1__pI(%this_v, %p_value) {
     %l_div = "";
     %l_lastValue = "";
     %l_digit = "";
-    %jtmp_1 = "";
+    %jtmp_N68895 = "";
     %l_value = %p_value;
     if (((%l_value < 10) != 0)) {
         jm_setCurrentTotalDigits_1__hI(%this_v, 1);
@@ -131,9 +131,9 @@ function PrimitiveLongUtil__m_getCharArray_1__pI(%this_v, %p_value) {
         if (((((%l_digit >= 0) != 0) && ((%l_digit < 10) != 0)) != 0)) {
             if (((((%l_digit == 0) != 0) && ((%l_index == 0) != 0)) != 0)) {
             } else {
-                %jtmp_1 = %l_index;
+                %jtmp_N68895 = %l_index;
                 %l_index = ji(%l_index + 1);
-                jr_aset(PrimitiveLongUtil__uget_charArray(%this_v), %jtmp_1, jr_aget(jgetf_NUMBER_CHAR_ARRAY(PrimitiveLongUtil__uget_primitiveLongSingleton(%this_v)), %l_digit));
+                jr_aset(PrimitiveLongUtil__uget_charArray(%this_v), %jtmp_N68895, jr_aget(jgetf_NUMBER_CHAR_ARRAY(PrimitiveLongUtil__uget_primitiveLongSingleton(%this_v)), %l_digit));
                 if (($jexc != 0)) {
                     break;
                 }

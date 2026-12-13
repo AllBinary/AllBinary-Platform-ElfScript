@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.gyro
 // jclass OrientationToGameKeyEvent extends Object
@@ -65,7 +65,7 @@ function OrientationToGameKeyEvent__new_0() {
     return %this_v;
     return 0;
 }
-function OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO(%this_v, %p_allBinaryGyroSensor) {
+function OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor(%this_v, %p_allBinaryGyroSensor) {
     %l_allBinaryGyroSensor = "";
     %l_allBinaryGyroSensor = %p_allBinaryGyroSensor;
     OrientationToGameKeyEvent__uset_allBinaryGyroSensor(%this_v, %l_allBinaryGyroSensor);
@@ -81,7 +81,7 @@ function OrientationToGameKeyEvent__m_process_0(%this_v) {
     return 0;
     return 0;
 }
-function OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII(%this_v, %p_orientation, %p_yaw, %p_pitch, %p_roll) {
+function OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int(%this_v, %p_orientation, %p_yaw, %p_pitch, %p_roll) {
     %l_orientation = "";
     %l_yaw = "";
     %l_pitch = "";

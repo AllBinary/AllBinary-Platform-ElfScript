@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.identification
 // jclass CompositeGroup extends Object
@@ -69,7 +69,7 @@ function CompositeGroup__m_clear_0(%this_v) {
     return 0;
     return 0;
 }
-function CompositeGroup__m_add_1__pO(%this_v, %p_groupInterface) {
+function CompositeGroup__m_add_1__pO__xGroup(%this_v, %p_groupInterface) {
     %l_groupInterface = "";
     %l_commonStrings = "";
     %l_groupCommonFactory = "";
@@ -107,17 +107,17 @@ function CompositeGroup__m_add_1__pO(%this_v, %p_groupInterface) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(CompositeGroup__uget_list(%this_v), %l_groupInterface);
+    jm_add_1__hO__xGroup(CompositeGroup__uget_list(%this_v), %l_groupInterface);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function CompositeGroup__m_isInGroup_1__pO(%this_v, %p_groupInterface) {
+function CompositeGroup__m_isInGroup_1__pO__xGroup(%this_v, %p_groupInterface) {
     %l_groupInterface = "";
     %l_groupInterface = %p_groupInterface;
-    if ((jm_contains_1__hO(CompositeGroup__uget_list(%this_v), %l_groupInterface) != 0)) {
+    if ((jm_contains_1__hO__xGroup(CompositeGroup__uget_list(%this_v), %l_groupInterface) != 0)) {
         return 1;
     } else {
         return 0;

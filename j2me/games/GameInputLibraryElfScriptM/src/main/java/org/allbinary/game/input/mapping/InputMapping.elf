@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input.mapping
 // jclass InputMapping extends Object
@@ -93,7 +93,7 @@ function InputMapping__m_removeAll_0(%this_v) {
     return 0;
     return 0;
 }
-function InputMapping__m_remove_2__pOO(%this_v, %p_input, %p_mappedToInput) {
+function InputMapping__m_remove_2__pOO__xInput_Input(%this_v, %p_input, %p_mappedToInput) {
     %l_input = "";
     %l_mappedToInput = "";
     %l_stringBuffer = "";
@@ -113,7 +113,7 @@ function InputMapping__m_remove_2__pOO(%this_v, %p_input, %p_mappedToInput) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_append_1__hS(%l_stringBuffer, jm_toString_1__hO(%l_stringUtil, %l_input));
+    jm_append_1__hS(%l_stringBuffer, jm_toString_1__hO__xInput(%l_stringUtil, %l_input));
     if (($jexc != 0)) {
         return 0;
     }
@@ -121,7 +121,7 @@ function InputMapping__m_remove_2__pOO(%this_v, %p_input, %p_mappedToInput) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_append_1__hS(%l_stringBuffer, jm_toString_1__hO(%l_stringUtil, %l_mappedToInput));
+    jm_append_1__hS(%l_stringBuffer, jm_toString_1__hO__xInput(%l_stringUtil, %l_mappedToInput));
     if (($jexc != 0)) {
         return 0;
     }
@@ -129,16 +129,16 @@ function InputMapping__m_remove_2__pOO(%this_v, %p_input, %p_mappedToInput) {
     if (($jexc != 0)) {
         return 0;
     }
-    %l_list = jm_getMappedInput_1__hO(%this_v, %l_input);
+    %l_list = jm_getMappedInput_1__hO__xInput(%this_v, %l_input);
     if (($jexc != 0)) {
         return 0;
     }
-    if ((jm_contains_1__hO(%l_list, %l_mappedToInput) != 0)) {
-        jm_remove_1__hO(%l_list, %l_mappedToInput);
+    if ((jm_contains_1__hO__xInput(%l_list, %l_mappedToInput) != 0)) {
+        jm_remove_1__hO__xInput(%l_list, %l_mappedToInput);
         if (($jexc != 0)) {
             return 0;
         }
-        jm_remove_1__hO(InputMapping__uget_mappedList(%this_v), %l_mappedToInput);
+        jm_remove_1__hO__xInput(InputMapping__uget_mappedList(%this_v), %l_mappedToInput);
         if (($jexc != 0)) {
             return 0;
         }
@@ -150,7 +150,7 @@ function InputMapping__m_remove_2__pOO(%this_v, %p_input, %p_mappedToInput) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_append_1__hS(%l_stringBuffer, jm_toString_1__hO(%l_stringUtil, %l_input));
+        jm_append_1__hS(%l_stringBuffer, jm_toString_1__hO__xInput(%l_stringUtil, %l_input));
         if (($jexc != 0)) {
             return 0;
         }
@@ -158,7 +158,7 @@ function InputMapping__m_remove_2__pOO(%this_v, %p_input, %p_mappedToInput) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_append_1__hS(%l_stringBuffer, jm_toString_1__hO(%l_stringUtil, %l_mappedToInput));
+        jm_append_1__hS(%l_stringBuffer, jm_toString_1__hO__xInput(%l_stringUtil, %l_mappedToInput));
         if (($jexc != 0)) {
             return 0;
         }
@@ -175,7 +175,7 @@ function InputMapping__m_remove_2__pOO(%this_v, %p_input, %p_mappedToInput) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_append_1__hS(%l_stringBuffer, jm_toString_1__hO(%l_stringUtil, %l_input));
+        jm_append_1__hS(%l_stringBuffer, jm_toString_1__hO__xInput(%l_stringUtil, %l_input));
         if (($jexc != 0)) {
             return 0;
         }
@@ -183,7 +183,7 @@ function InputMapping__m_remove_2__pOO(%this_v, %p_input, %p_mappedToInput) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_append_1__hS(%l_stringBuffer, jm_toString_1__hO(%l_stringUtil, %l_mappedToInput));
+        jm_append_1__hS(%l_stringBuffer, jm_toString_1__hO__xInput(%l_stringUtil, %l_mappedToInput));
         if (($jexc != 0)) {
             return 0;
         }
@@ -195,7 +195,7 @@ function InputMapping__m_remove_2__pOO(%this_v, %p_input, %p_mappedToInput) {
     return 0;
     return 0;
 }
-function InputMapping__m_addMapping_1__pO(%this_v, %p_inputToGameKeyMapping) {
+function InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping(%this_v, %p_inputToGameKeyMapping) {
     %l_inputToGameKeyMapping = "";
     %l_inputToGameKeyMapping = %p_inputToGameKeyMapping;
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(InputMapping__uget_commonStrings(%this_v))));
@@ -205,22 +205,22 @@ function InputMapping__m_addMapping_1__pO(%this_v, %p_inputToGameKeyMapping) {
     return 0;
     return 0;
 }
-function InputMapping__m_add_2__pOO(%this_v, %p_input, %p_mappedToInput) {
+function InputMapping__m_add_2__pOO__xInput_Input(%this_v, %p_input, %p_mappedToInput) {
     %l_input = "";
     %l_mappedToInput = "";
     %l_list = "";
     %l_input = %p_input;
     %l_mappedToInput = %p_mappedToInput;
-    %l_list = jm_getMappedInput_1__hO(%this_v, %l_input);
+    %l_list = jm_getMappedInput_1__hO__xInput(%this_v, %l_input);
     if (($jexc != 0)) {
         return 0;
     }
-    if (((!(jm_contains_1__hO(%l_list, %l_mappedToInput) != 0)) != 0)) {
-        jm_add_1__hO(%l_list, %l_mappedToInput);
+    if (((!(jm_contains_1__hO__xInput(%l_list, %l_mappedToInput) != 0)) != 0)) {
+        jm_add_1__hO__xInput(%l_list, %l_mappedToInput);
         if (($jexc != 0)) {
             return 0;
         }
-        jm_add_1__hO(InputMapping__uget_mappedList(%this_v), %l_mappedToInput);
+        jm_add_1__hO__xInput(InputMapping__uget_mappedList(%this_v), %l_mappedToInput);
         if (($jexc != 0)) {
             return 0;
         }
@@ -228,19 +228,19 @@ function InputMapping__m_add_2__pOO(%this_v, %p_input, %p_mappedToInput) {
     return 0;
     return 0;
 }
-function InputMapping__m_isMapped_1__pO(%this_v, %p_input) {
+function InputMapping__m_isMapped_1__pO__xInput(%this_v, %p_input) {
     %l_input = "";
     %l_input = %p_input;
-    return jm_contains_1__hO(InputMapping__uget_mappedList(%this_v), %l_input);
+    return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(%this_v), %l_input);
     return 0;
     return 0;
 }
-function InputMapping__m_getMappedInput_1__pO(%this_v, %p_id) {
+function InputMapping__m_getMappedInput_1__pO__xInput(%this_v, %p_id) {
     %l_id = "";
     %l_mappingInputCanBeNullList = "";
     %l_list = "";
     %l_id = %p_id;
-    %l_mappingInputCanBeNullList = jm_get_1__hO(InputMapping__uget_hashtable(%this_v), %l_id);
+    %l_mappingInputCanBeNullList = jm_get_1__hO__xInput(InputMapping__uget_hashtable(%this_v), %l_id);
     if (($jexc != 0)) {
         return 0;
     }
@@ -249,7 +249,7 @@ function InputMapping__m_getMappedInput_1__pO(%this_v, %p_id) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_put_2__hOO(InputMapping__uget_hashtable(%this_v), %l_id, %l_list);
+        jm_put_2__hOO__xInput_BasicArrayList(InputMapping__uget_hashtable(%this_v), %l_id, %l_list);
         if (($jexc != 0)) {
             return 0;
         }

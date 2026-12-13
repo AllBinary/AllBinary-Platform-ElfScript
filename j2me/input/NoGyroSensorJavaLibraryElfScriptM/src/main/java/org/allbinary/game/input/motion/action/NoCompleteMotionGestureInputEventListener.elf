@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input.motion.action
 // jclass NoCompleteMotionGestureInputEventListener extends Object implements CompleteMotionGestureInputEventListenerInterface
@@ -62,7 +62,7 @@ function NoCompleteMotionGestureInputEventListener__new_0() {
     return %this_v;
     return 0;
 }
-function NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);
@@ -72,7 +72,7 @@ function NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO(%this_v, %p_
     return 0;
     return 0;
 }
-function NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(%this_v, %p_completeMotionGestureInputEvent) {
+function NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(%this_v, %p_completeMotionGestureInputEvent) {
     %l_completeMotionGestureInputEvent = "";
     %l_completeMotionGestureInputEvent = %p_completeMotionGestureInputEvent;
     return 0;

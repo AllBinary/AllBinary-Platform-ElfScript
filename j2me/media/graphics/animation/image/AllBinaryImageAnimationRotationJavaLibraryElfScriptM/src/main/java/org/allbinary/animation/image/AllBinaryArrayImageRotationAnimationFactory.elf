@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.image
 // jclass AllBinaryArrayImageRotationAnimationFactory extends BaseImageAnimationFactory
@@ -139,7 +139,7 @@ function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(%this_
     %l_size = "";
     %l_image = "";
     %l_index = "";
-    %jfirst_N74391 = "";
+    %jfirst_N74418 = "";
     %l_instanceId = %p_instanceId;
     %l_scaledImageArray = jr_newArray(jr_alen(AllBinaryArrayImageRotationAnimationFactory__uget_imageArray(%this_v)));
     if (($jexc != 0)) {
@@ -151,16 +151,16 @@ function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(%this_
         return 0;
     }
     %l_index = 0;
-    %jfirst_N74391 = 1;
+    %jfirst_N74418 = 1;
     while (1) {
-        if ((!(%jfirst_N74391 != 0))) {
+        if ((!(%jfirst_N74418 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N74391 = 0;
+        %jfirst_N74418 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
-        jr_aset(%l_scaledImageArray, %l_index, jm_createImage_5__hOIIII(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(%this_v), %l_image, jm_getWidth_0(%l_image), jm_getHeight_0(%l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(%this_v)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(%this_v))));
+        jr_aset(%l_scaledImageArray, %l_index, jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(%this_v), %l_image, jm_getWidth_0(%l_image), jm_getHeight_0(%l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(%this_v)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(%this_v))));
         if (($jexc != 0)) {
             break;
         }
@@ -180,7 +180,7 @@ function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(%this_
     return 0;
     return 0;
 }
-function AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA(%this_v, %p_imageArray) {
+function AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA(%this_v, %p_imageArray) {
     %l_imageArray = "";
     %l_imageArray = %p_imageArray;
     AllBinaryArrayImageRotationAnimationFactory__uset_imageArray(%this_v, %l_imageArray);

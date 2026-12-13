@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation.image
 // jclass ImageArraySpecialAnimation extends ImageArrayAnimation implements SpecialAnimationInterface
@@ -116,7 +116,7 @@ function ImageArraySpecialAnimation__m_isComplete_0(%this_v) {
     return 0;
     return 0;
 }
-function ImageArraySpecialAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
+function ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int(%this_v, %p_graphics, %p_x, %p_y) {
     %l_graphics = "";
     %l_x = "";
     %l_y = "";
@@ -128,7 +128,7 @@ function ImageArraySpecialAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_
         return 0;
     }
     %l_y = 5;
-    ImageArrayAnimation__m_paintXY_3__hOII(%this_v, %l_graphics, %l_x, %l_y);
+    ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(%this_v, %l_graphics, %l_x, %l_y);
     if (($jexc != 0)) {
         return 0;
     }

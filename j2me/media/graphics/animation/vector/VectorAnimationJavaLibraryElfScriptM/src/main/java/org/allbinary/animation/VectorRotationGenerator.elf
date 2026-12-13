@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.animation
 // jclass VectorRotationGenerator extends Object
@@ -81,14 +81,14 @@ function VectorRotationGenerator__new_0() {
     return %this_v;
     return 0;
 }
-function VectorRotationGenerator__m_getInstance_1__pO(%this_v, %p_vectorRotationInfo) {
+function VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo(%this_v, %p_vectorRotationInfo) {
     %l_vectorRotationInfo = "";
     %l_vectorRotationInfo = %p_vectorRotationInfo;
     return jm_getInstanceFrames_4__hIIUI(%this_v, jm_getWidth_0(%l_vectorRotationInfo), jm_getHeight_0(%l_vectorRotationInfo), jm_getPoints_0(%l_vectorRotationInfo), jm_getTotalFrames_0(%l_vectorRotationInfo));
     return 0;
     return 0;
 }
-function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(%this_v, %p_width, %p_height, %p_points, %p_frames) {
+function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int(%this_v, %p_width, %p_height, %p_points, %p_frames) {
     %l_width = "";
     %l_height = "";
     %l_points = "";
@@ -153,14 +153,14 @@ function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(%this_v, %p_width
         if (($jexc != 0)) {
             break;
         }
-        %l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(%this_v), %l_pointsBasicArrayList, jm_size_0(%l_pointBasicArrayList));
+        %l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(%this_v), %l_pointsBasicArrayList, jm_size_0(%l_pointBasicArrayList));
         if (($jexc != 0)) {
             break;
         }
         return %l_newPoints;
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();
@@ -179,7 +179,7 @@ function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(%this_v, %p_width
     return 0;
     return 0;
 }
-function VectorRotationGenerator__m_getListAtAngle_4__pIIOO(%this_v, %p_width, %p_height, %p_pointBasicArrayList, %p_angle) {
+function VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle(%this_v, %p_width, %p_height, %p_pointBasicArrayList, %p_angle) {
     %l_width = "";
     %l_height = "";
     %l_pointBasicArrayList = "";
@@ -201,7 +201,7 @@ function VectorRotationGenerator__m_getListAtAngle_4__pIIOO(%this_v, %p_width, %
     if (($jexc != 0)) {
         return 0;
     }
-    jm_rotateToAngle_1__hO(%l_graphicsPipe, %l_angle);
+    jm_rotateToAngle_1__hO__xAngle(%l_graphicsPipe, %l_angle);
     if (($jexc != 0)) {
         return 0;
     }

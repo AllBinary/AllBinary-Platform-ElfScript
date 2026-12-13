@@ -43,7 +43,7 @@ function ObjectPermutationVisitor__new_1(%p_data) {
     return %this_v;
     return 0;
 }
-function ObjectPermutationVisitor__m_visit_1__pO(%this_v, %p_anyType) {
+function ObjectPermutationVisitor__m_visit_1__pO__xAny(%this_v, %p_anyType) {
     %l_anyType = "";
     %l_anyType = %p_anyType;
     jm_delete_2__hII(ObjectPermutationVisitor__uget_stringBuilder(%this_v), 0, jm_length_0(ObjectPermutationVisitor__uget_stringBuilder(%this_v)));
@@ -58,7 +58,7 @@ function ObjectPermutationVisitor__m_visit_1__pO(%this_v, %p_anyType) {
     return 0;
     return 0;
 }
-function ObjectPermutationVisitor__m_print_1__pA(%this_v, %p_data) {
+function ObjectPermutationVisitor__m_print_1__pA__xAnyA(%this_v, %p_data) {
     %l_data = "";
     %l_stringBuilder = "";
     %l_data = %p_data;
@@ -73,7 +73,7 @@ function ObjectPermutationVisitor__m_print_1__pA(%this_v, %p_data) {
     return 0;
     return 0;
 }
-function ObjectPermutationVisitor__m_print_2__pAO(%this_v, %p_data, %p_stringBuilder) {
+function ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker(%this_v, %p_data, %p_stringBuilder) {
     %l_data = "";
     %l_stringBuilder = "";
     %l_tsUtil = "";

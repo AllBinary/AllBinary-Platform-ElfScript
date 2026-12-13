@@ -34,13 +34,13 @@ function CompleteMotionGestureInputEventListener__new_0() {
     return %this_v;
     return 0;
 }
-function CompleteMotionGestureInputEventListener__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     return 0;
     return 0;
 }
-function CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(%this_v, %p_completeMotionGestureInputEvent) {
+function CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(%this_v, %p_completeMotionGestureInputEvent) {
     %l_completeMotionGestureInputEvent = "";
     %l_completeMotionGestureInputEvent = %p_completeMotionGestureInputEvent;
     return 0;

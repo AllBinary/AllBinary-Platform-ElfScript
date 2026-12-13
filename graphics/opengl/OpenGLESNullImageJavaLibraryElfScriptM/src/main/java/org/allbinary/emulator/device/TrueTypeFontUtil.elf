@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2011 AllBinary 
-// * 
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// * 
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// * 
-// * Created By: Travis Berthelot 
-// *  
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.emulator.device
 // jclass TrueTypeFontUtil extends TrueTypeFontUtilBase
@@ -93,7 +93,7 @@ function TrueTypeFontUtil__m_getCellSize_1__pI(%this_v, %p_cellSize) {
     return 0;
     return 0;
 }
-function TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(%this_v, %p_filename, %p_fontSize, %p_cellSize, %p_basicColor) {
+function TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor(%this_v, %p_filename, %p_fontSize, %p_cellSize, %p_basicColor) {
     %l_filename = "";
     %l_fontSize = "";
     %l_cellSize = "";
@@ -113,7 +113,7 @@ function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(%this_v) {
     return 0;
     return 0;
 }
-function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(%this_v, %p_gl, %p_filename, %p_cellSize, %p_basicColor) {
+function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(%this_v, %p_gl, %p_filename, %p_cellSize, %p_basicColor) {
     %l_gl = "";
     %l_filename = "";
     %l_cellSize = "";

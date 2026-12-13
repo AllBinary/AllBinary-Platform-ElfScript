@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.layer.event
 // jclass LayerManagerEventHandler extends BasicEventHandler
@@ -81,11 +81,11 @@ function LayerManagerEventHandler__new_0() {
     return %this_v;
     return 0;
 }
-function LayerManagerEventHandler__m_addListener_1__pO(%this_v, %p_layerManagerEventListener) {
+function LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener(%this_v, %p_layerManagerEventListener) {
     %l_layerManagerEventListener = "";
     %l_layerManagerEventListener = %p_layerManagerEventListener;
-    if (((!(jm_contains_1__hO(LayerManagerEventHandler__uget_list(%this_v), %l_layerManagerEventListener) != 0)) != 0)) {
-        jm_add_1__hO(LayerManagerEventHandler__uget_list(%this_v), %l_layerManagerEventListener);
+    if (((!(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(%this_v), %l_layerManagerEventListener) != 0)) != 0)) {
+        jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(%this_v), %l_layerManagerEventListener);
         if (($jexc != 0)) {
             return 0;
         }
@@ -105,21 +105,21 @@ function LayerManagerEventHandler__m_removeAllListeners_0(%this_v) {
     return 0;
     return 0;
 }
-function LayerManagerEventHandler__m_removeListener_1__pO(%this_v, %p_eventListenerInterface) {
+function LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
-    jm_remove_1__hO(LayerManagerEventHandler__uget_list(%this_v), %l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(%this_v), %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(%this_v, %l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(%this_v, %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function LayerManagerEventHandler__m_fireEvent_1__pO(%this_v, %p_eventObject) {
+function LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_index = "";
     %jfirst_N68378 = "";
@@ -139,13 +139,13 @@ function LayerManagerEventHandler__m_fireEvent_1__pO(%this_v, %p_eventObject) {
             if (($jexc != 0)) {
                 break;
             }
-            jm_onCreateLayerManagerEvent_1__hO(%l_layerManagerEventListener, %l_eventObject);
+            jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(%l_layerManagerEventListener, %l_eventObject);
             if (($jexc != 0)) {
                 break;
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             jm_put_4__hSOSU(LayerManagerEventHandler__uget_logUtil(%this_v), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(%this_v)), %this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), %l_e);
@@ -160,14 +160,14 @@ function LayerManagerEventHandler__m_fireEvent_1__pO(%this_v, %p_eventObject) {
     if (($jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_fireEvent_1__hO(%this_v, %l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(%this_v, %l_eventObject);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function LayerManagerEventHandler__m_fireDeleteEvent_1__pO(%this_v, %p_eventObject) {
+function LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_index = "";
     %jfirst_N68870 = "";
@@ -191,13 +191,13 @@ function LayerManagerEventHandler__m_fireDeleteEvent_1__pO(%this_v, %p_eventObje
             if (($jexc != 0)) {
                 break;
             }
-            jm_onDeleteLayerManagerEvent_1__hO(%l_layerManagerEventListener, %l_eventObject);
+            jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(%l_layerManagerEventListener, %l_eventObject);
             if (($jexc != 0)) {
                 break;
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             jm_put_4__hSOSU(LayerManagerEventHandler__uget_logUtil(%this_v), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(%this_v)), %this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), %l_e);
@@ -223,13 +223,13 @@ function LayerManagerEventHandler__m_fireDeleteEvent_1__pO(%this_v, %p_eventObje
                 break;
             }
             %l_layerManagerEventListenerInterface = (%l_eventListenerInterface);
-            jm_onDeleteLayerManagerEvent_1__hO(%l_layerManagerEventListenerInterface, %l_eventObject);
+            jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(%l_layerManagerEventListenerInterface, %l_eventObject);
             if (($jexc != 0)) {
                 break;
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             jm_put_4__hSOSU(LayerManagerEventHandler__uget_logUtil(%this_v), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(%this_v)), %this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), %l_e);
@@ -248,14 +248,14 @@ function LayerManagerEventHandler__m_fireDeleteEvent_1__pO(%this_v, %p_eventObje
     return 0;
     return 0;
 }
-function LayerManagerEventHandler__m_process_2__pOO(%this_v, %p_eventObject, %p_eventListenerInterface) {
+function LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(%this_v, %p_eventObject, %p_eventListenerInterface) {
     %l_eventObject = "";
     %l_eventListenerInterface = "";
     %l_layerManagerEventListenerInterface = "";
     %l_eventObject = %p_eventObject;
     %l_eventListenerInterface = %p_eventListenerInterface;
     %l_layerManagerEventListenerInterface = (%l_eventListenerInterface);
-    jm_onCreateLayerManagerEvent_1__hO(%l_layerManagerEventListenerInterface, %l_eventObject);
+    jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(%l_layerManagerEventListenerInterface, %l_eventObject);
     if (($jexc != 0)) {
         return 0;
     }

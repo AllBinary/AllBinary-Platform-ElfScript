@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.hud.event
 // jclass GameNotificationEventHandler extends BasicEventHandler
@@ -83,7 +83,7 @@ function GameNotificationEventHandler__m_removeAllListeners_0(%this_v) {
         return 0;
     }
     if (((%l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER()) != 0)) {
-        jm_addListenerInterface_1__hO(%this_v, %l_eventListenerInterface);
+        jm_addListenerInterface_1__hO__xEventListenerInterface(%this_v, %l_eventListenerInterface);
         if (($jexc != 0)) {
             return 0;
         }
@@ -97,7 +97,7 @@ function GameNotificationEventHandler__s_getInstance_0() {
     return 0;
     return 0;
 }
-function GameNotificationEventHandler__m_process_2__pOO(%this_v, %p_eventObject, %p_eventListenerInterface) {
+function GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(%this_v, %p_eventObject, %p_eventListenerInterface) {
     %l_eventObject = "";
     %l_eventListenerInterface = "";
     %l_gameNotificationListenerInterface = "";
@@ -107,7 +107,7 @@ function GameNotificationEventHandler__m_process_2__pOO(%this_v, %p_eventObject,
         return 0;
     }
     %l_gameNotificationListenerInterface = %l_eventListenerInterface;
-    jm_onGameNotificationEvent_1__hO(%l_gameNotificationListenerInterface, %l_eventObject);
+    jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(%l_gameNotificationListenerInterface, %l_eventObject);
     if (($jexc != 0)) {
         return 0;
     }
