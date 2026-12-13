@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass NullPathFindingLayer extends Object implements PathFindingLayerInterface
@@ -101,7 +101,7 @@ function NullPathFindingLayer__m_getHudPaintable_0(%this_v) {
     return 0;
     return 0;
 }
-function NullPathFindingLayer__m_handleCost_1__pO(%this_v, %p_ownerLayer) {
+function NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface(%this_v, %p_ownerLayer) {
     %l_ownerLayer = "";
     %l_ownerLayer = %p_ownerLayer;
     jthrow(RuntimeException__new_0());
@@ -127,7 +127,7 @@ function NullPathFindingLayer__m_getRTSLayer2LogHelper_0(%this_v) {
     return 0;
     return 0;
 }
-function NullPathFindingLayer__m_setTarget_1__pO(%this_v, %p_targetGameLayer) {
+function NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface(%this_v, %p_targetGameLayer) {
     %l_targetGameLayer = "";
     %l_targetGameLayer = %p_targetGameLayer;
     jthrow(RuntimeException__new_0());
@@ -137,7 +137,7 @@ function NullPathFindingLayer__m_setTarget_1__pO(%this_v, %p_targetGameLayer) {
     return 0;
     return 0;
 }
-function NullPathFindingLayer__m_init_2__pOO(%this_v, %p_geographicMapCellHistory, %p_geographicMapCellPositionBasicArrayList) {
+function NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(%this_v, %p_geographicMapCellHistory, %p_geographicMapCellPositionBasicArrayList) {
     %l_geographicMapCellHistory = "";
     %l_geographicMapCellPositionBasicArrayList = "";
     %l_geographicMapCellHistory = %p_geographicMapCellHistory;
@@ -149,7 +149,7 @@ function NullPathFindingLayer__m_init_2__pOO(%this_v, %p_geographicMapCellHistor
     return 0;
     return 0;
 }
-function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO(%this_v, %p_geographicMapCellPosition) {
+function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(%this_v, %p_geographicMapCellPosition) {
     %l_geographicMapCellPosition = "";
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
     jthrow(RuntimeException__new_0());
@@ -159,7 +159,7 @@ function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO(%this_v, %p_geo
     return 0;
     return 0;
 }
-function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO(%this_v, %p_pathsList) {
+function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(%this_v, %p_pathsList) {
     %l_pathsList = "";
     %l_pathsList = %p_pathsList;
     jthrow(RuntimeException__new_0());
@@ -169,7 +169,7 @@ function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO(%this_
     return 0;
     return 0;
 }
-function NullPathFindingLayer__m_teleportTo_1__pO(%this_v, %p_geographicMapCellPosition) {
+function NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(%this_v, %p_geographicMapCellPosition) {
     %l_geographicMapCellPosition = "";
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
     jthrow(RuntimeException__new_0());
@@ -243,7 +243,7 @@ function NullPathFindingLayer__m_trackToDXY_2__pII(%this_v, %p_dx, %p_dy) {
     return 0;
     return 0;
 }
-function NullPathFindingLayer__m_buildingChase_2__pOO(%this_v, %p_allbinaryLayer, %p_cellPosition) {
+function NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(%this_v, %p_allbinaryLayer, %p_cellPosition) {
     %l_allbinaryLayer = "";
     %l_cellPosition = "";
     %l_allbinaryLayer = %p_allbinaryLayer;

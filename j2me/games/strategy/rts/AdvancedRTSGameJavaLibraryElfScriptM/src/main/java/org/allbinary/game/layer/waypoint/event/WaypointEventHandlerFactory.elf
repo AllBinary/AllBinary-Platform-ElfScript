@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2006 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2006 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.waypoint.event
 // jclass WaypointEventHandlerFactory extends Object
@@ -29,24 +29,24 @@ function WaypointEventHandlerFactory__sset_eventHandlerArray(%v) {
     return 0;
 }
 function WaypointEventHandlerFactory__clinit() {
-    %jtmp_1 = "";
+    %jtmp_N68803 = "";
     if (($WaypointEventHandlerFactory__sinit != 0)) {
         return 0;
     }
     $WaypointEventHandlerFactory__sinit = 1;
     Object__clinit();
-    %jtmp_1 = jr_newArray(10);
-    jr_aset(%jtmp_1, 0, WaypointEventHandler__new_0());
-    jr_aset(%jtmp_1, 1, WaypointEventHandler__new_0());
-    jr_aset(%jtmp_1, 2, WaypointEventHandler__new_0());
-    jr_aset(%jtmp_1, 3, WaypointEventHandler__new_0());
-    jr_aset(%jtmp_1, 4, WaypointEventHandler__new_0());
-    jr_aset(%jtmp_1, 5, WaypointEventHandler__new_0());
-    jr_aset(%jtmp_1, 6, WaypointEventHandler__new_0());
-    jr_aset(%jtmp_1, 7, WaypointEventHandler__new_0());
-    jr_aset(%jtmp_1, 8, WaypointEventHandler__new_0());
-    jr_aset(%jtmp_1, 9, WaypointEventHandler__new_0());
-    $WaypointEventHandlerFactory__sv_eventHandlerArray = %jtmp_1;
+    %jtmp_N68803 = jr_newArray(10);
+    jr_aset(%jtmp_N68803, 0, WaypointEventHandler__new_0());
+    jr_aset(%jtmp_N68803, 1, WaypointEventHandler__new_0());
+    jr_aset(%jtmp_N68803, 2, WaypointEventHandler__new_0());
+    jr_aset(%jtmp_N68803, 3, WaypointEventHandler__new_0());
+    jr_aset(%jtmp_N68803, 4, WaypointEventHandler__new_0());
+    jr_aset(%jtmp_N68803, 5, WaypointEventHandler__new_0());
+    jr_aset(%jtmp_N68803, 6, WaypointEventHandler__new_0());
+    jr_aset(%jtmp_N68803, 7, WaypointEventHandler__new_0());
+    jr_aset(%jtmp_N68803, 8, WaypointEventHandler__new_0());
+    jr_aset(%jtmp_N68803, 9, WaypointEventHandler__new_0());
+    $WaypointEventHandlerFactory__sv_eventHandlerArray = %jtmp_N68803;
     return 0;
     return 0;
 }
@@ -88,15 +88,15 @@ function WaypointEventHandlerFactory__s_getInstance_1__pO(%p_groupInterface) {
 }
 function WaypointEventHandlerFactory__s_removeAll_0() {
     %l_index = "";
-    %jfirst_N67895 = "";
+    %jfirst_N69105 = "";
     WaypointEventHandlerFactory__clinit();
     %l_index = ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1));
-    %jfirst_N67895 = 1;
+    %jfirst_N69105 = 1;
     while (1) {
-        if ((!(%jfirst_N67895 != 0))) {
+        if ((!(%jfirst_N69105 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N67895 = 0;
+        %jfirst_N69105 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }

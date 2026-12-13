@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.image
 // jclass ImageRotationUtil extends Object
@@ -77,7 +77,7 @@ function ImageRotationUtil__new_0() {
     return %this_v;
     return 0;
 }
-function ImageRotationUtil__m_rotateImage_3__pOOI(%this_v, %p_originalImage, %p_image, %p_totalAngle) {
+function ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(%this_v, %p_originalImage, %p_image, %p_totalAngle) {
     %l_originalImage = "";
     %l_image = "";
     %l_totalAngle = "";
@@ -93,7 +93,7 @@ function ImageRotationUtil__m_rotateImage_3__pOOI(%this_v, %p_originalImage, %p_
     %l_originalImage2 = %l_originalImage;
     if ((jm_isFeature_1__hU(ImageRotationUtil__uget_features(%this_v), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0)) {
         if (((jm_getType_0(%l_image) >= OpenGLESImage__sget_TYPE()) != 0)) {
-            %l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(%l_image);
+            %l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(%l_image);
             if (($jexc != 0)) {
                 return 0;
             }
@@ -122,7 +122,7 @@ function ImageRotationUtil__m_rotateImage_3__pOOI(%this_v, %p_originalImage, %p_
         if (($jexc != 0)) {
             return 0;
         }
-        jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(%this_v), %l_originalSwtImage, %l_copySwtImage, %l_gc, %l_totalAngle);
+        jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(%this_v), %l_originalSwtImage, %l_copySwtImage, %l_gc, %l_totalAngle);
         if (($jexc != 0)) {
             return 0;
         }
@@ -135,7 +135,7 @@ function ImageRotationUtil__m_rotateImage_3__pOOI(%this_v, %p_originalImage, %p_
     return 0;
     return 0;
 }
-function ImageRotationUtil__m_createRotatedImage_2__pOI(%this_v, %p_originalImage, %p_rotationInDegrees) {
+function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(%this_v, %p_originalImage, %p_rotationInDegrees) {
     %l_originalImage = "";
     %l_rotationInDegrees = "";
     %l_originalImage = %p_originalImage;

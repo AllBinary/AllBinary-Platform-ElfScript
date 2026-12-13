@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.event
 // jclass GeographicMapCellPositionEventUtil extends Object
@@ -60,7 +60,7 @@ function GeographicMapCellPositionEventUtil__new_1(%p_anyType) {
     return %this_v;
     return 0;
 }
-function GeographicMapCellPositionEventUtil__m_update_1__pO(%this_v, %p_geographicMapCellPositionTracking) {
+function GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking(%this_v, %p_geographicMapCellPositionTracking) {
     %l_geographicMapCellPositionTracking = "";
     %l_geographicMapCellPositionTracking = %p_geographicMapCellPositionTracking;
     jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(%this_v), jm_getCurrentGeographicMapCellPosition_0(%l_geographicMapCellPositionTracking));
@@ -74,7 +74,7 @@ function GeographicMapCellPositionEventUtil__m_update_1__pO(%this_v, %p_geograph
     return 0;
     return 0;
 }
-function GeographicMapCellPositionEventUtil__m_remove_1__pO(%this_v, %p_geographicMapCellPositionTracking) {
+function GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking(%this_v, %p_geographicMapCellPositionTracking) {
     %l_geographicMapCellPositionTracking = "";
     %l_geographicMapCellPositionTracking = %p_geographicMapCellPositionTracking;
     jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(%this_v), jm_getCurrentGeographicMapCellPosition_0(%l_geographicMapCellPositionTracking));

@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.racetrack
 // jclass CustomMapGeneratorFactory extends CustomMapGeneratorBaseFactory
@@ -48,7 +48,7 @@ function CustomMapGeneratorFactory__new_0() {
     return %this_v;
     return 0;
 }
-function CustomMapGeneratorFactory__m_create_1__pO(%this_v, %p_raceTrackGeographicMap) {
+function CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap(%this_v, %p_raceTrackGeographicMap) {
     %l_raceTrackGeographicMap = "";
     %l_raceTrackGeographicMap = %p_raceTrackGeographicMap;
     return CustomMapGenerator__new_1(%l_raceTrackGeographicMap);

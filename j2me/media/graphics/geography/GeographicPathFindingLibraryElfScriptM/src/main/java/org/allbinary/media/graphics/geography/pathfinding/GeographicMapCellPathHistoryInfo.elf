@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.pathfinding
 // jclass GeographicMapCellPathHistoryInfo extends Object
@@ -74,7 +74,7 @@ function GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPositio
     return 0;
     return 0;
 }
-function GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO(%this_v, %p_previousGeographicMapCellPosition) {
+function GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(%this_v, %p_previousGeographicMapCellPosition) {
     %l_previousGeographicMapCellPosition = "";
     %l_previousGeographicMapCellPosition = %p_previousGeographicMapCellPosition;
     GeographicMapCellPathHistoryInfo__uset_previousGeographicMapCellPosition(%this_v, %l_previousGeographicMapCellPosition);
@@ -86,7 +86,7 @@ function GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellP
     return 0;
     return 0;
 }
-function GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO(%this_v, %p_previousOnPathGeographicMapCellPosition) {
+function GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(%this_v, %p_previousOnPathGeographicMapCellPosition) {
     %l_previousOnPathGeographicMapCellPosition = "";
     %l_previousOnPathGeographicMapCellPosition = %p_previousOnPathGeographicMapCellPosition;
     GeographicMapCellPathHistoryInfo__uset_previousOnPathGeographicMapCellPosition(%this_v, %l_previousOnPathGeographicMapCellPosition);
@@ -98,7 +98,7 @@ function GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMap
     return 0;
     return 0;
 }
-function GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO(%this_v, %p_nextUnvisitedOnPathGeographicMapCellPosition) {
+function GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(%this_v, %p_nextUnvisitedOnPathGeographicMapCellPosition) {
     %l_nextUnvisitedOnPathGeographicMapCellPosition = "";
     %l_nextUnvisitedOnPathGeographicMapCellPosition = %p_nextUnvisitedOnPathGeographicMapCellPosition;
     GeographicMapCellPathHistoryInfo__uset_nextUnvisitedOnPathGeographicMapCellPosition(%this_v, %l_nextUnvisitedOnPathGeographicMapCellPosition);
@@ -110,7 +110,7 @@ function GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosit
     return 0;
     return 0;
 }
-function GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO(%this_v, %p_nextOnPathGeographicMapCellPosition) {
+function GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(%this_v, %p_nextOnPathGeographicMapCellPosition) {
     %l_nextOnPathGeographicMapCellPosition = "";
     %l_nextOnPathGeographicMapCellPosition = %p_nextOnPathGeographicMapCellPosition;
     GeographicMapCellPathHistoryInfo__uset_nextOnPathGeographicMapCellPosition(%this_v, %l_nextOnPathGeographicMapCellPosition);
@@ -122,7 +122,7 @@ function GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCel
     return 0;
     return 0;
 }
-function GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO(%this_v, %p_nextChosenOnPathGeographicMapCellPosition) {
+function GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(%this_v, %p_nextChosenOnPathGeographicMapCellPosition) {
     %l_nextChosenOnPathGeographicMapCellPosition = "";
     %l_nextChosenOnPathGeographicMapCellPosition = %p_nextChosenOnPathGeographicMapCellPosition;
     GeographicMapCellPathHistoryInfo__uset_nextChosenOnPathGeographicMapCellPosition(%this_v, %l_nextChosenOnPathGeographicMapCellPosition);

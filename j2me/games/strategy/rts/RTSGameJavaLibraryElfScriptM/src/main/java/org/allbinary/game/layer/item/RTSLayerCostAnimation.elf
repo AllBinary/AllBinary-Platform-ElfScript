@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2003 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2003 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.item
 // jclass RTSLayerCostAnimation extends Animation implements TechEventListenerInterface UpdateMyFontInterface
@@ -84,7 +84,7 @@ function RTSLayerCostAnimation__new_2(%p_image, %p_layerInterfaceFactoryInterfac
     return %this_v;
     return 0;
 }
-function RTSLayerCostAnimation__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_graphics = %p_graphics;
@@ -107,7 +107,7 @@ function RTSLayerCostAnimation__m_updateMeasurement_1__pO(%this_v, %p_graphics) 
     return 0;
     return 0;
 }
-function RTSLayerCostAnimation__m_onEvent_1__pO(%this_v, %p_event) {
+function RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_event) {
     %l_event = "";
     %l_event = %p_event;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);
@@ -117,7 +117,7 @@ function RTSLayerCostAnimation__m_onEvent_1__pO(%this_v, %p_event) {
     return 0;
     return 0;
 }
-function RTSLayerCostAnimation__m_onTechEvent_1__pO(%this_v, %p_event) {
+function RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject(%this_v, %p_event) {
     %l_event = "";
     %l_e = "";
     %l_commonStrings = "";
@@ -129,7 +129,7 @@ function RTSLayerCostAnimation__m_onTechEvent_1__pO(%this_v, %p_event) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonStrings = CommonStrings__s_getInstance_0();
@@ -160,7 +160,7 @@ function RTSLayerCostAnimation__m_update_0(%this_v) {
     return 0;
     return 0;
 }
-function RTSLayerCostAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
+function RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int(%this_v, %p_graphics, %p_x, %p_y) {
     %l_graphics = "";
     %l_x = "";
     %l_y = "";
@@ -169,11 +169,11 @@ function RTSLayerCostAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p
     %l_graphics = %p_graphics;
     %l_x = %p_x;
     %l_y = %p_y;
-    jm_process_1__hO(RTSLayerCostAnimation__uget_myFontProcessor(%this_v), %l_graphics);
+    jm_process_1__hO__xGraphics(RTSLayerCostAnimation__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    Animation__m_paintXY_3__hOII(%this_v, %l_graphics, %l_x, %l_y);
+    Animation__m_paintXY_3__hOII__xGraphics_int_int(%this_v, %l_graphics, %l_x, %l_y);
     if (($jexc != 0)) {
         return 0;
     }

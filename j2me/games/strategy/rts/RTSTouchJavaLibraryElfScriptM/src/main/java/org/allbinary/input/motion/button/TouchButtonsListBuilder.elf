@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2007 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2007 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.input.motion.button
 // jclass TouchButtonsListBuilder extends BaseTouchInput
@@ -53,7 +53,7 @@ function TouchButtonsListBuilder__new_0() {
     return %this_v;
     return 0;
 }
-function TouchButtonsListBuilder__m_addList_1__pO(%this_v, %p_list) {
+function TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_size = "";
     %l_baseTouchInput = "";
@@ -90,10 +90,10 @@ function TouchButtonsListBuilder__m_addList_1__pO(%this_v, %p_list) {
     return 0;
     return 0;
 }
-function TouchButtonsListBuilder__m_add_1__pO(%this_v, %p_baseTouchInput) {
+function TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput(%this_v, %p_baseTouchInput) {
     %l_baseTouchInput = "";
     %l_baseTouchInput = %p_baseTouchInput;
-    jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(%this_v), %l_baseTouchInput);
+    jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(%this_v), %l_baseTouchInput);
     if (($jexc != 0)) {
         return 0;
     }

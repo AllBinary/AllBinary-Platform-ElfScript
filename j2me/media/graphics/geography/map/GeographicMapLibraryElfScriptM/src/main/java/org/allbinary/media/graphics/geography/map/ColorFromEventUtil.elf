@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map
 // jclass ColorFromEventUtil extends Object
@@ -76,7 +76,7 @@ function ColorFromEventUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function ColorFromEventUtil__m_getForegroundColor_1__pO(%this_v, %p_gameCanvasInterface) {
+function ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas(%this_v, %p_gameCanvasInterface) {
     %l_gameCanvasInterface = "";
     %l_color = "";
     %l_geographicMapCompositeInterface = "";

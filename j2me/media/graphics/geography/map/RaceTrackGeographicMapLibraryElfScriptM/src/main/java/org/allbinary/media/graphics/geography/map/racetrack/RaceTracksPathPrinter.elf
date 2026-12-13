@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.racetrack
 // jclass RaceTracksPathPrinter extends Object
@@ -48,7 +48,7 @@ function RaceTracksPathPrinter__new_0() {
     return %this_v;
     return 0;
 }
-function RaceTracksPathPrinter__m_printPath_1__pO(%this_v, %p_list) {
+function RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_size = "";
     %l_index = "";
@@ -84,7 +84,7 @@ function RaceTracksPathPrinter__m_printPath_1__pO(%this_v, %p_list) {
     return 0;
     return 0;
 }
-function RaceTracksPathPrinter__m_printPaths_1__pO(%this_v, %p_list) {
+function RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_size = "";
     %l_index = "";
@@ -108,7 +108,7 @@ function RaceTracksPathPrinter__m_printPaths_1__pO(%this_v, %p_list) {
         if (($jexc != 0)) {
             break;
         }
-        jm_printPath_1__hO(%this_v, jm_get_1__hI(%l_list, %l_index));
+        jm_printPath_1__hO__xBasicArrayList(%this_v, jm_get_1__hI(%l_list, %l_index));
         if (($jexc != 0)) {
             break;
         }

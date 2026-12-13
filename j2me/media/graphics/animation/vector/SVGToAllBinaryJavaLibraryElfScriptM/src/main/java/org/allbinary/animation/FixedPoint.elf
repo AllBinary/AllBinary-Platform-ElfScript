@@ -58,14 +58,14 @@ function FixedPoint__s_getInstance_0() {
     return 0;
     return 0;
 }
-function FixedPoint__m_toFixed_1__pD(%this_v, %p_val) {
+function FixedPoint__m_toFixed_1__pD__xdouble(%this_v, %p_val) {
     %l_val = "";
     %l_val = %p_val;
     return jr_d2i(((%l_val * 65536)));
     return 0;
     return 0;
 }
-function FixedPoint__m_toFixed_1__pD(%this_v, %p_val) {
+function FixedPoint__m_toFixed_1__pD__xfloat(%this_v, %p_val) {
     %l_val = "";
     %l_val = %p_val;
     return jr_d2i((jr_f32((%l_val * 65536))));

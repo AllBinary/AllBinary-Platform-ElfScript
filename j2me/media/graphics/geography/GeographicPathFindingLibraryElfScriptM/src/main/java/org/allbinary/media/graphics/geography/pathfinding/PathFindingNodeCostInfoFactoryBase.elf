@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.pathfinding
 // jclass PathFindingNodeCostInfoFactoryBase extends Object implements PathFindingNodeCostInfoFactoryBaseInterface
@@ -61,7 +61,7 @@ function PathFindingNodeCostInfoFactoryBase__new_0() {
     return %this_v;
     return 0;
 }
-function PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL(%this_v, %p_geographicMapInterface, %p_comingFromGeographicMapCellPosition, %p_geographicMapCellPosition, %p_costFromStart, %p_costToEnd) {
+function PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long(%this_v, %p_geographicMapInterface, %p_comingFromGeographicMapCellPosition, %p_geographicMapCellPosition, %p_costFromStart, %p_costToEnd) {
     %l_geographicMapInterface = "";
     %l_comingFromGeographicMapCellPosition = "";
     %l_geographicMapCellPosition = "";
@@ -79,7 +79,7 @@ function PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL(%this_v, %p_geog
     return 0;
     return 0;
 }
-function PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO(%this_v, %p_geographicMapInterface, %p_comingFromGeographicMapCellPosition, %p_geographicMapCellPosition) {
+function PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition(%this_v, %p_geographicMapInterface, %p_comingFromGeographicMapCellPosition, %p_geographicMapCellPosition) {
     %l_geographicMapInterface = "";
     %l_comingFromGeographicMapCellPosition = "";
     %l_geographicMapCellPosition = "";

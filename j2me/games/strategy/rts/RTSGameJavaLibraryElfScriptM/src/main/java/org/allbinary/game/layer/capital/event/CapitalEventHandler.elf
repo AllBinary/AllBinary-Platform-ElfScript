@@ -1,16 +1,16 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2002 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot  
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2002 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.capital.event
 // jclass CapitalEventHandler extends BasicEventHandler
@@ -48,14 +48,14 @@ function CapitalEventHandler__new_0() {
     return %this_v;
     return 0;
 }
-function CapitalEventHandler__m_process_2__pOO(%this_v, %p_eventObject, %p_eventListenerInterface) {
+function CapitalEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(%this_v, %p_eventObject, %p_eventListenerInterface) {
     %l_eventObject = "";
     %l_eventListenerInterface = "";
     %l_capitalEventListenerInterface = "";
     %l_eventObject = %p_eventObject;
     %l_eventListenerInterface = %p_eventListenerInterface;
     %l_capitalEventListenerInterface = (%l_eventListenerInterface);
-    jm_onCapitalChangeEvent_1__hO(%l_capitalEventListenerInterface, %l_eventObject);
+    jm_onCapitalChangeEvent_1__hO__xCapitalEvent(%l_capitalEventListenerInterface, %l_eventObject);
     if (($jexc != 0)) {
         return 0;
     }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.racetrack
 // jclass RaceTrackGeographicMapCellTypeFactory extends GeographicMapCellTypeFactory
@@ -40,7 +40,7 @@ function RaceTrackGeographicMapCellTypeFactory__clinit() {
     return 0;
 }
 function RaceTrackGeographicMapCellTypeFactory__initFields(%this_v) {
-    RaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(%this_v, GeographicMapCellType__new_2(0, ((-1))));
+    RaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(%this_v, GeographicMapCellType__new_2(0, (-1)));
     if (($jexc != 0)) {
         return 0;
     }
@@ -109,7 +109,7 @@ function RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0(%this_v) {
     return 0;
     return 0;
 }
-function RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO(%this_v, %p_cellType) {
+function RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(%this_v, %p_cellType) {
     %l_cellType = "";
     %l_cellType = %p_cellType;
     if (((((%l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(%this_v)) != 0) && ((%l_cellType != RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE(%this_v)) != 0)) != 0)) {

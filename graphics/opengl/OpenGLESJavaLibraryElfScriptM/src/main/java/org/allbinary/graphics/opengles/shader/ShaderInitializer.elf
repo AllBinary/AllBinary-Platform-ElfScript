@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.opengles.shader
 // jclass ShaderInitializer extends Object
@@ -72,14 +72,14 @@ function ShaderInitializer__s_getInstance_0() {
     return 0;
     return 0;
 }
-function ShaderInitializer__m_init_3__pOAA(%this_v, %p_gl, %p_shader, %p_attributeArray) {
+function ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA(%this_v, %p_gl, %p_shader, %p_attributeArray) {
     %l_gl = "";
     %l_shader = "";
     %l_attributeArray = "";
     %l_gl = %p_gl;
     %l_shader = %p_shader;
     %l_attributeArray = %p_attributeArray;
-    return ((-1));
+    return (-1);
     return 0;
     return 0;
 }

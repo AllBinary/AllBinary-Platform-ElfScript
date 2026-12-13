@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.topview
 // jclass BasicTopViewGeographicMapCellType extends Object
@@ -133,7 +133,7 @@ function BasicTopViewGeographicMapCellType__new_3(%p_name, %p_types, %p_cost) {
     return %this_v;
     return 0;
 }
-function BasicTopViewGeographicMapCellType__m_isType_1__pO(%this_v, %p_type) {
+function BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(%this_v, %p_type) {
     %l_type = "";
     %l_type = %p_type;
     return jm_hasType_1__hI(%this_v, jm_getType_0(%l_type));

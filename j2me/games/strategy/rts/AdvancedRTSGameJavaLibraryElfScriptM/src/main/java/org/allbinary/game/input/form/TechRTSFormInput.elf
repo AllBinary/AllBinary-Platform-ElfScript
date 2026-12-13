@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2006 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2006 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input.form
 // jclass TechRTSFormInput extends RTSFormInput
@@ -65,12 +65,12 @@ function TechRTSFormInput__new_1(%p_groupInterface) {
     return %this_v;
     return 0;
 }
-function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(%this_v, %p_allBinaryGameLayerManager) {
+function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(%this_v, %p_allBinaryGameLayerManager) {
     %l_allBinaryGameLayerManager = "";
     %l_geographicMapCompositeInterface = "";
     %l_geographicMapInterface = "";
     %l_allBinaryGameLayerManager = %p_allBinaryGameLayerManager;
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(%this_v, %l_allBinaryGameLayerManager);
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(%this_v, %l_allBinaryGameLayerManager);
     if (($jexc != 0)) {
         return 0;
     }
@@ -86,7 +86,7 @@ function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(%this_v, %p_allB
     return 0;
     return 0;
 }
-function TechRTSFormInput__m_processGameSpecific_5__pOOOOI(%this_v, %p_associatedRtsLayer, %p_rtsPlayerLayerInterface, %p_layerManager, %p_item, %p_itemIndex) {
+function TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(%this_v, %p_associatedRtsLayer, %p_rtsPlayerLayerInterface, %p_layerManager, %p_item, %p_itemIndex) {
     %l_associatedRtsLayer = "";
     %l_rtsPlayerLayerInterface = "";
     %l_layerManager = "";
@@ -103,7 +103,7 @@ function TechRTSFormInput__m_processGameSpecific_5__pOOOOI(%this_v, %p_associate
     %l_layerManager = %p_layerManager;
     %l_item = %p_item;
     %l_itemIndex = %p_itemIndex;
-    RTSFormInput__m_process_1__hO(%this_v, %l_layerManager);
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(%this_v, %l_layerManager);
     if (($jexc != 0)) {
         return 0;
     }

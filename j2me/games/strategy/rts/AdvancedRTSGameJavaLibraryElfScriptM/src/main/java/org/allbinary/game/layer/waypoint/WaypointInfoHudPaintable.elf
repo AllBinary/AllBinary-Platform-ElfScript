@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2006 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2006 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.waypoint
 // jclass WaypointInfoHudPaintable extends SelectionHudPaintable
@@ -58,11 +58,11 @@ function WaypointInfoHudPaintable__new_0() {
     return %this_v;
     return 0;
 }
-function WaypointInfoHudPaintable__m_updateMeasurement_1__pO(%this_v, %p_graphics) {
+function WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_font = "";
     %l_graphics = %p_graphics;
-    SelectionHudPaintable__m_updateMeasurement_1__hO(%this_v, %l_graphics);
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(%this_v, %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
@@ -95,7 +95,7 @@ function WaypointInfoHudPaintable__m_updateSelectionInfo_0(%this_v) {
     return 0;
     return 0;
 }
-function WaypointInfoHudPaintable__m_setRtsLayer_1__pO(%this_v, %p_rtsLayer) {
+function WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(%this_v, %p_rtsLayer) {
     %l_rtsLayer = "";
     %l_rtsLayer = %p_rtsLayer;
     WaypointInfoHudPaintable__uset_rtsLayerP(%this_v, %l_rtsLayer);
@@ -107,14 +107,14 @@ function WaypointInfoHudPaintable__m_getRtsLayer_0(%this_v) {
     return 0;
     return 0;
 }
-function WaypointInfoHudPaintable__m_paint_1__pO(%this_v, %p_graphics) {
+function WaypointInfoHudPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
-    SelectionHudPaintable__m_paint_1__hO(%this_v, %l_graphics);
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(%this_v, %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(%this_v), %l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(%this_v));
+    jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(%this_v), %l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(%this_v));
     if (($jexc != 0)) {
         return 0;
     }

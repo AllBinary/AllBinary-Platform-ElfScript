@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.opengles.shader
 // jclass NullShaderComposite extends ShaderComposite
@@ -29,16 +29,16 @@ function NullShaderComposite__sset_instance(%v) {
     return 0;
 }
 function NullShaderComposite__clinit() {
-    %jtmp_1 = "";
+    %jtmp_N69518 = "";
     if (($NullShaderComposite__sinit != 0)) {
         return 0;
     }
     $NullShaderComposite__sinit = 1;
     ShaderComposite__clinit();
-    %jtmp_1 = jr_newArray(2);
-    jr_aset(%jtmp_1, 0, Shader__new_0());
-    jr_aset(%jtmp_1, 1, Shader__new_0());
-    $NullShaderComposite__sv_instance = NullShaderComposite_1__new_9(0, jgetf_VERSION_2_0(OpenGLCapabilities__s_getInstance_0()), %jtmp_1, CompositeShaderUpdater__s_getInstance_0(), ShaderInitializer__s_getInstance_0(), ModelViewProjection__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0());
+    %jtmp_N69518 = jr_newArray(2);
+    jr_aset(%jtmp_N69518, 0, Shader__new_0());
+    jr_aset(%jtmp_N69518, 1, Shader__new_0());
+    $NullShaderComposite__sv_instance = NullShaderComposite_1__new_9(0, jgetf_VERSION_2_0(OpenGLCapabilities__s_getInstance_0()), %jtmp_N69518, CompositeShaderUpdater__s_getInstance_0(), ShaderInitializer__s_getInstance_0(), ModelViewProjection__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0());
     return 0;
     return 0;
 }
@@ -118,7 +118,7 @@ function NullShaderComposite_1__new_9(%p_jouter, %a1, %a2, %a3, %a4, %a5, %a6, %
     return %this_v;
     return 0;
 }
-function NullShaderComposite_1__m_init_1__pO(%this_v, %p_gl) {
+function NullShaderComposite_1__m_init_1__pO__xGL10(%this_v, %p_gl) {
     %l_gl = "";
     %l_gl = %p_gl;
     return 0;

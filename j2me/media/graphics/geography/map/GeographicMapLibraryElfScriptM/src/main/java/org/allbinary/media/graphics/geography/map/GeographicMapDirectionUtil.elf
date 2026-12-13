@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map
 // jclass GeographicMapDirectionUtil extends Object
@@ -81,7 +81,7 @@ function GeographicMapDirectionUtil__new_0() {
     return %this_v;
     return 0;
 }
-function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO(%this_v, %p_fromGeographicMapCellPosition, %p_toGeographicMapCellPosition) {
+function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(%this_v, %p_fromGeographicMapCellPosition, %p_toGeographicMapCellPosition) {
     %l_fromGeographicMapCellPosition = "";
     %l_toGeographicMapCellPosition = "";
     %l_fromColumn = "";
@@ -131,7 +131,7 @@ function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCel
     return 0;
     return 0;
 }
-function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO(%this_v, %p_fromGeographicMapCellPosition, %p_toGeographicMapCellPosition) {
+function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(%this_v, %p_fromGeographicMapCellPosition, %p_toGeographicMapCellPosition) {
     %l_fromGeographicMapCellPosition = "";
     %l_toGeographicMapCellPosition = "";
     %l_fromColumn = "";
@@ -197,7 +197,7 @@ function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjace
     return 0;
     return 0;
 }
-function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO(%this_v, %p_fromGeographicMapCellPosition, %p_toGeographicMapCellPosition) {
+function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(%this_v, %p_fromGeographicMapCellPosition, %p_toGeographicMapCellPosition) {
     %l_fromGeographicMapCellPosition = "";
     %l_toGeographicMapCellPosition = "";
     %l_fromColumn = "";
@@ -242,7 +242,7 @@ function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPositio
     if (($jexc != 0)) {
         return 0;
     }
-    %l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(%l_stringMaker, CellPosition__s_toStringCellPosition_1__hO(%l_fromGeographicMapCellPosition)), jr_str(jr_lit("jls_b94c0891000282f6"))), CellPosition__s_toStringCellPosition_1__hO(%l_toGeographicMapCellPosition)));
+    %l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(%l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(%l_fromGeographicMapCellPosition)), jr_str(jr_lit("jls_b94c0891000282f6"))), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(%l_toGeographicMapCellPosition)));
     if (($jexc != 0)) {
         return 0;
     }
@@ -257,7 +257,7 @@ function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPositio
     return 0;
     return 0;
 }
-function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO(%this_v, %p_fromGeographicMapCellPosition, %p_toGeographicMapCellPosition) {
+function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(%this_v, %p_fromGeographicMapCellPosition, %p_toGeographicMapCellPosition) {
     %l_fromGeographicMapCellPosition = "";
     %l_toGeographicMapCellPosition = "";
     %l_fromColumn = "";
@@ -321,7 +321,7 @@ function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPo
     if (($jexc != 0)) {
         return 0;
     }
-    jm_append_1__hS(%l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(%l_fromGeographicMapCellPosition));
+    jm_append_1__hS(%l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(%l_fromGeographicMapCellPosition));
     if (($jexc != 0)) {
         return 0;
     }
@@ -329,7 +329,7 @@ function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPo
     if (($jexc != 0)) {
         return 0;
     }
-    jm_append_1__hS(%l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(%l_toGeographicMapCellPosition));
+    jm_append_1__hS(%l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(%l_toGeographicMapCellPosition));
     if (($jexc != 0)) {
         return 0;
     }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.racetrack.drop
 // jclass RaceTrackDropCellPositionGenerator extends BaseDropCellPositionGenerator
@@ -82,12 +82,12 @@ function RaceTrackDropCellPositionGenerator__m_init_0(%this_v) {
     return 0;
     return 0;
 }
-function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(%this_v, %p_geographicMapCellPosition) {
+function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition(%this_v, %p_geographicMapCellPosition) {
     %l_geographicMapCellPosition = "";
     %l_raceTrackGeographicMapCellType = "";
     %l_raceTrackGeographicMapCellTypeFactory = "";
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
-    %l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(%this_v), %l_geographicMapCellPosition);
+    %l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(%this_v), %l_geographicMapCellPosition);
     if (($jexc != 0)) {
         return 0;
     }
@@ -99,7 +99,7 @@ function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(%this_v, %p
     return 0;
     return 0;
 }
-function RaceTrackDropCellPositionGenerator__m_update_2__pOO(%this_v, %p_allBinaryGameLayerManager, %p_geographicMapInterface) {
+function RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(%this_v, %p_allBinaryGameLayerManager, %p_geographicMapInterface) {
     %l_allBinaryGameLayerManager = "";
     %l_geographicMapInterface = "";
     %l_baseRaceTrackGeographicMap = "";
@@ -156,10 +156,10 @@ function RaceTrackDropCellPositionGenerator__m_update_2__pOO(%this_v, %p_allBina
         }
         %l_total = 0;
         %l_ahead = %l_index;
-        while ((jm_isDropAllowedAt_1__hO(%this_v, jm_get_1__hI(%l_trackedList, %l_ahead)) != 0)) {
+        while ((jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(%this_v, jm_get_1__hI(%l_trackedList, %l_ahead)) != 0)) {
             %l_total = ji((%l_total + 1));
             if (((%l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(%this_v)) != 0)) {
-                jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(%this_v), %l_geographicMapCellPosition);
+                jm_add_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_list(%this_v), %l_geographicMapCellPosition);
                 if (($jexc != 0)) {
                     break;
                 }
@@ -191,7 +191,7 @@ function RaceTrackDropCellPositionGenerator__m_update_2__pOO(%this_v, %p_allBina
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
-        jm_drop_2__hOI(%this_v, %l_allBinaryGameLayerManager, %l_index);
+        jm_drop_2__hOI__xAllBinaryGameLayerManager_int(%this_v, %l_allBinaryGameLayerManager, %l_index);
         if (($jexc != 0)) {
             break;
         }
@@ -202,7 +202,7 @@ function RaceTrackDropCellPositionGenerator__m_update_2__pOO(%this_v, %p_allBina
     return 0;
     return 0;
 }
-function RaceTrackDropCellPositionGenerator__m_processTick_1__pO(%this_v, %p_allBinaryLayerManager) {
+function RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_index = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
@@ -211,7 +211,7 @@ function RaceTrackDropCellPositionGenerator__m_processTick_1__pO(%this_v, %p_all
         if (($jexc != 0)) {
             return 0;
         }
-        jm_drop_2__hOI(%this_v, %l_allBinaryLayerManager, %l_index);
+        jm_drop_2__hOI__xAllBinaryLayerManager_int(%this_v, %l_allBinaryLayerManager, %l_index);
         if (($jexc != 0)) {
             return 0;
         }
@@ -219,7 +219,7 @@ function RaceTrackDropCellPositionGenerator__m_processTick_1__pO(%this_v, %p_all
     return 0;
     return 0;
 }
-function RaceTrackDropCellPositionGenerator__m_drop_2__pOI(%this_v, %p_allBinaryLayerManager, %p_index) {
+function RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(%this_v, %p_allBinaryLayerManager, %p_index) {
     %l_allBinaryLayerManager = "";
     %l_index = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;

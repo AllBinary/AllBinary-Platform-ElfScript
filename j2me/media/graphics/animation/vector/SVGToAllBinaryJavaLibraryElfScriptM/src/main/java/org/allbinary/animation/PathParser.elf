@@ -126,7 +126,7 @@ function PathParser__s_parsePath_4__pSAAI(%p_d, %p_outX, %p_outY, %p_maxPoints) 
     %l_outY = "";
     %l_maxPoints = "";
     %l_tokens = "";
-    %jtmp_1 = "";
+    %jtmp_N68832 = "";
     %l_count = "";
     %l_fixedPoint = "";
     %l_curX = "";
@@ -134,31 +134,31 @@ function PathParser__s_parsePath_4__pSAAI(%p_d, %p_outX, %p_outY, %p_maxPoints) 
     %l_startX = "";
     %l_startY = "";
     %l_idx = "";
-    %jtmp_2 = "";
+    %jtmp_N69052 = "";
     %l_tok = "";
     %l_cmd = "";
-    %jtmp_3 = "";
+    %jtmp_N71161 = "";
     %l_x = "";
-    %jtmp_4 = "";
+    %jtmp_N71247 = "";
     %l_y = "";
-    %jtmp_5 = "";
-    %jtmp_6 = "";
-    %jtmp_7 = "";
-    %jtmp_8 = "";
+    %jtmp_N70738 = "";
+    %jtmp_N70824 = "";
+    %jtmp_N70451 = "";
+    %jtmp_N69572 = "";
     %l_x1 = "";
-    %jtmp_9 = "";
+    %jtmp_N69658 = "";
     %l_y1 = "";
-    %jtmp_10 = "";
+    %jtmp_N69744 = "";
     %l_x2 = "";
-    %jtmp_11 = "";
+    %jtmp_N69830 = "";
     %l_y2 = "";
-    %jtmp_12 = "";
+    %jtmp_N69916 = "";
     %l_x3 = "";
-    %jtmp_13 = "";
+    %jtmp_N70002 = "";
     %l_y3 = "";
-    %jtmp_14 = "";
-    %jtmp_15 = "";
-    %jtmp_16 = "";
+    %jtmp_N72057 = "";
+    %jtmp_N72143 = "";
+    %jtmp_N71770 = "";
     PathParser__clinit();
     %l_d = %p_d;
     %l_outX = %p_outX;
@@ -168,9 +168,9 @@ function PathParser__s_parsePath_4__pSAAI(%p_d, %p_outX, %p_outY, %p_maxPoints) 
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = jr_newArray(1);
-    jr_aset(%jtmp_1, 0, 0);
-    %l_count = %jtmp_1;
+    %jtmp_N68832 = jr_newArray(1);
+    jr_aset(%jtmp_N68832, 0, 0);
+    %l_count = %jtmp_N68832;
     if (($jexc != 0)) {
         return 0;
     }
@@ -184,9 +184,9 @@ function PathParser__s_parsePath_4__pSAAI(%p_d, %p_outX, %p_outY, %p_maxPoints) 
     %l_startY = 0;
     %l_idx = 0;
     while (((%l_idx < jr_alen(%l_tokens)) != 0)) {
-        %jtmp_2 = %l_idx;
+        %jtmp_N69052 = %l_idx;
         %l_idx = ji(%l_idx + 1);
-        %l_tok = jr_aget(%l_tokens, %jtmp_2);
+        %l_tok = jr_aget(%l_tokens, %jtmp_N69052);
         if (($jexc != 0)) {
             break;
         }
@@ -195,15 +195,15 @@ function PathParser__s_parsePath_4__pSAAI(%p_d, %p_outX, %p_outY, %p_maxPoints) 
             break;
         }
         if (((((%l_cmd == 77) != 0) || ((%l_cmd == 109) != 0)) != 0)) {
-            %jtmp_3 = %l_idx;
+            %jtmp_N71161 = %l_idx;
             %l_idx = ji(%l_idx + 1);
-            %l_x = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_3)));
+            %l_x = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N71161)));
             if (($jexc != 0)) {
                 break;
             }
-            %jtmp_4 = %l_idx;
+            %jtmp_N71247 = %l_idx;
             %l_idx = ji(%l_idx + 1);
-            %l_y = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_4)));
+            %l_y = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N71247)));
             if (($jexc != 0)) {
                 break;
             }
@@ -228,15 +228,15 @@ function PathParser__s_parsePath_4__pSAAI(%p_d, %p_outX, %p_outY, %p_maxPoints) 
                 break;
             }
         } else if (((((%l_cmd == 76) != 0) || ((%l_cmd == 108) != 0)) != 0)) {
-            %jtmp_5 = %l_idx;
+            %jtmp_N70738 = %l_idx;
             %l_idx = ji(%l_idx + 1);
-            %l_x = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_5)));
+            %l_x = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N70738)));
             if (($jexc != 0)) {
                 break;
             }
-            %jtmp_6 = %l_idx;
+            %jtmp_N70824 = %l_idx;
             %l_idx = ji(%l_idx + 1);
-            %l_y = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_6)));
+            %l_y = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N70824)));
             if (($jexc != 0)) {
                 break;
             }
@@ -259,9 +259,9 @@ function PathParser__s_parsePath_4__pSAAI(%p_d, %p_outX, %p_outY, %p_maxPoints) 
                 break;
             }
         } else if (((((%l_cmd == 86) != 0) || ((%l_cmd == 118) != 0)) != 0)) {
-            %jtmp_7 = %l_idx;
+            %jtmp_N70451 = %l_idx;
             %l_idx = ji(%l_idx + 1);
-            %l_y = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_7)));
+            %l_y = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N70451)));
             if (($jexc != 0)) {
                 break;
             }
@@ -282,39 +282,39 @@ function PathParser__s_parsePath_4__pSAAI(%p_d, %p_outX, %p_outY, %p_maxPoints) 
                 break;
             }
         } else if (((((%l_cmd == 67) != 0) || ((%l_cmd == 99) != 0)) != 0)) {
-            %jtmp_8 = %l_idx;
+            %jtmp_N69572 = %l_idx;
             %l_idx = ji(%l_idx + 1);
-            %l_x1 = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_8)));
+            %l_x1 = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N69572)));
             if (($jexc != 0)) {
                 break;
             }
-            %jtmp_9 = %l_idx;
+            %jtmp_N69658 = %l_idx;
             %l_idx = ji(%l_idx + 1);
-            %l_y1 = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_9)));
+            %l_y1 = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N69658)));
             if (($jexc != 0)) {
                 break;
             }
-            %jtmp_10 = %l_idx;
+            %jtmp_N69744 = %l_idx;
             %l_idx = ji(%l_idx + 1);
-            %l_x2 = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_10)));
+            %l_x2 = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N69744)));
             if (($jexc != 0)) {
                 break;
             }
-            %jtmp_11 = %l_idx;
+            %jtmp_N69830 = %l_idx;
             %l_idx = ji(%l_idx + 1);
-            %l_y2 = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_11)));
+            %l_y2 = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N69830)));
             if (($jexc != 0)) {
                 break;
             }
-            %jtmp_12 = %l_idx;
+            %jtmp_N69916 = %l_idx;
             %l_idx = ji(%l_idx + 1);
-            %l_x3 = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_12)));
+            %l_x3 = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N69916)));
             if (($jexc != 0)) {
                 break;
             }
-            %jtmp_13 = %l_idx;
+            %jtmp_N70002 = %l_idx;
             %l_idx = ji(%l_idx + 1);
-            %l_y3 = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_13)));
+            %l_y3 = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N70002)));
             if (($jexc != 0)) {
                 break;
             }
@@ -350,15 +350,15 @@ function PathParser__s_parsePath_4__pSAAI(%p_d, %p_outX, %p_outY, %p_maxPoints) 
         }
         while (((((%l_idx < jr_alen(%l_tokens)) != 0) && ((!(PathParser__s_isCommand_1__hS(jr_aget(%l_tokens, %l_idx)) != 0)) != 0)) != 0)) {
             if (((((((((%l_cmd == 77) != 0) || ((%l_cmd == 109) != 0)) != 0) || ((%l_cmd == 76) != 0)) != 0) || ((%l_cmd == 108) != 0)) != 0)) {
-                %jtmp_14 = %l_idx;
+                %jtmp_N72057 = %l_idx;
                 %l_idx = ji(%l_idx + 1);
-                %l_x = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_14)));
+                %l_x = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N72057)));
                 if (($jexc != 0)) {
                     break;
                 }
-                %jtmp_15 = %l_idx;
+                %jtmp_N72143 = %l_idx;
                 %l_idx = ji(%l_idx + 1);
-                %l_y = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_15)));
+                %l_y = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N72143)));
                 if (($jexc != 0)) {
                     break;
                 }
@@ -381,9 +381,9 @@ function PathParser__s_parsePath_4__pSAAI(%p_d, %p_outX, %p_outY, %p_maxPoints) 
                     break;
                 }
             } else if (((((%l_cmd == 86) != 0) || ((%l_cmd == 118) != 0)) != 0)) {
-                %jtmp_16 = %l_idx;
+                %jtmp_N71770 = %l_idx;
                 %l_idx = ji(%l_idx + 1);
-                %l_y = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_16)));
+                %l_y = jm_toFixed_1__hD(%l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(%l_tokens, %jtmp_N71770)));
                 if (($jexc != 0)) {
                     break;
                 }

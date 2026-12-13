@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2003 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2003 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass SelectedRTSLayersPlayerUpgradeGameInputProcessor extends SelectedRTSLayersPlayerGameInputProcessor
@@ -51,7 +51,7 @@ function SelectedRTSLayersPlayerUpgradeGameInputProcessor__new_1(%p_selectedRTSL
     return %this_v;
     return 0;
 }
-function SelectedRTSLayersPlayerUpgradeGameInputProcessor__m_processEvent_2__pOO(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
+function SelectedRTSLayersPlayerUpgradeGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_allbinaryLayerManager, %p_gameKeyEvent) {
     %l_allbinaryLayerManager = "";
     %l_gameKeyEvent = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;

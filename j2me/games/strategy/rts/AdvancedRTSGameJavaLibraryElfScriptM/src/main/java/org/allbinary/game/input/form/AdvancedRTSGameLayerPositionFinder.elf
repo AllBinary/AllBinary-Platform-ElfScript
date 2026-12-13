@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2006 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2006 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input.form
 // jclass AdvancedRTSGameLayerPositionFinder extends Object implements LayerPositionFinderInterface
@@ -68,16 +68,16 @@ function AdvancedRTSGameLayerPositionFinder__new_0() {
     return %this_v;
     return 0;
 }
-function AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(%this_v, %p_geographicMapCellPosition) {
+function AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition(%this_v, %p_geographicMapCellPosition) {
     %l_geographicMapCellPosition = "";
     %l_layerInterface = "";
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
-    %l_layerInterface = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), %l_geographicMapCellPosition);
+    %l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), %l_geographicMapCellPosition);
     if (($jexc != 0)) {
         return 0;
     }
     if (((%l_layerInterface == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()) != 0)) {
-        %l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), %l_geographicMapCellPosition);
+        %l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), %l_geographicMapCellPosition);
         if (($jexc != 0)) {
             return 0;
         }

@@ -1,16 +1,16 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2002 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot  
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2002 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass RTSLayerEvent extends AllBinaryEventObject
@@ -82,7 +82,7 @@ function RTSLayerEvent__m_getRtsLayer_0(%this_v) {
     return 0;
     return 0;
 }
-function RTSLayerEvent__m_setRtsLayer_1__pO(%this_v, %p_rtsLayer) {
+function RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface(%this_v, %p_rtsLayer) {
     %l_rtsLayer = "";
     %l_rtsLayer = %p_rtsLayer;
     RTSLayerEvent__uset_rtsLayer(%this_v, %l_rtsLayer);

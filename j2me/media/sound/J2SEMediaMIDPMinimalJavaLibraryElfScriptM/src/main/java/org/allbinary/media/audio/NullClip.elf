@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.audio
 // jclass NullClip extends Object implements Clip
@@ -61,7 +61,7 @@ function NullClip__new_0() {
     return %this_v;
     return 0;
 }
-function NullClip__m_open_4__pOAII(%this_v, %p_format, %p_data, %p_offset, %p_bufferSize) {
+function NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(%this_v, %p_format, %p_data, %p_offset, %p_bufferSize) {
     %l_format = "";
     %l_data = "";
     %l_offset = "";
@@ -73,7 +73,7 @@ function NullClip__m_open_4__pOAII(%this_v, %p_format, %p_data, %p_offset, %p_bu
     return 0;
     return 0;
 }
-function NullClip__m_open_1__pO(%this_v, %p_stream) {
+function NullClip__m_open_1__pO__xAudioInputStream(%this_v, %p_stream) {
     %l_stream = "";
     %l_stream = %p_stream;
     return 0;
@@ -199,27 +199,27 @@ function NullClip__m_getControls_0(%this_v) {
     return 0;
     return 0;
 }
-function NullClip__m_isControlSupported_1__pO(%this_v, %p_control) {
+function NullClip__m_isControlSupported_1__pO__xType(%this_v, %p_control) {
     %l_control = "";
     %l_control = %p_control;
     return 0;
     return 0;
     return 0;
 }
-function NullClip__m_getControl_1__pO(%this_v, %p_control) {
+function NullClip__m_getControl_1__pO__xType(%this_v, %p_control) {
     %l_control = "";
     %l_control = %p_control;
     return NullClip__sget_NULL_CONTROL();
     return 0;
     return 0;
 }
-function NullClip__m_addLineListener_1__pO(%this_v, %p_listener) {
+function NullClip__m_addLineListener_1__pO__xLineListener(%this_v, %p_listener) {
     %l_listener = "";
     %l_listener = %p_listener;
     return 0;
     return 0;
 }
-function NullClip__m_removeLineListener_1__pO(%this_v, %p_listener) {
+function NullClip__m_removeLineListener_1__pO__xLineListener(%this_v, %p_listener) {
     %l_listener = "";
     %l_listener = %p_listener;
     return 0;

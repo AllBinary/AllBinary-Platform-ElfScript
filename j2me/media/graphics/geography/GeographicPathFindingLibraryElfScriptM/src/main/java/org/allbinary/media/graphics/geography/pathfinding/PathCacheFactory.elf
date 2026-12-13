@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.pathfinding
 // jclass PathCacheFactory extends Object
@@ -82,22 +82,22 @@ function PathCacheFactory__m_getSize_0(%this_v) {
     return 0;
     return 0;
 }
-function PathCacheFactory__m_add_2__pOO(%this_v, %p_pathId, %p_list) {
+function PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList(%this_v, %p_pathId, %p_list) {
     %l_pathId = "";
     %l_list = "";
     %l_pathId = %p_pathId;
     %l_list = %p_list;
-    jm_put_2__hOO(PathCacheFactory__uget_hashtable(%this_v), %l_pathId, %l_list);
+    jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(%this_v), %l_pathId, %l_list);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function PathCacheFactory__m_remove_1__pO(%this_v, %p_pathId) {
+function PathCacheFactory__m_remove_1__pO__xInteger(%this_v, %p_pathId) {
     %l_pathId = "";
     %l_pathId = %p_pathId;
-    jm_remove_1__hO(PathCacheFactory__uget_hashtable(%this_v), %l_pathId);
+    jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(%this_v), %l_pathId);
     if (($jexc != 0)) {
         return 0;
     }
@@ -118,11 +118,11 @@ function PathCacheFactory__m_removeAll_0(%this_v) {
     return 0;
     return 0;
 }
-function PathCacheFactory__m_getOrCreate_1__pO(%this_v, %p_pathIdInteger) {
+function PathCacheFactory__m_getOrCreate_1__pO__xInteger(%this_v, %p_pathIdInteger) {
     %l_pathIdInteger = "";
     %l_listCanBeNull = "";
     %l_pathIdInteger = %p_pathIdInteger;
-    %l_listCanBeNull = jm_get_1__hO(PathCacheFactory__uget_hashtable(%this_v), %l_pathIdInteger);
+    %l_listCanBeNull = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(%this_v), %l_pathIdInteger);
     if (($jexc != 0)) {
         return 0;
     }

@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2006 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2006 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.unit
 // jclass UnitItemArrayFactory extends Object implements ItemArraySingletonFactoryInterface
@@ -74,7 +74,7 @@ function UnitItemArrayFactory__new_1(%p_resources) {
     return %this_v;
     return 0;
 }
-function UnitItemArrayFactory__m_createFlagItem_2__pOO(%this_v, %p_flagResources, %p_layerInterfaceFactoryInterface) {
+function UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface(%this_v, %p_flagResources, %p_layerInterfaceFactoryInterface) {
     %l_flagResources = "";
     %l_layerInterfaceFactoryInterface = "";
     %l_name = "";
@@ -92,17 +92,17 @@ function UnitItemArrayFactory__m_createFlagItem_2__pOO(%this_v, %p_flagResources
             return 0;
         }
     }
-    return jm_createNamedFlagItem_3__hOSO(%this_v, %l_flagResources, %l_name, %l_layerInterfaceFactoryInterface);
+    return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(%this_v, %l_flagResources, %l_name, %l_layerInterfaceFactoryInterface);
     return 0;
     return 0;
 }
-function UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(%this_v, %p_flagResources, %p_name, %p_layerInterfaceFactoryInterface) {
+function UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(%this_v, %p_flagResources, %p_name, %p_layerInterfaceFactoryInterface) {
     %l_flagResources = "";
     %l_name = "";
     %l_layerInterfaceFactoryInterface = "";
     %l_IMAGE_CACHE = "";
     %l_image = "";
-    %jtmp_1 = "";
+    %jtmp_N78687 = "";
     %l_item = "";
     %l_flagResources = %p_flagResources;
     %l_name = %p_name;
@@ -115,9 +115,9 @@ function UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(%this_v, %p_flagRes
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = jr_newArray(1);
-    jr_aset(%jtmp_1, 0, RTSLayerTextAnimation__new_2(jgetf_DRAGGABLE(RTSGameStrings__s_getInstance_0()), %l_image));
-    %l_item = LayerInterfaceFactoryImageItem__new_7(%l_name, %l_image, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_NAME(%l_flagResources), UnitItemArrayFactory__uget_basicColor(%this_v), %jtmp_1, %l_layerInterfaceFactoryInterface);
+    %jtmp_N78687 = jr_newArray(1);
+    jr_aset(%jtmp_N78687, 0, RTSLayerTextAnimation__new_2(jgetf_DRAGGABLE(RTSGameStrings__s_getInstance_0()), %l_image));
+    %l_item = LayerInterfaceFactoryImageItem__new_7(%l_name, %l_image, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_NAME(%l_flagResources), UnitItemArrayFactory__uget_basicColor(%this_v), %jtmp_N78687, %l_layerInterfaceFactoryInterface);
     if (($jexc != 0)) {
         return 0;
     }
@@ -135,18 +135,18 @@ function UnitItemArrayFactory__m_getResources_0(%this_v) {
     return 0;
     return 0;
 }
-function UnitItemArrayFactory__m_indexOf_1__pO(%this_v, %p_basicGameResources) {
+function UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources(%this_v, %p_basicGameResources) {
     %l_basicGameResources = "";
     %l_index = "";
-    %jfirst_N78789 = "";
+    %jfirst_N79033 = "";
     %l_basicGameResources = %p_basicGameResources;
     %l_index = ji((jr_alen(UnitItemArrayFactory__uget_resources(%this_v)) - 1));
-    %jfirst_N78789 = 1;
+    %jfirst_N79033 = 1;
     while (1) {
-        if ((!(%jfirst_N78789 != 0))) {
+        if ((!(%jfirst_N79033 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N78789 = 0;
+        %jfirst_N79033 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -157,7 +157,7 @@ function UnitItemArrayFactory__m_indexOf_1__pO(%this_v, %p_basicGameResources) {
     if (($jexc != 0)) {
         return 0;
     }
-    return ((-1));
+    return (-1);
     return 0;
     return 0;
 }

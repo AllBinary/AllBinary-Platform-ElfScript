@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2006 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2006 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass AdvancedPlayerOwnedRTSLayers extends PlayerOwnedRTSLayers
@@ -81,146 +81,146 @@ function AdvancedPlayerOwnedRTSLayers__new_0() {
     return %this_v;
     return 0;
 }
-function AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO(%this_v, %p_rtsLayer) {
+function AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer(%this_v, %p_rtsLayer) {
     %l_rtsLayer = "";
     %l_rtsLayer = %p_rtsLayer;
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_unitsList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_unitsList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO(%this_v, %p_rtsLayer) {
+function AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer(%this_v, %p_rtsLayer) {
     %l_rtsLayer = "";
     %l_rtsLayer = %p_rtsLayer;
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO(%this_v, %p_rtsLayer) {
+function AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer(%this_v, %p_rtsLayer) {
     %l_rtsLayer = "";
     %l_rtsLayer = %p_rtsLayer;
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_baseList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_baseList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO(%this_v, %p_rtsLayer) {
+function AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer(%this_v, %p_rtsLayer) {
     %l_rtsLayer = "";
     %l_rtsLayer = %p_rtsLayer;
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO(%this_v, %p_rtsLayer) {
+function AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer(%this_v, %p_rtsLayer) {
     %l_rtsLayer = "";
     %l_rtsLayer = %p_rtsLayer;
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_houseList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_houseList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO(%this_v, %p_rtsLayer) {
+function AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer(%this_v, %p_rtsLayer) {
     %l_rtsLayer = "";
     %l_rtsLayer = %p_rtsLayer;
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_labList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_labList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO(%this_v, %p_rtsLayer) {
+function AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer(%this_v, %p_rtsLayer) {
     %l_rtsLayer = "";
     %l_rtsLayer = %p_rtsLayer;
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_factoryList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_factoryList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_rtsLayer);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO(%this_v, %p_gameLayer) {
+function AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer(%this_v, %p_gameLayer) {
     %l_gameLayer = "";
     %l_gameLayer = %p_gameLayer;
-    jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_unitsList(%this_v), %l_gameLayer);
+    jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_unitsList(%this_v), %l_gameLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_gameLayer);
+    jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_gameLayer);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO(%this_v, %p_gameLayer) {
+function AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer(%this_v, %p_gameLayer) {
     %l_gameLayer = "";
     %l_gameLayer = %p_gameLayer;
-    jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(%this_v), %l_gameLayer);
+    jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(%this_v), %l_gameLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_gameLayer);
+    jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_gameLayer);
     if (($jexc != 0)) {
         return 0;
     }
@@ -267,35 +267,35 @@ function AdvancedPlayerOwnedRTSLayers__m_getTotalBuildings_0(%this_v) {
     return 0;
     return 0;
 }
-function AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO(%this_v, %p_layerInterface) {
+function AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer(%this_v, %p_layerInterface) {
     %l_layerInterface = "";
     %l_layerInterface = %p_layerInterface;
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(%this_v), %l_layerInterface);
+    jm_add_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(%this_v), %l_layerInterface);
     if (($jexc != 0)) {
         return 0;
     }
-    if ((jm_remove_1__hO(jm_getBaseList_0(%this_v), %l_layerInterface) != 0)) {
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_layerInterface);
+    if ((jm_remove_1__hO__xAllBinaryGameLayer(jm_getBaseList_0(%this_v), %l_layerInterface) != 0)) {
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_layerInterface);
         if (($jexc != 0)) {
             return 0;
         }
-    } else if ((jm_remove_1__hO(jm_getFactoryList_0(%this_v), %l_layerInterface) != 0)) {
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_layerInterface);
+    } else if ((jm_remove_1__hO__xAllBinaryGameLayer(jm_getFactoryList_0(%this_v), %l_layerInterface) != 0)) {
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_layerInterface);
         if (($jexc != 0)) {
             return 0;
         }
-    } else if ((jm_remove_1__hO(jm_getGarrisonList_0(%this_v), %l_layerInterface) != 0)) {
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_layerInterface);
+    } else if ((jm_remove_1__hO__xAllBinaryGameLayer(jm_getGarrisonList_0(%this_v), %l_layerInterface) != 0)) {
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_layerInterface);
         if (($jexc != 0)) {
             return 0;
         }
-    } else if ((jm_remove_1__hO(jm_getLabList_0(%this_v), %l_layerInterface) != 0)) {
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_layerInterface);
+    } else if ((jm_remove_1__hO__xAllBinaryGameLayer(jm_getLabList_0(%this_v), %l_layerInterface) != 0)) {
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_layerInterface);
         if (($jexc != 0)) {
             return 0;
         }
-    } else if ((jm_remove_1__hO(jm_getHouseList_0(%this_v), %l_layerInterface) != 0)) {
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_layerInterface);
+    } else if ((jm_remove_1__hO__xAllBinaryGameLayer(jm_getHouseList_0(%this_v), %l_layerInterface) != 0)) {
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(%this_v), %l_layerInterface);
         if (($jexc != 0)) {
             return 0;
         }

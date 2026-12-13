@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.image.opengles
 // jclass OpenGLESGL10Image extends OpenGLESImage
@@ -112,12 +112,12 @@ function OpenGLESGL10Image__m_initVertices_0(%this_v) {
     return 0;
     return 0;
 }
-function OpenGLESGL10Image__m_set_1__pO(%this_v, %p_gl) {
+function OpenGLESGL10Image__m_set_1__pO__xGL(%this_v, %p_gl) {
     %l_gl = "";
     %l_gl10 = "";
     %l_gl = %p_gl;
     %l_gl10 = %l_gl;
-    if ((OpenGLESImage__m_initTexture_1__hO(%this_v, %l_gl10) != 0)) {
+    if ((OpenGLESImage__m_initTexture_1__hO__xGL10(%this_v, %l_gl10) != 0)) {
         jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(%this_v), %l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, %this_v, 0, 1);
         if (($jexc != 0)) {
             return 0;
@@ -135,7 +135,7 @@ function OpenGLESGL10Image__m_set_1__pO(%this_v, %p_gl) {
     return 0;
     return 0;
 }
-function OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(%this_v, %p_gl, %p_viewHeight, %p_x_src, %p_y_src, %p_width, %p_height, %p_x, %p_y, %p_z) {
+function OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(%this_v, %p_gl, %p_viewHeight, %p_x_src, %p_y_src, %p_width, %p_height, %p_x, %p_y, %p_z) {
     %l_gl = "";
     %l_viewHeight = "";
     %l_x_src = "";
@@ -154,14 +154,14 @@ function OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(%this_v, %p_gl, %p_viewHe
     %l_x = %p_x;
     %l_y = %p_y;
     %l_z = %p_z;
-    jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(%this_v), %l_gl, %l_viewHeight, %l_x_src, %l_y_src, %l_width, %l_height, %l_x, %l_y, %l_z);
+    jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(%this_v), %l_gl, %l_viewHeight, %l_x_src, %l_y_src, %l_width, %l_height, %l_x, %l_y, %l_z);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function OpenGLESGL10Image__m_draw_4__pOIII(%this_v, %p_gl, %p_x, %p_y, %p_z) {
+function OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int(%this_v, %p_gl, %p_x, %p_y, %p_z) {
     %l_gl = "";
     %l_x = "";
     %l_y = "";
@@ -170,7 +170,7 @@ function OpenGLESGL10Image__m_draw_4__pOIII(%this_v, %p_gl, %p_x, %p_y, %p_z) {
     %l_x = %p_x;
     %l_y = %p_y;
     %l_z = %p_z;
-    jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(%this_v), %l_gl, %l_x, %l_y, %l_z);
+    jm_draw_4__hOIII__xGL10_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(%this_v), %l_gl, %l_x, %l_y, %l_z);
     if (($jexc != 0)) {
         return 0;
     }
@@ -185,7 +185,7 @@ function OpenGLESGL10Image_1__clinit() {
     return 0;
 }
 function OpenGLESGL10Image_1__initFields(%this_v) {
-    %jtmp_1 = "";
+    %jtmp_N74388 = "";
     OpenGLESGL10Image_1__uset_glUtil(%this_v, GLUtil__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
@@ -206,20 +206,20 @@ function OpenGLESGL10Image_1__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_1 = jr_newArray(12);
-    jr_aset(%jtmp_1, 0, 0);
-    jr_aset(%jtmp_1, 1, 0);
-    jr_aset(%jtmp_1, 2, 0);
-    jr_aset(%jtmp_1, 3, 0);
-    jr_aset(%jtmp_1, 4, 0);
-    jr_aset(%jtmp_1, 5, 0);
-    jr_aset(%jtmp_1, 6, 0);
-    jr_aset(%jtmp_1, 7, 0);
-    jr_aset(%jtmp_1, 8, 0);
-    jr_aset(%jtmp_1, 9, 0);
-    jr_aset(%jtmp_1, 10, 0);
-    jr_aset(%jtmp_1, 11, 0);
-    OpenGLESGL10Image_1__uset_regionRectangleFloatArray(%this_v, %jtmp_1);
+    %jtmp_N74388 = jr_newArray(12);
+    jr_aset(%jtmp_N74388, 0, 0);
+    jr_aset(%jtmp_N74388, 1, 0);
+    jr_aset(%jtmp_N74388, 2, 0);
+    jr_aset(%jtmp_N74388, 3, 0);
+    jr_aset(%jtmp_N74388, 4, 0);
+    jr_aset(%jtmp_N74388, 5, 0);
+    jr_aset(%jtmp_N74388, 6, 0);
+    jr_aset(%jtmp_N74388, 7, 0);
+    jr_aset(%jtmp_N74388, 8, 0);
+    jr_aset(%jtmp_N74388, 9, 0);
+    jr_aset(%jtmp_N74388, 10, 0);
+    jr_aset(%jtmp_N74388, 11, 0);
+    OpenGLESGL10Image_1__uset_regionRectangleFloatArray(%this_v, %jtmp_N74388);
     if (($jexc != 0)) {
         return 0;
     }
@@ -249,7 +249,7 @@ function OpenGLESGL10Image_1__new_1(%p_jouter) {
     return %this_v;
     return 0;
 }
-function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(%this_v, %p_gl, %p_viewHeight, %p_x_src, %p_y_src, %p_width, %p_height, %p_x, %p_y, %p_z) {
+function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(%this_v, %p_gl, %p_viewHeight, %p_x_src, %p_y_src, %p_width, %p_height, %p_x, %p_y, %p_z) {
     %l_gl = "";
     %l_viewHeight = "";
     %l_x_src = "";
@@ -358,11 +358,11 @@ function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(%this_v, %p_gl, %p_view
     if (($jexc != 0)) {
         return 0;
     }
-    jm_scale_3__hUDD(%l_imageProcessor, %l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)));
+    jm_scale_3__hUDD__xGL10_float_float(%l_imageProcessor, %l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)));
     if (($jexc != 0)) {
         return 0;
     }
-    jm_colorMask_5__hUDDDD(%l_imageProcessor, %l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)));
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(%l_imageProcessor, %l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)));
     if (($jexc != 0)) {
         return 0;
     }
@@ -433,7 +433,7 @@ function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(%this_v, %p_gl, %p_view
     return 0;
     return 0;
 }
-function OpenGLESGL10Image_1__m_draw_4__pOIII(%this_v, %p_gl, %p_x, %p_y, %p_z) {
+function OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int(%this_v, %p_gl, %p_x, %p_y, %p_z) {
     %l_gl = "";
     %l_x = "";
     %l_y = "";
@@ -518,11 +518,11 @@ function OpenGLESGL10Image_1__m_draw_4__pOIII(%this_v, %p_gl, %p_x, %p_y, %p_z) 
         return 0;
     }
     %l_imageProcessor = OpenGLESGL10Image_1__uget_imageProcessor(%this_v);
-    jm_scale_3__hUDD(%l_imageProcessor, %l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)));
+    jm_scale_3__hUDD__xGL10_float_float(%l_imageProcessor, %l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)));
     if (($jexc != 0)) {
         return 0;
     }
-    jm_colorMask_5__hUDDDD(%l_imageProcessor, %l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)));
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(%l_imageProcessor, %l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(%this_v)));
     if (($jexc != 0)) {
         return 0;
     }

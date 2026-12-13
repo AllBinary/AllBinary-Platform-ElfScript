@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass PreGameLockablePaintable extends LockablePaintable
@@ -59,7 +59,7 @@ function PreGameLockablePaintable__new_2(%p_paintableForm, %p_lockedIndex) {
     return %this_v;
     return 0;
 }
-function PreGameLockablePaintable__m_paint_4__pOIII(%this_v, %p_graphics, %p_currentIndex, %p_x, %p_y) {
+function PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int(%this_v, %p_graphics, %p_currentIndex, %p_x, %p_y) {
     %l_graphics = "";
     %l_currentIndex = "";
     %l_x = "";
@@ -69,7 +69,7 @@ function PreGameLockablePaintable__m_paint_4__pOIII(%this_v, %p_graphics, %p_cur
     %l_x = %p_x;
     %l_y = %p_y;
     if ((((jm_isLocked_0(LockedUtil__s_getInstance_0()) != 0) && ((jm_getSelectedIndex_0(jm_getPaintableForm_0(%this_v)) >= jm_getLockedIndex_0(%this_v)) != 0)) != 0)) {
-        jm_paintXY_3__hOII(jm_getAnimation_0(%this_v), %l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(%this_v)) - PreGameLockablePaintable__uget_halfWidth(%this_v))), ji((jm_getDy_0(jm_getPaintableForm_0(%this_v)) + 34)));
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(%this_v), %l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(%this_v)) - PreGameLockablePaintable__uget_halfWidth(%this_v))), ji((jm_getDy_0(jm_getPaintableForm_0(%this_v)) + 34)));
         if (($jexc != 0)) {
             return 0;
         }

@@ -1,16 +1,16 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2002 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot  
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2002 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass FakeLayerManager extends AllBinaryGameLayerManager implements GeographicMapCompositeInterface
@@ -64,7 +64,7 @@ function FakeLayerManager__m_getGeographicMapInterface_0(%this_v) {
     return 0;
     return 0;
 }
-function FakeLayerManager__m_setGeographicMapInterface_1__pA(%this_v, %p_geographicMapInterfaceArray) {
+function FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA(%this_v, %p_geographicMapInterfaceArray) {
     %l_geographicMapInterfaceArray = "";
     %l_geographicMapInterfaceArray = %p_geographicMapInterfaceArray;
     FakeLayerManager__uset_geographicMapInterfaceArray(%this_v, %l_geographicMapInterfaceArray);

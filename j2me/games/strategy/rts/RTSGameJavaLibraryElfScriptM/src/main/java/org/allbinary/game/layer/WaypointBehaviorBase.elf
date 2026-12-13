@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2003 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2003 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass WaypointBehaviorBase extends Object implements TickableInterface
@@ -76,7 +76,7 @@ function WaypointBehaviorBase__m_isRunning_0(%this_v) {
     return 0;
     return 0;
 }
-function WaypointBehaviorBase__m_processTick_1__pO(%this_v, %p_allBinaryLayerManager) {
+function WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     return 0;
@@ -92,7 +92,7 @@ function WaypointBehaviorBase__m_getWaypoint_0(%this_v) {
     return 0;
     return 0;
 }
-function WaypointBehaviorBase__m_setWaypoint_1__pO(%this_v, %p_waypoint) {
+function WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase(%this_v, %p_waypoint) {
     %l_waypoint = "";
     %l_waypoint = %p_waypoint;
     WaypointBehaviorBase__uset_waypoint(%this_v, %l_waypoint);
@@ -120,7 +120,7 @@ function WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0(%this_v) {
     return 0;
     return 0;
 }
-function WaypointBehaviorBase__m_isInSensorRange_2__pOI(%this_v, %p_layerInterface, %p_targetDistance) {
+function WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int(%this_v, %p_layerInterface, %p_targetDistance) {
     %l_layerInterface = "";
     %l_targetDistance = "";
     %l_layerInterface = %p_layerInterface;
@@ -193,7 +193,7 @@ function WaypointBehaviorBase__m_needToMove_0(%this_v) {
     return 0;
     return 0;
 }
-function WaypointBehaviorBase__m_setWaypointPathsList_1__pO(%this_v, %p_waypointPathsList) {
+function WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList(%this_v, %p_waypointPathsList) {
     %l_waypointPathsList = "";
     %l_waypointPathsList = %p_waypointPathsList;
     jthrow(RuntimeException__new_0());
@@ -211,7 +211,7 @@ function WaypointBehaviorBase__m_getWaypointPathsList_0(%this_v) {
     return 0;
     return 0;
 }
-function WaypointBehaviorBase__m_setTarget_1__pO(%this_v, %p_layerInterface) {
+function WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface(%this_v, %p_layerInterface) {
     %l_layerInterface = "";
     %l_layerInterface = %p_layerInterface;
     jthrow(RuntimeException__new_0());
@@ -221,7 +221,7 @@ function WaypointBehaviorBase__m_setTarget_1__pO(%this_v, %p_layerInterface) {
     return 0;
     return 0;
 }
-function WaypointBehaviorBase__m_setTargetWithDistance_2__pOI(%this_v, %p_layerInterface, %p_anotherTargetDistance) {
+function WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int(%this_v, %p_layerInterface, %p_anotherTargetDistance) {
     %l_layerInterface = "";
     %l_anotherTargetDistance = "";
     %l_layerInterface = %p_layerInterface;

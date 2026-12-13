@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2006 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.pathfinding
 // jclass PathFindingNodeCostInfo extends Object implements Comparable
@@ -103,11 +103,11 @@ function PathFindingNodeCostInfo__m_addCostFromStart_1__pL(%this_v, %p_cost) {
     return 0;
     return 0;
 }
-function PathFindingNodeCostInfo__m_compareTo_1__pO(%this_v, %p_pathFindingNodeCostInfo) {
+function PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo(%this_v, %p_pathFindingNodeCostInfo) {
     %l_pathFindingNodeCostInfo = "";
     %l_pathFindingNodeCostInfo = %p_pathFindingNodeCostInfo;
     if (((PathFindingNodeCostInfo__uget_totalCostP(%this_v) < jgetf_totalCostP(%l_pathFindingNodeCostInfo)) != 0)) {
-        return ((-1));
+        return (-1);
     } else if (((PathFindingNodeCostInfo__uget_totalCostP(%this_v) > jgetf_totalCostP(%l_pathFindingNodeCostInfo)) != 0)) {
         return 1;
     }

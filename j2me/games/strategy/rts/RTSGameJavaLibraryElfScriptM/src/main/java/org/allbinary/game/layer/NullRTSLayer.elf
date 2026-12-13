@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass NullRTSLayer extends NullPathFindingLayer implements RTSPlayerLayerInterface
@@ -69,7 +69,7 @@ function NullRTSLayer__m_getName_0(%this_v) {
     return 0;
     return 0;
 }
-function NullRTSLayer__m_processInput_1__pO(%this_v, %p_layerManager) {
+function NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager(%this_v, %p_layerManager) {
     %l_layerManager = "";
     %l_layerManager = %p_layerManager;
     jthrow(RuntimeException__new_0());
@@ -103,7 +103,7 @@ function NullRTSLayer__m_getCurrentScrollSelectionForm_0(%this_v) {
     return 0;
     return 0;
 }
-function NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO(%this_v, %p_currentScrollSelectionForm) {
+function NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm(%this_v, %p_currentScrollSelectionForm) {
     %l_currentScrollSelectionForm = "";
     %l_currentScrollSelectionForm = %p_currentScrollSelectionForm;
     jthrow(RuntimeException__new_0());
@@ -129,7 +129,7 @@ function NullRTSLayer__m_getPlayerGameInput_0(%this_v) {
     return 0;
     return 0;
 }
-function NullRTSLayer__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     jthrow(RuntimeException__new_0());
@@ -139,7 +139,7 @@ function NullRTSLayer__m_onEvent_1__pO(%this_v, %p_eventObject) {
     return 0;
     return 0;
 }
-function NullRTSLayer__m_onDestroyed_1__pO(%this_v, %p_destroyedEvent) {
+function NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent(%this_v, %p_destroyedEvent) {
     %l_destroyedEvent = "";
     %l_destroyedEvent = %p_destroyedEvent;
     jthrow(RuntimeException__new_0());
@@ -149,7 +149,7 @@ function NullRTSLayer__m_onDestroyed_1__pO(%this_v, %p_destroyedEvent) {
     return 0;
     return 0;
 }
-function NullRTSLayer__m_processTick_1__pO(%this_v, %p_allBinaryLayerManager) {
+function NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     jthrow(RuntimeException__new_0());
@@ -172,7 +172,7 @@ function NullRTSLayer__m_getRTSFormInput_0(%this_v) {
     return 0;
     return 0;
 }
-function NullRTSLayer__m_add_1__pO(%this_v, %p_sound) {
+function NullRTSLayer__m_add_1__pO__xSound(%this_v, %p_sound) {
     %l_sound = "";
     %l_sound = %p_sound;
     jthrow(RuntimeException__new_0());

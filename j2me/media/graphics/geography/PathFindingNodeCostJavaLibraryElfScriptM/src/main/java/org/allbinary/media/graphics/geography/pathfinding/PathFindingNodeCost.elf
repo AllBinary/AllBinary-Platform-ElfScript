@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2006 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.pathfinding
 // jclass PathFindingNodeCost extends PathFindingNode implements Comparable
@@ -91,14 +91,14 @@ function PathFindingNodeCost__m_getPathFindingNodeCostInfo_0(%this_v) {
     return 0;
     return 0;
 }
-function PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO(%this_v, %p_pathFindingNodeCostInfo) {
+function PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo(%this_v, %p_pathFindingNodeCostInfo) {
     %l_pathFindingNodeCostInfo = "";
     %l_pathFindingNodeCostInfo = %p_pathFindingNodeCostInfo;
     PathFindingNodeCost__uset_pathFindingNodeCostInfoP(%this_v, %l_pathFindingNodeCostInfo);
     return 0;
     return 0;
 }
-function PathFindingNodeCost__m_compareTo_1__pO(%this_v, %p_pathFindingNodeCost) {
+function PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost(%this_v, %p_pathFindingNodeCost) {
     %l_pathFindingNodeCost = "";
     %l_pathFindingNodeCost = %p_pathFindingNodeCost;
     return jm_compareTo_1__hU(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(%this_v), jgetf_pathFindingNodeCostInfoP(%l_pathFindingNodeCost));

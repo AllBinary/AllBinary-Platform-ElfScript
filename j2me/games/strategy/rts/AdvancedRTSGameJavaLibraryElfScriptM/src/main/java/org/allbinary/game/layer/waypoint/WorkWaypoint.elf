@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2006 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2006 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.waypoint
 // jclass WorkWaypoint extends Waypoint
@@ -64,7 +64,7 @@ function WorkWaypoint__new_1(%p_ownerLayer) {
     return %this_v;
     return 0;
 }
-function WorkWaypoint__m_visit_1__pO(%this_v, %p_unitLayer) {
+function WorkWaypoint__m_visit_1__pO__xUnitLayer(%this_v, %p_unitLayer) {
     %l_unitLayer = "";
     %l_size = "";
     %l_occupyList = "";
@@ -72,7 +72,7 @@ function WorkWaypoint__m_visit_1__pO(%this_v, %p_unitLayer) {
     %l_geologicalGeographicMapCellPosition = "";
     %l_geologicalResource = "";
     %l_index = "";
-    %jfirst_N79331 = "";
+    %jfirst_N79346 = "";
     %l_maxResourceLoad = "";
     %l_waypointInfoHudPaintable = "";
     %l_unitWaypointBehavior = "";
@@ -94,9 +94,9 @@ function WorkWaypoint__m_visit_1__pO(%this_v, %p_unitLayer) {
         %l_geologicalGeographicMapCellPosition = 0;
         %l_geologicalResource = 0;
         %l_index = jm_size_0(%l_occupyList);
-        %jfirst_N79331 = 1;
+        %jfirst_N79346 = 1;
         while (1) {
-            %jfirst_N79331 = 0;
+            %jfirst_N79346 = 0;
             %l_index = ji(%l_index - 1);
             if ((!((%l_index >= 0) != 0))) {
                 break;
@@ -115,7 +115,7 @@ function WorkWaypoint__m_visit_1__pO(%this_v, %p_unitLayer) {
                 if (($jexc != 0)) {
                     break;
                 }
-                jm_removeAt_1(%l_geologicalResource, %l_maxResourceLoad);
+                jm_remove_1__hI(%l_geologicalResource, %l_maxResourceLoad);
                 if (($jexc != 0)) {
                     break;
                 }
@@ -150,12 +150,12 @@ function WorkWaypoint__m_visit_1__pO(%this_v, %p_unitLayer) {
                     break;
                 }
                 if ((jm_isDestroyed_0(%l_rtsLayer) != 0)) {
-                    jm_remove_1__hO(jm_getConnectedWaypointList_0(%this_v), %l_rtsLayer);
+                    jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(%this_v), %l_rtsLayer);
                     if (($jexc != 0)) {
                         break;
                     }
                 } else {
-                    jm_insertWaypoint_2__hIO(%l_unitWaypointBehavior, 0, %l_rtsLayer);
+                    jm_insertWaypoint_2__hIO__xint_RTSLayer(%l_unitWaypointBehavior, 0, %l_rtsLayer);
                     if (($jexc != 0)) {
                         break;
                     }

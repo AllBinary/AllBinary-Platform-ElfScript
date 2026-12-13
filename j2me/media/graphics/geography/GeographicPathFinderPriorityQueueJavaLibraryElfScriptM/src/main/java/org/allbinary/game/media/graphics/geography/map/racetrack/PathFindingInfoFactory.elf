@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.media.graphics.geography.map.racetrack
 // jclass PathFindingInfoFactory extends BasePathFindingInfoFactory
@@ -98,7 +98,7 @@ function PathFindingInfoFactory__new_0() {
     return %this_v;
     return 0;
 }
-function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(%this_v, %p_geographicMapInterface, %p_mapArray) {
+function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(%this_v, %p_geographicMapInterface, %p_mapArray) {
     %l_geographicMapInterface = "";
     %l_mapArray = "";
     %l_pathFindingInfo = "";
@@ -116,7 +116,7 @@ function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(%this_v, %p
     if (($jexc != 0)) {
         return 0;
     }
-    jm_init_1__hO(PathFindingInfoFactory__uget_pathFinder(%this_v), %l_geographicMapInterface);
+    jm_init_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinder(%this_v), %l_geographicMapInterface);
     if (($jexc != 0)) {
         return 0;
     }
@@ -128,7 +128,7 @@ function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(%this_v, %p
     return 0;
     return 0;
 }
-function PathFindingInfoFactory__m_init_3__pOOA(%this_v, %p_geographicMapInterface, %p_pathFindingInfo, %p_mapArray) {
+function PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(%this_v, %p_geographicMapInterface, %p_pathFindingInfo, %p_mapArray) {
     %l_geographicMapInterface = "";
     %l_pathFindingInfo = "";
     %l_mapArray = "";
@@ -146,7 +146,7 @@ function PathFindingInfoFactory__m_init_3__pOOA(%this_v, %p_geographicMapInterfa
     return 0;
     return 0;
 }
-function PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO(%this_v, %p_geographicMapInterface, %p_pathFindingInfo, %p_mapArray, %p_cellPosition) {
+function PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition(%this_v, %p_geographicMapInterface, %p_pathFindingInfo, %p_mapArray, %p_cellPosition) {
     %l_geographicMapInterface = "";
     %l_pathFindingInfo = "";
     %l_mapArray = "";
@@ -158,7 +158,7 @@ function PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO
     return 0;
     return 0;
 }
-function PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA(%this_v, %p_geographicMapInterface, %p_pathFindingInfo, %p_mapArray) {
+function PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(%this_v, %p_geographicMapInterface, %p_pathFindingInfo, %p_mapArray) {
     %l_geographicMapInterface = "";
     %l_pathFindingInfo = "";
     %l_mapArray = "";

@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.waypoint
 // jclass Waypoint2LogHelper extends Object
@@ -67,7 +67,7 @@ function Waypoint2LogHelper__s_getInstance_0() {
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_initRange_3__pOII(%this_v, %p_associatedAdvancedRTSGameLayer, %p_closeRange, %p_sensorRange) {
+function Waypoint2LogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int(%this_v, %p_associatedAdvancedRTSGameLayer, %p_closeRange, %p_sensorRange) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_closeRange = "";
     %l_sensorRange = "";
@@ -77,7 +77,7 @@ function Waypoint2LogHelper__m_initRange_3__pOII(%this_v, %p_associatedAdvancedR
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_layerInterface, %p_anotherTargetDistance, %p_isShorterThanCurrentTargetDistance, %p_isCurrentTargetDestroyed) {
+function Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_layerInterface, %p_anotherTargetDistance, %p_isShorterThanCurrentTargetDistance, %p_isCurrentTargetDestroyed) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_unitWaypointBehavior2 = "";
     %l_layerInterface = "";
@@ -93,7 +93,7 @@ function Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ(%this_v, %p_asso
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_processSetTarget_4__pOOOI(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_layerInterface, %p_anotherTargetDistance) {
+function Waypoint2LogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_layerInterface, %p_anotherTargetDistance) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_unitWaypointBehavior2 = "";
     %l_layerInterface = "";
@@ -105,7 +105,7 @@ function Waypoint2LogHelper__m_processSetTarget_4__pOOOI(%this_v, %p_associatedA
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_layerInterface, %p_anotherTargetDistance) {
+function Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_layerInterface, %p_anotherTargetDistance) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_unitWaypointBehavior2 = "";
     %l_layerInterface = "";
@@ -117,7 +117,7 @@ function Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI(%this_v, %p_
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_setTarget_4__pOOOI(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_layerInterface, %p_anotherTargetDistance) {
+function Waypoint2LogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_layerInterface, %p_anotherTargetDistance) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_unitWaypointBehavior2 = "";
     %l_layerInterface = "";
@@ -129,13 +129,13 @@ function Waypoint2LogHelper__m_setTarget_4__pOOOI(%this_v, %p_associatedAdvanced
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_setTargetPath_1__pO(%this_v, %p_associatedAdvancedRTSGameLayer) {
+function Waypoint2LogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface(%this_v, %p_associatedAdvancedRTSGameLayer) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2) {
+function Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_unitWaypointBehavior2 = "";
     %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
@@ -143,7 +143,7 @@ function Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO(%this_v, %p_ass
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_processWaypoint_4__pOOOI(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_targetLayer, %p_size) {
+function Waypoint2LogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_targetLayer, %p_size) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_unitWaypointBehavior2 = "";
     %l_targetLayer = "";
@@ -155,7 +155,7 @@ function Waypoint2LogHelper__m_processWaypoint_4__pOOOI(%this_v, %p_associatedAd
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_processWaypointTracked_2__pOO(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2) {
+function Waypoint2LogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_unitWaypointBehavior2 = "";
     %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
@@ -163,7 +163,7 @@ function Waypoint2LogHelper__m_processWaypointTracked_2__pOO(%this_v, %p_associa
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO(%this_v, %p_associatedAdvancedRTSGameLayer, %p_geographicMapCellPosition) {
+function Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition(%this_v, %p_associatedAdvancedRTSGameLayer, %p_geographicMapCellPosition) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_geographicMapCellPosition = "";
     %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
@@ -171,7 +171,7 @@ function Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO(%this_v, %p_as
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS(%this_v, %p_associatedAdvancedRTSGameLayer, %p_reason) {
+function Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String(%this_v, %p_associatedAdvancedRTSGameLayer, %p_reason) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_reason = "";
     %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
@@ -179,29 +179,19 @@ function Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS(%thi
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_wander_1__pO(%this_v, %p_associatedAdvancedRTSGameLayer) {
+function Waypoint2LogHelper__m_wander_1__pO__xPathFindingLayerInterface(%this_v, %p_associatedAdvancedRTSGameLayer) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_targetDestroyed_1__pO(%this_v, %p_associatedAdvancedRTSGameLayer) {
+function Waypoint2LogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface(%this_v, %p_associatedAdvancedRTSGameLayer) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_processTargeting_3__pOII(%this_v, %p_associatedAdvancedRTSGameLayer, %p_dx, %p_dy) {
-    %l_associatedAdvancedRTSGameLayer = "";
-    %l_dx = "";
-    %l_dy = "";
-    %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
-    %l_dx = %p_dx;
-    %l_dy = %p_dy;
-    return 0;
-    return 0;
-}
-function Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII(%this_v, %p_associatedAdvancedRTSGameLayer, %p_dx, %p_dy) {
+function Waypoint2LogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int(%this_v, %p_associatedAdvancedRTSGameLayer, %p_dx, %p_dy) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_dx = "";
     %l_dy = "";
@@ -211,7 +201,17 @@ function Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII(%this_v, %p_a
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_removeWaypoint_4__pOOOS(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_waypointLayer, %p_reason) {
+function Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int(%this_v, %p_associatedAdvancedRTSGameLayer, %p_dx, %p_dy) {
+    %l_associatedAdvancedRTSGameLayer = "";
+    %l_dx = "";
+    %l_dy = "";
+    %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
+    %l_dx = %p_dx;
+    %l_dy = %p_dy;
+    return 0;
+    return 0;
+}
+function Waypoint2LogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_waypointLayer, %p_reason) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_unitWaypointBehavior2 = "";
     %l_waypointLayer = "";
@@ -223,7 +223,7 @@ function Waypoint2LogHelper__m_removeWaypoint_4__pOOOS(%this_v, %p_associatedAdv
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_removeWaypointList_3__pOOO(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_list) {
+function Waypoint2LogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList(%this_v, %p_associatedAdvancedRTSGameLayer, %p_unitWaypointBehavior2, %p_list) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_unitWaypointBehavior2 = "";
     %l_list = "";
@@ -233,19 +233,19 @@ function Waypoint2LogHelper__m_removeWaypointList_3__pOOO(%this_v, %p_associated
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_removeWaypointClear_1__pO(%this_v, %p_associatedAdvancedRTSGameLayer) {
+function Waypoint2LogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface(%this_v, %p_associatedAdvancedRTSGameLayer) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_clearTarget_1__pO(%this_v, %p_associatedAdvancedRTSGameLayer) {
+function Waypoint2LogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface(%this_v, %p_associatedAdvancedRTSGameLayer) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_addWaypointFromUser_2__pOO(%this_v, %p_associatedAdvancedRTSGameLayer, %p_advancedRTSGameLayer) {
+function Waypoint2LogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface(%this_v, %p_associatedAdvancedRTSGameLayer, %p_advancedRTSGameLayer) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_advancedRTSGameLayer = "";
     %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
@@ -253,7 +253,7 @@ function Waypoint2LogHelper__m_addWaypointFromUser_2__pOO(%this_v, %p_associated
     return 0;
     return 0;
 }
-function Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO(%this_v, %p_associatedAdvancedRTSGameLayer) {
+function Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface(%this_v, %p_associatedAdvancedRTSGameLayer) {
     %l_associatedAdvancedRTSGameLayer = "";
     %l_associatedAdvancedRTSGameLayer = %p_associatedAdvancedRTSGameLayer;
     return 0;

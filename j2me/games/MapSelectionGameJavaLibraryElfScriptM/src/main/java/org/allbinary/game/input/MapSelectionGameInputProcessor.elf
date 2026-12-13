@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass MapSelectionGameInputProcessor extends Processor implements GameInputProcessorInterface PlayerGameInputCompositeInterface
@@ -86,7 +86,7 @@ function MapSelectionGameInputProcessor__m_process_0(%this_v) {
     return 0;
     return 0;
 }
-function MapSelectionGameInputProcessor__m_onInput_1__pO(%this_v, %p_list) {
+function MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_size = "";
     %l_index = "";
@@ -113,7 +113,7 @@ function MapSelectionGameInputProcessor__m_onInput_1__pO(%this_v, %p_list) {
         if (($jexc != 0)) {
             break;
         }
-        %l_key = GameKeyEventUtil__s_getKey_1__hO(%l_anyType);
+        %l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(%l_anyType);
         if (($jexc != 0)) {
             break;
         }
@@ -140,7 +140,7 @@ function MapSelectionGameInputProcessor__m_onInput_1__pO(%this_v, %p_list) {
                     if (($jexc != 0)) {
                         break;
                     }
-                    jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(%this_v));
+                    jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(%this_v));
                     if (($jexc != 0)) {
                         break;
                     }
@@ -164,7 +164,7 @@ function MapSelectionGameInputProcessor__m_onInput_1__pO(%this_v, %p_list) {
     return 0;
     return 0;
 }
-function MapSelectionGameInputProcessor__m_processInput_1__pO(%this_v, %p_layerManager) {
+function MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager(%this_v, %p_layerManager) {
     %l_layerManager = "";
     %l_layerManager = %p_layerManager;
     return 0;
@@ -184,7 +184,7 @@ function MapSelectionGameInputProcessor__m_getPlayerGameInput_0(%this_v) {
     return 0;
     return 0;
 }
-// jclass MapSelectionRunnable extends Processor
+// jclass MapSelectionRunnable extends ABRunnable
 // jfield MapSelectionRunnable jouter inputProcessor
 // jouter MapSelectionRunnable MapSelectionGameInputProcessor
 $MapSelectionRunnable__sinit = 0;
@@ -193,7 +193,7 @@ function MapSelectionRunnable__clinit() {
         return 0;
     }
     $MapSelectionRunnable__sinit = 1;
-    Processor__clinit();
+    ABRunnable__clinit();
     return 0;
     return 0;
 }
@@ -201,30 +201,31 @@ function MapSelectionRunnable__initFields(%this_v) {
     return 0;
     return 0;
 }
-function MapSelectionGameInputProcessor__init_1(%this_v, %p_inputProcessor) {
+function MapSelectionRunnable__init_2(%this_v, %p_jouter, %p_inputProcessor) {
     %l_inputProcessor = "";
+    MapSelectionRunnable__uset_jouter(%this_v, %p_jouter);
     %l_inputProcessor = %p_inputProcessor;
-    Processor__init_0(%this_v);
+    ABRunnable__init_0(%this_v);
     if (($jexc != 0)) {
         return 0;
     }
-    MapSelectionGameInputProcessor__initFields(%this_v);
-    MapSelectionGameInputProcessor__uset_inputProcessor(%this_v, %l_inputProcessor);
+    MapSelectionRunnable__initFields(%this_v);
+    MapSelectionRunnable__uset_inputProcessor(%this_v, %l_inputProcessor);
     return 0;
     return 0;
 }
-function MapSelectionGameInputProcessor__new_1(%p_inputProcessor) {
+function MapSelectionRunnable__new_2(%p_jouter, %p_inputProcessor) {
     %this_v = "";
-    MapSelectionGameInputProcessor__clinit();
-    %this_v = jnew($jcid_MapSelectionGameInputProcessor, $jsize_MapSelectionGameInputProcessor);
-    MapSelectionGameInputProcessor__init_1(%this_v, %p_inputProcessor);
+    MapSelectionRunnable__clinit();
+    %this_v = jnew($jcid_MapSelectionRunnable, $jsize_MapSelectionRunnable);
+    MapSelectionRunnable__init_2(%this_v, %p_jouter, %p_inputProcessor);
     if (($jexc != 0)) {
         return 0;
     }
     return %this_v;
     return 0;
 }
-function MapSelectionGameInputProcessor__m_run_0(%this_v) {
+function MapSelectionRunnable__m_run_0(%this_v) {
     %l_track = "";
     %l_wave = "";
     %l_e = "";
@@ -239,23 +240,23 @@ function MapSelectionGameInputProcessor__m_run_0(%this_v) {
         if (($jexc != 0)) {
             break;
         }
-        %l_track = ji((jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionGameInputProcessor__uget_inputProcessor(%this_v)))) + 1));
+        %l_track = ji((jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionRunnable__uget_inputProcessor(%this_v)))) + 1));
         if (($jexc != 0)) {
             break;
         }
-        %l_wave = jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionGameInputProcessor__uget_inputProcessor(%this_v)), %l_track);
+        %l_wave = jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionRunnable__uget_inputProcessor(%this_v)), %l_track);
         if (($jexc != 0)) {
             break;
         }
-        jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(%this_v)))), %l_wave);
+        jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(%this_v)))), %l_wave);
         if (($jexc != 0)) {
             break;
         }
-        jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(%this_v)), 0);
+        jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(%this_v)), 0);
         if (($jexc != 0)) {
             break;
         }
-        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionGameInputProcessor__uget_inputProcessor(%this_v)));
+        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionRunnable__uget_inputProcessor(%this_v)));
         if (($jexc != 0)) {
             break;
         }
@@ -265,7 +266,7 @@ function MapSelectionGameInputProcessor__m_run_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_setRunning_1__hZ(%this_v, 0);

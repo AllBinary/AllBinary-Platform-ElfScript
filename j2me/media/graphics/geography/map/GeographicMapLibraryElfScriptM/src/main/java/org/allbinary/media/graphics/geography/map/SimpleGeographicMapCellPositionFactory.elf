@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map
 // jclass SimpleGeographicMapCellPositionFactory extends Object implements GeographicMapCellPositionFactoryInterface
@@ -34,7 +34,7 @@ function SimpleGeographicMapCellPositionFactory__clinit() {
     }
     $SimpleGeographicMapCellPositionFactory__sinit = 1;
     Object__clinit();
-    $SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = GeographicMapCellPosition__new_6(((-1)), ((-1)), ((-1)), ((-1)), ((-1)), ((-1)));
+    $SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = GeographicMapCellPosition__new_6((-1), (-1), (-1), (-1), (-1), (-1));
     return 0;
     return 0;
 }
@@ -61,7 +61,7 @@ function SimpleGeographicMapCellPositionFactory__new_0() {
     return %this_v;
     return 0;
 }
-function SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(%this_v, %p_geographicMapInterface, %p_i_column, %p_i_row, %p_columns, %p_rows, %p_width, %p_height) {
+function SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int(%this_v, %p_geographicMapInterface, %p_i_column, %p_i_row, %p_columns, %p_rows, %p_width, %p_height) {
     %l_geographicMapInterface = "";
     %l_i_column = "";
     %l_i_row = "";

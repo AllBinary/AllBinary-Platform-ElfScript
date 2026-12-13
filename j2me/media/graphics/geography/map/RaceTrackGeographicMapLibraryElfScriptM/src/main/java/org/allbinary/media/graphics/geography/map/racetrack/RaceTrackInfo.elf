@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.racetrack
 // jclass RaceTrackInfo extends Object
@@ -79,7 +79,7 @@ function RaceTrackInfo__m_getId_0(%this_v) {
     return 0;
     return 0;
 }
-function RaceTrackInfo__m_setId_1__pO(%this_v, %p_id) {
+function RaceTrackInfo__m_setId_1__pO__xInteger(%this_v, %p_id) {
     %l_id = "";
     %l_id = %p_id;
     RaceTrackInfo__uset_id(%this_v, %l_id);
@@ -139,7 +139,7 @@ function RaceTrackInfo__m_getForegroundBasicColor_0(%this_v) {
     return 0;
     return 0;
 }
-function RaceTrackInfo__m_setForegroundBasicColor_1__pO(%this_v, %p_foregroundBasicColor) {
+function RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor(%this_v, %p_foregroundBasicColor) {
     %l_foregroundBasicColor = "";
     %l_foregroundBasicColor = %p_foregroundBasicColor;
     RaceTrackInfo__uset_foregroundBasicColor(%this_v, %l_foregroundBasicColor);
@@ -151,7 +151,7 @@ function RaceTrackInfo__m_getBackgroundBasicColor_0(%this_v) {
     return 0;
     return 0;
 }
-function RaceTrackInfo__m_setBackgroundBasicColor_1__pO(%this_v, %p_backgroundBasicColor) {
+function RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor(%this_v, %p_backgroundBasicColor) {
     %l_backgroundBasicColor = "";
     %l_backgroundBasicColor = %p_backgroundBasicColor;
     RaceTrackInfo__uset_backgroundBasicColor(%this_v, %l_backgroundBasicColor);
@@ -163,7 +163,7 @@ function RaceTrackInfo__m_getRaceTrackFrictionProperties_0(%this_v) {
     return 0;
     return 0;
 }
-function RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO(%this_v, %p_raceTrackFrictionProperties) {
+function RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties(%this_v, %p_raceTrackFrictionProperties) {
     %l_raceTrackFrictionProperties = "";
     %l_raceTrackFrictionProperties = %p_raceTrackFrictionProperties;
     RaceTrackInfo__uset_raceTrackFrictionProperties(%this_v, %l_raceTrackFrictionProperties);

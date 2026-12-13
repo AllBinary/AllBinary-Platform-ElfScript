@@ -1,16 +1,16 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2002 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot  
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2002 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass AdvancedRTSLayerUtil extends Object
@@ -66,11 +66,11 @@ function AdvancedRTSLayerUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(%this_v, %p_baseRaceTrackGeographicMap) {
+function AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap(%this_v, %p_baseRaceTrackGeographicMap) {
     %l_baseRaceTrackGeographicMap = "";
     %l_hashtable = "";
     %l_baseRaceTrackGeographicMap = %p_baseRaceTrackGeographicMap;
-    %l_hashtable = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), %l_baseRaceTrackGeographicMap);
+    %l_hashtable = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), %l_baseRaceTrackGeographicMap);
     if (($jexc != 0)) {
         return 0;
     }

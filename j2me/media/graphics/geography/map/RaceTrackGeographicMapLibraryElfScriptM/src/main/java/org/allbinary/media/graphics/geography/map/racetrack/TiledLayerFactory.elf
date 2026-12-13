@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.racetrack
 // jclass TiledLayerFactory extends Object
@@ -48,7 +48,7 @@ function TiledLayerFactory__new_0() {
     return %this_v;
     return 0;
 }
-function TiledLayerFactory__m_getInstance_1__pO(%this_v, %p_raceTrackData) {
+function TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData(%this_v, %p_raceTrackData) {
     %l_raceTrackData = "";
     %l_mapArray = "";
     %l_raceTrackData = %p_raceTrackData;
@@ -60,7 +60,7 @@ function TiledLayerFactory__m_getInstance_1__pO(%this_v, %p_raceTrackData) {
     return 0;
     return 0;
 }
-function TiledLayerFactory__m_getMiniInstance_1__pO(%this_v, %p_raceTrackData) {
+function TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData(%this_v, %p_raceTrackData) {
     %l_raceTrackData = "";
     %l_mapArray = "";
     %l_raceTrackData = %p_raceTrackData;

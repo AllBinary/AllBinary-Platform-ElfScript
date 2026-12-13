@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.event
 // jclass GeographicMapCellPositionEvent extends AllBinaryEventObject
@@ -59,17 +59,17 @@ function GeographicMapCellPositionEvent__new_2(%p_anyType, %p_geographicMapCellP
     return %this_v;
     return 0;
 }
-function GeographicMapCellPositionEvent__m_init_1__pO(%this_v, %p_anyType) {
+function GeographicMapCellPositionEvent__m_init_1__pO__xAny(%this_v, %p_anyType) {
     %l_anyType = "";
     %l_anyType = %p_anyType;
-    jm_setSource_1__hO(%this_v, %l_anyType);
+    jm_setSource_1__hO__xAny(%this_v, %l_anyType);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO(%this_v, %p_geographicMapCellPosition) {
+function GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(%this_v, %p_geographicMapCellPosition) {
     %l_geographicMapCellPosition = "";
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
     GeographicMapCellPositionEvent__uset_geographicMapCellPosition(%this_v, %l_geographicMapCellPosition);

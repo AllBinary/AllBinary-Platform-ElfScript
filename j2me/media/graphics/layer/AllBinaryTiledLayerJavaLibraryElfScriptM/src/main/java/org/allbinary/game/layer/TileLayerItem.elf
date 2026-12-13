@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2006 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2006 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass TileLayerItem extends ABCustomItem implements ABCustomItemInterface
@@ -63,7 +63,7 @@ function TileLayerItem__new_6(%p_label, %p_tiledLayer, %p_layout, %p_altText, %p
     return %this_v;
     return 0;
 }
-function TileLayerItem__m_setOwner_1__pO(%this_v, %p_owner) {
+function TileLayerItem__m_setOwner_1__pO__xScreen(%this_v, %p_owner) {
     %l_owner = "";
     %l_owner = %p_owner;
     return 0;
@@ -103,7 +103,7 @@ function TileLayerItem__m_getPrefContentWidth_1__pI(%this_v, %p_height) {
     return 0;
     return 0;
 }
-function TileLayerItem__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
+function TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int(%this_v, %p_graphics, %p_x, %p_y) {
     %l_graphics = "";
     %l_x = "";
     %l_y = "";
@@ -114,14 +114,14 @@ function TileLayerItem__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_paint_1__hO(TileLayerItem__uget_tiledLayer(%this_v), %l_graphics);
+    jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function TileLayerItem__m_paintUnselected_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
+function TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int(%this_v, %p_graphics, %p_x, %p_y) {
     %l_graphics = "";
     %l_x = "";
     %l_y = "";

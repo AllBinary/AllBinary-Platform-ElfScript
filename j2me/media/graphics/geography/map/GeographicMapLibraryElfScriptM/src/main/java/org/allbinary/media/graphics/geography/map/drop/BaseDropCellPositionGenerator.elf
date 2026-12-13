@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.drop
 // jclass BaseDropCellPositionGenerator extends Object implements DropCellPositionGeneratorInterface
@@ -53,7 +53,7 @@ function BaseDropCellPositionGenerator__m_getName_0(%this_v) {
     return 0;
     return 0;
 }
-function BaseDropCellPositionGenerator__m_update_2__pOO(%this_v, %p_allBinaryGameLayerManager, %p_geographicMapInterface) {
+function BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(%this_v, %p_allBinaryGameLayerManager, %p_geographicMapInterface) {
     %l_allBinaryGameLayerManager = "";
     %l_geographicMapInterface = "";
     %l_allBinaryGameLayerManager = %p_allBinaryGameLayerManager;
@@ -61,14 +61,14 @@ function BaseDropCellPositionGenerator__m_update_2__pOO(%this_v, %p_allBinaryGam
     return 0;
     return 0;
 }
-function BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO(%this_v, %p_geographicMapCellPosition) {
+function BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition(%this_v, %p_geographicMapCellPosition) {
     %l_geographicMapCellPosition = "";
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
     return 1;
     return 0;
     return 0;
 }
-function BaseDropCellPositionGenerator__m_processTick_1__pO(%this_v, %p_allBinaryLayerManager) {
+function BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     return 0;

@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2003 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2003 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass PathAnimation extends Animation
@@ -76,7 +76,7 @@ function PathAnimation__new_2(%p_pathFindingLayer, %p_linePathAnimation) {
     return %this_v;
     return 0;
 }
-function PathAnimation__m_setAllBinaryGameLayerManager_1__pO(%this_v, %p_allBinaryGameLayerManager) {
+function PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(%this_v, %p_allBinaryGameLayerManager) {
     %l_allBinaryGameLayerManager = "";
     %l_allBinaryGameLayerManager = %p_allBinaryGameLayerManager;
     PathAnimation__uset_allBinaryGameLayerManagerP(%this_v, %l_allBinaryGameLayerManager);
@@ -87,7 +87,7 @@ function PathAnimation__m_nextFrame_0(%this_v) {
     return 0;
     return 0;
 }
-function PathAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
+function PathAnimation__m_paintXY_3__pOII__xGraphics_int_int(%this_v, %p_graphics, %p_x, %p_y) {
     %l_graphics = "";
     %l_x = "";
     %l_y = "";
@@ -103,7 +103,7 @@ function PathAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
     %l_point = "";
     %l_start = "";
     %l_index = "";
-    %jfirst_N76923 = "";
+    %jfirst_N76938 = "";
     %l_e = "";
     %l_graphics = %p_graphics;
     %l_x = %p_x;
@@ -141,12 +141,12 @@ function PathAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
                 %l_point = 0;
                 %l_start = ji((%l_size - 2));
                 %l_index = 0;
-                %jfirst_N76923 = 1;
+                %jfirst_N76938 = 1;
                 while (1) {
-                    if ((!(%jfirst_N76923 != 0))) {
+                    if ((!(%jfirst_N76938 != 0))) {
                         %l_index = ji((%l_index + 1));
                     }
-                    %jfirst_N76923 = 0;
+                    %jfirst_N76938 = 0;
                     if ((!((%l_index < ji((%l_size - 1))) != 0))) {
                         break;
                     }
@@ -159,7 +159,7 @@ function PathAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
                         if (($jexc != 0)) {
                             break;
                         }
-                    } else if ((jm_isVisited_1__hO(%l_geographicMapCellHistory, %l_geographicMapCellPosition) != 0)) {
+                    } else if ((jm_isVisited_1__hO__xGeographicMapCellPosition(%l_geographicMapCellHistory, %l_geographicMapCellPosition) != 0)) {
                         jm_setBasicColorP_1__hO(%this_v, PathAnimation__uget_endColor(%this_v));
                         if (($jexc != 0)) {
                             break;
@@ -194,7 +194,7 @@ function PathAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
                     if (($jexc != 0)) {
                         break;
                     }
-                    jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(%this_v), %l_graphics, %l_point, %l_nextPoint, %l_tiledLayer);
+                    jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(%this_v), %l_graphics, %l_point, %l_nextPoint, %l_tiledLayer);
                     if (($jexc != 0)) {
                         break;
                     }
@@ -206,7 +206,7 @@ function PathAnimation__m_paintXY_3__pOII(%this_v, %p_graphics, %p_x, %p_y) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_putF_3__hSOS(PathAnimation__uget_logUtil(%this_v), jr_str(jr_lit("jls_65ac08f5f878e644")), %this_v, jgetf_PAINT(CanvasStrings__s_getInstance_0()));

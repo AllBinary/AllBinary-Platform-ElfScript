@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.opengles
 // jclass OpenGLConfiguration extends Object
@@ -112,7 +112,7 @@ function OpenGLConfiguration__init_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(OpenGLConfiguration__uget_logUtil(%this_v), jgetf_EXCEPTION(OpenGLConfiguration__uget_commonStrings(%this_v)), %this_v, jgetf_CONSTRUCTOR(OpenGLConfiguration__uget_commonStrings(%this_v)), %l_e);
@@ -286,7 +286,7 @@ function OpenGLConfiguration__m_write_0(%this_v) {
     %l_fileOutputStream = "";
     %l_dataOutputStream = "";
     %l_e = "";
-    %jsave_N75077 = "";
+    %jsave_N75197 = "";
     %l_closeable = NullCloseable__sget_NULL_CLOSEABLE();
     while (1) {
         PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("jls_6bcb755cd2c2cbdb")), jm_toString_0(%this_v)), %this_v, jr_str(jr_lit("jls_80d0afcb851477df")));
@@ -339,7 +339,7 @@ function OpenGLConfiguration__m_write_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jthrow(%l_e);
@@ -347,14 +347,14 @@ function OpenGLConfiguration__m_write_0(%this_v) {
             return 0;
         }
     }
-    %jsave_N75077 = $jexc;
+    %jsave_N75197 = $jexc;
     $jexc = 0;
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), %l_closeable);
+    jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), %l_closeable);
     if (($jexc != 0)) {
         return 0;
     }
     if (($jexc == 0)) {
-        $jexc = %jsave_N75077;
+        $jexc = %jsave_N75197;
     }
     if (($jexc != 0)) {
         return 0;
@@ -445,7 +445,7 @@ function OpenGLConfiguration__m_init_0(%this_v) {
     return 0;
     return 0;
 }
-function OpenGLConfiguration__m_update_2__pOZ(%this_v, %p_gameFeature, %p_colorLocked) {
+function OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(%this_v, %p_gameFeature, %p_colorLocked) {
     %l_gameFeature = "";
     %l_colorLocked = "";
     %l_features = "";
@@ -463,7 +463,7 @@ function OpenGLConfiguration__m_update_2__pOZ(%this_v, %p_gameFeature, %p_colorL
     }
     %l_modified = 0;
     if (((%l_gameFeature == jgetf_OPENGL(%l_openGLFeatureFactory)) != 0)) {
-        if ((jm_isFeature_1__hO(%l_features, %l_gameFeature) != 0)) {
+        if ((jm_isFeature_1__hO__xFeature(%l_features, %l_gameFeature) != 0)) {
             if (((!(jm_isOpenGL_0(%this_v) != 0)) != 0)) {
                 jm_setOpenGL_1__hZ(%this_v, 1);
                 if (($jexc != 0)) {
@@ -482,9 +482,9 @@ function OpenGLConfiguration__m_update_2__pOZ(%this_v, %p_gameFeature, %p_colorL
         }
     }
     if (((((%l_gameFeature == jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(%l_openGLFeatureFactory)) != 0) || ((%l_gameFeature == jgetf_OPENGL_AS_GAME_THREAD(%l_openGLFeatureFactory)) != 0)) != 0)) {
-        if ((jm_isFeature_1__hO(%l_features, %l_gameFeature) != 0)) {
+        if ((jm_isFeature_1__hO__xFeature(%l_features, %l_gameFeature) != 0)) {
             if (((%l_gameFeature != jm_getType_0(%this_v)) != 0)) {
-                jm_setType_1__hO(%this_v, %l_gameFeature);
+                jm_setType_1__hO__xOpenGLFeature(%this_v, %l_gameFeature);
                 if (($jexc != 0)) {
                     return 0;
                 }
@@ -493,9 +493,9 @@ function OpenGLConfiguration__m_update_2__pOZ(%this_v, %p_gameFeature, %p_colorL
         }
     }
     if (((((((%l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(%l_openGLFeatureFactory)) != 0) || ((%l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(%l_openGLFeatureFactory)) != 0)) != 0) || ((%l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(%l_openGLFeatureFactory)) != 0)) != 0)) {
-        if ((jm_isFeature_1__hO(%l_features, %l_gameFeature) != 0)) {
+        if ((jm_isFeature_1__hO__xFeature(%l_features, %l_gameFeature) != 0)) {
             if (((jm_getImageColor_0(%this_v) != %l_gameFeature) != 0)) {
-                jm_setImageColor_1__hO(%this_v, %l_gameFeature);
+                jm_setImageColor_1__hO__xOpenGLFeature(%this_v, %l_gameFeature);
                 if (($jexc != 0)) {
                     return 0;
                 }
@@ -522,9 +522,9 @@ function OpenGLConfiguration__m_update_2__pOZ(%this_v, %p_gameFeature, %p_colorL
         }
     }
     if (((((((%l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_4444(%l_openGLFeatureFactory)) != 0) || ((%l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_565(%l_openGLFeatureFactory)) != 0)) != 0) || ((%l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_8888(%l_openGLFeatureFactory)) != 0)) != 0)) {
-        if ((jm_isFeature_1__hO(%l_features, %l_gameFeature) != 0)) {
+        if ((jm_isFeature_1__hO__xFeature(%l_features, %l_gameFeature) != 0)) {
             if (((jm_getColor_0(%this_v) != %l_gameFeature) != 0)) {
-                jm_setColor_1__hO(%this_v, %l_gameFeature);
+                jm_setColor_1__hO__xOpenGLFeature(%this_v, %l_gameFeature);
                 if (($jexc != 0)) {
                     return 0;
                 }
@@ -533,8 +533,8 @@ function OpenGLConfiguration__m_update_2__pOZ(%this_v, %p_gameFeature, %p_colorL
         }
     }
     if (((((%l_gameFeature == jgetf_OPENGL_AUTO_SELECT(%l_openGLFeatureFactory)) != 0) || ((%l_gameFeature == jgetf_OPENGL_MINIMUM(%l_openGLFeatureFactory)) != 0)) != 0)) {
-        if ((jm_isFeature_1__hO(%l_features, %l_gameFeature) != 0)) {
-            jm_setVersionSelector_1__hO(%this_v, %l_gameFeature);
+        if ((jm_isFeature_1__hO__xFeature(%l_features, %l_gameFeature) != 0)) {
+            jm_setVersionSelector_1__hO__xOpenGLFeature(%this_v, %l_gameFeature);
             if (($jexc != 0)) {
                 return 0;
             }
@@ -562,7 +562,7 @@ function OpenGLConfiguration__m_isOpenGL_0(%this_v) {
     return 0;
     return 0;
 }
-function OpenGLConfiguration__m_setImageColor_1__pO(%this_v, %p_imageColor) {
+function OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature(%this_v, %p_imageColor) {
     %l_imageColor = "";
     %l_imageColor = %p_imageColor;
     OpenGLConfiguration__uset_imageColor(%this_v, %l_imageColor);
@@ -574,7 +574,7 @@ function OpenGLConfiguration__m_getImageColor_0(%this_v) {
     return 0;
     return 0;
 }
-function OpenGLConfiguration__m_setColor_1__pO(%this_v, %p_color) {
+function OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature(%this_v, %p_color) {
     %l_color = "";
     %l_color = %p_color;
     OpenGLConfiguration__uset_color(%this_v, %l_color);
@@ -586,7 +586,7 @@ function OpenGLConfiguration__m_getColor_0(%this_v) {
     return 0;
     return 0;
 }
-function OpenGLConfiguration__m_setVersionSelector_1__pO(%this_v, %p_versionSelector) {
+function OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature(%this_v, %p_versionSelector) {
     %l_versionSelector = "";
     %l_versionSelector = %p_versionSelector;
     OpenGLConfiguration__uset_versionSelector(%this_v, %l_versionSelector);
@@ -598,7 +598,7 @@ function OpenGLConfiguration__m_getVersionSelector_0(%this_v) {
     return 0;
     return 0;
 }
-function OpenGLConfiguration__m_setType_1__pO(%this_v, %p_type) {
+function OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature(%this_v, %p_type) {
     %l_type = "";
     %l_type = %p_type;
     OpenGLConfiguration__uset_type(%this_v, %l_type);

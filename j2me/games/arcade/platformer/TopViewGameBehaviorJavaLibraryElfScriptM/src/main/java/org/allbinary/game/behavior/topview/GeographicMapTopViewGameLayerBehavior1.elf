@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.behavior.topview
 // jclass GeographicMapTopViewGameLayerBehavior1 extends GeographicMapTopViewLayerBehavior
@@ -74,7 +74,7 @@ function GeographicMapTopViewGameLayerBehavior1__new_3(%p_maxGravityActionIndex,
     return %this_v;
     return 0;
 }
-function GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO(%this_v, %p_velocityProperties, %p_geographicMapInterfaceArray, %p_geographicMapCellTypeArray, %p_geographicMapCellPosition) {
+function GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(%this_v, %p_velocityProperties, %p_geographicMapInterfaceArray, %p_geographicMapCellTypeArray, %p_geographicMapCellPosition) {
     %l_velocityProperties = "";
     %l_geographicMapInterfaceArray = "";
     %l_geographicMapCellTypeArray = "";
@@ -94,7 +94,7 @@ function GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO(%this_v, %p_
             return 0;
         }
         if (((!(%l_hasSolidBlock != 0)) != 0)) {
-            jm_process_2__hOI(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(%this_v), %l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(%this_v)));
+            jm_process_2__hOI__xVelocityProperties_int(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(%this_v), %l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(%this_v)));
             if (($jexc != 0)) {
                 return 0;
             }
@@ -112,7 +112,7 @@ function GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO(%this_v, %p_
     return 0;
     return 0;
 }
-function GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII(%this_v, %p_geographicMapInterfaceArray, %p_layer, %p_x, %p_y) {
+function GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int(%this_v, %p_geographicMapInterfaceArray, %p_layer, %p_x, %p_y) {
     %l_geographicMapInterfaceArray = "";
     %l_layer = "";
     %l_x = "";
@@ -135,7 +135,7 @@ function GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII(%this_v,
     return 0;
     return 0;
 }
-function GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO(%this_v, %p_geographicMapInterfaceArray, %p_layer) {
+function GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer(%this_v, %p_geographicMapInterfaceArray, %p_layer) {
     %l_geographicMapInterfaceArray = "";
     %l_layer = "";
     %l_xCellPosition = "";
@@ -154,7 +154,7 @@ function GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO(%this_
     return 0;
     return 0;
 }
-function GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO(%this_v, %p_geographicMapInterfaceArray, %p_layer) {
+function GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer(%this_v, %p_geographicMapInterfaceArray, %p_layer) {
     %l_geographicMapInterfaceArray = "";
     %l_layer = "";
     %l_xCellPosition = "";
@@ -173,7 +173,7 @@ function GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO(%this
     return 0;
     return 0;
 }
-function GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII(%this_v, %p_geographicMapInterfaceArray, %p_geographicMapCellTypeArray, %p_velocityProperties, %p_layer, %p_x, %p_y) {
+function GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int(%this_v, %p_geographicMapInterfaceArray, %p_geographicMapCellTypeArray, %p_velocityProperties, %p_layer, %p_x, %p_y) {
     %l_geographicMapInterfaceArray = "";
     %l_geographicMapCellTypeArray = "";
     %l_velocityProperties = "";
@@ -227,7 +227,7 @@ function GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionI
     return 0;
     return 0;
 }
-function GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII(%this_v, %p_geographicMapInterfaceArray, %p_geographicMapCellTypeArray, %p_geographicMapCellPosition, %p_velocityProperties, %p_layer, %p_x, %p_y) {
+function GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int(%this_v, %p_geographicMapInterfaceArray, %p_geographicMapCellTypeArray, %p_geographicMapCellPosition, %p_velocityProperties, %p_layer, %p_x, %p_y) {
     %l_geographicMapInterfaceArray = "";
     %l_geographicMapCellTypeArray = "";
     %l_geographicMapCellPosition = "";
@@ -254,7 +254,7 @@ function GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII(%this
     return 0;
     return 0;
 }
-function GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII(%this_v, %p_geographicMapInterfaceArray, %p_geographicMapCellTypeArray, %p_velocityProperties, %p_layer, %p_x, %p_y) {
+function GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int(%this_v, %p_geographicMapInterfaceArray, %p_geographicMapCellTypeArray, %p_velocityProperties, %p_layer, %p_x, %p_y) {
     %l_geographicMapInterfaceArray = "";
     %l_geographicMapCellTypeArray = "";
     %l_velocityProperties = "";
@@ -284,7 +284,7 @@ function GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII(%this_v, %p_g
     return 0;
     return 0;
 }
-function GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO(%this_v, %p_geographicMapInterfaceArray, %p_geographicMapCellTypeArray, %p_velocityProperties, %p_layer) {
+function GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer(%this_v, %p_geographicMapInterfaceArray, %p_geographicMapCellTypeArray, %p_velocityProperties, %p_layer) {
     %l_geographicMapInterfaceArray = "";
     %l_geographicMapCellTypeArray = "";
     %l_velocityProperties = "";
@@ -338,7 +338,7 @@ function GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO(%this_v, %p_geo
     return 0;
     return 0;
 }
-function GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO(%this_v, %p_geographicMapInterfaceArray, %p_geographicMapCellTypeArray, %p_velocityProperties, %p_layer) {
+function GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer(%this_v, %p_geographicMapInterfaceArray, %p_geographicMapCellTypeArray, %p_velocityProperties, %p_layer) {
     %l_geographicMapInterfaceArray = "";
     %l_geographicMapCellTypeArray = "";
     %l_velocityProperties = "";

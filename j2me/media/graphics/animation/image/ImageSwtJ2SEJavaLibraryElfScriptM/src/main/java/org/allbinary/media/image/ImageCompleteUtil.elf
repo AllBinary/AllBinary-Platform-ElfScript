@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.image
 // jclass ImageCompleteUtil extends Object
@@ -67,7 +67,7 @@ function ImageCompleteUtil__s_getInstance_0() {
     return 0;
     return 0;
 }
-function ImageCompleteUtil__m_waitForImage_2__pOS(%this_v, %p_image, %p_name) {
+function ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(%this_v, %p_image, %p_name) {
     %l_image = "";
     %l_name = "";
     %l_image = %p_image;

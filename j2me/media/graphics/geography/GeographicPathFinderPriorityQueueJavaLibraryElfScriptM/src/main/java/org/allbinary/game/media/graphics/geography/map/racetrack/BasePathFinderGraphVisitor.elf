@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.media.graphics.geography.map.racetrack
 // jclass BasePathFinderGraphVisitor extends PathFinderGraphVisitorBase
@@ -62,7 +62,7 @@ function BasePathFinderGraphVisitor__new_4(%p_geographicMapInterface, %p_edgeMin
     return %this_v;
     return 0;
 }
-function BasePathFinderGraphVisitor__m_visit_3__pOOO(%this_v, %p_graph, %p_startPathFindingNodeList, %p_endPathFindingNodeList) {
+function BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(%this_v, %p_graph, %p_startPathFindingNodeList, %p_endPathFindingNodeList) {
     %l_graph = "";
     %l_startPathFindingNodeList = "";
     %l_endPathFindingNodeList = "";
@@ -72,7 +72,7 @@ function BasePathFinderGraphVisitor__m_visit_3__pOOO(%this_v, %p_graph, %p_start
     return 0;
     return 0;
 }
-function BasePathFinderGraphVisitor__m_fixPath_3__pOOO(%this_v, %p_startPathFindingNodeList, %p_endPathFindingNodeList, %p_pathList) {
+function BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(%this_v, %p_startPathFindingNodeList, %p_endPathFindingNodeList, %p_pathList) {
     %l_startPathFindingNodeList = "";
     %l_endPathFindingNodeList = "";
     %l_pathList = "";
@@ -112,14 +112,14 @@ function BasePathFinderGraphVisitor__m_fixPath_3__pOOO(%this_v, %p_startPathFind
     return 0;
     return 0;
 }
-function BasePathFinderGraphVisitor__m_isValid_1__pO(%this_v, %p_graphPath) {
+function BasePathFinderGraphVisitor__m_isValid_1__pO__xAny(%this_v, %p_graphPath) {
     %l_graphPath = "";
     %l_graphPath = %p_graphPath;
     return 0;
     return 0;
     return 0;
 }
-function BasePathFinderGraphVisitor__m_getInvalidReason_1__pO(%this_v, %p_graphPath) {
+function BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny(%this_v, %p_graphPath) {
     %l_graphPath = "";
     %l_graphPath = %p_graphPath;
     return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());

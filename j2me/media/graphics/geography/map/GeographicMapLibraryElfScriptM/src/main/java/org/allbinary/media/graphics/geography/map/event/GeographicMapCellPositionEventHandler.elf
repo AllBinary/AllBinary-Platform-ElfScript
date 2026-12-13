@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.event
 // jclass GeographicMapCellPositionEventHandler extends BasicEventHandler
@@ -73,11 +73,11 @@ function GeographicMapCellPositionEventHandler__new_0() {
     return %this_v;
     return 0;
 }
-function GeographicMapCellPositionEventHandler__m_addListener_1__pO(%this_v, %p_miniMapLayer) {
+function GeographicMapCellPositionEventHandler__m_addListener_1__pO__xMiniMapLayer(%this_v, %p_miniMapLayer) {
     %l_miniMapLayer = "";
     %l_miniMapLayer = %p_miniMapLayer;
-    if (((!(jm_contains_1__hO(GeographicMapCellPositionEventHandler__uget_list(%this_v), %l_miniMapLayer) != 0)) != 0)) {
-        jm_add_1__hO(GeographicMapCellPositionEventHandler__uget_list(%this_v), %l_miniMapLayer);
+    if (((!(jm_contains_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(%this_v), %l_miniMapLayer) != 0)) != 0)) {
+        jm_add_1__hO__xMiniMapLayer(GeographicMapCellPositionEventHandler__uget_list(%this_v), %l_miniMapLayer);
         if (($jexc != 0)) {
             return 0;
         }
@@ -97,31 +97,31 @@ function GeographicMapCellPositionEventHandler__m_removeAllListeners_0(%this_v) 
     return 0;
     return 0;
 }
-function GeographicMapCellPositionEventHandler__m_removeListener_1__pO(%this_v, %p_eventListenerInterface) {
+function GeographicMapCellPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
-    jm_remove_1__hO(GeographicMapCellPositionEventHandler__uget_list(%this_v), %l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(GeographicMapCellPositionEventHandler__uget_list(%this_v), %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(%this_v, %l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(%this_v, %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function GeographicMapCellPositionEventHandler__m_fireEvent_1__pO(%this_v, %p_eventObject) {
+function GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_index = "";
-    %jfirst_N70512 = "";
+    %jfirst_N70527 = "";
     %l_miniMapLayer = "";
     %l_e = "";
     %l_eventObject = %p_eventObject;
     %l_index = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(%this_v));
-    %jfirst_N70512 = 1;
+    %jfirst_N70527 = 1;
     while (1) {
-        %jfirst_N70512 = 0;
+        %jfirst_N70527 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -131,13 +131,13 @@ function GeographicMapCellPositionEventHandler__m_fireEvent_1__pO(%this_v, %p_ev
             if (($jexc != 0)) {
                 break;
             }
-            jm_onGeographicMapCellPositionEvent_1__hO(%l_miniMapLayer, %l_eventObject);
+            jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(%l_miniMapLayer, %l_eventObject);
             if (($jexc != 0)) {
                 break;
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             jm_put_4__hSOSU(GeographicMapCellPositionEventHandler__uget_logUtil(%this_v), jgetf_EXCEPTION(GeographicMapCellPositionEventHandler__uget_commonStrings(%this_v)), %this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), %l_e);
@@ -152,30 +152,30 @@ function GeographicMapCellPositionEventHandler__m_fireEvent_1__pO(%this_v, %p_ev
     if (($jexc != 0)) {
         return 0;
     }
-    BasicEventHandler__m_fireEvent_1__hO(%this_v, %l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(%this_v, %l_eventObject);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(%this_v, %p_eventObject) {
+function GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_list = "";
     %l_index = "";
-    %jfirst_N70951 = "";
+    %jfirst_N70966 = "";
     %l_miniMapLayer = "";
     %l_e = "";
     %l_eventListenerInterface = "";
     %l_geographicMapCellPositionEventListenerInterface = "";
     %l_size = "";
-    %jfirst_N71359 = "";
+    %jfirst_N71374 = "";
     %l_eventObject = %p_eventObject;
     %l_list = GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList(%this_v);
     %l_index = jm_size_0(GeographicMapCellPositionEventHandler__uget_list(%this_v));
-    %jfirst_N70951 = 1;
+    %jfirst_N70966 = 1;
     while (1) {
-        %jfirst_N70951 = 0;
+        %jfirst_N70966 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -185,13 +185,13 @@ function GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(%this_v,
             if (($jexc != 0)) {
                 break;
             }
-            jm_onRemoveGeographicMapCellPositionEvent_1__hO(%l_miniMapLayer, %l_eventObject);
+            jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(%l_miniMapLayer, %l_eventObject);
             if (($jexc != 0)) {
                 break;
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             jm_put_4__hSOSU(GeographicMapCellPositionEventHandler__uget_logUtil(%this_v), jgetf_EXCEPTION(GeographicMapCellPositionEventHandler__uget_commonStrings(%this_v)), %this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), %l_e);
@@ -213,12 +213,12 @@ function GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(%this_v,
         return 0;
     }
     %l_index = 0;
-    %jfirst_N71359 = 1;
+    %jfirst_N71374 = 1;
     while (1) {
-        if ((!(%jfirst_N71359 != 0))) {
+        if ((!(%jfirst_N71374 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71359 = 0;
+        %jfirst_N71374 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -228,13 +228,13 @@ function GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(%this_v,
                 break;
             }
             %l_geographicMapCellPositionEventListenerInterface = (%l_eventListenerInterface);
-            jm_onRemoveGeographicMapCellPositionEvent_1__hO(%l_geographicMapCellPositionEventListenerInterface, %l_eventObject);
+            jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(%l_geographicMapCellPositionEventListenerInterface, %l_eventObject);
             if (($jexc != 0)) {
                 break;
             }
             break;
         }
-        if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+        if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
             %l_e = $jexc;
             $jexc = 0;
             jm_put_4__hSOSU(GeographicMapCellPositionEventHandler__uget_logUtil(%this_v), jgetf_EXCEPTION(GeographicMapCellPositionEventHandler__uget_commonStrings(%this_v)), %this_v, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), %l_e);
@@ -252,14 +252,14 @@ function GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO(%this_v,
     return 0;
     return 0;
 }
-function GeographicMapCellPositionEventHandler__m_process_2__pOO(%this_v, %p_eventObject, %p_eventListenerInterface) {
+function GeographicMapCellPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(%this_v, %p_eventObject, %p_eventListenerInterface) {
     %l_eventObject = "";
     %l_eventListenerInterface = "";
     %l_geographicMapCellPositionEventListenerInterface = "";
     %l_eventObject = %p_eventObject;
     %l_eventListenerInterface = %p_eventListenerInterface;
     %l_geographicMapCellPositionEventListenerInterface = (%l_eventListenerInterface);
-    jm_onGeographicMapCellPositionEvent_1__hO(%l_geographicMapCellPositionEventListenerInterface, %l_eventObject);
+    jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(%l_geographicMapCellPositionEventListenerInterface, %l_eventObject);
     if (($jexc != 0)) {
         return 0;
     }

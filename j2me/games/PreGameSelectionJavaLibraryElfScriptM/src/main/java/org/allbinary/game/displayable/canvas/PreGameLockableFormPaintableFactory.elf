@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
 // jclass PreGameLockableFormPaintableFactory extends ItemPaintableFactory
@@ -53,7 +53,7 @@ function PreGameLockableFormPaintableFactory__new_1(%p_lockedIndex) {
     return %this_v;
     return 0;
 }
-function PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(%this_v, %p_paintableForm) {
+function PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(%this_v, %p_paintableForm) {
     %l_paintableForm = "";
     %l_paintableForm = %p_paintableForm;
     return PreGameLockablePaintable__new_2(%l_paintableForm, PreGameLockableFormPaintableFactory__uget_lockedIndex(%this_v));

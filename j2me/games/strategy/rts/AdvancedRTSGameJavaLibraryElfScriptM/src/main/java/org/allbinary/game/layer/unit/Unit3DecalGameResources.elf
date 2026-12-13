@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2006 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2006 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.unit
 // jclass Unit3DecalGameResources extends BasicGameResources
@@ -61,7 +61,7 @@ function Unit3DecalGameResources__init_0(%this_v) {
     %l_SIZE_FOUR = "";
     %l_SIZE_FIVE = "";
     %l_SIZE_SIX = "";
-    %jtmp_1 = "";
+    %jtmp_N67295 = "";
     %l_SIZE = "";
     BasicGameResources__init_0(%this_v);
     if (($jexc != 0)) {
@@ -74,13 +74,13 @@ function Unit3DecalGameResources__init_0(%this_v) {
     %l_SIZE_FOUR = %l_SMALL;
     %l_SIZE_FIVE = %l_SMALL;
     %l_SIZE_SIX = %l_SMALL;
-    %jtmp_1 = jr_newArray(5);
-    jr_aset(%jtmp_1, 0, %l_SMALL);
-    jr_aset(%jtmp_1, 1, %l_MEDIUM);
-    jr_aset(%jtmp_1, 2, %l_SIZE_FOUR);
-    jr_aset(%jtmp_1, 3, %l_SIZE_FIVE);
-    jr_aset(%jtmp_1, 4, %l_SIZE_SIX);
-    %l_SIZE = %jtmp_1;
+    %jtmp_N67295 = jr_newArray(5);
+    jr_aset(%jtmp_N67295, 0, %l_SMALL);
+    jr_aset(%jtmp_N67295, 1, %l_MEDIUM);
+    jr_aset(%jtmp_N67295, 2, %l_SIZE_FOUR);
+    jr_aset(%jtmp_N67295, 3, %l_SIZE_FIVE);
+    jr_aset(%jtmp_N67295, 4, %l_SIZE_SIX);
+    %l_SIZE = %jtmp_N67295;
     BasicGameResources__m_init_2__hSA(%this_v, %l_ROOT, %l_SIZE);
     if (($jexc != 0)) {
         return 0;

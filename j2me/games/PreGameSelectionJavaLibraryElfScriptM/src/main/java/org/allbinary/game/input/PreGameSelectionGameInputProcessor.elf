@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass PreGameSelectionGameInputProcessor extends Processor implements GameInputProcessorInterface PlayerGameInputCompositeInterface
@@ -86,7 +86,7 @@ function PreGameSelectionGameInputProcessor__m_process_0(%this_v) {
     return 0;
     return 0;
 }
-function PreGameSelectionGameInputProcessor__m_onInput_1__pO(%this_v, %p_list) {
+function PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_size = "";
     %l_index = "";
@@ -113,7 +113,7 @@ function PreGameSelectionGameInputProcessor__m_onInput_1__pO(%this_v, %p_list) {
         if (($jexc != 0)) {
             break;
         }
-        %l_key = GameKeyEventUtil__s_getKey_1__hO(%l_anyType);
+        %l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(%l_anyType);
         if (($jexc != 0)) {
             break;
         }
@@ -140,7 +140,7 @@ function PreGameSelectionGameInputProcessor__m_onInput_1__pO(%this_v, %p_list) {
                     if (($jexc != 0)) {
                         break;
                     }
-                    jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(%this_v));
+                    jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(%this_v));
                     if (($jexc != 0)) {
                         break;
                     }
@@ -169,7 +169,7 @@ function PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0(%th
     return 0;
     return 0;
 }
-function PreGameSelectionGameInputProcessor__m_processInput_1__pO(%this_v, %p_layerManager) {
+function PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager(%this_v, %p_layerManager) {
     %l_layerManager = "";
     %l_layerManager = %p_layerManager;
     return 0;
@@ -189,7 +189,7 @@ function PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0(%this_v) {
     return 0;
     return 0;
 }
-// jclass PreGameSelectionRunnable extends Processor
+// jclass PreGameSelectionRunnable extends ABRunnable
 // jfield PreGameSelectionRunnable jouter inputProcessor
 // jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 $PreGameSelectionRunnable__sinit = 0;
@@ -198,7 +198,7 @@ function PreGameSelectionRunnable__clinit() {
         return 0;
     }
     $PreGameSelectionRunnable__sinit = 1;
-    Processor__clinit();
+    ABRunnable__clinit();
     return 0;
     return 0;
 }
@@ -206,30 +206,31 @@ function PreGameSelectionRunnable__initFields(%this_v) {
     return 0;
     return 0;
 }
-function PreGameSelectionGameInputProcessor__init_1(%this_v, %p_inputProcessor) {
+function PreGameSelectionRunnable__init_2(%this_v, %p_jouter, %p_inputProcessor) {
     %l_inputProcessor = "";
+    PreGameSelectionRunnable__uset_jouter(%this_v, %p_jouter);
     %l_inputProcessor = %p_inputProcessor;
-    Processor__init_0(%this_v);
+    ABRunnable__init_0(%this_v);
     if (($jexc != 0)) {
         return 0;
     }
-    PreGameSelectionGameInputProcessor__initFields(%this_v);
-    PreGameSelectionGameInputProcessor__uset_inputProcessor(%this_v, %l_inputProcessor);
+    PreGameSelectionRunnable__initFields(%this_v);
+    PreGameSelectionRunnable__uset_inputProcessor(%this_v, %l_inputProcessor);
     return 0;
     return 0;
 }
-function PreGameSelectionGameInputProcessor__new_1(%p_inputProcessor) {
+function PreGameSelectionRunnable__new_2(%p_jouter, %p_inputProcessor) {
     %this_v = "";
-    PreGameSelectionGameInputProcessor__clinit();
-    %this_v = jnew($jcid_PreGameSelectionGameInputProcessor, $jsize_PreGameSelectionGameInputProcessor);
-    PreGameSelectionGameInputProcessor__init_1(%this_v, %p_inputProcessor);
+    PreGameSelectionRunnable__clinit();
+    %this_v = jnew($jcid_PreGameSelectionRunnable, $jsize_PreGameSelectionRunnable);
+    PreGameSelectionRunnable__init_2(%this_v, %p_jouter, %p_inputProcessor);
     if (($jexc != 0)) {
         return 0;
     }
     return %this_v;
     return 0;
 }
-function PreGameSelectionGameInputProcessor__m_run_0(%this_v) {
+function PreGameSelectionRunnable__m_run_0(%this_v) {
     %l_e = "";
     %l_logUtil = "";
     %l_commonStrings = "";
@@ -242,11 +243,11 @@ function PreGameSelectionGameInputProcessor__m_run_0(%this_v) {
         if (($jexc != 0)) {
             break;
         }
-        jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionGameInputProcessor__uget_inputProcessor(%this_v)), jgetf_nextGameState(PreGameSelectionGameInputProcessor__uget_inputProcessor(%this_v)));
+        jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionRunnable__uget_inputProcessor(%this_v)), jgetf_nextGameState(PreGameSelectionRunnable__uget_inputProcessor(%this_v)));
         if (($jexc != 0)) {
             break;
         }
-        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionGameInputProcessor__uget_inputProcessor(%this_v)));
+        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionRunnable__uget_inputProcessor(%this_v)));
         if (($jexc != 0)) {
             break;
         }
@@ -256,7 +257,7 @@ function PreGameSelectionGameInputProcessor__m_run_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_setRunning_1__hZ(%this_v, 0);

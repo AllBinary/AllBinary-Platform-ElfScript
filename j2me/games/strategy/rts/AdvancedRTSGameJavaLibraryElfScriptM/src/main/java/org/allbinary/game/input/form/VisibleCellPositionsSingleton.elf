@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2006 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2006 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input.form
 // jclass VisibleCellPositionsSingleton extends Object implements BuildingEventListenerInterface ScrollMapEventListenerInterface
@@ -101,7 +101,7 @@ function VisibleCellPositionsSingleton__new_0() {
     return %this_v;
     return 0;
 }
-function VisibleCellPositionsSingleton__m_init_1__pO(%this_v, %p_simpleTiledLayer) {
+function VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer(%this_v, %p_simpleTiledLayer) {
     %l_simpleTiledLayer = "";
     %l_rows = "";
     %l_columns = "";
@@ -128,14 +128,14 @@ function VisibleCellPositionsSingleton__m_init_1__pO(%this_v, %p_simpleTiledLaye
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setSimpleTiledLayer_1__hO(%this_v, %l_simpleTiledLayer);
+    jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(%this_v, %l_simpleTiledLayer);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function VisibleCellPositionsSingleton__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);
@@ -145,14 +145,14 @@ function VisibleCellPositionsSingleton__m_onEvent_1__pO(%this_v, %p_eventObject)
     return 0;
     return 0;
 }
-function VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO(%this_v, %p_event) {
+function VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent(%this_v, %p_event) {
     %l_event = "";
     %l_event = %p_event;
     VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer(%this_v, VisibleCellPositionsSingleton__uget_simpleTiledLayer(%this_v));
     return 0;
     return 0;
 }
-function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO(%this_v, %p_scrollMapEvent) {
+function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent(%this_v, %p_scrollMapEvent) {
     %l_scrollMapEvent = "";
     %l_scrollMapEvent = %p_scrollMapEvent;
     jm_move_2__hII(%this_v, jm_getDx_0(%l_scrollMapEvent), jm_getDy_0(%l_scrollMapEvent));
@@ -162,7 +162,7 @@ function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO(%this_v, %p_scrollMa
     return 0;
     return 0;
 }
-function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO(%this_v, %p_list) {
+function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_index = "";
     %jfirst_N71092 = "";
@@ -193,7 +193,7 @@ function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO(%this
     return 0;
     return 0;
 }
-function VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO(%this_v, %p_list) {
+function VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_index = "";
     %jfirst_N71354 = "";
@@ -283,7 +283,7 @@ function VisibleCellPositionsSingleton__m_shouldProcess_0(%this_v) {
     return 0;
     return 0;
 }
-function VisibleCellPositionsSingleton__m_addCellPositions_1__pO(%this_v, %p_list) {
+function VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_list = "";
     %l_index = "";
     %jfirst_N72216 = "";
@@ -314,7 +314,7 @@ function VisibleCellPositionsSingleton__m_addCellPositions_1__pO(%this_v, %p_lis
     return 0;
     return 0;
 }
-function VisibleCellPositionsSingleton__m_isVisible_1__pO(%this_v, %p_cellPosition) {
+function VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition(%this_v, %p_cellPosition) {
     %l_cellPosition = "";
     %l_cellPosition = %p_cellPosition;
     if (((jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(%this_v), jm_getRow_0(%l_cellPosition)), jm_getColumn_0(%l_cellPosition)) > 0) != 0)) {
@@ -337,7 +337,7 @@ function VisibleCellPositionsSingleton__m_move_2__pII(%this_v, %p_dx, %p_dy) {
     return 0;
     return 0;
 }
-function VisibleCellPositionsSingleton__m_paint_1__pO(%this_v, %p_graphics) {
+function VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_graphics = %p_graphics;
     jm_paint_2__hOA(VisibleCellPositionsSingleton__uget_paintSimpleTiledLayer(%this_v), %l_graphics, VisibleCellPositionsSingleton__uget_currentlyVisibleCellPositions(%this_v));
@@ -347,7 +347,7 @@ function VisibleCellPositionsSingleton__m_paint_1__pO(%this_v, %p_graphics) {
     return 0;
     return 0;
 }
-function VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO(%this_v, %p_simpleTiledLayer) {
+function VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer(%this_v, %p_simpleTiledLayer) {
     %l_simpleTiledLayer = "";
     %l_simpleTiledLayer = %p_simpleTiledLayer;
     VisibleCellPositionsSingleton__uset_simpleTiledLayer(%this_v, %l_simpleTiledLayer);

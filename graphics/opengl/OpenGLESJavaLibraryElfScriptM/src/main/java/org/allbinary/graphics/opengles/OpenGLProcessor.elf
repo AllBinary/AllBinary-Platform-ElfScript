@@ -43,7 +43,7 @@ function OpenGLProcessor__new_0() {
     return %this_v;
     return 0;
 }
-function OpenGLProcessor__m_process_1__pO(%this_v, %p_gl) {
+function OpenGLProcessor__m_process_1__pO__xGL10(%this_v, %p_gl) {
     %l_gl = "";
     %l_gl = %p_gl;
     return 0;

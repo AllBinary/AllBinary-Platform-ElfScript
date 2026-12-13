@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass Aggression extends Object
@@ -54,15 +54,15 @@ function Aggression__init_3(%this_v, %p_ram, %p_projectile, %p_drops) {
         return 0;
     }
     Aggression__initFields(%this_v);
-    jm_setRam_1__hO(%this_v, %l_ram);
+    jm_setRam_1__hO__xInteger(%this_v, %l_ram);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setProjectile_1__hO(%this_v, %l_projectile);
+    jm_setProjectile_1__hO__xInteger(%this_v, %l_projectile);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setDrops_1__hO(%this_v, %l_drops);
+    jm_setDrops_1__hO__xInteger(%this_v, %l_drops);
     if (($jexc != 0)) {
         return 0;
     }
@@ -85,7 +85,7 @@ function Aggression__m_getRam_0(%this_v) {
     return 0;
     return 0;
 }
-function Aggression__m_setRam_1__pO(%this_v, %p_ram) {
+function Aggression__m_setRam_1__pO__xInteger(%this_v, %p_ram) {
     %l_ram = "";
     %l_ram = %p_ram;
     Aggression__uset_ram(%this_v, %l_ram);
@@ -97,7 +97,7 @@ function Aggression__m_getProjectile_0(%this_v) {
     return 0;
     return 0;
 }
-function Aggression__m_setProjectile_1__pO(%this_v, %p_projectile) {
+function Aggression__m_setProjectile_1__pO__xInteger(%this_v, %p_projectile) {
     %l_projectile = "";
     %l_projectile = %p_projectile;
     Aggression__uset_projectile(%this_v, %l_projectile);
@@ -109,7 +109,7 @@ function Aggression__m_getDrops_0(%this_v) {
     return 0;
     return 0;
 }
-function Aggression__m_setDrops_1__pO(%this_v, %p_drops) {
+function Aggression__m_setDrops_1__pO__xInteger(%this_v, %p_drops) {
     %l_drops = "";
     %l_drops = %p_drops;
     Aggression__uset_drops(%this_v, %l_drops);

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map
 // jclass GeographicMapCellPositionTracking extends Object
@@ -66,13 +66,13 @@ function GeographicMapCellPositionTracking__new_0() {
     return %this_v;
     return 0;
 }
-function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(%this_v, %p_geographicMap) {
+function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap(%this_v, %p_geographicMap) {
     %l_geographicMap = "";
     %l_geographicMapCellPosition = "";
     %l_geographicMap = %p_geographicMap;
     %l_geographicMapCellPosition = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(%this_v);
     if (((%l_geographicMapCellPosition != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(%this_v)) != 0)) {
-        GeographicMapCellPositionTracking__uset_currentCellType(%this_v, jm_getCellTypeAt_1__hO(%l_geographicMap, %l_geographicMapCellPosition));
+        GeographicMapCellPositionTracking__uset_currentCellType(%this_v, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(%l_geographicMap, %l_geographicMapCellPosition));
         if (($jexc != 0)) {
             return 0;
         }
@@ -81,7 +81,7 @@ function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(%this
     return 0;
     return 0;
 }
-function GeographicMapCellPositionTracking__m_updateStart_2__pOO(%this_v, %p_gameCanvasInterface, %p_layer) {
+function GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer(%this_v, %p_gameCanvasInterface, %p_layer) {
     %l_gameCanvasInterface = "";
     %l_layer = "";
     %l_geographicMapCompositeInterface = "";

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map
 // jclass GeographicMapCellType extends Object
@@ -88,7 +88,7 @@ function GeographicMapCellType__init_2(%this_v, %p_type, %p_reset) {
                 return 0;
             }
         } else {
-            if (((%l_reset != ((-1))) != 0)) {
+            if (((%l_reset != (-1)) != 0)) {
                 jthrow(RuntimeException__new_0());
                 if (($jexc != 0)) {
                     return 0;

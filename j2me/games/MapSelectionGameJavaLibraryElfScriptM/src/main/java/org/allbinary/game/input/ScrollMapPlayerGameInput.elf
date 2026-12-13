@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
 // jclass ScrollMapPlayerGameInput extends PlayerGameInput
@@ -218,7 +218,7 @@ function ScrollMapPlayerGameInput__m_up_0(%this_v) {
         return 0;
     }
     if ((jm_keepOnMapMinY_1__hI(%this_v, %l_y) != 0)) {
-        jm_move_2__hII(%this_v, 0, ((-10)));
+        jm_move_2__hII(%this_v, 0, (-10));
         if (($jexc != 0)) {
             return 0;
         }
@@ -263,7 +263,7 @@ function ScrollMapPlayerGameInput__m_left_0(%this_v) {
         return 0;
     }
     if ((jm_keepOnMapMaxX_1__hI(%this_v, %l_x) != 0)) {
-        jm_move_2__hII(%this_v, ((-10)), 0);
+        jm_move_2__hII(%this_v, (-10), 0);
         if (($jexc != 0)) {
             return 0;
         }
@@ -305,12 +305,12 @@ function ScrollMapPlayerGameInput__m_processInputKey_1__pI(%this_v, %p_key) {
     return 0;
     return 0;
 }
-function ScrollMapPlayerGameInput__m_processInput_1__pO(%this_v, %p_layerManager) {
+function ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(%this_v, %p_layerManager) {
     %l_layerManager = "";
     %l_size = "";
     %l_key = "";
     %l_index = "";
-    %jfirst_N81940 = "";
+    %jfirst_N82018 = "";
     %l_gameKeyEvent = "";
     %l_e = "";
     %l_layerManager = %p_layerManager;
@@ -321,12 +321,12 @@ function ScrollMapPlayerGameInput__m_processInput_1__pO(%this_v, %p_layerManager
         }
         %l_key = 0;
         %l_index = 0;
-        %jfirst_N81940 = 1;
+        %jfirst_N82018 = 1;
         while (1) {
-            if ((!(%jfirst_N81940 != 0))) {
+            if ((!(%jfirst_N82018 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N81940 = 0;
+            %jfirst_N82018 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }
@@ -359,7 +359,7 @@ function ScrollMapPlayerGameInput__m_processInput_1__pO(%this_v, %p_layerManager
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(ScrollMapPlayerGameInput__uget_logUtil(%this_v), jgetf_EXCEPTION(ScrollMapPlayerGameInput__uget_commonStrings(%this_v)), %this_v, jgetf_PROCESS_INPUT(ScrollMapPlayerGameInput__uget_gameInputStrings(%this_v)), %l_e);

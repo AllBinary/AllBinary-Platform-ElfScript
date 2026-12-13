@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.opengles.shader
 // jclass ShaderManager extends Object
@@ -35,7 +35,7 @@ function ShaderManager__clinit() {
     }
     $ShaderManager__sinit = 1;
     Object__clinit();
-    $ShaderManager__sv_instance = ShaderManager__new_2(((-1)), ((-1)));
+    $ShaderManager__sv_instance = ShaderManager__new_2((-1), (-1));
     return 0;
     return 0;
 }
@@ -87,7 +87,7 @@ function ShaderManager__new_2(%p_GL_VERTEX_SHADER, %p_GL_FRAGMENT_SHADER) {
     return %this_v;
     return 0;
 }
-function ShaderManager__m_load_4__pOSAI(%this_v, %p_gl, %p_resource, %p_shaderAsStringArray, %p_shaderType) {
+function ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int(%this_v, %p_gl, %p_resource, %p_shaderAsStringArray, %p_shaderType) {
     %l_gl = "";
     %l_resource = "";
     %l_shaderAsStringArray = "";
@@ -96,11 +96,11 @@ function ShaderManager__m_load_4__pOSAI(%this_v, %p_gl, %p_resource, %p_shaderAs
     %l_resource = %p_resource;
     %l_shaderAsStringArray = %p_shaderAsStringArray;
     %l_shaderType = %p_shaderType;
-    return ((-1));
+    return (-1);
     return 0;
     return 0;
 }
-function ShaderManager__m_loadShader_4__pOSOI(%this_v, %p_gl, %p_resource, %p_stringList, %p_shaderType) {
+function ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int(%this_v, %p_gl, %p_resource, %p_stringList, %p_shaderType) {
     %l_gl = "";
     %l_resource = "";
     %l_stringList = "";
@@ -109,7 +109,7 @@ function ShaderManager__m_loadShader_4__pOSOI(%this_v, %p_gl, %p_resource, %p_st
     %l_resource = %p_resource;
     %l_stringList = %p_stringList;
     %l_shaderType = %p_shaderType;
-    return ((-1));
+    return (-1);
     return 0;
     return 0;
 }

@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2006 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.pathfinding
 // jclass PathFindingNodeCostInfoFactory extends PathFindingNodeCostInfoFactoryBase
@@ -56,7 +56,7 @@ function PathFindingNodeCostInfoFactory__new_1(%p_max) {
     return %this_v;
     return 0;
 }
-function PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(%this_v, %p_geographicMapInterface, %p_goingToGeographicMapCellPosition, %p_geographicMapCellPosition, %p_costFromStart, %p_costToEnd) {
+function PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long(%this_v, %p_geographicMapInterface, %p_goingToGeographicMapCellPosition, %p_geographicMapCellPosition, %p_costFromStart, %p_costToEnd) {
     %l_geographicMapInterface = "";
     %l_goingToGeographicMapCellPosition = "";
     %l_geographicMapCellPosition = "";
@@ -67,14 +67,14 @@ function PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(%this_v, %p_geograph
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
     %l_costFromStart = %p_costFromStart;
     %l_costToEnd = %p_costToEnd;
-    jm_getInstance_4__hOOLL(%this_v, %l_goingToGeographicMapCellPosition, %l_geographicMapCellPosition, %l_costFromStart, %l_costToEnd);
+    jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(%this_v, %l_goingToGeographicMapCellPosition, %l_geographicMapCellPosition, %l_costFromStart, %l_costToEnd);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(%this_v, %p_goingToGeographicMapCellPosition, %p_geographicMapCellPosition, %p_costFromStart, %p_costToEnd) {
+function PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(%this_v, %p_goingToGeographicMapCellPosition, %p_geographicMapCellPosition, %p_costFromStart, %p_costToEnd) {
     %l_goingToGeographicMapCellPosition = "";
     %l_geographicMapCellPosition = "";
     %l_costFromStart = "";
@@ -84,7 +84,7 @@ function PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(%this_v, %p_goin
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
     %l_costFromStart = %p_costFromStart;
     %l_costToEnd = %p_costToEnd;
-    %l_pathFindingNodeCostInfo = jm_getInstance_2__hOO(%this_v, %l_goingToGeographicMapCellPosition, %l_geographicMapCellPosition);
+    %l_pathFindingNodeCostInfo = jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(%this_v, %l_goingToGeographicMapCellPosition, %l_geographicMapCellPosition);
     if (($jexc != 0)) {
         return 0;
     }
@@ -119,7 +119,7 @@ function PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(%this_v, %p_goin
     return 0;
     return 0;
 }
-function PathFindingNodeCostInfoFactory__m_getInstance_2__pOO(%this_v, %p_goingToFromGeographicMapCellPosition, %p_geographicMapCellPosition) {
+function PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(%this_v, %p_goingToFromGeographicMapCellPosition, %p_geographicMapCellPosition) {
     %l_goingToFromGeographicMapCellPosition = "";
     %l_geographicMapCellPosition = "";
     %l_goingToFromGeographicMapCellPosition = %p_goingToFromGeographicMapCellPosition;
@@ -128,14 +128,14 @@ function PathFindingNodeCostInfoFactory__m_getInstance_2__pOO(%this_v, %p_goingT
     return 0;
     return 0;
 }
-function PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(%this_v, %p_geographicMapInterface, %p_comingFromGeographicMapCellPosition, %p_geographicMapCellPosition) {
+function PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition(%this_v, %p_geographicMapInterface, %p_comingFromGeographicMapCellPosition, %p_geographicMapCellPosition) {
     %l_geographicMapInterface = "";
     %l_comingFromGeographicMapCellPosition = "";
     %l_geographicMapCellPosition = "";
     %l_geographicMapInterface = %p_geographicMapInterface;
     %l_comingFromGeographicMapCellPosition = %p_comingFromGeographicMapCellPosition;
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
-    return jgetf_totalCostP(jm_getInstance_2__hOO(%this_v, %l_comingFromGeographicMapCellPosition, %l_geographicMapCellPosition));
+    return jgetf_totalCostP(jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(%this_v, %l_comingFromGeographicMapCellPosition, %l_geographicMapCellPosition));
     return 0;
     return 0;
 }

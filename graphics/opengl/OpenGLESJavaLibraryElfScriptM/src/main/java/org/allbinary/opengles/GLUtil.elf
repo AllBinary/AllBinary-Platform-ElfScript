@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.opengles
 // jclass GLUtil extends Object
@@ -109,7 +109,7 @@ function GLUtil__m_makeFloatBuffer3_3__pDDD(%this_v, %p_p_a, %p_p_b, %p_p_c) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_position_2__hOI(%this_v, %l_buffer, 0);
+    jm_position_2__hOI__xFloatBuffer_int(%this_v, %l_buffer, 0);
     if (($jexc != 0)) {
         return 0;
     }
@@ -156,7 +156,7 @@ function GLUtil__m_makeFloatBuffer4_4__pDDDD(%this_v, %p_p_a, %p_p_b, %p_p_c, %p
     if (($jexc != 0)) {
         return 0;
     }
-    jm_position_2__hOI(%this_v, %l_buffer, 0);
+    jm_position_2__hOI__xFloatBuffer_int(%this_v, %l_buffer, 0);
     if (($jexc != 0)) {
         return 0;
     }
@@ -164,7 +164,7 @@ function GLUtil__m_makeFloatBuffer4_4__pDDDD(%this_v, %p_p_a, %p_p_b, %p_p_c, %p
     return 0;
     return 0;
 }
-function GLUtil__m_makeFloatBuffer_1__pO(%this_v, %p_byteBuffer) {
+function GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer(%this_v, %p_byteBuffer) {
     %l_byteBuffer = "";
     %l_b = "";
     %l_buffer = "";
@@ -199,7 +199,7 @@ function GLUtil__m_makeFloatBuffer_1__pO(%this_v, %p_byteBuffer) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_position_2__hOI(%this_v, %l_buffer, 0);
+    jm_position_2__hOI__xFloatBuffer_int(%this_v, %l_buffer, 0);
     if (($jexc != 0)) {
         return 0;
     }
@@ -207,7 +207,7 @@ function GLUtil__m_makeFloatBuffer_1__pO(%this_v, %p_byteBuffer) {
     return 0;
     return 0;
 }
-function GLUtil__m_position_2__pOI(%this_v, %p_buffer, %p_newPosition) {
+function GLUtil__m_position_2__pOI__xBuffer_int(%this_v, %p_buffer, %p_newPosition) {
     %l_buffer = "";
     %l_newPosition = "";
     %l_buffer = %p_buffer;
@@ -216,7 +216,7 @@ function GLUtil__m_position_2__pOI(%this_v, %p_buffer, %p_newPosition) {
     return 0;
     return 0;
 }
-function GLUtil__m_rotateUVs_4__pADDD(%this_v, %p_uvs, %p_angleDegrees, %p_pivotU, %p_pivotV) {
+function GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float(%this_v, %p_uvs, %p_angleDegrees, %p_pivotU, %p_pivotV) {
     %l_uvs = "";
     %l_angleDegrees = "";
     %l_pivotU = "";

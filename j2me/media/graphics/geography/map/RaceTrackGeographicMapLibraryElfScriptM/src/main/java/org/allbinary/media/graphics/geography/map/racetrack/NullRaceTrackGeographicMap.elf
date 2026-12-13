@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.racetrack
 // jclass NullRaceTrackGeographicMap extends Object implements RaceTrackGeographicMapInterface
@@ -93,7 +93,7 @@ function NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0(%this_v) {
     return 0;
     return 0;
 }
-function NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA(%this_v, %p_layer, %p_currentCellPositionArray, %p_cellPositionArray) {
+function NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA(%this_v, %p_layer, %p_currentCellPositionArray, %p_cellPositionArray) {
     %l_layer = "";
     %l_currentCellPositionArray = "";
     %l_cellPositionArray = "";
@@ -153,7 +153,7 @@ function NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII(%this_v, %p_x, %p_
     return 0;
     return 0;
 }
-function NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO(%this_v, %p_geographicMapCellPosition) {
+function NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(%this_v, %p_geographicMapCellPosition) {
     %l_geographicMapCellPosition = "";
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
     jthrow(RuntimeException__new_0());
@@ -203,7 +203,7 @@ function NullRaceTrackGeographicMap__m_getRaceTrackInfo_0(%this_v) {
     return 0;
     return 0;
 }
-function NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(%this_v, %p_aRaceTrackInfo) {
+function NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(%this_v, %p_aRaceTrackInfo) {
     %l_aRaceTrackInfo = "";
     %l_aRaceTrackInfo = %p_aRaceTrackInfo;
     jthrow(RuntimeException__new_0());
@@ -221,7 +221,7 @@ function NullRaceTrackGeographicMap__m_getRaceTrackData_0(%this_v) {
     return 0;
     return 0;
 }
-function NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO(%this_v, %p_raceTrackData) {
+function NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(%this_v, %p_raceTrackData) {
     %l_raceTrackData = "";
     %l_raceTrackData = %p_raceTrackData;
     jthrow(RuntimeException__new_0());

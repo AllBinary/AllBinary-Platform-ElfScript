@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2006 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2006 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.waypoint
 // jclass Waypoint extends WaypointBase implements BuildingEventListenerInterface
@@ -71,13 +71,13 @@ function Waypoint__new_2(%p_ownerLayer, %p_sound) {
     return %this_v;
     return 0;
 }
-function Waypoint__m_setAllBinaryGameLayerManager_1__pO(%this_v, %p_allBinaryGameLayerManager) {
+function Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(%this_v, %p_allBinaryGameLayerManager) {
     %l_allBinaryGameLayerManager = "";
     %l_geographicMapCompositeInterface = "";
     %l_geographicMapInterface = "";
     %l_tiledLayer = "";
     %l_allBinaryGameLayerManager = %p_allBinaryGameLayerManager;
-    WaypointBase__m_setAllBinaryGameLayerManager_1__hO(%this_v, %l_allBinaryGameLayerManager);
+    WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(%this_v, %l_allBinaryGameLayerManager);
     if (($jexc != 0)) {
         return 0;
     }
@@ -113,22 +113,22 @@ function Waypoint__m_setAllBinaryGameLayerManager_1__pO(%this_v, %p_allBinaryGam
 }
 function Waypoint__m_releaseCachedPaths_0(%this_v) {
     %l_columnIndex = "";
-    %jfirst_N80662 = "";
+    %jfirst_N80677 = "";
     %l_rowIndex = "";
-    %jfirst_N80670 = "";
+    %jfirst_N80685 = "";
     %l_pathsList = "";
     %l_columnIndex = jr_alen(Waypoint__uget_paths(%this_v));
-    %jfirst_N80662 = 1;
+    %jfirst_N80677 = 1;
     while (1) {
-        %jfirst_N80662 = 0;
+        %jfirst_N80677 = 0;
         %l_columnIndex = ji(%l_columnIndex - 1);
         if ((!((%l_columnIndex >= 0) != 0))) {
             break;
         }
         %l_rowIndex = jr_alen(Waypoint__uget_paths(%this_v));
-        %jfirst_N80670 = 1;
+        %jfirst_N80685 = 1;
         while (1) {
-            %jfirst_N80670 = 0;
+            %jfirst_N80685 = 0;
             %l_rowIndex = ji(%l_rowIndex - 1);
             if ((!((%l_rowIndex >= 0) != 0))) {
                 break;
@@ -138,7 +138,7 @@ function Waypoint__m_releaseCachedPaths_0(%this_v) {
                 break;
             }
             if (((%l_pathsList != jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(%this_v))) != 0)) {
-                jm_release_1__hO(BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0(), %l_pathsList);
+                jm_release_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0(), %l_pathsList);
                 if (($jexc != 0)) {
                     break;
                 }
@@ -154,14 +154,14 @@ function Waypoint__m_releaseCachedPaths_0(%this_v) {
     return 0;
     return 0;
 }
-function Waypoint__m_getPathsListFromCacheOnly_1__pO(%this_v, %p_geographicMapCellPosition) {
+function Waypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition(%this_v, %p_geographicMapCellPosition) {
     %l_geographicMapCellPosition = "";
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
     return jr_aget(jr_aget(Waypoint__uget_paths(%this_v), jm_getColumn_0(%l_geographicMapCellPosition)), jm_getRow_0(%l_geographicMapCellPosition));
     return 0;
     return 0;
 }
-function Waypoint__m_getPathsListRunnable_1__pO(%this_v, %p_geographicMapCellPosition) {
+function Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition(%this_v, %p_geographicMapCellPosition) {
     %l_geographicMapCellPosition = "";
     %l_pathsList = "";
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
@@ -170,7 +170,7 @@ function Waypoint__m_getPathsListRunnable_1__pO(%this_v, %p_geographicMapCellPos
         return 0;
     }
     if (((%l_pathsList == jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(%this_v))) != 0)) {
-        %l_pathsList = jm_createPaths_1__hO(%this_v, %l_geographicMapCellPosition);
+        %l_pathsList = jm_createPaths_1__hO__xGeographicMapCellPosition(%this_v, %l_geographicMapCellPosition);
         if (($jexc != 0)) {
             return 0;
         }
@@ -183,11 +183,11 @@ function Waypoint__m_getPathsListRunnable_1__pO(%this_v, %p_geographicMapCellPos
     return 0;
     return 0;
 }
-function Waypoint__m_getEndGeographicMapCellPosition_1__pO(%this_v, %p_startGeographicMapCellPosition) {
+function Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(%this_v, %p_startGeographicMapCellPosition) {
     %l_startGeographicMapCellPosition = "";
     %l_endGeographicMapCellPosition = "";
     %l_index = "";
-    %jfirst_N81540 = "";
+    %jfirst_N81555 = "";
     %l_startGeographicMapCellPosition = %p_startGeographicMapCellPosition;
     %l_endGeographicMapCellPosition = jm_getRandom_1__hO(Waypoint__uget_basicArrayListUtil(%this_v), Waypoint__uget_endList(%this_v));
     if (($jexc != 0)) {
@@ -195,12 +195,12 @@ function Waypoint__m_getEndGeographicMapCellPosition_1__pO(%this_v, %p_startGeog
     }
     if (((%l_startGeographicMapCellPosition == %l_endGeographicMapCellPosition) != 0)) {
         %l_index = ji((jm_size_0(Waypoint__uget_endList(%this_v)) - 1));
-        %jfirst_N81540 = 1;
+        %jfirst_N81555 = 1;
         while (1) {
-            if ((!(%jfirst_N81540 != 0))) {
+            if ((!(%jfirst_N81555 != 0))) {
                 %l_index = ji((%l_index - 1));
             }
-            %jfirst_N81540 = 0;
+            %jfirst_N81555 = 0;
             if ((!((%l_index >= 0) != 0))) {
                 break;
             }
@@ -220,7 +220,7 @@ function Waypoint__m_getEndGeographicMapCellPosition_1__pO(%this_v, %p_startGeog
     return 0;
     return 0;
 }
-function Waypoint__m_createPaths_1__pO(%this_v, %p_startGeographicMapCellPosition) {
+function Waypoint__m_createPaths_1__pO__xGeographicMapCellPosition(%this_v, %p_startGeographicMapCellPosition) {
     %l_startGeographicMapCellPosition = "";
     %l_endGeographicMapCellPosition = "";
     %l_geographicMapCompositeInterface = "";
@@ -235,7 +235,7 @@ function Waypoint__m_createPaths_1__pO(%this_v, %p_startGeographicMapCellPositio
     if (((jm_size_0(Waypoint__uget_endList(%this_v)) == 0) != 0)) {
         return jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(%this_v));
     }
-    %l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO(%this_v, %l_startGeographicMapCellPosition);
+    %l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(%this_v, %l_startGeographicMapCellPosition);
     if (($jexc != 0)) {
         return 0;
     }
@@ -286,7 +286,7 @@ function Waypoint__m_createPaths_1__pO(%this_v, %p_startGeographicMapCellPositio
     if (($jexc != 0)) {
         return 0;
     }
-    %l_list = jm_getInstanceNoCache_3__hOOI(PathGenerator__s_getInstance_0(), %l_geographicMapInterface, %l_pathFindingInfo, 2);
+    %l_list = jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(PathGenerator__s_getInstance_0(), %l_geographicMapInterface, %l_pathFindingInfo, 2);
     if (($jexc != 0)) {
         return 0;
     }
@@ -300,7 +300,7 @@ function Waypoint__m_createPaths_1__pO(%this_v, %p_startGeographicMapCellPositio
     return 0;
     return 0;
 }
-function Waypoint__m_onEvent_1__pO(%this_v, %p_eventObject) {
+function Waypoint__m_onEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_eventObject = %p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), %this_v);
@@ -310,7 +310,7 @@ function Waypoint__m_onEvent_1__pO(%this_v, %p_eventObject) {
     return 0;
     return 0;
 }
-function Waypoint__m_onBuildingEvent_1__pO(%this_v, %p_event) {
+function Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent(%this_v, %p_event) {
     %l_event = "";
     %l_event = %p_event;
     jm_clearPaths_0(%this_v);
@@ -322,21 +322,21 @@ function Waypoint__m_onBuildingEvent_1__pO(%this_v, %p_event) {
 }
 function Waypoint__m_clearPaths_0(%this_v) {
     %l_columnIndex = "";
-    %jfirst_N83161 = "";
+    %jfirst_N83176 = "";
     %l_rowIndex = "";
-    %jfirst_N83169 = "";
+    %jfirst_N83184 = "";
     %l_columnIndex = jr_alen(Waypoint__uget_paths(%this_v));
-    %jfirst_N83161 = 1;
+    %jfirst_N83176 = 1;
     while (1) {
-        %jfirst_N83161 = 0;
+        %jfirst_N83176 = 0;
         %l_columnIndex = ji(%l_columnIndex - 1);
         if ((!((%l_columnIndex >= 0) != 0))) {
             break;
         }
         %l_rowIndex = jr_alen(Waypoint__uget_paths(%this_v));
-        %jfirst_N83169 = 1;
+        %jfirst_N83184 = 1;
         while (1) {
-            %jfirst_N83169 = 0;
+            %jfirst_N83184 = 0;
             %l_rowIndex = ji(%l_rowIndex - 1);
             if ((!((%l_rowIndex >= 0) != 0))) {
                 break;
@@ -368,7 +368,7 @@ function Waypoint__m_reset_0(%this_v) {
     return 0;
     return 0;
 }
-function Waypoint__m_visit_1__pO(%this_v, %p_unitLayer) {
+function Waypoint__m_visit_1__pO__xPathFindingLayerInterface(%this_v, %p_unitLayer) {
     %l_unitLayer = "";
     %l_size = "";
     %l_unitWaypointBehavior = "";
@@ -392,7 +392,7 @@ function Waypoint__m_visit_1__pO(%this_v, %p_unitLayer) {
                 break;
             }
             if ((jm_isDestroyed_0(%l_rtsLayer) != 0)) {
-                jm_remove_1__hO(jm_getConnectedWaypointList_0(%this_v), %l_rtsLayer);
+                jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(%this_v), %l_rtsLayer);
                 if (($jexc != 0)) {
                     break;
                 }
@@ -401,7 +401,7 @@ function Waypoint__m_visit_1__pO(%this_v, %p_unitLayer) {
                 if (($jexc != 0)) {
                     break;
                 }
-                jm_insertWaypoint_2__hIO(%l_unitWaypointBehavior, 0, %l_rtsLayer);
+                jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(%l_unitWaypointBehavior, 0, %l_rtsLayer);
                 if (($jexc != 0)) {
                     break;
                 }

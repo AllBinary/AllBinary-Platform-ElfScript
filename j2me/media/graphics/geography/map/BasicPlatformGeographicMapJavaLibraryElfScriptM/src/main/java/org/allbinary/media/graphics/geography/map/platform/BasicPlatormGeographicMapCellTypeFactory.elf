@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.platform
 // jclass BasicPlatormGeographicMapCellTypeFactory extends GeographicMapCellTypeFactory
@@ -84,8 +84,8 @@ function BasicPlatormGeographicMapCellTypeFactory__init_2(%this_v, %p_tileTypeTo
     %l_idsWithTypeList = 0;
     %l_key = 0;
     %l_basicPlatormGeographicMapCellType = 0;
-    while ((jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(%this_v), %l_enumeration) != 0)) {
-        %l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(%this_v), %l_enumeration);
+    while ((jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(%this_v), %l_enumeration) != 0)) {
+        %l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(%this_v), %l_enumeration);
         if (($jexc != 0)) {
             break;
         }
@@ -154,7 +154,7 @@ function BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0(%this_v) {
     return 0;
     return 0;
 }
-function BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO(%this_v, %p_cellType) {
+function BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(%this_v, %p_cellType) {
     %l_cellType = "";
     %l_cellType = %p_cellType;
     if (((jm_getType_0(%l_cellType) == 0) != 0)) {

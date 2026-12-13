@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2025 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2025 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.logic.math
 // jclass J2SEMath extends Object
@@ -76,27 +76,27 @@ function J2SEMath__m_round_1__pD(%this_v, %p_value) {
 }
 function J2SEMath__m_abs_1__pD(%this_v, %p_value) {
     %l_value = "";
-    %jtmp_1 = "";
+    %jtmp_N65955 = "";
     %l_value = %p_value;
     if ((((%l_value < 0)) != 0)) {
-        %jtmp_1 = (0 - %l_value);
+        %jtmp_N65955 = (0 - %l_value);
     } else {
-        %jtmp_1 = %l_value;
+        %jtmp_N65955 = %l_value;
     }
-    return %jtmp_1;
+    return %jtmp_N65955;
     return 0;
     return 0;
 }
 function J2SEMath__m_absdouble_1__pD(%this_v, %p_value) {
     %l_value = "";
-    %jtmp_1 = "";
+    %jtmp_N66047 = "";
     %l_value = %p_value;
     if ((((%l_value < 0)) != 0)) {
-        %jtmp_1 = (0 - %l_value);
+        %jtmp_N66047 = (0 - %l_value);
     } else {
-        %jtmp_1 = %l_value;
+        %jtmp_N66047 = %l_value;
     }
-    return %jtmp_1;
+    return %jtmp_N66047;
     return 0;
     return 0;
 }

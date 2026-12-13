@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.image
 // jclass ImageUtil extends Object
@@ -83,7 +83,7 @@ function ImageUtil__init_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(ImageUtil__uget_logUtil(%this_v), jgetf_EXCEPTION(ImageUtil__uget_commonStrings(%this_v)), %this_v, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(%this_v)), %l_e);
@@ -118,11 +118,11 @@ function ImageUtil__m_create_2__pII(%this_v, %p_width, %p_height) {
     if (($jexc != 0)) {
         return 0;
     }
-    return Image__new_3(%l_display, %l_width, %l_height);
+    return SwtGraphicsImage__new_3(%l_display, %l_width, %l_height);
     return 0;
     return 0;
 }
-function ImageUtil__m_createBufferedImage_3__pAIZ(%this_v, %p_bufferedImageArray, %p_percent, %p_scale) {
+function ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean(%this_v, %p_bufferedImageArray, %p_percent, %p_scale) {
     %l_bufferedImageArray = "";
     %l_percent = "";
     %l_scale = "";
@@ -131,7 +131,7 @@ function ImageUtil__m_createBufferedImage_3__pAIZ(%this_v, %p_bufferedImageArray
     %l_bufferedImage = "";
     %l_imageData = "";
     %l_index = "";
-    %jfirst_N91094 = "";
+    %jfirst_N96644 = "";
     %l_newWidth = "";
     %l_newHeight = "";
     %l_bufferedImageArray = %p_bufferedImageArray;
@@ -145,12 +145,12 @@ function ImageUtil__m_createBufferedImage_3__pAIZ(%this_v, %p_bufferedImageArray
     %l_bufferedImage = 0;
     %l_imageData = 0;
     %l_index = 0;
-    %jfirst_N91094 = 1;
+    %jfirst_N96644 = 1;
     while (1) {
-        if ((!(%jfirst_N91094 != 0))) {
+        if ((!(%jfirst_N96644 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N91094 = 0;
+        %jfirst_N96644 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -164,7 +164,7 @@ function ImageUtil__m_createBufferedImage_3__pAIZ(%this_v, %p_bufferedImageArray
         }
         %l_newWidth = (jidiv(ji(jr_imul(jgetf_width(%l_imageData), %l_percent)), 100));
         %l_newHeight = (jidiv(ji(jr_imul(jgetf_height(%l_imageData), %l_percent)), 100));
-        jr_aset(%l_scaledBufferedImageArray, %l_index, jm_createBufferedImage5_4__hOIIZ(%this_v, %l_bufferedImage, %l_newWidth, %l_newHeight, %l_scale));
+        jr_aset(%l_scaledBufferedImageArray, %l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(%this_v, %l_bufferedImage, %l_newWidth, %l_newHeight, %l_scale));
         if (($jexc != 0)) {
             break;
         }
@@ -176,7 +176,7 @@ function ImageUtil__m_createBufferedImage_3__pAIZ(%this_v, %p_bufferedImageArray
     return 0;
     return 0;
 }
-function ImageUtil__m_createBufferedImage2_3__pADZ(%this_v, %p_bufferedImageArray, %p_percent, %p_scale) {
+function ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean(%this_v, %p_bufferedImageArray, %p_percent, %p_scale) {
     %l_bufferedImageArray = "";
     %l_percent = "";
     %l_scale = "";
@@ -185,7 +185,7 @@ function ImageUtil__m_createBufferedImage2_3__pADZ(%this_v, %p_bufferedImageArra
     %l_bufferedImage = "";
     %l_imageData = "";
     %l_index = "";
-    %jfirst_N91769 = "";
+    %jfirst_N97319 = "";
     %l_newWidth = "";
     %l_newHeight = "";
     %l_bufferedImageArray = %p_bufferedImageArray;
@@ -199,12 +199,12 @@ function ImageUtil__m_createBufferedImage2_3__pADZ(%this_v, %p_bufferedImageArra
     %l_bufferedImage = 0;
     %l_imageData = 0;
     %l_index = 0;
-    %jfirst_N91769 = 1;
+    %jfirst_N97319 = 1;
     while (1) {
-        if ((!(%jfirst_N91769 != 0))) {
+        if ((!(%jfirst_N97319 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N91769 = 0;
+        %jfirst_N97319 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -218,7 +218,7 @@ function ImageUtil__m_createBufferedImage2_3__pADZ(%this_v, %p_bufferedImageArra
         }
         %l_newWidth = jr_d2i((jr_f32((jr_f32(jgetf_width(%l_imageData)) * %l_percent))));
         %l_newHeight = jr_d2i((jr_f32((jr_f32(jgetf_height(%l_imageData)) * %l_percent))));
-        jr_aset(%l_scaledBufferedImageArray, %l_index, jm_createBufferedImage5_4__hOIIZ(%this_v, %l_bufferedImage, %l_newWidth, %l_newHeight, %l_scale));
+        jr_aset(%l_scaledBufferedImageArray, %l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(%this_v, %l_bufferedImage, %l_newWidth, %l_newHeight, %l_scale));
         if (($jexc != 0)) {
             break;
         }
@@ -230,7 +230,7 @@ function ImageUtil__m_createBufferedImage2_3__pADZ(%this_v, %p_bufferedImageArra
     return 0;
     return 0;
 }
-function ImageUtil__m_createBufferedImage3_4__pAIIZ(%this_v, %p_bufferedImageArray, %p_width, %p_height, %p_scale) {
+function ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean(%this_v, %p_bufferedImageArray, %p_width, %p_height, %p_scale) {
     %l_bufferedImageArray = "";
     %l_width = "";
     %l_height = "";
@@ -238,7 +238,7 @@ function ImageUtil__m_createBufferedImage3_4__pAIIZ(%this_v, %p_bufferedImageArr
     %l_size = "";
     %l_scaledBufferedImageArray = "";
     %l_index = "";
-    %jfirst_N92372 = "";
+    %jfirst_N97922 = "";
     %l_bufferedImageArray = %p_bufferedImageArray;
     %l_width = %p_width;
     %l_height = %p_height;
@@ -249,12 +249,12 @@ function ImageUtil__m_createBufferedImage3_4__pAIIZ(%this_v, %p_bufferedImageArr
         return 0;
     }
     %l_index = 0;
-    %jfirst_N92372 = 1;
+    %jfirst_N97922 = 1;
     while (1) {
-        if ((!(%jfirst_N92372 != 0))) {
+        if ((!(%jfirst_N97922 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N92372 = 0;
+        %jfirst_N97922 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -270,18 +270,18 @@ function ImageUtil__m_createBufferedImage3_4__pAIIZ(%this_v, %p_bufferedImageArr
     return 0;
     return 0;
 }
-function ImageUtil__m_createBufferedImage4_3__pOII(%this_v, %p_bufferedImage, %p_newWidth, %p_newHeight) {
+function ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int(%this_v, %p_bufferedImage, %p_newWidth, %p_newHeight) {
     %l_bufferedImage = "";
     %l_newWidth = "";
     %l_newHeight = "";
     %l_bufferedImage = %p_bufferedImage;
     %l_newWidth = %p_newWidth;
     %l_newHeight = %p_newHeight;
-    return jm_createBufferedImage5_4__hOIIZ(%this_v, %l_bufferedImage, %l_newWidth, %l_newHeight, 1);
+    return jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(%this_v, %l_bufferedImage, %l_newWidth, %l_newHeight, 1);
     return 0;
     return 0;
 }
-function ImageUtil__m_createBufferedImage5_4__pOIIZ(%this_v, %p_bufferedImage, %p_newWidth, %p_newHeight, %p_scale) {
+function ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean(%this_v, %p_bufferedImage, %p_newWidth, %p_newHeight, %p_scale) {
     %l_bufferedImage = "";
     %l_newWidth = "";
     %l_newHeight = "";
@@ -290,11 +290,11 @@ function ImageUtil__m_createBufferedImage5_4__pOIIZ(%this_v, %p_bufferedImage, %
     %l_newWidth = %p_newWidth;
     %l_newHeight = %p_newHeight;
     %l_scale = %p_scale;
-    return jm_createBufferedImage6_5__hOIIZZ(%this_v, %l_bufferedImage, %l_newWidth, %l_newHeight, %l_scale, 0);
+    return jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(%this_v, %l_bufferedImage, %l_newWidth, %l_newHeight, %l_scale, 0);
     return 0;
     return 0;
 }
-function ImageUtil__m_createBufferedImage6_5__pOIIZZ(%this_v, %p_bufferedImage, %p_newWidth, %p_newHeight, %p_scale, %p_allowTranslate) {
+function ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(%this_v, %p_bufferedImage, %p_newWidth, %p_newHeight, %p_scale, %p_allowTranslate) {
     %l_bufferedImage = "";
     %l_newWidth = "";
     %l_newHeight = "";
@@ -349,7 +349,7 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(%this_v, %p_bufferedImage, 
             return 0;
         }
     }
-    %l_newBufferedImage = Image__new_3(jm_getDisplay_0(BareMain__sget_shell()), %l_newWidth, %l_newHeight);
+    %l_newBufferedImage = SwtGraphicsImage__new_3(jm_getDisplay_0(BareMain__sget_shell()), %l_newWidth, %l_newHeight);
     if (($jexc != 0)) {
         return 0;
     }
@@ -369,7 +369,7 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(%this_v, %p_bufferedImage, 
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setTransform_1__hO(%l_gc, %l_affineTransform);
+    jm_setTransform_1__hO__xTransform(%l_gc, %l_affineTransform);
     if (($jexc != 0)) {
         return 0;
     }
@@ -381,7 +381,7 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(%this_v, %p_bufferedImage, 
     if (($jexc != 0)) {
         return 0;
     }
-    jm_drawImage_9__hOIIUIIIII(%l_gc, %l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(%l_bufferedImage)), jgetf_height(jm_getBounds_0(%l_bufferedImage)), 0, 0, %l_newWidth, %l_newHeight);
+    jm_drawImage_9__hOIIUUIIII(%l_gc, %l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(%l_bufferedImage)), jgetf_height(jm_getBounds_0(%l_bufferedImage)), 0, 0, %l_newWidth, %l_newHeight);
     if (($jexc != 0)) {
         return 0;
     }
@@ -393,7 +393,7 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(%this_v, %p_bufferedImage, 
     return 0;
     return 0;
 }
-function ImageUtil__m_drawTransformedImage_6__pOOIIII(%this_v, %p_image, %p_parent, %p_dx, %p_dy, %p_width, %p_height) {
+function ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int(%this_v, %p_image, %p_parent, %p_dx, %p_dy, %p_width, %p_height) {
     %l_image = "";
     %l_parent = "";
     %l_dx = "";
@@ -407,11 +407,11 @@ function ImageUtil__m_drawTransformedImage_6__pOOIIII(%this_v, %p_image, %p_pare
     %l_dy = %p_dy;
     %l_width = %p_width;
     %l_height = %p_height;
-    %l_imageCanvas = Canvas__new_2(%l_parent, SWT__sget_NONE());
+    %l_imageCanvas = SwtWidgetsCanvas__new_2(%l_parent, SWT__sget_NONE());
     if (($jexc != 0)) {
         return 0;
     }
-    jm_addPaintListener_1__hO(%l_imageCanvas, ImageUtil_1__new_6(%this_v, %l_dx, %l_dy, %l_image, %l_width, %l_height));
+    jm_addPaintListener_1__hO__xPaintListener(%l_imageCanvas, ImageUtil_1__new_6(%this_v, %l_dx, %l_dy, %l_image, %l_width, %l_height));
     if (($jexc != 0)) {
         return 0;
     }
@@ -419,7 +419,7 @@ function ImageUtil__m_drawTransformedImage_6__pOOIIII(%this_v, %p_image, %p_pare
     return 0;
     return 0;
 }
-function ImageUtil__m_toString_1__pO(%this_v, %p_bufferedImage) {
+function ImageUtil__m_toString_1__pO__xSwtGraphicsImage(%this_v, %p_bufferedImage) {
     %l_bufferedImage = "";
     %l_commonLabels = "";
     %l_stringBuffer = "";
@@ -500,7 +500,7 @@ function ImageUtil_1__new_6(%p_jouter, %p_c_dx, %p_c_dy, %p_c_image, %p_c_width,
     return %this_v;
     return 0;
 }
-function ImageUtil_1__m_paintControl_1__pO(%this_v, %p_event) {
+function ImageUtil_1__m_paintControl_1__pO__xPaintEvent(%this_v, %p_event) {
     %l_event = "";
     %l_gc = "";
     %l_affineTransform = "";
@@ -522,7 +522,7 @@ function ImageUtil_1__m_paintControl_1__pO(%this_v, %p_event) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_drawImage_9__hOIIUIIIII(%l_gc, ImageUtil_1__uget_c_image(%this_v), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(%this_v))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(%this_v))), 0, 0, ImageUtil_1__uget_c_width(%this_v), ImageUtil_1__uget_c_height(%this_v));
+    jm_drawImage_9__hOIIUUIIII(%l_gc, ImageUtil_1__uget_c_image(%this_v), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(%this_v))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(%this_v))), 0, 0, ImageUtil_1__uget_c_width(%this_v), ImageUtil_1__uget_c_height(%this_v));
     if (($jexc != 0)) {
         return 0;
     }

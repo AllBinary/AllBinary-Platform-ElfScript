@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *   
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.racetrack
 // jclass RaceTrackGeographicMap extends BaseRaceTrackGeographicMap
@@ -45,7 +45,7 @@ function RaceTrackGeographicMap__init_7(%this_v, %p_raceTrackInfo, %p_raceTrackD
     %l_geographicMapCellPositionBaseFactory = %p_geographicMapCellPositionBaseFactory;
     %l_geographicMapCellTypeFactory = %p_geographicMapCellTypeFactory;
     %l_customMapGeneratorBaseFactory = %p_customMapGeneratorBaseFactory;
-    BaseRaceTrackGeographicMap__init_7(%this_v, %l_raceTrackInfo, %l_raceTrackData, jm_getInstance_2__hOO(%l_tiledLayerFactoryInterface, %l_raceTrackInfo, %l_raceTrackData), jm_getInstance_5__hOOOOO(BasicGeographicMapFactory__new_0(), %l_raceTrackInfo, %l_raceTrackData, %l_tiledLayerFactoryInterface, %l_geographicMapCellPositionFactoryInterface, %l_geographicMapCellTypeFactory), %l_geographicMapCellPositionFactoryInterface, %l_geographicMapCellPositionBaseFactory, %l_geographicMapCellTypeFactory);
+    BaseRaceTrackGeographicMap__init_7(%this_v, %l_raceTrackInfo, %l_raceTrackData, jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData(%l_tiledLayerFactoryInterface, %l_raceTrackInfo, %l_raceTrackData), jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(BasicGeographicMapFactory__new_0(), %l_raceTrackInfo, %l_raceTrackData, %l_tiledLayerFactoryInterface, %l_geographicMapCellPositionFactoryInterface, %l_geographicMapCellTypeFactory), %l_geographicMapCellPositionFactoryInterface, %l_geographicMapCellPositionBaseFactory, %l_geographicMapCellTypeFactory);
     if (($jexc != 0)) {
         return 0;
     }
@@ -73,7 +73,7 @@ function RaceTrackGeographicMap__m_getCustomMapGenerator_0(%this_v) {
     return 0;
     return 0;
 }
-function RaceTrackGeographicMap__m_isValid_1__pO(%this_v, %p_geographicMapCellPosition) {
+function RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition(%this_v, %p_geographicMapCellPosition) {
     %l_geographicMapCellPosition = "";
     %l_customMapArray = "";
     %l_stringBuffer = "";

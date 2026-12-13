@@ -53,7 +53,7 @@ function OpenGLGLUUtils__s_getInstance_0() {
     return 0;
     return 0;
 }
-function OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(%this_v, %p_bmp, %p_flip) {
+function OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean(%this_v, %p_bmp, %p_flip) {
     %l_bmp = "";
     %l_flip = "";
     %l_bmp = %p_bmp;
@@ -65,7 +65,7 @@ function OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(%this_v, %p_bmp, %p_flip) {
     return 0;
     return 0;
 }
-function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(%this_v, %p_gl, %p_glVersion, %p_target, %p_level, %p_generateMipMap, %p_openGLESImage, %p_border, %p_flip) {
+function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean(%this_v, %p_gl, %p_glVersion, %p_target, %p_level, %p_generateMipMap, %p_openGLESImage, %p_border, %p_flip) {
     %l_gl = "";
     %l_glVersion = "";
     %l_target = "";
@@ -89,7 +89,7 @@ function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(%this_v, %p_gl, %p_glVersion,
     return 0;
     return 0;
 }
-function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(%this_v, %p_gl, %p_glVersion, %p_target, %p_level, %p_generateMipMap, %p_bitmap, %p_border, %p_flip) {
+function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean(%this_v, %p_gl, %p_glVersion, %p_target, %p_level, %p_generateMipMap, %p_bitmap, %p_border, %p_flip) {
     %l_gl = "";
     %l_glVersion = "";
     %l_target = "";

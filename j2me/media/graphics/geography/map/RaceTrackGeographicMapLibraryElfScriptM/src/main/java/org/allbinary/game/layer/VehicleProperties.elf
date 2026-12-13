@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass VehicleProperties extends Object
@@ -61,7 +61,7 @@ function VehicleProperties__m_getVehicleFrictionProperties_0(%this_v) {
     return 0;
     return 0;
 }
-function VehicleProperties__m_setVehicleFrictionProperties_1__pO(%this_v, %p_vehicleFrictionProperties) {
+function VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties(%this_v, %p_vehicleFrictionProperties) {
     %l_vehicleFrictionProperties = "";
     %l_vehicleFrictionProperties = %p_vehicleFrictionProperties;
     VehicleProperties__uset_vehicleFrictionProperties(%this_v, %l_vehicleFrictionProperties);

@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2006 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2006 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.unit
 // jclass UnitLayer extends AdvancedRTSGameLayer implements BuildingEventListenerInterface TrackingEventListenerInterface
@@ -94,7 +94,7 @@ function UnitLayer__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    UnitLayer__uset_decelerationBasicDecimal(%this_v, BasicDecimal__new_1(((-1000))));
+    UnitLayer__uset_decelerationBasicDecimal(%this_v, BasicDecimal__new_1((-1000)));
     if (($jexc != 0)) {
         return 0;
     }
@@ -106,7 +106,7 @@ function UnitLayer__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    UnitLayer__uset_captionAnimationHelper(%this_v, CaptionAnimationHelper__new_5(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LayerCaptionResources__s_getInstance_0())), 0), ((-23)), ((-25)), 6, 0));
+    UnitLayer__uset_captionAnimationHelper(%this_v, CaptionAnimationHelper__new_5(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LayerCaptionResources__s_getInstance_0())), 0), (-23), (-25), 6, 0));
     if (($jexc != 0)) {
         return 0;
     }
@@ -193,7 +193,7 @@ function UnitLayer__init_25(%this_v, %p_remoteInfo, %p_parentLayer, %p_advancedR
         return 0;
     }
     UnitLayer__initFields(%this_v);
-    jm_setCollidableInferface_1__hO(%this_v, CollidableUnitBehavior__new_1(1));
+    jm_setCollidableInferface_1__hO__xCollidableUnitBehavior(%this_v, CollidableUnitBehavior__new_1(1));
     if (($jexc != 0)) {
         return 0;
     }
@@ -220,7 +220,7 @@ function UnitLayer__init_25(%this_v, %p_remoteInfo, %p_parentLayer, %p_advancedR
         }
     }
     if ((jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_HEALTH_BARS(GameFeatureFactory__s_getInstance_0())) != 0)) {
-        UnitLayer__uset_healthBar(%this_v, HealthBar__new_4(%this_v, jm_getHealthInterface_0(%this_v), HealthBarTwodAnimation__new_2(%this_v, jgetf_BOTTOMLEFT(BasicHudFactory__s_getInstance_0())), ((-1))));
+        UnitLayer__uset_healthBar(%this_v, HealthBar__new_4(%this_v, jm_getHealthInterface_0(%this_v), HealthBarTwodAnimation__new_2(%this_v, jgetf_BOTTOMLEFT(BasicHudFactory__s_getInstance_0())), (-1)));
         if (($jexc != 0)) {
             return 0;
         }
@@ -238,16 +238,16 @@ function UnitLayer__init_25(%this_v, %p_remoteInfo, %p_parentLayer, %p_advancedR
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setFrameByDirection_1__hO(UnitLayer__uget_initResourceAnimation(%this_v), %l_direction);
+    jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_initResourceAnimation(%this_v), %l_direction);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setFrameByDirection_1__hO(UnitLayer__uget_decalAnimation(%this_v), %l_direction);
+    jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_decalAnimation(%this_v), %l_direction);
     if (($jexc != 0)) {
         return 0;
     }
     UnitLayer__uset_rotationAnimationInterfaceP(%this_v, UnitLayer__uget_indexedButShouldBeRotationAnimationInterface(%this_v));
-    jm_setFrameByDirection_1__hO(UnitLayer__uget_rotationAnimationInterfaceP(%this_v), %l_direction);
+    jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_rotationAnimationInterfaceP(%this_v), %l_direction);
     if (($jexc != 0)) {
         return 0;
     }
@@ -278,25 +278,25 @@ function UnitLayer__new_25(%p_remoteInfo, %p_parentLayer, %p_advancedRTSProperti
     return %this_v;
     return 0;
 }
-function UnitLayer__m_setAllBinaryGameLayerManager_1__pO(%this_v, %p_allBinaryGameLayerManager) {
+function UnitLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(%this_v, %p_allBinaryGameLayerManager) {
     %l_allBinaryGameLayerManager = "";
     %l_allBinaryGameLayerManager = %p_allBinaryGameLayerManager;
-    AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO(%this_v, %l_allBinaryGameLayerManager);
+    AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(%this_v, %l_allBinaryGameLayerManager);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setAllBinaryGameLayerManager_1__hO(UnitLayer__uget_initPathAnimation(%this_v), %l_allBinaryGameLayerManager);
+    jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(UnitLayer__uget_initPathAnimation(%this_v), %l_allBinaryGameLayerManager);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function UnitLayer__m_updateWaypointBehavior_1__pO(%this_v, %p_geographicMapInterface) {
+function UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(%this_v, %p_geographicMapInterface) {
     %l_geographicMapInterface = "";
     %l_hashtable = "";
     %l_features = "";
-    %jtmp_1 = "";
+    %jtmp_N104611 = "";
     %l_waypoint = "";
     %l_geographicMapInterface = %p_geographicMapInterface;
     %l_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
@@ -315,7 +315,7 @@ function UnitLayer__m_updateWaypointBehavior_1__pO(%this_v, %p_geographicMapInte
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setWaypointBehavior_1__hO(%this_v, UnitWaypointBehavior2__new_2(%this_v, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(%this_v), %l_hashtable, UnitLayer__uget_x(%this_v), UnitLayer__uget_y(%this_v), UnitLayer__uget_z(%this_v))));
+    jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2(%this_v, UnitWaypointBehavior2__new_2(%this_v, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(%this_v), %l_hashtable, UnitLayer__uget_x(%this_v), UnitLayer__uget_y(%this_v), UnitLayer__uget_z(%this_v))));
     if (($jexc != 0)) {
         return 0;
     }
@@ -324,19 +324,19 @@ function UnitLayer__m_updateWaypointBehavior_1__pO(%this_v, %p_geographicMapInte
         return 0;
     }
     if ((J2MEUtil__s_isHTML_0() != 0)) {
-        %jtmp_1 = MultipassNoCacheWaypoint__new_2(%this_v, AttackSound__s_getInstance_0());
+        %jtmp_N104611 = MultipassNoCacheWaypoint__new_2(%this_v, AttackSound__s_getInstance_0());
     } else {
-        %jtmp_1 = NoCacheWaypoint__new_2(%this_v, AttackSound__s_getInstance_0());
+        %jtmp_N104611 = NoCacheWaypoint__new_2(%this_v, AttackSound__s_getInstance_0());
     }
-    %l_waypoint = %jtmp_1;
+    %l_waypoint = %jtmp_N104611;
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(%this_v), %l_waypoint);
+    jm_setWaypoint_1__hO__xWaypointBase(jm_getWaypointBehavior_0(%this_v), %l_waypoint);
     if (($jexc != 0)) {
         return 0;
     }
-    AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO(%this_v, %l_geographicMapInterface);
+    AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(%this_v, %l_geographicMapInterface);
     if (($jexc != 0)) {
         return 0;
     }
@@ -347,10 +347,10 @@ function UnitLayer__m_updateWaypointBehavior_1__pO(%this_v, %p_geographicMapInte
     return 0;
     return 0;
 }
-function UnitLayer__m_construct_1__pO(%this_v, %p_rtsPlayerLayerInterface) {
+function UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface(%this_v, %p_rtsPlayerLayerInterface) {
     %l_rtsPlayerLayerInterface = "";
     %l_rtsPlayerLayerInterface = %p_rtsPlayerLayerInterface;
-    AdvancedRTSGameLayer__m_construct_1__hO(%this_v, %l_rtsPlayerLayerInterface);
+    AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(%this_v, %l_rtsPlayerLayerInterface);
     if (($jexc != 0)) {
         return 0;
     }
@@ -396,9 +396,9 @@ function UnitLayer__m_updateSensorGeographicMapCellPositionList_0(%this_v) {
     %l_firstColumn = "";
     %l_firstRow = "";
     %l_index = "";
-    %jfirst_N105285 = "";
+    %jfirst_N106235 = "";
     %l_index2 = "";
-    %jfirst_N105293 = "";
+    %jfirst_N106243 = "";
     %l_geographicMapCellPosition = "";
     if ((jm_shouldProcess_0(VisibleCellPositionsSingleton__s_getInstance_0()) != 0)) {
         %l_currentGeographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(%this_v);
@@ -409,7 +409,7 @@ function UnitLayer__m_updateSensorGeographicMapCellPositionList_0(%this_v) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(%this_v), %l_currentGeographicMapCellPosition);
+        jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(%this_v), %l_currentGeographicMapCellPosition);
         if (($jexc != 0)) {
             return 0;
         }
@@ -462,22 +462,22 @@ function UnitLayer__m_updateSensorGeographicMapCellPositionList_0(%this_v) {
             %l_firstRow = 0;
         }
         %l_index = ji((%l_lastColumn - 1));
-        %jfirst_N105285 = 1;
+        %jfirst_N106235 = 1;
         while (1) {
-            if ((!(%jfirst_N105285 != 0))) {
+            if ((!(%jfirst_N106235 != 0))) {
                 %l_index = ji((%l_index - 1));
             }
-            %jfirst_N105285 = 0;
+            %jfirst_N106235 = 0;
             if ((!((%l_index >= %l_firstColumn) != 0))) {
                 break;
             }
             %l_index2 = ji((%l_lastRow - 1));
-            %jfirst_N105293 = 1;
+            %jfirst_N106243 = 1;
             while (1) {
-                if ((!(%jfirst_N105293 != 0))) {
+                if ((!(%jfirst_N106243 != 0))) {
                     %l_index2 = ji((%l_index2 - 1));
                 }
-                %jfirst_N105293 = 0;
+                %jfirst_N106243 = 0;
                 if ((!((%l_index2 >= %l_firstRow) != 0))) {
                     break;
                 }
@@ -485,8 +485,8 @@ function UnitLayer__m_updateSensorGeographicMapCellPositionList_0(%this_v) {
                 if (($jexc != 0)) {
                     break;
                 }
-                if (((!(jm_contains_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(%this_v), %l_geographicMapCellPosition) != 0)) != 0)) {
-                    jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(%this_v), %l_geographicMapCellPosition);
+                if (((!(jm_contains_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(%this_v), %l_geographicMapCellPosition) != 0)) != 0)) {
+                    jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(%this_v), %l_geographicMapCellPosition);
                     if (($jexc != 0)) {
                         break;
                     }
@@ -562,13 +562,13 @@ function UnitLayer__m_setSelected_1__pZ(%this_v, %p_selected) {
     return 0;
     return 0;
 }
-function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(%this_v, %p_pathsList) {
+function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(%this_v, %p_pathsList) {
     %l_pathsList = "";
     %l_closestIndex = "";
     %l_shortestDistance = "";
     %l_currentDistance = "";
     %l_index = "";
-    %jfirst_N106319 = "";
+    %jfirst_N107269 = "";
     %l_geographicMapCellPositionBasicArrayList = "";
     %l_geographicMapCellPosition = "";
     %l_pathsList = %p_pathsList;
@@ -576,16 +576,16 @@ function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(%this_v, %p_paths
     if (($jexc != 0)) {
         return 0;
     }
-    %l_closestIndex = ((-1));
+    %l_closestIndex = (-1);
     %l_shortestDistance = Integer__sget_MAX_VALUE();
     %l_currentDistance = Integer__sget_MAX_VALUE();
     %l_index = ji((jm_size_0(%l_pathsList) - 1));
-    %jfirst_N106319 = 1;
+    %jfirst_N107269 = 1;
     while (1) {
-        if ((!(%jfirst_N106319 != 0))) {
+        if ((!(%jfirst_N107269 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N106319 = 0;
+        %jfirst_N107269 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -618,7 +618,7 @@ function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(%this_v, %p_paths
         if (($jexc != 0)) {
             return 0;
         }
-        jm_teleportTo_1__hO(%this_v, %l_geographicMapCellPosition);
+        jm_teleportTo_1__hO__xGeographicMapCellPosition(%this_v, %l_geographicMapCellPosition);
         if (($jexc != 0)) {
             return 0;
         }
@@ -626,19 +626,19 @@ function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(%this_v, %p_paths
     return 0;
     return 0;
 }
-function UnitLayer__m_init_2__pOO(%this_v, %p_geographicMapCellHistory, %p_geographicMapCellPositionBasicArrayList) {
+function UnitLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(%this_v, %p_geographicMapCellHistory, %p_geographicMapCellPositionBasicArrayList) {
     %l_geographicMapCellHistory = "";
     %l_geographicMapCellPositionBasicArrayList = "";
     %l_geographicMapCellHistory = %p_geographicMapCellHistory;
     %l_geographicMapCellPositionBasicArrayList = %p_geographicMapCellPositionBasicArrayList;
-    jm_trackAll_1__hO(%l_geographicMapCellHistory, %l_geographicMapCellPositionBasicArrayList);
+    jm_trackAll_1__hO__xBasicArrayList(%l_geographicMapCellHistory, %l_geographicMapCellPositionBasicArrayList);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function UnitLayer__m_onMovement_1__pO(%this_v, %p_trackingEvent) {
+function UnitLayer__m_onMovement_1__pO__xTrackingEvent(%this_v, %p_trackingEvent) {
     %l_trackingEvent = "";
     %l_layerInterface = "";
     %l_e = "";
@@ -649,7 +649,7 @@ function UnitLayer__m_onMovement_1__pO(%this_v, %p_trackingEvent) {
             break;
         }
         if (((jr_aget(jm_getGroupInterface_0(%l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(%this_v), 0)) != 0)) {
-            jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(%this_v)), %l_layerInterface);
+            jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(%this_v)), %l_layerInterface);
             if (($jexc != 0)) {
                 break;
             }
@@ -660,7 +660,7 @@ function UnitLayer__m_onMovement_1__pO(%this_v, %p_trackingEvent) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(UnitLayer__uget_logUtil(%this_v), jgetf_EXCEPTION(UnitLayer__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_0bccdced015d3a0a")), %l_e);
@@ -674,7 +674,7 @@ function UnitLayer__m_onMovement_1__pO(%this_v, %p_trackingEvent) {
     return 0;
     return 0;
 }
-function UnitLayer__m_onMovementFound_1__pO(%this_v, %p_trackingEvent) {
+function UnitLayer__m_onMovementFound_1__pO__xTrackingEvent(%this_v, %p_trackingEvent) {
     %l_trackingEvent = "";
     %l_layerInterface = "";
     %l_trackingEvent = %p_trackingEvent;
@@ -683,7 +683,7 @@ function UnitLayer__m_onMovementFound_1__pO(%this_v, %p_trackingEvent) {
         return 0;
     }
     if (((jr_aget(jm_getGroupInterface_0(%l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(%this_v), 0)) != 0)) {
-        jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(%this_v)), %l_layerInterface);
+        jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(%this_v)), %l_layerInterface);
         if (($jexc != 0)) {
             return 0;
         }
@@ -727,7 +727,7 @@ function UnitLayer__m_initRangeHack_0(%this_v) {
     return 0;
     return 0;
 }
-function UnitLayer__m_processBuiltTick_1__pO(%this_v, %p_allBinaryLayerManager) {
+function UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_currentFrame = "";
     %l_size = "";
@@ -778,7 +778,7 @@ function UnitLayer__m_processBuiltTick_1__pO(%this_v, %p_allBinaryLayerManager) 
             }
         }
     } else {
-        AdvancedRTSGameLayer__m_processBuiltTick_1__hO(%this_v, %l_allBinaryLayerManager);
+        AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(%this_v, %l_allBinaryLayerManager);
         if (($jexc != 0)) {
             return 0;
         }
@@ -787,14 +787,14 @@ function UnitLayer__m_processBuiltTick_1__pO(%this_v, %p_allBinaryLayerManager) 
     if (($jexc != 0)) {
         return 0;
     }
-    jm_processTick_1__hO(jm_getUnitWaypointBehavior_0(%this_v), %l_allBinaryLayerManager);
+    jm_processTick_1__hO__xAllBinaryLayerManager(jm_getUnitWaypointBehavior_0(%this_v), %l_allBinaryLayerManager);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function UnitLayer__m_teleportTo_1__pO(%this_v, %p_geographicMapCellPosition) {
+function UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(%this_v, %p_geographicMapCellPosition) {
     %l_geographicMapCellPosition = "";
     %l_point = "";
     %l_geographicMapCellPosition = %p_geographicMapCellPosition;
@@ -824,7 +824,7 @@ function UnitLayer__m_getCurrentGeographicMapCellPosition_0(%this_v) {
         return 0;
     }
     %l_raceTrackGeographicMap = %l_geographicMapInterface;
-    if (((!(jm_isValid_1__hO(%l_raceTrackGeographicMap, %l_geographicMapCellPosition) != 0)) != 0)) {
+    if (((!(jm_isValid_1__hO__xGeographicMapCellPosition(%l_raceTrackGeographicMap, %l_geographicMapCellPosition) != 0)) != 0)) {
         jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_56019387bdde6d57")), jr_strOf(%l_geographicMapCellPosition))));
         if (($jexc != 0)) {
             return 0;
@@ -834,13 +834,13 @@ function UnitLayer__m_getCurrentGeographicMapCellPosition_0(%this_v) {
     return 0;
     return 0;
 }
-function UnitLayer__m_fire_2__pOO(%this_v, %p_layerManager, %p_gameKeyEvent) {
+function UnitLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(%this_v, %p_layerManager, %p_gameKeyEvent) {
     %l_layerManager = "";
     %l_gameKeyEvent = "";
     %l_layerManager = %p_layerManager;
     %l_gameKeyEvent = %p_gameKeyEvent;
     if ((jm_isTimeTNT_0(UnitLayer__uget_fireTimeHelper(%this_v)) != 0)) {
-        jm_fireAll_1__hO(%this_v, %l_layerManager);
+        jm_fireAll_1__hO__xAllBinaryLayerManager(%this_v, %l_layerManager);
         if (($jexc != 0)) {
             return 0;
         }
@@ -947,12 +947,12 @@ function UnitLayer__m_initInputProcessors_0(%this_v) {
     return 0;
     return 0;
 }
-function UnitLayer__m_processInput_1__pO(%this_v, %p_layerManager) {
+function UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager(%this_v, %p_layerManager) {
     %l_layerManager = "";
     %l_list = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N110784 = "";
+    %jfirst_N111734 = "";
     %l_anyType = "";
     %l_key = "";
     %l_layerManager = %p_layerManager;
@@ -965,12 +965,12 @@ function UnitLayer__m_processInput_1__pO(%this_v, %p_layerManager) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N110784 = 1;
+    %jfirst_N111734 = 1;
     while (1) {
-        if ((!(%jfirst_N110784 != 0))) {
+        if ((!(%jfirst_N111734 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N110784 = 0;
+        %jfirst_N111734 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -978,7 +978,7 @@ function UnitLayer__m_processInput_1__pO(%this_v, %p_layerManager) {
         if (($jexc != 0)) {
             break;
         }
-        %l_key = GameKeyEventUtil__s_getKey_1__hO(%l_anyType);
+        %l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(%l_anyType);
         if (($jexc != 0)) {
             break;
         }
@@ -1005,7 +1005,7 @@ function UnitLayer__m_processInput_1__pO(%this_v, %p_layerManager) {
     return 0;
     return 0;
 }
-function UnitLayer__m_accelerate_1__pO(%this_v, %p_accelerate) {
+function UnitLayer__m_accelerate_1__pO__xBasicDecimal(%this_v, %p_accelerate) {
     %l_accelerate = "";
     %l_accelerate = %p_accelerate;
     jm_addVelocityi_3__hLII(jm_getVelocityProperties_0(jm_getVehicleProperties_0(%this_v)), jm_getUnscaled_0(%l_accelerate), jm_getAngle_0(jm_getAngleInfoP_0(UnitLayer__uget_rotationAnimationInterfaceP(%this_v))), 90);
@@ -1015,7 +1015,7 @@ function UnitLayer__m_accelerate_1__pO(%this_v, %p_accelerate) {
     return 0;
     return 0;
 }
-function UnitLayer__m_fireAll_1__pO(%this_v, %p_layerManager) {
+function UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager(%this_v, %p_layerManager) {
     %l_layerManager = "";
     %l_angleInfo = "";
     %l_angle = "";
@@ -1037,7 +1037,7 @@ function UnitLayer__m_fireAll_1__pO(%this_v, %p_layerManager) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_process_3__hOII(%l_salvoInterface, %l_layerManager, jr_i16(%l_angle), jr_i16(90));
+    jm_process_3__hOII__xAllBinaryLayerManager_short_short(%l_salvoInterface, %l_layerManager, jr_i16(%l_angle), jr_i16(90));
     if (($jexc != 0)) {
         return 0;
     }
@@ -1337,7 +1337,7 @@ function UnitLayer__m_trackToDXYTargetAngle_3__pIII(%this_v, %p_dx, %p_dy, %p_ta
     %l_targetAngle = "";
     %l_list = "";
     %l_index = "";
-    %jfirst_N115749 = "";
+    %jfirst_N116699 = "";
     %l_steeringVisitor = "";
     %l_anyType = "";
     %l_dx = %p_dx;
@@ -1349,12 +1349,12 @@ function UnitLayer__m_trackToDXYTargetAngle_3__pIII(%this_v, %p_dx, %p_dy, %p_ta
     }
     if (((jm_size_0(%l_list) > 0) != 0)) {
         %l_index = ji((jm_size_0(%l_list) - 1));
-        %jfirst_N115749 = 1;
+        %jfirst_N116699 = 1;
         while (1) {
-            if ((!(%jfirst_N115749 != 0))) {
+            if ((!(%jfirst_N116699 != 0))) {
                 %l_index = ji((%l_index - 1));
             }
-            %jfirst_N115749 = 0;
+            %jfirst_N116699 = 0;
             if ((!((%l_index >= 0) != 0))) {
                 break;
             }
@@ -1411,7 +1411,7 @@ function UnitLayer__m_fireOrMove_0(%this_v) {
             return 0;
         }
     } else {
-        jm_update_2__hUU(UnitLayer__uget_captionAnimationHelper(%this_v), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(%this_v)));
+        jm_update_2__hSU(UnitLayer__uget_captionAnimationHelper(%this_v), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(%this_v)));
         if (($jexc != 0)) {
             return 0;
         }
@@ -1494,11 +1494,11 @@ function UnitLayer__m_move_0(%this_v) {
                 }
                 %l_x = ji((UnitLayer__uget_x(%this_v) + ji(%l_velocityXScaled)));
                 %l_y = ji((UnitLayer__uget_y(%this_v) + ji(%l_velocityYScaled)));
-                %l_x = jm_keepOnMapX_3__hOII(%l_tiledLayerUtil, %l_tiledLayer, %l_x, jm_getWidth_0(%this_v));
+                %l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(%l_tiledLayerUtil, %l_tiledLayer, %l_x, jm_getWidth_0(%this_v));
                 if (($jexc != 0)) {
                     break;
                 }
-                %l_y = jm_keepOnMapY_3__hOII(%l_tiledLayerUtil, %l_tiledLayer, %l_y, jm_getHeight_0(%this_v));
+                %l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(%l_tiledLayerUtil, %l_tiledLayer, %l_y, jm_getHeight_0(%this_v));
                 if (($jexc != 0)) {
                     break;
                 }
@@ -1507,7 +1507,7 @@ function UnitLayer__m_move_0(%this_v) {
                     break;
                 }
             } else {
-                %l_allbinaryLayer = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), %l_cellPosition);
+                %l_allbinaryLayer = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), %l_cellPosition);
                 if (($jexc != 0)) {
                     break;
                 }
@@ -1515,7 +1515,7 @@ function UnitLayer__m_move_0(%this_v) {
                 if (($jexc != 0)) {
                     break;
                 }
-                jm_addBuildingChase_2__hOO(jm_getUnitWaypointBehavior_0(%this_v), %l_allbinaryLayer, %l_cellPosition);
+                jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(jm_getUnitWaypointBehavior_0(%this_v), %l_allbinaryLayer, %l_cellPosition);
                 if (($jexc != 0)) {
                     break;
                 }
@@ -1540,7 +1540,7 @@ function UnitLayer__m_move_0(%this_v) {
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         jm_put_4__hSOSU(UnitLayer__uget_logUtil(%this_v), jgetf_EXCEPTION(UnitLayer__uget_commonStrings(%this_v)), %this_v, jr_str(jr_lit("jls_b666ca520f25ce9a")), %l_e);
@@ -1571,14 +1571,14 @@ function UnitLayer__m_allStop_0(%this_v) {
     return 0;
     return 0;
 }
-function UnitLayer__m_paint_1__pO(%this_v, %p_graphics) {
+function UnitLayer__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_viewPosition = "";
     %l_viewX = "";
     %l_viewY = "";
     %l_graphics = %p_graphics;
     if ((jm_isVisible_0(%this_v) != 0)) {
-        AdvancedRTSGameLayer__m_paint_1__hO(%this_v, %l_graphics);
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(%this_v, %l_graphics);
         if (($jexc != 0)) {
             return 0;
         }
@@ -1594,35 +1594,35 @@ function UnitLayer__m_paint_1__pO(%this_v, %p_graphics) {
         if (($jexc != 0)) {
             return 0;
         }
-        jm_paintXY_3__hOII(UnitLayer__uget_decalAnimation(%this_v), %l_graphics, %l_viewX, %l_viewY);
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_decalAnimation(%this_v), %l_graphics, %l_viewX, %l_viewY);
         if (($jexc != 0)) {
             return 0;
         }
-        jm_paintXY_3__hOII(UnitLayer__uget_rangeAnimation(%this_v), %l_graphics, %l_viewX, %l_viewY);
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_rangeAnimation(%this_v), %l_graphics, %l_viewX, %l_viewY);
         if (($jexc != 0)) {
             return 0;
         }
-        jm_paintXY_3__hOII(UnitLayer__uget_sensorRangeAnimation(%this_v), %l_graphics, %l_viewX, %l_viewY);
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_sensorRangeAnimation(%this_v), %l_graphics, %l_viewX, %l_viewY);
         if (($jexc != 0)) {
             return 0;
         }
-        jm_paint_1__hO(UnitLayer__uget_damageFloatersPaintableInterface(%this_v), %l_graphics);
+        jm_paint_1__hO__xGraphics(UnitLayer__uget_damageFloatersPaintableInterface(%this_v), %l_graphics);
         if (($jexc != 0)) {
             return 0;
         }
-        jm_paint_1__hO(UnitLayer__uget_healthBar(%this_v), %l_graphics);
+        jm_paint_1__hO__xGraphics(UnitLayer__uget_healthBar(%this_v), %l_graphics);
         if (($jexc != 0)) {
             return 0;
         }
-        jm_paintXY_3__hOII(UnitLayer__uget_captionAnimationHelper(%this_v), %l_graphics, %l_viewX, %l_viewY);
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_captionAnimationHelper(%this_v), %l_graphics, %l_viewX, %l_viewY);
         if (($jexc != 0)) {
             return 0;
         }
-        jm_paintXY_3__hOII(UnitLayer__uget_pathAnimation(%this_v), %l_graphics, %l_viewX, %l_viewY);
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_pathAnimation(%this_v), %l_graphics, %l_viewX, %l_viewY);
         if (($jexc != 0)) {
             return 0;
         }
-        jm_paintXY_3__hOII(UnitLayer__uget_resourceAnimation(%this_v), %l_graphics, %l_viewX, %l_viewY);
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_resourceAnimation(%this_v), %l_graphics, %l_viewX, %l_viewY);
         if (($jexc != 0)) {
             return 0;
         }
@@ -1630,7 +1630,7 @@ function UnitLayer__m_paint_1__pO(%this_v, %p_graphics) {
     return 0;
     return 0;
 }
-function UnitLayer__m_onBuildingEvent_1__pO(%this_v, %p_event) {
+function UnitLayer__m_onBuildingEvent_1__pO__xRTSLayerEvent(%this_v, %p_event) {
     %l_event = "";
     %l_buildingLayer = "";
     %l_event = %p_event;
@@ -1638,7 +1638,7 @@ function UnitLayer__m_onBuildingEvent_1__pO(%this_v, %p_event) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_moveAwayFromBuilding_1__hO(jm_getUnitWaypointBehavior_0(%this_v), %l_buildingLayer);
+    jm_moveAwayFromBuilding_1__hO__xBuildingLayer(jm_getUnitWaypointBehavior_0(%this_v), %l_buildingLayer);
     if (($jexc != 0)) {
         return 0;
     }
@@ -1783,7 +1783,7 @@ function UnitLayer__m_addLoad_1__pI(%this_v, %p_resource) {
     return 0;
     return 0;
 }
-function UnitLayer__m_handleCost_1__pO(%this_v, %p_ownerLayer) {
+function UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface(%this_v, %p_ownerLayer) {
     %l_ownerLayer = "";
     %l_ownerLayer = %p_ownerLayer;
     if (((jm_getLoad_0(%this_v) > 0) != 0)) {

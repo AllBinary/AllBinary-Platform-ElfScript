@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.pickup
 // jclass RaceTrackPickupLayer extends PickupLayer
@@ -67,7 +67,7 @@ function RaceTrackPickupLayer__new_0() {
     return %this_v;
     return 0;
 }
-function RaceTrackPickupLayer__m_setTiledLayer_1__pO(%this_v, %p_tiledLayer) {
+function RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer(%this_v, %p_tiledLayer) {
     %l_tiledLayer = "";
     %l_viewPosition = "";
     %l_tiledLayer = %p_tiledLayer;
@@ -75,11 +75,11 @@ function RaceTrackPickupLayer__m_setTiledLayer_1__pO(%this_v, %p_tiledLayer) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setTiledLayer_1__hO(%l_viewPosition, %l_tiledLayer);
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(%l_viewPosition, %l_tiledLayer);
     if (($jexc != 0)) {
         return 0;
     }
-    jm_addListener_1__hO(RaceTrackPickupLayer__uget_viewPositionEventHandler(%this_v), %this_v);
+    jm_addListener_1__hO__xAllBinaryLayer(RaceTrackPickupLayer__uget_viewPositionEventHandler(%this_v), %this_v);
     if (($jexc != 0)) {
         return 0;
     }

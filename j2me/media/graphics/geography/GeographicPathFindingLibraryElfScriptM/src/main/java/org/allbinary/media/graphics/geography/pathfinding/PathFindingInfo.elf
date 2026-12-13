@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.pathfinding
 // jclass PathFindingInfo extends Object implements PathFindingInfoInterface
@@ -91,27 +91,27 @@ function PathFindingInfo__m_getPathFinder_0(%this_v) {
     return 0;
     return 0;
 }
-function PathFindingInfo__m_addStartPathFindingNode_1__pO(%this_v, %p_startPathFindingNode) {
+function PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode(%this_v, %p_startPathFindingNode) {
     %l_startPathFindingNode = "";
     %l_startPathFindingNode = %p_startPathFindingNode;
-    jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(%this_v), %l_startPathFindingNode);
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(%this_v), %l_startPathFindingNode);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function PathFindingInfo__m_addEndPathFindingNode_1__pO(%this_v, %p_endPathFindingNode) {
+function PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode(%this_v, %p_endPathFindingNode) {
     %l_endPathFindingNode = "";
     %l_endPathFindingNode = %p_endPathFindingNode;
-    jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(%this_v), %l_endPathFindingNode);
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(%this_v), %l_endPathFindingNode);
     if (($jexc != 0)) {
         return 0;
     }
     return 0;
     return 0;
 }
-function PathFindingInfo__m_setPathFinder_1__pO(%this_v, %p_pathFinder) {
+function PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase(%this_v, %p_pathFinder) {
     %l_pathFinder = "";
     %l_pathFinder = %p_pathFinder;
     PathFindingInfo__uset_pathFinder(%this_v, %l_pathFinder);

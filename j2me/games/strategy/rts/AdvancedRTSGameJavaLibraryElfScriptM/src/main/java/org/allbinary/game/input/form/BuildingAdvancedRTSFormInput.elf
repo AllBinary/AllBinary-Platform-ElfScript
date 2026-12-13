@@ -1,16 +1,16 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2002 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot  
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2002 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.input.form
 // jclass BuildingAdvancedRTSFormInput extends BuildingRTSFormInput
@@ -66,12 +66,12 @@ function BuildingAdvancedRTSFormInput__new_2(%p_groupInterface, %p_isUnitProduce
     return %this_v;
     return 0;
 }
-function BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(%this_v, %p_allBinaryGameLayerManager) {
+function BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(%this_v, %p_allBinaryGameLayerManager) {
     %l_allBinaryGameLayerManager = "";
     %l_geographicMapCompositeInterface = "";
     %l_geographicMapInterface = "";
     %l_allBinaryGameLayerManager = %p_allBinaryGameLayerManager;
-    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(%this_v, %l_allBinaryGameLayerManager);
+    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(%this_v, %l_allBinaryGameLayerManager);
     if (($jexc != 0)) {
         return 0;
     }
@@ -96,7 +96,7 @@ function BuildingAdvancedRTSFormInput__m_isPositionBlocked_0(%this_v) {
     return 0;
     return 0;
 }
-function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(%this_v, %p_rtsPlayerLayerInterface, %p_layerInterface) {
+function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer(%this_v, %p_rtsPlayerLayerInterface, %p_layerInterface) {
     %l_rtsPlayerLayerInterface = "";
     %l_layerInterface = "";
     %l_advancedRTSPlayerLayerInterface = "";
@@ -126,18 +126,18 @@ function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(%this_v, %p_
         }
         return 0;
     }
-    return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(%this_v, %l_rtsPlayerLayerInterface, %l_layerInterface);
+    return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(%this_v, %l_rtsPlayerLayerInterface, %l_layerInterface);
     return 0;
     return 0;
 }
-function BuildingAdvancedRTSFormInput__m_add_3__pOOO(%this_v, %p_rtsPlayerLayerInterface, %p_layerManager, %p_layerInterface) {
+function BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(%this_v, %p_rtsPlayerLayerInterface, %p_layerManager, %p_layerInterface) {
     %l_rtsPlayerLayerInterface = "";
     %l_layerManager = "";
     %l_layerInterface = "";
     %l_rtsPlayerLayerInterface = %p_rtsPlayerLayerInterface;
     %l_layerManager = %p_layerManager;
     %l_layerInterface = %p_layerInterface;
-    jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(%this_v), %l_layerInterface);
+    jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(%this_v), %l_layerInterface);
     if (($jexc != 0)) {
         return 0;
     }
@@ -151,7 +151,7 @@ function BuildingAdvancedRTSFormInput__m_add_3__pOOO(%this_v, %p_rtsPlayerLayerI
             return 0;
         }
     }
-    BuildingRTSFormInput__m_add_3__hOOO(%this_v, %l_rtsPlayerLayerInterface, %l_layerManager, %l_layerInterface);
+    BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(%this_v, %l_rtsPlayerLayerInterface, %l_layerManager, %l_layerInterface);
     if (($jexc != 0)) {
         return 0;
     }

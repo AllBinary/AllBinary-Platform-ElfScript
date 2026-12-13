@@ -2,16 +2,16 @@
 // *
 // * AllBinary Open License Version 1
 // * Copyright (c) 2011 AllBinary
-// * 
+// *
 // * By agreeing to this license you and any business entity you represent are
 // * legally bound to the AllBinary Open License Version 1 legal agreement.
-// * 
+// *
 // * You may obtain the AllBinary Open License Version 1 legal agreement from
 // * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-// * 
+// *
 // * Created By: Travis Berthelot
-// *  
-// 
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map
 // jclass BasicGeographicMapCellPositionFactory extends Object
@@ -143,7 +143,7 @@ function BasicGeographicMapCellPositionFactory__m_init_0(%this_v) {
     return 0;
     return 0;
 }
-function BasicGeographicMapCellPositionFactory__m_visit_1__pO(%this_v, %p_geographicMapCelPositionFactoryInitVisitorInterface) {
+function BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface(%this_v, %p_geographicMapCelPositionFactoryInitVisitorInterface) {
     %l_geographicMapCelPositionFactoryInitVisitorInterface = "";
     %l_tiledLayer = "";
     %l_columns = "";
@@ -191,7 +191,7 @@ function BasicGeographicMapCellPositionFactory__m_visit_1__pO(%this_v, %p_geogra
                 if (($jexc != 0)) {
                     break;
                 }
-                jm_visit_2__hOO(%l_geographicMapCelPositionFactoryInitVisitorInterface, %l_tiledLayer, %l_cellPosition);
+                jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(%l_geographicMapCelPositionFactoryInitVisitorInterface, %l_tiledLayer, %l_cellPosition);
                 if (($jexc != 0)) {
                     break;
                 }
@@ -205,7 +205,7 @@ function BasicGeographicMapCellPositionFactory__m_visit_1__pO(%this_v, %p_geogra
         }
         break;
     }
-    if ((($jexc != 0) && ((jr_catch($jcid_Exception)) != 0))) {
+    if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
         %l_commonSeps = CommonSeps__s_getInstance_0();
@@ -236,7 +236,7 @@ function BasicGeographicMapCellPositionFactory__m_getAt_2__pII(%this_v, %p_i_col
     return 0;
     return 0;
 }
-function BasicGeographicMapCellPositionFactory__m_getInstance_1__pO(%this_v, %p_anotherMapGeographicMapCellPosition) {
+function BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition(%this_v, %p_anotherMapGeographicMapCellPosition) {
     %l_anotherMapGeographicMapCellPosition = "";
     %l_anotherMapGeographicMapCellPosition = %p_anotherMapGeographicMapCellPosition;
     return jm_getAt_2__hII(%this_v, jm_getColumn_0(%l_anotherMapGeographicMapCellPosition), jm_getRow_0(%l_anotherMapGeographicMapCellPosition));

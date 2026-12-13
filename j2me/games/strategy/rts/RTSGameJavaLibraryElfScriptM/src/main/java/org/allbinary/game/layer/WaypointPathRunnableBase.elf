@@ -1,17 +1,17 @@
 //
-// * 
-// * AllBinary Open License Version 1 
-// * Copyright (c) 2022 AllBinary 
-// *  
-// * By agreeing to this license you and any business entity you represent are 
-// * legally bound to the AllBinary Open License Version 1 legal agreement. 
-// *  
-// * You may obtain the AllBinary Open License Version 1 legal agreement from 
-// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-// *  
-// * Created By: Travis Berthelot 
-// *   
-// 
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2022 AllBinary
+// *
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// *
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// *
+// * Created By: Travis Berthelot
+// *
+//
 // Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer
 // jclass WaypointPathRunnableBase extends Object implements RunnableInterface PriorityRunnable
@@ -77,13 +77,13 @@ function WaypointPathRunnableBase__m_setRunning_1__pZ(%this_v, %p_isRunning) {
     return 0;
     return 0;
 }
-function WaypointPathRunnableBase__m_setThread_1__pO(%this_v, %p_thread) {
+function WaypointPathRunnableBase__m_setThread_1__pO__xThread(%this_v, %p_thread) {
     %l_thread = "";
     %l_thread = %p_thread;
     return 0;
     return 0;
 }
-function WaypointPathRunnableBase__m_setTargetLayer_1__pO(%this_v, %p_waypointLayer) {
+function WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface(%this_v, %p_waypointLayer) {
     %l_waypointLayer = "";
     %l_waypointLayer = %p_waypointLayer;
     WaypointPathRunnableBase__uset_targetPathFindingLayer(%this_v, %l_waypointLayer);
@@ -102,7 +102,7 @@ function WaypointPathRunnableBase__m_setPriority_0(%this_v) {
     %l_pathFindingLayer = WaypointPathRunnableBase__uget_pathFindingLayer(%this_v);
     %l_targetLayer = WaypointPathRunnableBase__uget_targetPathFindingLayer(%this_v);
     if (((%l_targetLayer != 0) != 0)) {
-        %l_distance = jm_getDistance_2__hOO(WaypointPathRunnableBase__uget_layerDistanceUtil(%this_v), %l_targetLayer, %l_pathFindingLayer);
+        %l_distance = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(WaypointPathRunnableBase__uget_layerDistanceUtil(%this_v), %l_targetLayer, %l_pathFindingLayer);
         if (($jexc != 0)) {
             return 0;
         }
@@ -117,7 +117,7 @@ function WaypointPathRunnableBase__m_getTargetLayer_0(%this_v) {
     return 0;
     return 0;
 }
-function WaypointPathRunnableBase__m_setUnitLayer_1__pO(%this_v, %p_unitLayer) {
+function WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface(%this_v, %p_unitLayer) {
     %l_unitLayer = "";
     %l_unitLayer = %p_unitLayer;
     WaypointPathRunnableBase__uset_pathFindingLayer(%this_v, %l_unitLayer);
