@@ -42,37 +42,37 @@ function WeakCrypt__sset_KEYMAX(%v) {
     return 0;
 }
 function WeakCrypt__clinit() {
-    %jtmp_N67043 = "";
+    %jtmp_N67389 = "";
     if (($WeakCrypt__sinit != 0)) {
         return 0;
     }
     $WeakCrypt__sinit = 1;
     Object__clinit();
-    %jtmp_N67043 = jr_newArray(23);
-    jr_aset(%jtmp_N67043, 0, jr_str(jr_lit("jls_884ae974e6fc5453")));
-    jr_aset(%jtmp_N67043, 1, jr_str(jr_lit("jls_cb0c4b6a6ebfe6ae")));
-    jr_aset(%jtmp_N67043, 2, jr_str(jr_lit("jls_621707af5f020854")));
-    jr_aset(%jtmp_N67043, 3, jr_str(jr_lit("jls_bbb7118df9a5aa5a")));
-    jr_aset(%jtmp_N67043, 4, jr_str(jr_lit("jls_ddcc4f43456723e3")));
-    jr_aset(%jtmp_N67043, 5, jr_str(jr_lit("jls_9637d9abb47884c1")));
-    jr_aset(%jtmp_N67043, 6, jr_str(jr_lit("jls_b8c14b5ffe7242ac")));
-    jr_aset(%jtmp_N67043, 7, jr_str(jr_lit("jls_26c7e06e3a76216d")));
-    jr_aset(%jtmp_N67043, 8, jr_str(jr_lit("jls_2614a16605da1481")));
-    jr_aset(%jtmp_N67043, 9, jr_str(jr_lit("jls_9009171414d87977")));
-    jr_aset(%jtmp_N67043, 10, jr_str(jr_lit("jls_3205918cbdced88f")));
-    jr_aset(%jtmp_N67043, 11, jr_str(jr_lit("jls_2bc446a6a5122b3c")));
-    jr_aset(%jtmp_N67043, 12, jr_str(jr_lit("jls_280b62886ee23bde")));
-    jr_aset(%jtmp_N67043, 13, jr_str(jr_lit("jls_78fbe3948ab4eccf")));
-    jr_aset(%jtmp_N67043, 14, jr_str(jr_lit("jls_32960ead9f04ccc4")));
-    jr_aset(%jtmp_N67043, 15, jr_str(jr_lit("jls_3d8863feaa4af3af")));
-    jr_aset(%jtmp_N67043, 16, jr_str(jr_lit("jls_856bf5180c42b7f2")));
-    jr_aset(%jtmp_N67043, 17, jr_str(jr_lit("jls_4b77195b2a2cded3")));
-    jr_aset(%jtmp_N67043, 18, jr_str(jr_lit("jls_f91c0e50fa67b6e1")));
-    jr_aset(%jtmp_N67043, 19, jr_str(jr_lit("jls_7a8e3d9e477c80cb")));
-    jr_aset(%jtmp_N67043, 20, jr_str(jr_lit("jls_c3126ae14ffc8e65")));
-    jr_aset(%jtmp_N67043, 21, jr_str(jr_lit("jls_4c557b4c15667373")));
-    jr_aset(%jtmp_N67043, 22, jr_str(jr_lit("jls_4f86110412619edf")));
-    $WeakCrypt__sv_keys = %jtmp_N67043;
+    %jtmp_N67389 = jr_newArray(23);
+    jr_aset(%jtmp_N67389, 0, jr_str(jr_lit("jls_884ae974e6fc5453")));
+    jr_aset(%jtmp_N67389, 1, jr_str(jr_lit("jls_cb0c4b6a6ebfe6ae")));
+    jr_aset(%jtmp_N67389, 2, jr_str(jr_lit("jls_621707af5f020854")));
+    jr_aset(%jtmp_N67389, 3, jr_str(jr_lit("jls_bbb7118df9a5aa5a")));
+    jr_aset(%jtmp_N67389, 4, jr_str(jr_lit("jls_ddcc4f43456723e3")));
+    jr_aset(%jtmp_N67389, 5, jr_str(jr_lit("jls_9637d9abb47884c1")));
+    jr_aset(%jtmp_N67389, 6, jr_str(jr_lit("jls_b8c14b5ffe7242ac")));
+    jr_aset(%jtmp_N67389, 7, jr_str(jr_lit("jls_26c7e06e3a76216d")));
+    jr_aset(%jtmp_N67389, 8, jr_str(jr_lit("jls_2614a16605da1481")));
+    jr_aset(%jtmp_N67389, 9, jr_str(jr_lit("jls_9009171414d87977")));
+    jr_aset(%jtmp_N67389, 10, jr_str(jr_lit("jls_3205918cbdced88f")));
+    jr_aset(%jtmp_N67389, 11, jr_str(jr_lit("jls_2bc446a6a5122b3c")));
+    jr_aset(%jtmp_N67389, 12, jr_str(jr_lit("jls_280b62886ee23bde")));
+    jr_aset(%jtmp_N67389, 13, jr_str(jr_lit("jls_78fbe3948ab4eccf")));
+    jr_aset(%jtmp_N67389, 14, jr_str(jr_lit("jls_32960ead9f04ccc4")));
+    jr_aset(%jtmp_N67389, 15, jr_str(jr_lit("jls_3d8863feaa4af3af")));
+    jr_aset(%jtmp_N67389, 16, jr_str(jr_lit("jls_856bf5180c42b7f2")));
+    jr_aset(%jtmp_N67389, 17, jr_str(jr_lit("jls_4b77195b2a2cded3")));
+    jr_aset(%jtmp_N67389, 18, jr_str(jr_lit("jls_f91c0e50fa67b6e1")));
+    jr_aset(%jtmp_N67389, 19, jr_str(jr_lit("jls_7a8e3d9e477c80cb")));
+    jr_aset(%jtmp_N67389, 20, jr_str(jr_lit("jls_c3126ae14ffc8e65")));
+    jr_aset(%jtmp_N67389, 21, jr_str(jr_lit("jls_4c557b4c15667373")));
+    jr_aset(%jtmp_N67389, 22, jr_str(jr_lit("jls_4f86110412619edf")));
+    $WeakCrypt__sv_keys = %jtmp_N67389;
     $WeakCrypt__sv_KEYMAX = jr_alen(WeakCrypt__sget_keys());
     return 0;
     return 0;
@@ -138,14 +138,19 @@ function WeakCrypt__new_1(%p_key) {
 function WeakCrypt__m_encrypt_1__pS(%this_v, %p_value) {
     %l_value = "";
     %l_crypted = "";
+    %jreturn_N68030 = "";
     %l_e = "";
     %l_value = %p_value;
     while (1) {
-        %l_crypted = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(%this_v), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(%this_v), %l_value));
+        %l_crypted = jm_encrypt_1__hU__xbyteA(WeakCrypt__uget_abCrypt(%this_v), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(%this_v), %l_value));
         if (($jexc != 0)) {
             break;
         }
-        return DatabaseEncoder__s_encode_1__hA(%l_crypted);
+        %jreturn_N68030 = DatabaseEncoder__s_encode_1__hA__xbyteA(%l_crypted);
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N68030;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
@@ -166,14 +171,19 @@ function WeakCrypt__m_encrypt_1__pS(%this_v, %p_value) {
 function WeakCrypt__m_decrypt_1__pS(%this_v, %p_value) {
     %l_value = "";
     %l_decrypted = "";
+    %jreturn_N68323 = "";
     %l_e = "";
     %l_value = %p_value;
     while (1) {
-        %l_decrypted = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(%this_v), DatabaseEncoder__s_decode_1__hS(%l_value));
+        %l_decrypted = jm_decrypt_1__hU__xbyteA(WeakCrypt__uget_abCrypt(%this_v), DatabaseEncoder__s_decode_1__hS(%l_value));
         if (($jexc != 0)) {
             break;
         }
-        return jr_newString1(%l_decrypted);
+        %jreturn_N68323 = jr_newString1(%l_decrypted);
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N68323;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {

@@ -74,45 +74,45 @@ function J2MEKeyFactory__new_0() {
     return 0;
 }
 function J2MEKeyFactory__m_init_0(%this_v) {
-    %jtmp_N66860 = "";
+    %jtmp_N66515 = "";
     %l_gameKeyArray = "";
     %l_inputFactory = "";
     %l_index = "";
-    %jfirst_N67387 = "";
-    %jtmp_N66860 = jr_newArray(24);
-    jr_aset(%jtmp_N66860, 0, jgetf_DOWN(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 1, jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 2, jgetf_GAME_A(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 3, jgetf_GAME_B(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 4, jgetf_GAME_C(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 5, jgetf_GAME_D(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 6, jgetf_KEY_NUM0(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 7, jgetf_KEY_NUM1(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 8, jgetf_KEY_NUM2(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 9, jgetf_KEY_NUM3(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 10, jgetf_KEY_NUM4(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 11, jgetf_KEY_NUM5(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 12, jgetf_KEY_NUM6(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 13, jgetf_KEY_NUM7(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 14, jgetf_KEY_NUM8(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 15, jgetf_KEY_NUM9(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 16, jgetf_KEY_POUND(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 17, jgetf_KEY_STAR(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 18, jgetf_LEFT(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 19, jgetf_LEVEL_DOWN(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 20, jgetf_LEVEL_UP(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 21, jgetf_NONE(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 22, jgetf_RIGHT(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N66860, 23, jgetf_UP(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
-    %l_gameKeyArray = %jtmp_N66860;
+    %jfirst_N67042 = "";
+    %jtmp_N66515 = jr_newArray(24);
+    jr_aset(%jtmp_N66515, 0, jgetf_DOWN(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 1, jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 2, jgetf_GAME_A(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 3, jgetf_GAME_B(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 4, jgetf_GAME_C(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 5, jgetf_GAME_D(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 6, jgetf_KEY_NUM0(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 7, jgetf_KEY_NUM1(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 8, jgetf_KEY_NUM2(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 9, jgetf_KEY_NUM3(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 10, jgetf_KEY_NUM4(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 11, jgetf_KEY_NUM5(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 12, jgetf_KEY_NUM6(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 13, jgetf_KEY_NUM7(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 14, jgetf_KEY_NUM8(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 15, jgetf_KEY_NUM9(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 16, jgetf_KEY_POUND(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 17, jgetf_KEY_STAR(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 18, jgetf_LEFT(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 19, jgetf_LEVEL_DOWN(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 20, jgetf_LEVEL_UP(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 21, jgetf_NONE(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 22, jgetf_RIGHT(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N66515, 23, jgetf_UP(J2MEKeyFactory__uget_gameKeyFactory(%this_v)));
+    %l_gameKeyArray = %jtmp_N66515;
     %l_inputFactory = InputFactory__s_getInstance_0();
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = jr_alen(%l_gameKeyArray);
-    %jfirst_N67387 = 1;
+    %jfirst_N67042 = 1;
     while (1) {
-        %jfirst_N67387 = 0;
+        %jfirst_N67042 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

@@ -78,7 +78,7 @@ function BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_D
 function BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas(%this_v, %p_allBinaryGameCanvas) {
     %l_allBinaryGameCanvas = "";
     %l_allBinaryGameCanvas = %p_allBinaryGameCanvas;
-    jm_setNonBotPaintableP_1__hU(%l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
+    jm_setNonBotPaintableP_1__hU__xPaintable(%l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }

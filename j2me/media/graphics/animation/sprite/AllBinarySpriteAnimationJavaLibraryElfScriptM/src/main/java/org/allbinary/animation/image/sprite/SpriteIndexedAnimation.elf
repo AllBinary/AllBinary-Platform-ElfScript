@@ -75,15 +75,15 @@ function SpriteIndexedAnimation__m_getAnimationSize_0(%this_v) {
 function SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(%this_v, %p_basicColor) {
     %l_basicColor = "";
     %l_index = "";
-    %jfirst_N73789 = "";
+    %jfirst_N71597 = "";
     %l_basicColor = %p_basicColor;
     %l_index = 0;
-    %jfirst_N73789 = 1;
+    %jfirst_N71597 = 1;
     while (1) {
-        if ((!(%jfirst_N73789 != 0))) {
+        if ((!(%jfirst_N71597 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N73789 = 0;
+        %jfirst_N71597 = 0;
         if ((!((%l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(%this_v))) != 0))) {
             break;
         }

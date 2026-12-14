@@ -26,10 +26,10 @@ function GameAdStateFactory__clinit() {
     return 0;
 }
 function GameAdStateFactory__initFields(%this_v) {
-    %jtmp_N67265 = "";
-    %jtmp_N67265 = jr_newArray(1);
-    jr_aset(%jtmp_N67265, 0, GameAdState__new_1(AppNameLicensingAdConfiguration__new_0()));
-    GameAdStateFactory__uset_gameAdStateArray(%this_v, %jtmp_N67265);
+    %jtmp_N66420 = "";
+    %jtmp_N66420 = jr_newArray(1);
+    jr_aset(%jtmp_N66420, 0, GameAdState__new_1(AppNameLicensingAdConfiguration__new_0()));
+    GameAdStateFactory__uset_gameAdStateArray(%this_v, %jtmp_N66420);
     if (($jexc != 0)) {
         return 0;
     }

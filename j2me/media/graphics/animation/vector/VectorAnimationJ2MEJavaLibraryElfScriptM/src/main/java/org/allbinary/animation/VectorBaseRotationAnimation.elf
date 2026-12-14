@@ -48,7 +48,7 @@ function VectorBaseRotationAnimation__init_4(%this_v, %p_angleInfo, %p_currentPo
         return 0;
     }
     VectorBaseRotationAnimation__initFields(%this_v);
-    jm_setPoints_1__hA(%this_v, %l_currentPoints);
+    jm_setPoints_1__hA__xintAAA(%this_v, %l_currentPoints);
     if (($jexc != 0)) {
         return 0;
     }

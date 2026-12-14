@@ -107,15 +107,15 @@ function HealthHudWidget__new_4(%p_animationInterface, %p_healthInterface, %p_lo
 }
 function HealthHudWidget__m_update_0(%this_v) {
     %l_index = "";
-    %jfirst_N70183 = "";
+    %jfirst_N69707 = "";
     if (((HealthHudWidget__uget_xArray(%this_v) != 0) != 0)) {
         %l_index = 0;
-        %jfirst_N70183 = 1;
+        %jfirst_N69707 = 1;
         while (1) {
-            if ((!(%jfirst_N70183 != 0))) {
+            if ((!(%jfirst_N69707 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N70183 = 0;
+            %jfirst_N69707 = 0;
             if ((!((%l_index < jr_alen(HealthHudWidget__uget_xArray(%this_v))) != 0))) {
                 break;
             }
@@ -167,19 +167,19 @@ function HealthHudWidget__m_onHealthChange_0(%this_v) {
 function HealthHudWidget__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_index = "";
-    %jfirst_N71174 = "";
+    %jfirst_N70698 = "";
     %l_graphics = %p_graphics;
     jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N71174 = 1;
+    %jfirst_N70698 = 1;
     while (1) {
-        if ((!(%jfirst_N71174 != 0))) {
+        if ((!(%jfirst_N70698 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71174 = 0;
+        %jfirst_N70698 = 0;
         if ((!((%l_index < HealthHudWidget__uget_max(%this_v)) != 0))) {
             break;
         }

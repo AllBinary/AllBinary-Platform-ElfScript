@@ -42,21 +42,21 @@ function UpGameKeyEventHandler__sset_instanceArray(%v) {
     return 0;
 }
 function UpGameKeyEventHandler__clinit() {
-    %jtmp_N66979 = "";
+    %jtmp_N66653 = "";
     if (($UpGameKeyEventHandler__sinit != 0)) {
         return 0;
     }
     $UpGameKeyEventHandler__sinit = 1;
     UpGameKeyEventHandlerBase__clinit();
     $UpGameKeyEventHandler__sv_instance = UpGameKeyEventHandler__new_0();
-    %jtmp_N66979 = jr_newArray(6);
-    jr_aset(%jtmp_N66979, 0, UpGameKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_N66979, 1, UpGameKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_N66979, 2, UpGameKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_N66979, 3, UpGameKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_N66979, 4, UpGameKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_N66979, 5, UpGameKeyEventHandlerBase__new_0());
-    $UpGameKeyEventHandler__sv_instanceArray = %jtmp_N66979;
+    %jtmp_N66653 = jr_newArray(6);
+    jr_aset(%jtmp_N66653, 0, UpGameKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66653, 1, UpGameKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66653, 2, UpGameKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66653, 3, UpGameKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66653, 4, UpGameKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66653, 5, UpGameKeyEventHandlerBase__new_0());
+    $UpGameKeyEventHandler__sv_instanceArray = %jtmp_N66653;
     return 0;
     return 0;
 }
@@ -115,18 +115,18 @@ function UpGameKeyEventHandler__new_0() {
 }
 function UpGameKeyEventHandler__m_removeAllListeners_0(%this_v) {
     %l_index = "";
-    %jfirst_N67439 = "";
+    %jfirst_N67113 = "";
     UpGameKeyEventHandlerBase__m_removeAllListeners_0(%this_v);
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = ji((jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1));
-    %jfirst_N67439 = 1;
+    %jfirst_N67113 = 1;
     while (1) {
-        if ((!(%jfirst_N67439 != 0))) {
+        if ((!(%jfirst_N67113 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N67439 = 0;
+        %jfirst_N67113 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -144,19 +144,19 @@ function UpGameKeyEventHandler__m_removeAllListeners_0(%this_v) {
 function UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_index = "";
-    %jfirst_N67640 = "";
+    %jfirst_N67314 = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
     UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(%this_v, %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = ji((jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1));
-    %jfirst_N67640 = 1;
+    %jfirst_N67314 = 1;
     while (1) {
-        if ((!(%jfirst_N67640 != 0))) {
+        if ((!(%jfirst_N67314 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N67640 = 0;
+        %jfirst_N67314 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -174,19 +174,19 @@ function UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventList
 function UpGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_index = "";
-    %jfirst_N67872 = "";
+    %jfirst_N67546 = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
     UpGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(%this_v, %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = ji((jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1));
-    %jfirst_N67872 = 1;
+    %jfirst_N67546 = 1;
     while (1) {
-        if ((!(%jfirst_N67872 != 0))) {
+        if ((!(%jfirst_N67546 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N67872 = 0;
+        %jfirst_N67546 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }

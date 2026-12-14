@@ -27,7 +27,7 @@ function OpenGLESGL10Image__clinit() {
     return 0;
 }
 function OpenGLESGL10Image__initFields(%this_v) {
-    OpenGLESGL10Image__uset_textureVertexFloatBuffer(%this_v, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji(jr_imul(ji(jr_imul(4, 4)), 2))), ByteOrder__s_nativeOrder_0())));
+    OpenGLESGL10Image__uset_textureVertexFloatBuffer(%this_v, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji(jr_imul(ji(jr_imul(4, 4)), 2))), ByteOrder__s_nativeOrder_0())));
     if (($jexc != 0)) {
         return 0;
     }
@@ -185,7 +185,7 @@ function OpenGLESGL10Image_1__clinit() {
     return 0;
 }
 function OpenGLESGL10Image_1__initFields(%this_v) {
-    %jtmp_N74388 = "";
+    %jtmp_N73859 = "";
     OpenGLESGL10Image_1__uset_glUtil(%this_v, GLUtil__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
@@ -202,28 +202,28 @@ function OpenGLESGL10Image_1__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    OpenGLESGL10Image_1__uset_regionTextureVertexFloatBuffer(%this_v, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji(jr_imul(ji(jr_imul(4, 4)), 2))), ByteOrder__s_nativeOrder_0())));
+    OpenGLESGL10Image_1__uset_regionTextureVertexFloatBuffer(%this_v, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji(jr_imul(ji(jr_imul(4, 4)), 2))), ByteOrder__s_nativeOrder_0())));
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N74388 = jr_newArray(12);
-    jr_aset(%jtmp_N74388, 0, 0);
-    jr_aset(%jtmp_N74388, 1, 0);
-    jr_aset(%jtmp_N74388, 2, 0);
-    jr_aset(%jtmp_N74388, 3, 0);
-    jr_aset(%jtmp_N74388, 4, 0);
-    jr_aset(%jtmp_N74388, 5, 0);
-    jr_aset(%jtmp_N74388, 6, 0);
-    jr_aset(%jtmp_N74388, 7, 0);
-    jr_aset(%jtmp_N74388, 8, 0);
-    jr_aset(%jtmp_N74388, 9, 0);
-    jr_aset(%jtmp_N74388, 10, 0);
-    jr_aset(%jtmp_N74388, 11, 0);
-    OpenGLESGL10Image_1__uset_regionRectangleFloatArray(%this_v, %jtmp_N74388);
+    %jtmp_N73859 = jr_newArray(12);
+    jr_aset(%jtmp_N73859, 0, 0);
+    jr_aset(%jtmp_N73859, 1, 0);
+    jr_aset(%jtmp_N73859, 2, 0);
+    jr_aset(%jtmp_N73859, 3, 0);
+    jr_aset(%jtmp_N73859, 4, 0);
+    jr_aset(%jtmp_N73859, 5, 0);
+    jr_aset(%jtmp_N73859, 6, 0);
+    jr_aset(%jtmp_N73859, 7, 0);
+    jr_aset(%jtmp_N73859, 8, 0);
+    jr_aset(%jtmp_N73859, 9, 0);
+    jr_aset(%jtmp_N73859, 10, 0);
+    jr_aset(%jtmp_N73859, 11, 0);
+    OpenGLESGL10Image_1__uset_regionRectangleFloatArray(%this_v, %jtmp_N73859);
     if (($jexc != 0)) {
         return 0;
     }
-    OpenGLESGL10Image_1__uset_regionRectangleVertexFloatBuffer(%this_v, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji(jr_imul(ji(jr_imul(4, 4)), 3))), ByteOrder__s_nativeOrder_0())));
+    OpenGLESGL10Image_1__uset_regionRectangleVertexFloatBuffer(%this_v, jm_asFloatBuffer_0(jm_order_1__hU__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji(jr_imul(ji(jr_imul(4, 4)), 3))), ByteOrder__s_nativeOrder_0())));
     if (($jexc != 0)) {
         return 0;
     }

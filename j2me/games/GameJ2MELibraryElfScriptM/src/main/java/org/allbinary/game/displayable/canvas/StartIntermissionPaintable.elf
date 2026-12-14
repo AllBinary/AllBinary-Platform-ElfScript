@@ -142,7 +142,7 @@ function StartIntermissionPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphi
     %l_displayInfo = "";
     %l_beginWidth = "";
     %l_index = "";
-    %jfirst_N83800 = "";
+    %jfirst_N92265 = "";
     %l_graphics = %p_graphics;
     jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
@@ -166,12 +166,12 @@ function StartIntermissionPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphi
     }
     %l_beginWidth = 0;
     %l_index = ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(%this_v)) - 1));
-    %jfirst_N83800 = 1;
+    %jfirst_N92265 = 1;
     while (1) {
-        if ((!(%jfirst_N83800 != 0))) {
+        if ((!(%jfirst_N92265 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N83800 = 0;
+        %jfirst_N92265 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -204,7 +204,7 @@ function StartIntermissionPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphi
 function StartIntermissionPaintable__m_update_0(%this_v) {
     %l_level = "";
     %l_index = "";
-    %jfirst_N84546 = "";
+    %jfirst_N93011 = "";
     %l_level = jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(%this_v))));
     if (($jexc != 0)) {
         return 0;
@@ -214,12 +214,12 @@ function StartIntermissionPaintable__m_update_0(%this_v) {
         return 0;
     }
     %l_index = ji((jr_alen(StartIntermissionPaintable__uget_stringArray(%this_v)) - 1));
-    %jfirst_N84546 = 1;
+    %jfirst_N93011 = 1;
     while (1) {
-        if ((!(%jfirst_N84546 != 0))) {
+        if ((!(%jfirst_N93011 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N84546 = 0;
+        %jfirst_N93011 = 0;
         if ((!((%l_index >= 1) != 0))) {
             break;
         }

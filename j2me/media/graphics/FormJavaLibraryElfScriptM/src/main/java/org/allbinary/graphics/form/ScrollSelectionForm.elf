@@ -118,8 +118,10 @@ function ScrollSelectionForm__s_createForm_6__pSAOIOO(%p_title, %p_items, %p_for
     %l_border = "";
     %l_backgroundBasicColor = "";
     %l_foregroundBasicColor = "";
+    %jreturn_N85487 = "";
     %l_commonStrings = "";
     %l_logUtil = "";
+    %jreturn_N85456 = "";
     %l_e = "";
     ScrollSelectionForm__clinit();
     %l_title = %p_title;
@@ -130,7 +132,11 @@ function ScrollSelectionForm__s_createForm_6__pSAOIOO(%p_title, %p_items, %p_for
     %l_foregroundBasicColor = %p_foregroundBasicColor;
     while (1) {
         if (((%l_formPaintableFactory == ItemPaintableFactory__s_getInstance_0()) != 0)) {
-            return ScrollSelectionForm__new_7(%l_title, %l_items, %l_formPaintableFactory, %l_border, (-3), %l_backgroundBasicColor, %l_foregroundBasicColor);
+            %jreturn_N85487 = ScrollSelectionForm__new_7(%l_title, %l_items, %l_formPaintableFactory, %l_border, (-3), %l_backgroundBasicColor, %l_foregroundBasicColor);
+            if ($jexc != 0) {
+                break;
+            }
+            return %jreturn_N85487;
         } else {
             %l_commonStrings = CommonStrings__s_getInstance_0();
             if (($jexc != 0)) {
@@ -144,7 +150,11 @@ function ScrollSelectionForm__s_createForm_6__pSAOIOO(%p_title, %p_items, %p_for
             if (($jexc != 0)) {
                 break;
             }
-            return PaintableForm__s_getNullPaintableForm_0();
+            %jreturn_N85456 = PaintableForm__s_getNullPaintableForm_0();
+            if ($jexc != 0) {
+                break;
+            }
+            return %jreturn_N85456;
         }
         break;
     }
@@ -410,7 +420,7 @@ function ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(%this_v, %p_it
     %l_nextItem = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N84507 = "";
+    %jfirst_N89449 = "";
     %l_item = %p_item;
     %l_nextItem = 0;
     %l_size = jm_size_0(%this_v);
@@ -418,12 +428,12 @@ function ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(%this_v, %p_it
         return 0;
     }
     %l_index = 0;
-    %jfirst_N84507 = 1;
+    %jfirst_N89449 = 1;
     while (1) {
-        if ((!(%jfirst_N84507 != 0))) {
+        if ((!(%jfirst_N89449 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N84507 = 0;
+        %jfirst_N89449 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -461,7 +471,7 @@ function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(%this_v,
     %l_height = "";
     %l_diffX = "";
     %l_index = "";
-    %jfirst_N85469 = "";
+    %jfirst_N90411 = "";
     %l_point = %p_point;
     %l_start = jm_getStartIndex_0(%this_v);
     if (($jexc != 0)) {
@@ -520,12 +530,12 @@ function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(%this_v,
     %l_height = 0;
     %l_diffX = 0;
     %l_index = %l_start;
-    %jfirst_N85469 = 1;
+    %jfirst_N90411 = 1;
     while (1) {
-        if ((!(%jfirst_N85469 != 0))) {
+        if ((!(%jfirst_N90411 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N85469 = 0;
+        %jfirst_N90411 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

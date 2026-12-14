@@ -76,9 +76,9 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPer
     %l_nextBasicArrayList = "";
     %l_framePoints = "";
     %l_index = "";
-    %jfirst_N66680 = "";
+    %jfirst_N66393 = "";
     %l_pointIndex = "";
-    %jfirst_N66784 = "";
+    %jfirst_N66497 = "";
     %l_vector = %p_vector;
     %l_pointsPerFrame = %p_pointsPerFrame;
     %l_size = jm_size_0(%l_vector);
@@ -92,12 +92,12 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPer
     %l_nextBasicArrayList = 0;
     %l_framePoints = 0;
     %l_index = 0;
-    %jfirst_N66680 = 1;
+    %jfirst_N66393 = 1;
     while (1) {
-        if ((!(%jfirst_N66680 != 0))) {
+        if ((!(%jfirst_N66393 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N66680 = 0;
+        %jfirst_N66393 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -110,12 +110,12 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPer
             break;
         }
         %l_pointIndex = 0;
-        %jfirst_N66784 = 1;
+        %jfirst_N66497 = 1;
         while (1) {
-            if ((!(%jfirst_N66784 != 0))) {
+            if ((!(%jfirst_N66497 != 0))) {
                 %l_pointIndex = ji((%l_pointIndex + 1));
             }
-            %jfirst_N66784 = 0;
+            %jfirst_N66497 = 0;
             if ((!((%l_pointIndex < jr_alen(%l_framePoints)) != 0))) {
                 break;
             }
@@ -146,9 +146,9 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasi
     %l_nextBasicArrayList = "";
     %l_framePoints = "";
     %l_index = "";
-    %jfirst_N67376 = "";
+    %jfirst_N67089 = "";
     %l_pointIndex = "";
-    %jfirst_N67548 = "";
+    %jfirst_N67261 = "";
     %l_vector = %p_vector;
     %l_size = jm_size_0(%l_vector);
     if (($jexc != 0)) {
@@ -161,12 +161,12 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasi
     %l_nextBasicArrayList = 0;
     %l_framePoints = 0;
     %l_index = 0;
-    %jfirst_N67376 = 1;
+    %jfirst_N67089 = 1;
     while (1) {
-        if ((!(%jfirst_N67376 != 0))) {
+        if ((!(%jfirst_N67089 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N67376 = 0;
+        %jfirst_N67089 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -183,12 +183,12 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasi
             break;
         }
         %l_pointIndex = 0;
-        %jfirst_N67548 = 1;
+        %jfirst_N67261 = 1;
         while (1) {
-            if ((!(%jfirst_N67548 != 0))) {
+            if ((!(%jfirst_N67261 != 0))) {
                 %l_pointIndex = ji((%l_pointIndex + 1));
             }
-            %jfirst_N67548 = 0;
+            %jfirst_N67261 = 0;
             if ((!((%l_pointIndex < jr_alen(%l_framePoints)) != 0))) {
                 break;
             }
@@ -217,7 +217,7 @@ function VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasi
     %l_points = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N68045 = "";
+    %jfirst_N67758 = "";
     %l_nextPoint = "";
     %l_list = %p_list;
     %l_points = jr_newArray2(jm_size_0(%l_list), 2);
@@ -229,12 +229,12 @@ function VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasi
         return 0;
     }
     %l_index = 0;
-    %jfirst_N68045 = 1;
+    %jfirst_N67758 = 1;
     while (1) {
-        if ((!(%jfirst_N68045 != 0))) {
+        if ((!(%jfirst_N67758 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N68045 = 0;
+        %jfirst_N67758 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

@@ -151,7 +151,7 @@ function GameMidlet__init_1(%this_v, %p_clientInformationFactory) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_addListenerInterface_1__hU(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0());
+    jm_addListenerInterface_1__hU__xChangedGameFeatureListener(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }
@@ -949,7 +949,7 @@ function GameMidlet__m_commandAction_2__pOO__xCommand_Displayable(%this_v, %p_co
                 if (($jexc != 0)) {
                     break;
                 }
-                jm_setStartStateHashtable_1__hU(%this_v, jm_get_1__hI(%l_keyValuePersistance, %l_index));
+                jm_setStartStateHashtable_1__hU__xABHashtable(%this_v, jm_get_1__hI(%l_keyValuePersistance, %l_index));
                 if (($jexc != 0)) {
                     break;
                 }

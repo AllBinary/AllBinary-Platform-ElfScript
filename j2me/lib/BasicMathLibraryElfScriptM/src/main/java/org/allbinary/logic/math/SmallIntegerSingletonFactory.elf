@@ -145,17 +145,17 @@ function SmallIntegerSingletonFactory__m_initWithRange_2__pII(%this_v, %p_value,
     %l_value = "";
     %l_negativeValue = "";
     %l_index = "";
-    %jfirst_N68466 = "";
-    %jfirst_N68627 = "";
+    %jfirst_N68631 = "";
+    %jfirst_N68792 = "";
     %l_value = %p_value;
     %l_negativeValue = %p_negativeValue;
     %l_index = ji((%l_value - 1));
-    %jfirst_N68466 = 1;
+    %jfirst_N68631 = 1;
     while (1) {
-        if ((!(%jfirst_N68466 != 0))) {
+        if ((!(%jfirst_N68631 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N68466 = 0;
+        %jfirst_N68631 = 0;
         if ((!((%l_index >= SmallIntegerSingletonFactory__uget_lastMin(%this_v)) != 0))) {
             break;
         }
@@ -168,12 +168,12 @@ function SmallIntegerSingletonFactory__m_initWithRange_2__pII(%this_v, %p_value,
         return 0;
     }
     %l_index = ji((%l_negativeValue - 1));
-    %jfirst_N68627 = 1;
+    %jfirst_N68792 = 1;
     while (1) {
-        if ((!(%jfirst_N68627 != 0))) {
+        if ((!(%jfirst_N68792 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N68627 = 0;
+        %jfirst_N68792 = 0;
         if ((!((%l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(%this_v)) != 0))) {
             break;
         }
@@ -197,16 +197,16 @@ function SmallIntegerSingletonFactory__m_initWithRange_2__pII(%this_v, %p_value,
 }
 function SmallIntegerSingletonFactory__m_init_0(%this_v) {
     %l_index = "";
-    %jfirst_N69052 = "";
-    %jfirst_N69216 = "";
+    %jfirst_N69217 = "";
+    %jfirst_N69381 = "";
     if (((((SmallIntegerSingletonFactory__uget_lastMin(%this_v) < SmallIntegerSingletonFactory__uget_POSITIVE_MAX(%this_v)) != 0) || ((SmallIntegerSingletonFactory__uget_lastNegativeMin(%this_v) < SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(%this_v)) != 0)) != 0)) {
         %l_index = ji((SmallIntegerSingletonFactory__uget_POSITIVE_MAX(%this_v) - 1));
-        %jfirst_N69052 = 1;
+        %jfirst_N69217 = 1;
         while (1) {
-            if ((!(%jfirst_N69052 != 0))) {
+            if ((!(%jfirst_N69217 != 0))) {
                 %l_index = ji((%l_index - 1));
             }
-            %jfirst_N69052 = 0;
+            %jfirst_N69217 = 0;
             if ((!((%l_index >= SmallIntegerSingletonFactory__uget_lastMin(%this_v)) != 0))) {
                 break;
             }
@@ -219,12 +219,12 @@ function SmallIntegerSingletonFactory__m_init_0(%this_v) {
             return 0;
         }
         %l_index = ji((SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(%this_v) - 1));
-        %jfirst_N69216 = 1;
+        %jfirst_N69381 = 1;
         while (1) {
-            if ((!(%jfirst_N69216 != 0))) {
+            if ((!(%jfirst_N69381 != 0))) {
                 %l_index = ji((%l_index - 1));
             }
-            %jfirst_N69216 = 0;
+            %jfirst_N69381 = 0;
             if ((!((%l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(%this_v)) != 0))) {
                 break;
             }

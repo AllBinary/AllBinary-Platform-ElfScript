@@ -114,14 +114,14 @@ function PressGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterfa
 function PressGameKeyEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_index = "";
-    %jfirst_N68945 = "";
+    %jfirst_N67936 = "";
     %l_playerGameInput = "";
     %l_e = "";
     %l_eventObject = %p_eventObject;
     %l_index = jm_size_0(PressGameKeyEventHandler__uget_list(%this_v));
-    %jfirst_N68945 = 1;
+    %jfirst_N67936 = 1;
     while (1) {
-        %jfirst_N68945 = 0;
+        %jfirst_N67936 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

@@ -60,7 +60,7 @@ function CommandCurrentSelectionForm__init_6(%this_v, %p_title, %p_items, %p_bor
     if (($jexc != 0)) {
         return 0;
     }
-    jm_addAll_1__hA(%this_v, %l_items);
+    jm_addAll_1__hA__xABCustomItemA(%this_v, %l_items);
     if (($jexc != 0)) {
         return 0;
     }
@@ -95,16 +95,16 @@ function CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(%this
 function CommandCurrentSelectionForm__m_initAnimations_0(%this_v) {
     %l_nullAnimation = "";
     %l_index = "";
-    %jfirst_N75437 = "";
-    %jfirst_N75551 = "";
+    %jfirst_N79020 = "";
+    %jfirst_N79134 = "";
     %l_nullAnimation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(%this_v));
-    %jfirst_N75437 = 1;
+    %jfirst_N79020 = 1;
     while (1) {
-        %jfirst_N75437 = 0;
+        %jfirst_N79020 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -118,9 +118,9 @@ function CommandCurrentSelectionForm__m_initAnimations_0(%this_v) {
         return 0;
     }
     %l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(%this_v));
-    %jfirst_N75551 = 1;
+    %jfirst_N79134 = 1;
     while (1) {
-        %jfirst_N75551 = 0;
+        %jfirst_N79134 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -139,12 +139,12 @@ function CommandCurrentSelectionForm__m_initAnimations_0(%this_v) {
 function CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(%this_v, %p_items) {
     %l_items = "";
     %l_index = "";
-    %jfirst_N75690 = "";
+    %jfirst_N79273 = "";
     %l_items = %p_items;
     %l_index = jr_alen(%l_items);
-    %jfirst_N75690 = 1;
+    %jfirst_N79273 = 1;
     while (1) {
-        %jfirst_N75690 = 0;
+        %jfirst_N79273 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -222,13 +222,13 @@ function CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItem
     %l_graphics = "";
     %l_items = "";
     %l_index = "";
-    %jfirst_N76875 = "";
+    %jfirst_N80458 = "";
     %l_graphics = %p_graphics;
     %l_items = %p_items;
     %l_index = jr_alen(%l_items);
-    %jfirst_N76875 = 1;
+    %jfirst_N80458 = 1;
     while (1) {
-        %jfirst_N76875 = 0;
+        %jfirst_N80458 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

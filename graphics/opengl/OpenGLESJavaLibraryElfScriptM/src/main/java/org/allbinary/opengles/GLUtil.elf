@@ -89,7 +89,7 @@ function GLUtil__m_makeFloatBuffer3_3__pDDD(%this_v, %p_p_a, %p_p_b, %p_p_c) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_order_1__hU(%l_b, ByteOrder__s_nativeOrder_0());
+    jm_order_1__hU__xByteOrder(%l_b, ByteOrder__s_nativeOrder_0());
     if (($jexc != 0)) {
         return 0;
     }
@@ -132,7 +132,7 @@ function GLUtil__m_makeFloatBuffer4_4__pDDDD(%this_v, %p_p_a, %p_p_b, %p_p_c, %p
     if (($jexc != 0)) {
         return 0;
     }
-    jm_order_1__hU(%l_b, ByteOrder__s_nativeOrder_0());
+    jm_order_1__hU__xByteOrder(%l_b, ByteOrder__s_nativeOrder_0());
     if (($jexc != 0)) {
         return 0;
     }
@@ -171,11 +171,11 @@ function GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer(%this_v, %p_byteBuffer) {
     %l_unsigned = "";
     %l_v = "";
     %l_byteBuffer = %p_byteBuffer;
-    %l_b = ByteBuffer__s_allocateDirect_1__hU(ji(jr_imul(jm_limit_0(%l_byteBuffer), GLUtil__uget_BYTES_PER_FLOAT(%this_v))));
+    %l_b = ByteBuffer__s_allocateDirect_1__hI(ji(jr_imul(jm_limit_0(%l_byteBuffer), GLUtil__uget_BYTES_PER_FLOAT(%this_v))));
     if (($jexc != 0)) {
         return 0;
     }
-    jm_order_1__hU(%l_b, ByteOrder__s_nativeOrder_0());
+    jm_order_1__hU__xByteOrder(%l_b, ByteOrder__s_nativeOrder_0());
     if (($jexc != 0)) {
         return 0;
     }
@@ -186,7 +186,7 @@ function GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer(%this_v, %p_byteBuffer) {
     %l_unsigned = 0;
     %l_v = 0;
     while ((jm_hasRemaining_0(%l_byteBuffer) != 0)) {
-        %l_unsigned = (jr_and((ji(jm_get_0(%l_byteBuffer))), 255));
+        %l_unsigned = (jr_and((jm_get_0(%l_byteBuffer)), 255));
         if (($jexc != 0)) {
             break;
         }
@@ -225,7 +225,7 @@ function GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float(%this_v, %p_uvs
     %l_cosA = "";
     %l_sinA = "";
     %l_i = "";
-    %jfirst_N67646 = "";
+    %jfirst_N69412 = "";
     %l_u = "";
     %l_v = "";
     %l_du = "";
@@ -249,12 +249,12 @@ function GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float(%this_v, %p_uvs
         return 0;
     }
     %l_i = 0;
-    %jfirst_N67646 = 1;
+    %jfirst_N69412 = 1;
     while (1) {
-        if ((!(%jfirst_N67646 != 0))) {
+        if ((!(%jfirst_N69412 != 0))) {
             %l_i = ji((%l_i + 2));
         }
-        %jfirst_N67646 = 0;
+        %jfirst_N69412 = 0;
         if ((!((%l_i < jr_alen(%l_uvs)) != 0))) {
             break;
         }

@@ -89,7 +89,7 @@ function GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor(%this_v, %p_basi
     %l_item = "";
     %l_stringComponent = "";
     %l_index = "";
-    %jfirst_N74595 = "";
+    %jfirst_N77439 = "";
     %l_basicColor = %p_basicColor;
     %l_mainGameDemoStatePaintable = jm_getMainDemoStatePaintable_0(%this_v);
     if (($jexc != 0)) {
@@ -114,12 +114,12 @@ function GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor(%this_v, %p_basi
     %l_item = 0;
     %l_stringComponent = 0;
     %l_index = ji((jm_size_0(%l_scrollSelectionForm) - 1));
-    %jfirst_N74595 = 1;
+    %jfirst_N77439 = 1;
     while (1) {
-        if ((!(%jfirst_N74595 != 0))) {
+        if ((!(%jfirst_N77439 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N74595 = 0;
+        %jfirst_N77439 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }

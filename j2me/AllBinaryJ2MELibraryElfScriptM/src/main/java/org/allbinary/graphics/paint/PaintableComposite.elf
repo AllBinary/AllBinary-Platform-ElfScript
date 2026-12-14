@@ -56,15 +56,15 @@ function PaintableComposite__new_1(%p_paintableArray) {
 function PaintableComposite__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_index = "";
-    %jfirst_N66519 = "";
+    %jfirst_N66464 = "";
     %l_graphics = %p_graphics;
     %l_index = ji((jr_alen(PaintableComposite__uget_paintableArray(%this_v)) - 1));
-    %jfirst_N66519 = 1;
+    %jfirst_N66464 = 1;
     while (1) {
-        if ((!(%jfirst_N66519 != 0))) {
+        if ((!(%jfirst_N66464 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N66519 = 0;
+        %jfirst_N66464 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -82,15 +82,15 @@ function PaintableComposite__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
 function PaintableComposite__m_paintThreed_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_index = "";
-    %jfirst_N66722 = "";
+    %jfirst_N66667 = "";
     %l_graphics = %p_graphics;
     %l_index = ji((jr_alen(PaintableComposite__uget_paintableArray(%this_v)) - 1));
-    %jfirst_N66722 = 1;
+    %jfirst_N66667 = 1;
     while (1) {
-        if ((!(%jfirst_N66722 != 0))) {
+        if ((!(%jfirst_N66667 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N66722 = 0;
+        %jfirst_N66667 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }

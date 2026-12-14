@@ -4449,10 +4449,10 @@ function NoDecimalTrigTable__m_antiTan_2__pII(%this_v, %p_dx, %p_dy) {
     %l_ratio = "";
     %l_dxl = "";
     %l_index = "";
-    %jfirst_N106635 = "";
-    %jfirst_N106432 = "";
-    %jfirst_N106089 = "";
-    %jfirst_N105886 = "";
+    %jfirst_N107422 = "";
+    %jfirst_N107219 = "";
+    %jfirst_N106876 = "";
+    %jfirst_N106673 = "";
     %l_stringBuffer = "";
     %l_dx = %p_dx;
     %l_dy = %p_dy;
@@ -4471,12 +4471,12 @@ function NoDecimalTrigTable__m_antiTan_2__pII(%this_v, %p_dx, %p_dy) {
     }
     if ((((((%l_dx >= 0) != 0) && ((%l_dy < 0) != 0))) != 0)) {
         %l_index = 180;
-        %jfirst_N106635 = 1;
+        %jfirst_N107422 = 1;
         while (1) {
-            if ((!(%jfirst_N106635 != 0))) {
+            if ((!(%jfirst_N107422 != 0))) {
                 %l_index = ji((%l_index - 1));
             }
-            %jfirst_N106635 = 0;
+            %jfirst_N107422 = 0;
             if ((!((%l_index > 90) != 0))) {
                 break;
             }
@@ -4493,12 +4493,12 @@ function NoDecimalTrigTable__m_antiTan_2__pII(%this_v, %p_dx, %p_dy) {
         }
     } else if ((((((%l_dx < 0) != 0) && ((%l_dy <= 0) != 0))) != 0)) {
         %l_index = 270;
-        %jfirst_N106432 = 1;
+        %jfirst_N107219 = 1;
         while (1) {
-            if ((!(%jfirst_N106432 != 0))) {
+            if ((!(%jfirst_N107219 != 0))) {
                 %l_index = ji((%l_index - 1));
             }
-            %jfirst_N106432 = 0;
+            %jfirst_N107219 = 0;
             if ((!((%l_index > 180) != 0))) {
                 break;
             }
@@ -4511,12 +4511,12 @@ function NoDecimalTrigTable__m_antiTan_2__pII(%this_v, %p_dx, %p_dy) {
         }
     } else if ((((((%l_dx < 0) != 0) && ((%l_dy > 0) != 0))) != 0)) {
         %l_index = (ji((jr_alen(NoDecimalTrigTable__uget_noDecimalTan(%this_v)) - 1)));
-        %jfirst_N106089 = 1;
+        %jfirst_N106876 = 1;
         while (1) {
-            if ((!(%jfirst_N106089 != 0))) {
+            if ((!(%jfirst_N106876 != 0))) {
                 %l_index = ji((%l_index - 1));
             }
-            %jfirst_N106089 = 0;
+            %jfirst_N106876 = 0;
             if ((!((%l_index > 270) != 0))) {
                 break;
             }
@@ -4533,12 +4533,12 @@ function NoDecimalTrigTable__m_antiTan_2__pII(%this_v, %p_dx, %p_dy) {
         }
     } else if ((((((%l_dx >= 0) != 0) && ((%l_dy >= 0) != 0))) != 0)) {
         %l_index = 90;
-        %jfirst_N105886 = 1;
+        %jfirst_N106673 = 1;
         while (1) {
-            if ((!(%jfirst_N105886 != 0))) {
+            if ((!(%jfirst_N106673 != 0))) {
                 %l_index = ji((%l_index - 1));
             }
-            %jfirst_N105886 = 0;
+            %jfirst_N106673 = 0;
             if ((!((%l_index > 0) != 0))) {
                 break;
             }
@@ -4611,9 +4611,9 @@ function NoDecimalTrigTable__m_antiTanDebug_4__pIIII(%this_v, %p_screenX, %p_scr
     %l_angleFactory = "";
     %l_angle = "";
     %l_index = "";
-    %jfirst_N108493 = "";
+    %jfirst_N109280 = "";
     %l_index2 = "";
-    %jfirst_N108501 = "";
+    %jfirst_N109288 = "";
     %l_screenX = %p_screenX;
     %l_screenY = %p_screenY;
     %l_targetX = %p_targetX;
@@ -4679,22 +4679,22 @@ function NoDecimalTrigTable__m_antiTanDebug_4__pIIII(%this_v, %p_screenX, %p_scr
     }
     %l_angle = 0;
     %l_index = 0;
-    %jfirst_N108493 = 1;
+    %jfirst_N109280 = 1;
     while (1) {
-        if ((!(%jfirst_N108493 != 0))) {
+        if ((!(%jfirst_N109280 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N108493 = 0;
+        %jfirst_N109280 = 0;
         if ((!((%l_index < jr_alen(%l_dx)) != 0))) {
             break;
         }
         %l_index2 = 0;
-        %jfirst_N108501 = 1;
+        %jfirst_N109288 = 1;
         while (1) {
-            if ((!(%jfirst_N108501 != 0))) {
+            if ((!(%jfirst_N109288 != 0))) {
                 %l_index2 = ji((%l_index2 + 1));
             }
-            %jfirst_N108501 = 0;
+            %jfirst_N109288 = 0;
             if ((!((%l_index2 < jr_alen(%l_dy)) != 0))) {
                 break;
             }

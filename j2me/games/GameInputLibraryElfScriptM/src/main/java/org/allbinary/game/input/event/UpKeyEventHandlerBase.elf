@@ -135,15 +135,15 @@ function UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface(
 function UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_index = "";
-    %jfirst_N68218 = "";
+    %jfirst_N68981 = "";
     %l_playerGameInput = "";
     %l_e = "";
     %l_eventListenerInterface = "";
     %l_eventObject = %p_eventObject;
     %l_index = jm_size_0(UpKeyEventHandlerBase__uget_list(%this_v));
-    %jfirst_N68218 = 1;
+    %jfirst_N68981 = 1;
     while (1) {
-        %jfirst_N68218 = 0;
+        %jfirst_N68981 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -224,7 +224,7 @@ function UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListen
 function UpKeyEventHandlerBase__m_toString_0(%this_v) {
     %l_stringBuffer = "";
     %l_index = "";
-    %jfirst_N69328 = "";
+    %jfirst_N70091 = "";
     %l_eventListenerInterface = "";
     %l_e = "";
     %l_stringBuffer = StringMaker__new_0();
@@ -244,12 +244,12 @@ function UpKeyEventHandlerBase__m_toString_0(%this_v) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N69328 = 1;
+    %jfirst_N70091 = 1;
     while (1) {
-        if ((!(%jfirst_N69328 != 0))) {
+        if ((!(%jfirst_N70091 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69328 = 0;
+        %jfirst_N70091 = 0;
         if ((!((%l_index < jm_size_0(UpKeyEventHandlerBase__uget_list(%this_v))) != 0))) {
             break;
         }

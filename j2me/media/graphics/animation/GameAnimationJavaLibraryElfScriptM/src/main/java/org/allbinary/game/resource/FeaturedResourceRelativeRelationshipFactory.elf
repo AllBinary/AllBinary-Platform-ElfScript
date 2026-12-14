@@ -79,7 +79,7 @@ function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
     %l_featureReleaseList = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N69859 = "";
+    %jfirst_N72705 = "";
     %l_featureInterface = "";
     %l_list = "";
     %l_resource = %p_resource;
@@ -93,12 +93,12 @@ function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
         return 0;
     }
     %l_index = 0;
-    %jfirst_N69859 = 1;
+    %jfirst_N72705 = 1;
     while (1) {
-        if ((!(%jfirst_N69859 != 0))) {
+        if ((!(%jfirst_N72705 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69859 = 0;
+        %jfirst_N72705 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -133,7 +133,7 @@ function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasic
     %l_newList = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N70451 = "";
+    %jfirst_N73297 = "";
     %l_relativeRelationship = "";
     %l_list = %p_list;
     %l_layer = %p_layer;
@@ -150,12 +150,12 @@ function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasic
         return 0;
     }
     %l_index = 0;
-    %jfirst_N70451 = 1;
+    %jfirst_N73297 = 1;
     while (1) {
-        if ((!(%jfirst_N70451 != 0))) {
+        if ((!(%jfirst_N73297 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70451 = 0;
+        %jfirst_N73297 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

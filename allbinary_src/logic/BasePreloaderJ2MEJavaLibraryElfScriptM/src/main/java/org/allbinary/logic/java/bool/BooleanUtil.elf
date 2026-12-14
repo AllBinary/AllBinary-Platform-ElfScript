@@ -132,7 +132,7 @@ function BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(%this_v, %p_bo
     %l_stringMaker = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N67537 = "";
+    %jfirst_N68009 = "";
     %l_booleanArray = %p_booleanArray;
     %l_stringMaker = StringMaker__new_0();
     if (($jexc != 0)) {
@@ -140,12 +140,12 @@ function BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(%this_v, %p_bo
     }
     %l_size = jr_alen(%l_booleanArray);
     %l_index = 0;
-    %jfirst_N67537 = 1;
+    %jfirst_N68009 = 1;
     while (1) {
-        if ((!(%jfirst_N67537 != 0))) {
+        if ((!(%jfirst_N68009 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N67537 = 0;
+        %jfirst_N68009 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

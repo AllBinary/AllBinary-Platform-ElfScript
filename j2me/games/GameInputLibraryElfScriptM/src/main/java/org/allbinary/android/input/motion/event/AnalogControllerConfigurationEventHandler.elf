@@ -114,14 +114,14 @@ function AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEve
 function AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_index = "";
-    %jfirst_N67668 = "";
+    %jfirst_N67381 = "";
     %l_playerGameInput = "";
     %l_e = "";
     %l_eventObject = %p_eventObject;
     %l_index = jm_size_0(AnalogControllerConfigurationEventHandler__uget_list(%this_v));
-    %jfirst_N67668 = 1;
+    %jfirst_N67381 = 1;
     while (1) {
-        %jfirst_N67668 = 0;
+        %jfirst_N67381 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

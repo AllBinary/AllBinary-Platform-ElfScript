@@ -172,7 +172,7 @@ function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayLi
     %l_layerProcessorInterfaceArray = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N71323 = "";
+    %jfirst_N71306 = "";
     %l_list = %p_list;
     %l_layerProcessorInterfaceArray = jr_newArray(jm_size_0(%l_list));
     if (($jexc != 0)) {
@@ -180,12 +180,12 @@ function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayLi
     }
     %l_size = jr_alen(%l_layerProcessorInterfaceArray);
     %l_index = 0;
-    %jfirst_N71323 = 1;
+    %jfirst_N71306 = 1;
     while (1) {
-        if ((!(%jfirst_N71323 != 0))) {
+        if ((!(%jfirst_N71306 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71323 = 0;
+        %jfirst_N71306 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -197,7 +197,7 @@ function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayLi
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setLayerProcessorArray_1__hA(%this_v, %l_layerProcessorInterfaceArray);
+    jm_setLayerProcessorArray_1__hA__xLayerProcessorA(%this_v, %l_layerProcessorInterfaceArray);
     if (($jexc != 0)) {
         return 0;
     }

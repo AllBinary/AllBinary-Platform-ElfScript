@@ -58,13 +58,13 @@ function ScoreComparator__new_1(%p_isHighestBest) {
     return 0;
 }
 function ScoreComparator__m_getBestScore_0(%this_v) {
-    %jtmp_N69378 = "";
+    %jtmp_N67646 = "";
     if ((ScoreComparator__uget_isHighestBest(%this_v) != 0)) {
-        %jtmp_N69378 = Long__sget_MAX_VALUE();
+        %jtmp_N67646 = Long__sget_MAX_VALUE();
     } else {
-        %jtmp_N69378 = 0;
+        %jtmp_N67646 = 0;
     }
-    return %jtmp_N69378;
+    return %jtmp_N67646;
     return 0;
     return 0;
 }

@@ -29,16 +29,16 @@ function NullShaderComposite__sset_instance(%v) {
     return 0;
 }
 function NullShaderComposite__clinit() {
-    %jtmp_N69518 = "";
+    %jtmp_N69854 = "";
     if (($NullShaderComposite__sinit != 0)) {
         return 0;
     }
     $NullShaderComposite__sinit = 1;
     ShaderComposite__clinit();
-    %jtmp_N69518 = jr_newArray(2);
-    jr_aset(%jtmp_N69518, 0, Shader__new_0());
-    jr_aset(%jtmp_N69518, 1, Shader__new_0());
-    $NullShaderComposite__sv_instance = NullShaderComposite_1__new_9(0, jgetf_VERSION_2_0(OpenGLCapabilities__s_getInstance_0()), %jtmp_N69518, CompositeShaderUpdater__s_getInstance_0(), ShaderInitializer__s_getInstance_0(), ModelViewProjection__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0());
+    %jtmp_N69854 = jr_newArray(2);
+    jr_aset(%jtmp_N69854, 0, Shader__new_0());
+    jr_aset(%jtmp_N69854, 1, Shader__new_0());
+    $NullShaderComposite__sv_instance = NullShaderComposite_1__new_9(0, jgetf_VERSION_2_0(OpenGLCapabilities__s_getInstance_0()), %jtmp_N69854, CompositeShaderUpdater__s_getInstance_0(), ShaderInitializer__s_getInstance_0(), ModelViewProjection__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0(), NullOpenGLProcessorFactory__s_getInstance_0());
     return 0;
     return 0;
 }

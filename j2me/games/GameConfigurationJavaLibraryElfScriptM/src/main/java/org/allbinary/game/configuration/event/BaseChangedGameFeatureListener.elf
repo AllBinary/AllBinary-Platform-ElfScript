@@ -82,7 +82,7 @@ function BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatu
     if (($jexc != 0)) {
         return 0;
     }
-    jm_add_1__hU(BaseChangedGameFeatureListener__uget_list(%this_v), jm_getGameOption_0(%l_gameFeatureEvent));
+    jm_add_1__hU__xAny(BaseChangedGameFeatureListener__uget_list(%this_v), jm_getGameOption_0(%l_gameFeatureEvent));
     if (($jexc != 0)) {
         return 0;
     }

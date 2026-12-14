@@ -227,9 +227,9 @@ function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__
     %l_nextCountedLayerInterfaceFactory = "";
     %l_countedPickedUpLayerInterfaceFactory = "";
     %l_index = "";
-    %jfirst_N74692 = "";
+    %jfirst_N76023 = "";
     %l_index2 = "";
-    %jfirst_N74790 = "";
+    %jfirst_N76121 = "";
     %l_pickedUpLayerTypeArray = %p_pickedUpLayerTypeArray;
     %l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(%this_v);
     %l_partInterfaceArray = jm_getPartInterfaceArray_0(%l_collidableDestroyableDamageableLayer);
@@ -240,12 +240,12 @@ function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__
     %l_nextCountedLayerInterfaceFactory = 0;
     %l_countedPickedUpLayerInterfaceFactory = 0;
     %l_index = PickupBehavior__uget_countedIndex(%this_v);
-    %jfirst_N74692 = 1;
+    %jfirst_N76023 = 1;
     while (1) {
-        if ((!(%jfirst_N74692 != 0))) {
+        if ((!(%jfirst_N76023 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N74692 = 0;
+        %jfirst_N76023 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -258,9 +258,9 @@ function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__
             break;
         }
         %l_index2 = jr_alen(%l_pickedUpLayerTypeArray);
-        %jfirst_N74790 = 1;
+        %jfirst_N76121 = 1;
         while (1) {
-            %jfirst_N74790 = 0;
+            %jfirst_N76121 = 0;
             %l_index2 = ji(%l_index2 - 1);
             if ((!((%l_index2 >= 0) != 0))) {
                 break;
@@ -290,7 +290,7 @@ function PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(%this_v,
     %l_size = "";
     %l_nextCountedLayerInterfaceFactory = "";
     %l_index = "";
-    %jfirst_N75325 = "";
+    %jfirst_N76656 = "";
     %l_slotIndex = %p_slotIndex;
     %l_currentSlot = 0;
     %l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(%this_v);
@@ -301,12 +301,12 @@ function PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(%this_v,
     %l_size = jr_alen(%l_partInterfaceArray);
     %l_nextCountedLayerInterfaceFactory = 0;
     %l_index = PickupBehavior__uget_countedIndex(%this_v);
-    %jfirst_N75325 = 1;
+    %jfirst_N76656 = 1;
     while (1) {
-        if ((!(%jfirst_N75325 != 0))) {
+        if ((!(%jfirst_N76656 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N75325 = 0;
+        %jfirst_N76656 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

@@ -81,10 +81,10 @@ function AngleFactory__init_0(%this_v) {
     %l_commonPhoneStrings = "";
     %l_total = "";
     %l_index = "";
-    %jfirst_N68529 = "";
-    %jfirst_N68764 = "";
-    %jfirst_N68999 = "";
-    %jfirst_N69234 = "";
+    %jfirst_N68522 = "";
+    %jfirst_N68757 = "";
+    %jfirst_N68992 = "";
+    %jfirst_N69227 = "";
     Object__init_0(%this_v);
     if (($jexc != 0)) {
         return 0;
@@ -104,12 +104,12 @@ function AngleFactory__init_0(%this_v) {
         return 0;
     }
     %l_index = 1;
-    %jfirst_N68529 = 1;
+    %jfirst_N68522 = 1;
     while (1) {
-        if ((!(%jfirst_N68529 != 0))) {
+        if ((!(%jfirst_N68522 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N68529 = 0;
+        %jfirst_N68522 = 0;
         if ((!((%l_index < 90) != 0))) {
             break;
         }
@@ -130,12 +130,12 @@ function AngleFactory__init_0(%this_v) {
         return 0;
     }
     %l_index = 91;
-    %jfirst_N68764 = 1;
+    %jfirst_N68757 = 1;
     while (1) {
-        if ((!(%jfirst_N68764 != 0))) {
+        if ((!(%jfirst_N68757 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N68764 = 0;
+        %jfirst_N68757 = 0;
         if ((!((%l_index < 180) != 0))) {
             break;
         }
@@ -156,12 +156,12 @@ function AngleFactory__init_0(%this_v) {
         return 0;
     }
     %l_index = 181;
-    %jfirst_N68999 = 1;
+    %jfirst_N68992 = 1;
     while (1) {
-        if ((!(%jfirst_N68999 != 0))) {
+        if ((!(%jfirst_N68992 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N68999 = 0;
+        %jfirst_N68992 = 0;
         if ((!((%l_index < 270) != 0))) {
             break;
         }
@@ -182,12 +182,12 @@ function AngleFactory__init_0(%this_v) {
         return 0;
     }
     %l_index = 271;
-    %jfirst_N69234 = 1;
+    %jfirst_N69227 = 1;
     while (1) {
-        if ((!(%jfirst_N69234 != 0))) {
+        if ((!(%jfirst_N69227 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69234 = 0;
+        %jfirst_N69227 = 0;
         if ((!((%l_index < %l_total) != 0))) {
             break;
         }
@@ -254,7 +254,7 @@ function AngleFactory__s_main_1__pA(%p_args) {
     %l_stringMaker = "";
     %l_angleFactory = "";
     %l_index = "";
-    %jfirst_N70150 = "";
+    %jfirst_N70143 = "";
     AngleFactory__clinit();
     %l_args = %p_args;
     %l_stringMaker = StringMaker__new_0();
@@ -266,12 +266,12 @@ function AngleFactory__s_main_1__pA(%p_args) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N70150 = 1;
+    %jfirst_N70143 = 1;
     while (1) {
-        if ((!(%jfirst_N70150 != 0))) {
+        if ((!(%jfirst_N70143 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70150 = 0;
+        %jfirst_N70143 = 0;
         if ((!((%l_index < 360) != 0))) {
             break;
         }

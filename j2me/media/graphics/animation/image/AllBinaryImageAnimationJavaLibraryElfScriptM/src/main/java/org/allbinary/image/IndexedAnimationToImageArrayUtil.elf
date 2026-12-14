@@ -55,7 +55,7 @@ function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(%p_width, %p_he
     %l_size = "";
     %l_imageArray = "";
     %l_index = "";
-    %jfirst_N71261 = "";
+    %jfirst_N69558 = "";
     IndexedAnimationToImageArrayUtil__clinit();
     %l_width = %p_width;
     %l_height = %p_height;
@@ -69,12 +69,12 @@ function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(%p_width, %p_he
         return 0;
     }
     %l_index = 0;
-    %jfirst_N71261 = 1;
+    %jfirst_N69558 = 1;
     while (1) {
-        if ((!(%jfirst_N71261 != 0))) {
+        if ((!(%jfirst_N69558 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71261 = 0;
+        %jfirst_N69558 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

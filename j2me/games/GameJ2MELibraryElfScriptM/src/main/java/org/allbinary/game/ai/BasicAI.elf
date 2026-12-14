@@ -112,7 +112,7 @@ function BasicAI__m_processKeyAI_1__pI(%this_v, %p_key) {
     %l_key = "";
     %l_key = %p_key;
     if (((%l_key != (-1)) != 0)) {
-        jm_add_1__hU(BasicAI__uget_gameInput(%this_v), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(%this_v), %this_v, %l_key));
+        jm_add_1__hU__xGameKeyEvent(BasicAI__uget_gameInput(%this_v), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(%this_v), %this_v, %l_key));
         if (($jexc != 0)) {
             return 0;
         }
@@ -143,7 +143,7 @@ function BasicAI__m_getGameInput_0(%this_v) {
     return 0;
 }
 function BasicAI__m_getName_0(%this_v) {
-    return jr_classNameOf(%this_v);
+    return jm_getName_0(jr_classObject(jclass(%this_v)));
     return 0;
     return 0;
 }

@@ -27,7 +27,7 @@ function HudTimer__clinit() {
     return 0;
 }
 function HudTimer__initFields(%this_v) {
-    %jtmp_N66369 = "";
+    %jtmp_N66311 = "";
     HudTimer__uset_startTime(%this_v, (-1));
     if (($jexc != 0)) {
         return 0;
@@ -40,11 +40,11 @@ function HudTimer__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N66369 = jr_newArray(3);
-    jr_aset(%jtmp_N66369, 0, 76);
-    jr_aset(%jtmp_N66369, 1, 79);
-    jr_aset(%jtmp_N66369, 2, 76);
-    HudTimer__uset_MAX(%this_v, %jtmp_N66369);
+    %jtmp_N66311 = jr_newArray(3);
+    jr_aset(%jtmp_N66311, 0, 76);
+    jr_aset(%jtmp_N66311, 1, 79);
+    jr_aset(%jtmp_N66311, 2, 76);
+    HudTimer__uset_MAX(%this_v, %jtmp_N66311);
     if (($jexc != 0)) {
         return 0;
     }

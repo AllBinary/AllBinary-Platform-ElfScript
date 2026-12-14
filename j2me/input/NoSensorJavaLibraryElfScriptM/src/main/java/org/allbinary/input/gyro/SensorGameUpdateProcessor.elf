@@ -87,7 +87,7 @@ function SensorGameUpdateProcessor__m_isAnySensor_0(%this_v) {
     return 0;
 }
 function SensorGameUpdateProcessor__m_setNoSensors_0(%this_v) {
-    jm_setInputSensor_1__hU(%this_v, NoAllBinarySensor__s_getInstance_0());
+    jm_setInputSensor_1__hU__xNoAllBinarySensor(%this_v, NoAllBinarySensor__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }

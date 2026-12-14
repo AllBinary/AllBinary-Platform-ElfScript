@@ -99,7 +99,7 @@ function CommandFormInputProcessor__m_processInput_1__pI(%this_v, %p_key) {
     %l_key = "";
     %l_key = %p_key;
     if (((((((((%l_key == Canvas__sget_LEFT()) != 0) || ((%l_key == Canvas__sget_RIGHT()) != 0)) != 0) || ((%l_key == Canvas__sget_UP()) != 0)) != 0) || ((%l_key == Canvas__sget_DOWN()) != 0)) != 0)) {
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+        jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
         if (($jexc != 0)) {
             return 0;
         }
@@ -109,7 +109,7 @@ function CommandFormInputProcessor__m_processInput_1__pI(%this_v, %p_key) {
         }
         return 1;
     } else if (((%l_key == Canvas__sget_FIRE()) != 0)) {
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+        jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
         if (($jexc != 0)) {
             return 0;
         }
@@ -167,7 +167,9 @@ function CommandFormInputProcessor__m_processInputList_0(%this_v) {
     %l_key = "";
     %l_gameKeyEvent = "";
     %l_index = "";
-    %jfirst_N83635 = "";
+    %jfirst_N91295 = "";
+    %jreturn_N91633 = "";
+    %jreturn_N91613 = "";
     %l_e = "";
     while (1) {
         %l_motionInputsIndex = jm_processMotionInputs_0(%this_v);
@@ -185,12 +187,12 @@ function CommandFormInputProcessor__m_processInputList_0(%this_v) {
         %l_key = 0;
         %l_gameKeyEvent = 0;
         %l_index = 0;
-        %jfirst_N83635 = 1;
+        %jfirst_N91295 = 1;
         while (1) {
-            if ((!(%jfirst_N83635 != 0))) {
+            if ((!(%jfirst_N91295 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N83635 = 0;
+            %jfirst_N91295 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }
@@ -216,9 +218,17 @@ function CommandFormInputProcessor__m_processInputList_0(%this_v) {
             break;
         }
         if (((((%l_size > 0) != 0) || ((%l_motionInputsIndex >= 0) != 0)) != 0)) {
-            return 1;
+            %jreturn_N91633 = 1;
+            if ($jexc != 0) {
+                break;
+            }
+            return %jreturn_N91633;
         } else {
-            return (-1);
+            %jreturn_N91613 = (-1);
+            if ($jexc != 0) {
+                break;
+            }
+            return %jreturn_N91613;
         }
         break;
     }
@@ -288,7 +298,7 @@ function CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEv
                 return 0;
             }
             if (((%l_index != (-1)) != 0)) {
-                jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+                jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
                 if (($jexc != 0)) {
                     return 0;
                 }

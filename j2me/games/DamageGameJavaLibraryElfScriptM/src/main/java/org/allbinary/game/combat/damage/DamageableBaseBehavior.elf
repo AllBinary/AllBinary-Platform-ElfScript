@@ -68,7 +68,7 @@ function DamageableBaseBehavior__s_getInstance_0() {
     return 0;
 }
 function DamageableBaseBehavior__m_getName_0(%this_v) {
-    return jr_classNameOf(%this_v);
+    return jm_getName_0(jr_classObject(jclass(%this_v)));
     return 0;
     return 0;
 }

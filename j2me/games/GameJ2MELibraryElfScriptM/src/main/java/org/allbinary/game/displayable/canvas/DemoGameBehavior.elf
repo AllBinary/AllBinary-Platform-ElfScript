@@ -97,7 +97,7 @@ function DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas(%this_v, %p
 function DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas(%this_v, %p_allBinaryGameCanvas) {
     %l_allBinaryGameCanvas = "";
     %l_allBinaryGameCanvas = %p_allBinaryGameCanvas;
-    jm_setTouchPaintableP_1__hU(%l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
+    jm_setTouchPaintableP_1__hU__xPaintable(%l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }

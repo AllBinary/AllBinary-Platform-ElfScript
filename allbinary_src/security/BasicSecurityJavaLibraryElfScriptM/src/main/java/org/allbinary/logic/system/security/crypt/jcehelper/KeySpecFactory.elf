@@ -85,6 +85,8 @@ function KeySpecFactory__m_getInstance_2__pSA__xString_byteA(%this_v, %p_algorit
     %l_algorithm = "";
     %l_keyData = "";
     %l_tsUtil = "";
+    %jreturn_N67661 = "";
+    %jreturn_N67626 = "";
     %l_e = "";
     %l_commonStrings = "";
     %l_algorithm = %p_algorithm;
@@ -95,9 +97,17 @@ function KeySpecFactory__m_getInstance_2__pSA__xString_byteA(%this_v, %p_algorit
             break;
         }
         if (((jm_compareTo_2__hSS(%l_tsUtil, %l_algorithm, KeySpecFactory__uget_DES(%this_v)) == 0) != 0)) {
-            return DESKeySpec__new_1(%l_keyData);
+            %jreturn_N67661 = DESKeySpec__new_1(%l_keyData);
+            if ($jexc != 0) {
+                break;
+            }
+            return %jreturn_N67661;
         } else if (((jm_compareTo_2__hSS(%l_tsUtil, %l_algorithm, KeySpecFactory__uget_DESEDE(%this_v)) == 0) != 0)) {
-            return DESedeKeySpec__new_1(%l_keyData);
+            %jreturn_N67626 = DESedeKeySpec__new_1(%l_keyData);
+            if ($jexc != 0) {
+                break;
+            }
+            return %jreturn_N67626;
         } else {
             jthrow(RuntimeException__new_0());
             if (($jexc != 0)) {

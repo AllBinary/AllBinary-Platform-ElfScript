@@ -74,7 +74,7 @@ function Sounds__m_init_0(%this_v) {
     %l_indexString = "";
     %l_stringBuffer = "";
     %l_i = "";
-    %jfirst_N82586 = "";
+    %jfirst_N87397 = "";
     %l_soundInterface = "";
     jm_putF_3__hSOS(Sounds__uget_logUtil(%this_v), jgetf_START(Sounds__uget_commonStrings(%this_v)), %this_v, jgetf_INIT(Sounds__uget_commonStrings(%this_v)));
     if (($jexc != 0)) {
@@ -107,12 +107,12 @@ function Sounds__m_init_0(%this_v) {
         return 0;
     }
     %l_i = 0;
-    %jfirst_N82586 = 1;
+    %jfirst_N87397 = 1;
     while (1) {
-        if ((!(%jfirst_N82586 != 0))) {
+        if ((!(%jfirst_N87397 != 0))) {
             %l_i = ji((%l_i + 1));
         }
-        %jfirst_N82586 = 0;
+        %jfirst_N87397 = 0;
         if ((!((%l_i < jr_alen(%l_soundInterfaceArray)) != 0))) {
             break;
         }
@@ -145,7 +145,7 @@ function Sounds__m_init_0(%this_v) {
             if (($jexc != 0)) {
                 break;
             }
-            jm_append_1__hS(%l_stringBuffer, jr_classNameOf(%l_soundInterface));
+            jm_append_1__hS(%l_stringBuffer, jm_getName_0(jr_classObject(jclass(%l_soundInterface))));
             if (($jexc != 0)) {
                 break;
             }
@@ -182,7 +182,7 @@ function Sounds__m_stopAll_0(%this_v) {
     %l_progressCanvas = "";
     %l_player = "";
     %l_index = "";
-    %jfirst_N83543 = "";
+    %jfirst_N88354 = "";
     jm_putF_3__hSOS(Sounds__uget_logUtil(%this_v), jgetf_START(Sounds__uget_commonStrings(%this_v)), %this_v, jgetf_STOP_ALL(Sounds__uget_soundStrings(%this_v)));
     if (($jexc != 0)) {
         return 0;
@@ -197,12 +197,12 @@ function Sounds__m_stopAll_0(%this_v) {
     }
     %l_player = 0;
     %l_index = 0;
-    %jfirst_N83543 = 1;
+    %jfirst_N88354 = 1;
     while (1) {
-        if ((!(%jfirst_N83543 != 0))) {
+        if ((!(%jfirst_N88354 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N83543 = 0;
+        %jfirst_N88354 = 0;
         if ((!((%l_index < jr_alen(%l_soundInterfaceArray)) != 0))) {
             break;
         }
@@ -234,7 +234,7 @@ function Sounds__m_closeAll_0(%this_v) {
     %l_progressCanvas = "";
     %l_player = "";
     %l_index = "";
-    %jfirst_N84048 = "";
+    %jfirst_N88859 = "";
     jm_putF_3__hSOS(Sounds__uget_logUtil(%this_v), jgetf_START(Sounds__uget_commonStrings(%this_v)), %this_v, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(%this_v)));
     if (($jexc != 0)) {
         return 0;
@@ -249,12 +249,12 @@ function Sounds__m_closeAll_0(%this_v) {
     }
     %l_player = 0;
     %l_index = 0;
-    %jfirst_N84048 = 1;
+    %jfirst_N88859 = 1;
     while (1) {
-        if ((!(%jfirst_N84048 != 0))) {
+        if ((!(%jfirst_N88859 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N84048 = 0;
+        %jfirst_N88859 = 0;
         if ((!((%l_index < jr_alen(%l_soundInterfaceArray)) != 0))) {
             break;
         }

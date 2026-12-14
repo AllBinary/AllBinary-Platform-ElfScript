@@ -65,7 +65,7 @@ function MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMap
     if (($jexc != 0)) {
         return 0;
     }
-    jm_updateAll_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(%l_inputMappingEvent));
+    jm_updateAll_1__hU__xInputToGameKeyMapping(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(%l_inputMappingEvent));
     if (($jexc != 0)) {
         return 0;
     }

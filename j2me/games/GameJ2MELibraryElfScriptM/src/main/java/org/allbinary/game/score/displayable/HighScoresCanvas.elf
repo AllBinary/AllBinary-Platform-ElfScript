@@ -96,15 +96,15 @@ function HighScoresCanvas__init_6(%this_v, %p_commandListener, %p_allBinaryGameL
         return 0;
     }
     HighScoresCanvas__uset_gameInfo(%this_v, %l_gameInfo);
-    jm_setBasicColorP_1__hU(HighScoresCanvas__uget_waitPaintable(%this_v), jm_getForegroundBasicColor_0(%l_allBinaryGameLayerManager));
+    jm_setBasicColorP_1__hU__xBasicColor(HighScoresCanvas__uget_waitPaintable(%this_v), jm_getForegroundBasicColor_0(%l_allBinaryGameLayerManager));
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hU(jm_getHighScoresPaintable_0(%this_v), jm_getForegroundBasicColor_0(%l_allBinaryGameLayerManager));
+    jm_setBasicColorP_1__hU__xBasicColor(jm_getHighScoresPaintable_0(%this_v), jm_getForegroundBasicColor_0(%l_allBinaryGameLayerManager));
     if (($jexc != 0)) {
         return 0;
     }
-    HighScoresCanvas__uset_colorFillPaintable(%this_v, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(%l_allBinaryGameLayerManager), 0));
+    HighScoresCanvas__uset_colorFillPaintable(%this_v, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(%l_allBinaryGameLayerManager), 0));
     if (($jexc != 0)) {
         return 0;
     }
@@ -256,7 +256,7 @@ function HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA(%this_v, %p_
                 break;
             }
         }
-        jm_setHighScoresArray_1__hA(HighScoresCanvas__uget_highScoresHelper(%this_v), %l_highScoresArray);
+        jm_setHighScoresArray_1__hA__xHighScoresA(HighScoresCanvas__uget_highScoresHelper(%this_v), %l_highScoresArray);
         if (($jexc != 0)) {
             break;
         }
@@ -318,7 +318,7 @@ function HighScoresCanvas__m_updateCommand_1__pO__xCommand(%this_v, %p_command) 
                 return 0;
             }
         } else {
-            jm_setHighScores_1__hU(jm_getHighScoresPaintable_0(%this_v), NullHighScoresSingletonFactory__s_getInstance_0());
+            jm_setHighScores_1__hU__xHighScores(jm_getHighScoresPaintable_0(%this_v), NullHighScoresSingletonFactory__s_getInstance_0());
             if (($jexc != 0)) {
                 return 0;
             }

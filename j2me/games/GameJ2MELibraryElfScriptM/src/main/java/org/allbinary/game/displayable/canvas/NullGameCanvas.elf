@@ -74,10 +74,15 @@ function NullGameCanvas__initFields(%this_v) {
     return 0;
 }
 function NullGameCanvas__s_createNull_0() {
+    %jreturn_N91262 = "";
     %l_e = "";
     NullGameCanvas__clinit();
     while (1) {
-        return NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0());
+        %jreturn_N91262 = NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0());
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N91262;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {

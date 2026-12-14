@@ -107,9 +107,9 @@ function TouchButtonsMappingPaintable__m_createPaintableTable_0(%this_v) {
     %l_cellPositionFactory = "";
     %l_commonButtons = "";
     %l_index = "";
-    %jfirst_N70404 = "";
+    %jfirst_N69267 = "";
     %l_rowIndex = "";
-    %jfirst_N70412 = "";
+    %jfirst_N69275 = "";
     %l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(%this_v));
     if (($jexc != 0)) {
         return 0;
@@ -131,22 +131,22 @@ function TouchButtonsMappingPaintable__m_createPaintableTable_0(%this_v) {
         return 0;
     }
     %l_index = ji((%l_totalColumns - 1));
-    %jfirst_N70404 = 1;
+    %jfirst_N69267 = 1;
     while (1) {
-        if ((!(%jfirst_N70404 != 0))) {
+        if ((!(%jfirst_N69267 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N70404 = 0;
+        %jfirst_N69267 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
         %l_rowIndex = ji((%l_totalRows - 1));
-        %jfirst_N70412 = 1;
+        %jfirst_N69275 = 1;
         while (1) {
-            if ((!(%jfirst_N70412 != 0))) {
+            if ((!(%jfirst_N69275 != 0))) {
                 %l_rowIndex = ji((%l_rowIndex - 1));
             }
-            %jfirst_N70412 = 0;
+            %jfirst_N69275 = 0;
             if ((!((%l_rowIndex >= 0) != 0))) {
                 break;
             }
@@ -171,9 +171,9 @@ function TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(%this_v, %p_grap
     %l_totalColumns = "";
     %l_totalRows = "";
     %l_index = "";
-    %jfirst_N70909 = "";
+    %jfirst_N69772 = "";
     %l_rowIndex = "";
-    %jfirst_N70917 = "";
+    %jfirst_N69780 = "";
     %l_graphics = %p_graphics;
     %l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(%this_v));
     if (($jexc != 0)) {
@@ -184,22 +184,22 @@ function TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(%this_v, %p_grap
         return 0;
     }
     %l_index = ji((%l_totalColumns - 1));
-    %jfirst_N70909 = 1;
+    %jfirst_N69772 = 1;
     while (1) {
-        if ((!(%jfirst_N70909 != 0))) {
+        if ((!(%jfirst_N69772 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N70909 = 0;
+        %jfirst_N69772 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
         %l_rowIndex = ji((%l_totalRows - 1));
-        %jfirst_N70917 = 1;
+        %jfirst_N69780 = 1;
         while (1) {
-            if ((!(%jfirst_N70917 != 0))) {
+            if ((!(%jfirst_N69780 != 0))) {
                 %l_rowIndex = ji((%l_rowIndex - 1));
             }
-            %jfirst_N70917 = 0;
+            %jfirst_N69780 = 0;
             if ((!((%l_rowIndex >= 0) != 0))) {
                 break;
             }

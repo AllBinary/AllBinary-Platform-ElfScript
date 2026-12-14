@@ -135,7 +135,7 @@ function FullScreenUtil__m_isScreenChange_1__pZ(%this_v, %p_isFullScreen) {
 function FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(%this_v, %p_fullScreenInterface) {
     %l_fullScreenInterface = "";
     %l_fullScreenInterface = %p_fullScreenInterface;
-    return jm_isScreenChange_1__hZ(%this_v, jm_isFullScreenMode_0(%l_fullScreenInterface));
+    return jm_isScreenChange_1__hU(%this_v, jm_isFullScreenMode_0(%l_fullScreenInterface));
     return 0;
     return 0;
 }

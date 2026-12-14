@@ -59,13 +59,13 @@ function SimultaneousCompoundIndexedAnimation__m_setFrame_1__pI(%this_v, %p_fram
     %l_frameIndex = "";
     %l_indexedAnimation = "";
     %l_index = "";
-    %jfirst_N68138 = "";
+    %jfirst_N67662 = "";
     %l_frameIndex = %p_frameIndex;
     %l_indexedAnimation = 0;
     %l_index = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N68138 = 1;
+    %jfirst_N67662 = 1;
     while (1) {
-        %jfirst_N68138 = 0;
+        %jfirst_N67662 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -108,12 +108,12 @@ function SimultaneousCompoundIndexedAnimation__m_getSize_0(%this_v) {
 function SimultaneousCompoundIndexedAnimation__m_previousFrame_0(%this_v) {
     %l_indexedAnimation = "";
     %l_index = "";
-    %jfirst_N68625 = "";
+    %jfirst_N68149 = "";
     %l_indexedAnimation = 0;
     %l_index = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N68625 = 1;
+    %jfirst_N68149 = 1;
     while (1) {
-        %jfirst_N68625 = 0;
+        %jfirst_N68149 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -146,11 +146,11 @@ function SimultaneousCompoundIndexedAnimation__m_getSequence_0(%this_v) {
 }
 function SimultaneousCompoundIndexedAnimation__m_nextFrame_0(%this_v) {
     %l_index = "";
-    %jfirst_N68929 = "";
+    %jfirst_N68453 = "";
     %l_index = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N68929 = 1;
+    %jfirst_N68453 = 1;
     while (1) {
-        %jfirst_N68929 = 0;
+        %jfirst_N68453 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -172,18 +172,18 @@ function SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_
     %l_y = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N69127 = "";
+    %jfirst_N68651 = "";
     %l_graphics = %p_graphics;
     %l_x = %p_x;
     %l_y = %p_y;
     %l_size = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(%this_v));
     %l_index = 0;
-    %jfirst_N69127 = 1;
+    %jfirst_N68651 = 1;
     while (1) {
-        if ((!(%jfirst_N69127 != 0))) {
+        if ((!(%jfirst_N68651 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69127 = 0;
+        %jfirst_N68651 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -205,19 +205,19 @@ function SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraph
     %l_z = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N69408 = "";
+    %jfirst_N68932 = "";
     %l_graphics = %p_graphics;
     %l_x = %p_x;
     %l_y = %p_y;
     %l_z = %p_z;
     %l_size = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(%this_v));
     %l_index = 0;
-    %jfirst_N69408 = 1;
+    %jfirst_N68932 = 1;
     while (1) {
-        if ((!(%jfirst_N69408 != 0))) {
+        if ((!(%jfirst_N68932 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69408 = 0;
+        %jfirst_N68932 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

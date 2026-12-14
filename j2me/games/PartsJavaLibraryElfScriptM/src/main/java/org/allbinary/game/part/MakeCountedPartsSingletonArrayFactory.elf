@@ -79,28 +79,28 @@ function MakeCountedPartsSingletonArrayFactory__s_getInstance_0() {
 function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA(%this_v, %p_partInterfaceArray) {
     %l_partInterfaceArray = "";
     %l_index = "";
-    %jfirst_N69594 = "";
+    %jfirst_N68623 = "";
     %l_countedBasicArrayList = "";
     %l_layerInterfaceFactoryInterface = "";
     %l_size = "";
-    %jfirst_N69846 = "";
+    %jfirst_N68875 = "";
     %l_stringBuffer = "";
     %l_commonStrings = "";
     %l_newPartInterfaceArray = "";
     %l_newSize = "";
-    %jfirst_N70449 = "";
+    %jfirst_N69478 = "";
     %l_partInterfaceArray = %p_partInterfaceArray;
     MakeCountedPartsSingletonArrayFactory__uset_list(%this_v, BasicArrayListD__new_0());
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N69594 = 1;
+    %jfirst_N68623 = 1;
     while (1) {
-        if ((!(%jfirst_N69594 != 0))) {
+        if ((!(%jfirst_N68623 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69594 = 0;
+        %jfirst_N68623 = 0;
         if ((!((%l_index < jr_alen(%l_partInterfaceArray)) != 0))) {
             break;
         }
@@ -122,12 +122,12 @@ function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfa
         return 0;
     }
     %l_index = 0;
-    %jfirst_N69846 = 1;
+    %jfirst_N68875 = 1;
     while (1) {
-        if ((!(%jfirst_N69846 != 0))) {
+        if ((!(%jfirst_N68875 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69846 = 0;
+        %jfirst_N68875 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -177,12 +177,12 @@ function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfa
     }
     %l_newSize = jr_alen(%l_newPartInterfaceArray);
     %l_index = 0;
-    %jfirst_N70449 = 1;
+    %jfirst_N69478 = 1;
     while (1) {
-        if ((!(%jfirst_N70449 != 0))) {
+        if ((!(%jfirst_N69478 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70449 = 0;
+        %jfirst_N69478 = 0;
         if ((!((%l_index < %l_newSize) != 0))) {
             break;
         }

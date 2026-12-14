@@ -147,7 +147,7 @@ function GameOptionsForm__m_addTextFields_0(%this_v) {
     %l_gameConfigurationTextInput = "";
     %l_textField = "";
     %l_index = "";
-    %jfirst_N83527 = "";
+    %jfirst_N83255 = "";
     %l_hashtable = GameConfigurationTextInput__s_getHashtable_0();
     if (($jexc != 0)) {
         return 0;
@@ -163,12 +163,12 @@ function GameOptionsForm__m_addTextFields_0(%this_v) {
     %l_gameConfigurationTextInput = 0;
     %l_textField = 0;
     %l_index = 0;
-    %jfirst_N83527 = 1;
+    %jfirst_N83255 = 1;
     while (1) {
-        if ((!(%jfirst_N83527 != 0))) {
+        if ((!(%jfirst_N83255 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N83527 = 0;
+        %jfirst_N83255 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -201,7 +201,7 @@ function GameOptionsForm__m_addConfiguration_0(%this_v) {
     %l_gameConfiguration = "";
     %l_gauge = "";
     %l_index = "";
-    %jfirst_N84165 = "";
+    %jfirst_N83893 = "";
     %l_METHOD_NAME = jr_str(jr_lit("jls_8ee8583bf83f6331"));
     %l_NAME = jr_str(jr_lit("jls_5e76f9640107b2bb"));
     %l_list = jm_getOptionsBasicArrayList_0(GameConfigurationSingleton__s_getInstance_0());
@@ -223,12 +223,12 @@ function GameOptionsForm__m_addConfiguration_0(%this_v) {
     %l_gameConfiguration = 0;
     %l_gauge = 0;
     %l_index = 0;
-    %jfirst_N84165 = 1;
+    %jfirst_N83893 = 1;
     while (1) {
-        if ((!(%jfirst_N84165 != 0))) {
+        if ((!(%jfirst_N83893 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N84165 = 0;
+        %jfirst_N83893 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -299,14 +299,14 @@ function GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(%this_v, 
     %l_size = "";
     %l_item = "";
     %l_index = "";
-    %jfirst_N84906 = "";
+    %jfirst_N84634 = "";
     %l_hashtable = "";
     %l_SCALE = "";
     %l_keyValuePersistance = "";
     %l_list = "";
     %l_size2 = "";
     %l_integer = "";
-    %jfirst_N85683 = "";
+    %jfirst_N85411 = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_size = jm_size_0(%this_v);
     if (($jexc != 0)) {
@@ -314,12 +314,12 @@ function GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(%this_v, 
     }
     %l_item = 0;
     %l_index = 0;
-    %jfirst_N84906 = 1;
+    %jfirst_N84634 = 1;
     while (1) {
-        if ((!(%jfirst_N84906 != 0))) {
+        if ((!(%jfirst_N84634 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N84906 = 0;
+        %jfirst_N84634 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -384,12 +384,12 @@ function GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(%this_v, 
     }
     %l_integer = 0;
     %l_index = 0;
-    %jfirst_N85683 = 1;
+    %jfirst_N85411 = 1;
     while (1) {
-        if ((!(%jfirst_N85683 != 0))) {
+        if ((!(%jfirst_N85411 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N85683 = 0;
+        %jfirst_N85411 = 0;
         if ((!((%l_index < %l_size2) != 0))) {
             break;
         }

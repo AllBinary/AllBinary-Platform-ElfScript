@@ -345,7 +345,7 @@ function DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(%this_v, 
 }
 function DemoCanvas__m_getCustomCommands_0(%this_v) {
     %l_gameCommandsFactory = "";
-    %jtmp_N106500 = "";
+    %jtmp_N109639 = "";
     %l_commandArray = "";
     %l_commandList = "";
     %l_inApplicationPurchaseFactory = "";
@@ -357,12 +357,12 @@ function DemoCanvas__m_getCustomCommands_0(%this_v) {
         return 0;
     }
     if ((J2MEUtil__s_isHTML_0() != 0)) {
-        %jtmp_N106500 = jr_newArray(4);
-        jr_aset(%jtmp_N106500, 0, jgetf_START_COMMAND(%l_gameCommandsFactory));
-        jr_aset(%jtmp_N106500, 1, jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()));
-        jr_aset(%jtmp_N106500, 2, GameInputMappingCanvas__sget_DISPLAY());
-        jr_aset(%jtmp_N106500, 3, jgetf_DISPLAY_ABOUT(%l_gameCommandsFactory));
-        %l_commandArray = %jtmp_N106500;
+        %jtmp_N109639 = jr_newArray(4);
+        jr_aset(%jtmp_N109639, 0, jgetf_START_COMMAND(%l_gameCommandsFactory));
+        jr_aset(%jtmp_N109639, 1, jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()));
+        jr_aset(%jtmp_N109639, 2, GameInputMappingCanvas__sget_DISPLAY());
+        jr_aset(%jtmp_N109639, 3, jgetf_DISPLAY_ABOUT(%l_gameCommandsFactory));
+        %l_commandArray = %jtmp_N109639;
         if (($jexc != 0)) {
             return 0;
         }
@@ -447,7 +447,7 @@ function DemoCanvas__m_initCommands_1__pO__xCommandListener(%this_v, %p_cmdListe
     %l_commandArray = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N106765 = "";
+    %jfirst_N109904 = "";
     %l_cmdListener = %p_cmdListener;
     jm_removeAllCommands_0(%this_v);
     if (($jexc != 0)) {
@@ -459,12 +459,12 @@ function DemoCanvas__m_initCommands_1__pO__xCommandListener(%this_v, %p_cmdListe
     }
     %l_size = jr_alen(%l_commandArray);
     %l_index = 0;
-    %jfirst_N106765 = 1;
+    %jfirst_N109904 = 1;
     while (1) {
-        if ((!(%jfirst_N106765 != 0))) {
+        if ((!(%jfirst_N109904 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N106765 = 0;
+        %jfirst_N109904 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -492,7 +492,7 @@ function DemoCanvas__m_initPostPaint_0(%this_v) {
     return 0;
 }
 function DemoCanvas__m_mediaInit_0(%this_v) {
-    AllBinaryMediaManager__s_init_1__hU(EarlySoundsFactory__s_getInstance_0());
+    AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory(EarlySoundsFactory__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }

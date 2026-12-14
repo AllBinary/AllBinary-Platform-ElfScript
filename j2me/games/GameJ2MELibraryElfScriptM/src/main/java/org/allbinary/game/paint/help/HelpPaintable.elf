@@ -87,7 +87,7 @@ function HelpPaintable__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphic
     %l_font = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N70491 = "";
+    %jfirst_N70347 = "";
     %l_graphics = %p_graphics;
     %l_font = jm_getFont_0(%l_graphics);
     if (($jexc != 0)) {
@@ -103,12 +103,12 @@ function HelpPaintable__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphic
     }
     %l_size = jr_alen(HelpPaintable__uget_inputInfo(%this_v));
     %l_index = 0;
-    %jfirst_N70491 = 1;
+    %jfirst_N70347 = 1;
     while (1) {
-        if ((!(%jfirst_N70491 != 0))) {
+        if ((!(%jfirst_N70347 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70491 = 0;
+        %jfirst_N70347 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -144,7 +144,7 @@ function HelpPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_halfWidth = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N71179 = "";
+    %jfirst_N71035 = "";
     %l_graphics = %p_graphics;
     jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
@@ -164,12 +164,12 @@ function HelpPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     }
     %l_size = jr_alen(HelpPaintable__uget_inputInfo(%this_v));
     %l_index = 0;
-    %jfirst_N71179 = 1;
+    %jfirst_N71035 = 1;
     while (1) {
-        if ((!(%jfirst_N71179 != 0))) {
+        if ((!(%jfirst_N71035 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71179 = 0;
+        %jfirst_N71035 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

@@ -88,10 +88,15 @@ function BasicCrypt__new_1(%p_keyAsString) {
 }
 function BasicCrypt__m_encrypt_1__pA__xbyteA(%this_v, %p_array) {
     %l_array = "";
+    %jreturn_N67730 = "";
     %l_e = "";
     %l_array = %p_array;
     while (1) {
-        return jm_mutilate_1__hA(%this_v, %l_array);
+        %jreturn_N67730 = jm_mutilate_1__hA__xbyteA(%this_v, %l_array);
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N67730;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
@@ -111,10 +116,15 @@ function BasicCrypt__m_encrypt_1__pA__xbyteA(%this_v, %p_array) {
 }
 function BasicCrypt__m_decrypt_1__pA__xbyteA(%this_v, %p_array) {
     %l_array = "";
+    %jreturn_N67946 = "";
     %l_e = "";
     %l_array = %p_array;
     while (1) {
-        return jm_mutilate_1__hA(%this_v, %l_array);
+        %jreturn_N67946 = jm_mutilate_1__hA__xbyteA(%this_v, %l_array);
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N67946;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
@@ -136,16 +146,16 @@ function BasicCrypt__m_mutilate_1__pA__xbyteA(%this_v, %p_array) {
     %l_array = "";
     %l_value = "";
     %l_index = "";
-    %jfirst_N67760 = "";
+    %jfirst_N68177 = "";
     %l_array = %p_array;
     %l_value = 0;
     %l_index = 0;
-    %jfirst_N67760 = 1;
+    %jfirst_N68177 = 1;
     while (1) {
-        if ((!(%jfirst_N67760 != 0))) {
+        if ((!(%jfirst_N68177 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N67760 = 0;
+        %jfirst_N68177 = 0;
         if ((!((%l_index < jr_alen(BasicCrypt__uget_key(%this_v))) != 0))) {
             break;
         }
@@ -153,7 +163,7 @@ function BasicCrypt__m_mutilate_1__pA__xbyteA(%this_v, %p_array) {
         if (($jexc != 0)) {
             break;
         }
-        %l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(%this_v), %l_array, %l_value);
+        %l_array = jm_xor_2__hAI__xbyteA_byte(BasicCrypt__uget_byteUtil(%this_v), %l_array, %l_value);
         if (($jexc != 0)) {
             break;
         }

@@ -119,7 +119,7 @@ function GameInputMappingCanvas__init_4(%this_v, %p_abeClientInformation, %p_com
     if (($jexc != 0)) {
         return 0;
     }
-    GameInputMappingCanvas__uset_colorFillPaintable(%this_v, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(%l_allBinaryGameLayerManager), 0));
+    GameInputMappingCanvas__uset_colorFillPaintable(%this_v, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(%l_allBinaryGameLayerManager), 0));
     if (($jexc != 0)) {
         return 0;
     }

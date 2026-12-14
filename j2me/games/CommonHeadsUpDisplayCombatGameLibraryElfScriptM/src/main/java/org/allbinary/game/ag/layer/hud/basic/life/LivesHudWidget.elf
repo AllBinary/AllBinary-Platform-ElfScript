@@ -78,7 +78,7 @@ function LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphi
     %l_graphics = "";
     %l_maxLives = "";
     %l_index = "";
-    %jfirst_N69809 = "";
+    %jfirst_N69309 = "";
     %l_graphics = %p_graphics;
     BasicHud__m_updateMeasurement_1__hO__xGraphics(%this_v, %l_graphics);
     if (($jexc != 0)) {
@@ -89,12 +89,12 @@ function LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphi
         return 0;
     }
     %l_index = 0;
-    %jfirst_N69809 = 1;
+    %jfirst_N69309 = 1;
     while (1) {
-        if ((!(%jfirst_N69809 != 0))) {
+        if ((!(%jfirst_N69309 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69809 = 0;
+        %jfirst_N69309 = 0;
         if ((!((%l_index < %l_maxLives) != 0))) {
             break;
         }
@@ -134,16 +134,16 @@ function LivesHudWidget__m_setX_1__pI(%this_v, %p_x) {
 function LivesHudWidget__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_index = "";
-    %jfirst_N70275 = "";
+    %jfirst_N69775 = "";
     %l_graphics = %p_graphics;
     jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = jm_get_0(jm_getLifeInterface_0(%this_v));
-    %jfirst_N70275 = 1;
+    %jfirst_N69775 = 1;
     while (1) {
-        %jfirst_N70275 = 0;
+        %jfirst_N69775 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

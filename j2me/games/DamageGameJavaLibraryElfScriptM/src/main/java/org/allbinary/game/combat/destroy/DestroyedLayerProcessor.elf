@@ -86,7 +86,7 @@ function DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(%this_
     %l_destroyedEvent = "";
     %l_layerInterface = "";
     %l_index = "";
-    %jfirst_N74061 = "";
+    %jfirst_N75570 = "";
     %l_layerInterfaceCanBeNull = "";
     %l_commonStrings = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
@@ -109,12 +109,12 @@ function DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(%this_
     %l_destroyedEvent = 0;
     %l_layerInterface = 0;
     %l_index = 0;
-    %jfirst_N74061 = 1;
+    %jfirst_N75570 = 1;
     while (1) {
-        if ((!(%jfirst_N74061 != 0))) {
+        if ((!(%jfirst_N75570 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N74061 = 0;
+        %jfirst_N75570 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

@@ -41,7 +41,7 @@ function KeyPressesAI__init_3(%this_v, %p_hashtable, %p_ownerLayerInterface, %p_
     %l_objectArray = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N71192 = "";
+    %jfirst_N73519 = "";
     %l_hashtable = %p_hashtable;
     %l_ownerLayerInterface = %p_ownerLayerInterface;
     %l_gameInput = %p_gameInput;
@@ -60,12 +60,12 @@ function KeyPressesAI__init_3(%this_v, %p_hashtable, %p_ownerLayerInterface, %p_
     }
     %l_size = jr_alen(%l_objectArray);
     %l_index = 0;
-    %jfirst_N71192 = 1;
+    %jfirst_N73519 = 1;
     while (1) {
-        if ((!(%jfirst_N71192 != 0))) {
+        if ((!(%jfirst_N73519 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71192 = 0;
+        %jfirst_N73519 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -94,16 +94,16 @@ function KeyPressesAI__new_3(%p_hashtable, %p_ownerLayerInterface, %p_gameInput)
 function KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinaryLayerManager) {
     %l_allBinaryLayerManager = "";
     %l_index = "";
-    %jfirst_N71475 = "";
+    %jfirst_N73802 = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     if ((KeyPressesAI__uget_on(%this_v) != 0)) {
         %l_index = 0;
-        %jfirst_N71475 = 1;
+        %jfirst_N73802 = 1;
         while (1) {
-            if ((!(%jfirst_N71475 != 0))) {
+            if ((!(%jfirst_N73802 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N71475 = 0;
+            %jfirst_N73802 = 0;
             if ((!((%l_index < jr_alen(KeyPressesAI__uget_keys(%this_v))) != 0))) {
                 break;
             }

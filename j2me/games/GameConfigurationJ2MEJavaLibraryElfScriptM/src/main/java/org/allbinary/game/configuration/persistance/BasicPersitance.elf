@@ -91,7 +91,7 @@ function BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(%thi
     %l_abeClientInformation = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N69509 = "";
+    %jfirst_N69950 = "";
     %l_integer = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_size = jm_size_0(BasicPersitance__uget_idList(%this_v));
@@ -99,12 +99,12 @@ function BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(%thi
         return 0;
     }
     %l_index = 0;
-    %jfirst_N69509 = 1;
+    %jfirst_N69950 = 1;
     while (1) {
-        if ((!(%jfirst_N69509 != 0))) {
+        if ((!(%jfirst_N69950 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69509 = 0;
+        %jfirst_N69950 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -132,7 +132,7 @@ function BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(%t
     %l_deleteId = "";
     %l_recordStore = "";
     %l_e = "";
-    %jsave_N69820 = "";
+    %jsave_N70261 = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_deleteId = %p_deleteId;
     %l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE();
@@ -159,7 +159,7 @@ function BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(%t
             return 0;
         }
     }
-    %jsave_N69820 = $jexc;
+    %jsave_N70261 = $jexc;
     $jexc = 0;
     if (((%l_recordStore != 0) != 0)) {
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(BasicPersitance__uget_persistanceStrings(%this_v)), %this_v, jgetf_delete(BasicPersitance__uget_commonStrings(%this_v)));
@@ -172,7 +172,7 @@ function BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(%t
         }
     }
     if (($jexc == 0)) {
-        $jexc = %jsave_N69820;
+        $jexc = %jsave_N70261;
     }
     if (($jexc != 0)) {
         return 0;

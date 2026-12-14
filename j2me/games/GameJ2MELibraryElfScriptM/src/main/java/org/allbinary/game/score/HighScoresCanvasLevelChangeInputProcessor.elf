@@ -111,7 +111,7 @@ function HighScoresCanvasLevelChangeInputProcessor__m_update_0(%this_v) {
     %l_list = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N80030 = "";
+    %jfirst_N87935 = "";
     %l_anyType = "";
     %l_key = "";
     %l_list = jm_getGameKeyEventList_0(%this_v);
@@ -123,12 +123,12 @@ function HighScoresCanvasLevelChangeInputProcessor__m_update_0(%this_v) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N80030 = 1;
+    %jfirst_N87935 = 1;
     while (1) {
-        if ((!(%jfirst_N80030 != 0))) {
+        if ((!(%jfirst_N87935 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N80030 = 0;
+        %jfirst_N87935 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

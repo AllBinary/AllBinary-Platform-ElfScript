@@ -229,12 +229,12 @@ function CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimatio
 function CompoundIndexedAnimation__m_set_1__pO__xGL(%this_v, %p_gl) {
     %l_gl = "";
     %l_index = "";
-    %jfirst_N70214 = "";
+    %jfirst_N69738 = "";
     %l_gl = %p_gl;
     %l_index = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N70214 = 1;
+    %jfirst_N69738 = 1;
     while (1) {
-        %jfirst_N70214 = 0;
+        %jfirst_N69738 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

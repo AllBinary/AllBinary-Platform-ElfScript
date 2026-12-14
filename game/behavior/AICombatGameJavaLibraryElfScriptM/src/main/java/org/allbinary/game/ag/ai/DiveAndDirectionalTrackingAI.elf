@@ -27,7 +27,7 @@ function DiveAndDirectionalTrackingAI__clinit() {
     return 0;
 }
 function DiveAndDirectionalTrackingAI__initFields(%this_v) {
-    %jtmp_N82577 = "";
+    %jtmp_N87592 = "";
     DiveAndDirectionalTrackingAI__uset_mathUtil(%this_v, MathUtil__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
@@ -48,12 +48,12 @@ function DiveAndDirectionalTrackingAI__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N82577 = jr_newArray(4);
-    jr_aset(%jtmp_N82577, 0, Canvas__sget_LEFT());
-    jr_aset(%jtmp_N82577, 1, Canvas__sget_DOWN());
-    jr_aset(%jtmp_N82577, 2, Canvas__sget_UP());
-    jr_aset(%jtmp_N82577, 3, Canvas__sget_RIGHT());
-    DiveAndDirectionalTrackingAI__uset_directionToKeyMap(%this_v, %jtmp_N82577);
+    %jtmp_N87592 = jr_newArray(4);
+    jr_aset(%jtmp_N87592, 0, Canvas__sget_LEFT());
+    jr_aset(%jtmp_N87592, 1, Canvas__sget_DOWN());
+    jr_aset(%jtmp_N87592, 2, Canvas__sget_UP());
+    jr_aset(%jtmp_N87592, 3, Canvas__sget_RIGHT());
+    DiveAndDirectionalTrackingAI__uset_directionToKeyMap(%this_v, %jtmp_N87592);
     if (($jexc != 0)) {
         return 0;
     }

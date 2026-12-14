@@ -38,7 +38,7 @@ function OpenGLESGL11ExtImage__init_3(%this_v, %p_image, %p_bitmapFactory, %p_te
     %l_image = "";
     %l_bitmapFactory = "";
     %l_textureFactory = "";
-    %jtmp_N75900 = "";
+    %jtmp_N73695 = "";
     %l_image = %p_image;
     %l_bitmapFactory = %p_bitmapFactory;
     %l_textureFactory = %p_textureFactory;
@@ -51,12 +51,12 @@ function OpenGLESGL11ExtImage__init_3(%this_v, %p_image, %p_bitmapFactory, %p_te
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N75900 = jr_newArray(4);
-    jr_aset(%jtmp_N75900, 0, 0);
-    jr_aset(%jtmp_N75900, 1, jm_getHeight_0(%this_v));
-    jr_aset(%jtmp_N75900, 2, jm_getWidth_0(%this_v));
-    jr_aset(%jtmp_N75900, 3, ji((0 - jm_getHeight_0(%this_v))));
-    OpenGLESGL11ExtImage__uset_rectangle(%this_v, %jtmp_N75900);
+    %jtmp_N73695 = jr_newArray(4);
+    jr_aset(%jtmp_N73695, 0, 0);
+    jr_aset(%jtmp_N73695, 1, jm_getHeight_0(%this_v));
+    jr_aset(%jtmp_N73695, 2, jm_getWidth_0(%this_v));
+    jr_aset(%jtmp_N73695, 3, ji((0 - jm_getHeight_0(%this_v))));
+    OpenGLESGL11ExtImage__uset_rectangle(%this_v, %jtmp_N73695);
     if (($jexc != 0)) {
         return 0;
     }

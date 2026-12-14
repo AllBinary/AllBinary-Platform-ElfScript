@@ -116,7 +116,7 @@ function ThreadPool__new_3(%p_poolName, %p_numThreads, %p_priority) {
 function ThreadPool__m_init_0(%this_v) {
     %l_pooledThread = "";
     %l_i = "";
-    %jfirst_N70721 = "";
+    %jfirst_N69255 = "";
     if (((!(ThreadPool__uget_isAlive(%this_v) != 0)) != 0)) {
         ThreadPool__uset_isAlive(%this_v, 1);
         ThreadPool__uset_taskQueue(%this_v, BasicArrayListD__new_0());
@@ -125,12 +125,12 @@ function ThreadPool__m_init_0(%this_v) {
         }
         %l_pooledThread = 0;
         %l_i = 0;
-        %jfirst_N70721 = 1;
+        %jfirst_N69255 = 1;
         while (1) {
-            if ((!(%jfirst_N70721 != 0))) {
+            if ((!(%jfirst_N69255 != 0))) {
                 %l_i = ji((%l_i + 1));
             }
-            %jfirst_N70721 = 0;
+            %jfirst_N69255 = 0;
             if ((!((%l_i < ThreadPool__uget_numThreads(%this_v)) != 0))) {
                 break;
             }
@@ -168,7 +168,7 @@ function ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(%this_v, %p_
     %l_runnable = "";
     %l_lowerPriorityRunnable = "";
     %l_index = "";
-    %jfirst_N71167 = "";
+    %jfirst_N69701 = "";
     %l_task = %p_task;
     if (((!(ThreadPool__uget_isAlive(%this_v) != 0)) != 0)) {
         jm_init_0(%this_v);
@@ -184,12 +184,12 @@ function ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(%this_v, %p_
         %l_runnable = 0;
         %l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(%this_v));
         %l_index = 0;
-        %jfirst_N71167 = 1;
+        %jfirst_N69701 = 1;
         while (1) {
-            if ((!(%jfirst_N71167 != 0))) {
+            if ((!(%jfirst_N69701 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N71167 = 0;
+            %jfirst_N69701 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }

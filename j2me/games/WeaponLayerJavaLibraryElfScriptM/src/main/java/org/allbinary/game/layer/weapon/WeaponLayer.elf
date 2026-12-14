@@ -172,7 +172,7 @@ function WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties
     if (($jexc != 0)) {
         return 0;
     }
-    jm_init_3__hUII(WeaponLayer__uget_movement(%this_v), jm_getSpeed_0(%l_weaponProperties), %l_angle, %l_otherAngle);
+    jm_init_3__hUII__xBasicDecimal_int_int(WeaponLayer__uget_movement(%this_v), jm_getSpeed_0(%l_weaponProperties), %l_angle, %l_otherAngle);
     if (($jexc != 0)) {
         return 0;
     }
@@ -191,7 +191,7 @@ function WeaponLayer__m_setGroupInterfaces_0(%this_v) {
             return 0;
         }
     } else {
-        jm_setGroupInterface_1__hU(%this_v, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(%this_v)));
+        jm_setGroupInterface_1__hU__xGroupA(%this_v, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(%this_v)));
         if (($jexc != 0)) {
             return 0;
         }

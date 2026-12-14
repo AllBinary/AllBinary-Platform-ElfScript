@@ -66,7 +66,7 @@ function GameInputMappingInstructionsCanvas__clinit() {
     return 0;
 }
 function GameInputMappingInstructionsCanvas__initFields(%this_v) {
-    %jtmp_N81115 = "";
+    %jtmp_N87989 = "";
     GameInputMappingInstructionsCanvas__uset_drawStringUtil(%this_v, DrawStringUtil__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
@@ -75,23 +75,23 @@ function GameInputMappingInstructionsCanvas__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N81115 = jr_newArray(15);
-    jr_aset(%jtmp_N81115, 0, jr_str(jr_lit("jls_5721239a9417ced5")));
-    jr_aset(%jtmp_N81115, 1, jr_str(jr_lit("jls_57c1e14db3067834")));
-    jr_aset(%jtmp_N81115, 2, jr_str(jr_lit("jls_86322ef5ca14333f")));
-    jr_aset(%jtmp_N81115, 3, jr_str(jr_lit("jls_ba9e87b581186cd2")));
-    jr_aset(%jtmp_N81115, 4, jr_str(jr_lit("jls_0e2c204179aa3756")));
-    jr_aset(%jtmp_N81115, 5, jr_str(jr_lit("jls_81ec251210cef38c")));
-    jr_aset(%jtmp_N81115, 6, jr_str(jr_lit("jls_c123d1bf4ec8d325")));
-    jr_aset(%jtmp_N81115, 7, jr_str(jr_lit("jls_b0f282a24b749c6e")));
-    jr_aset(%jtmp_N81115, 8, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
-    jr_aset(%jtmp_N81115, 9, jr_str(jr_lit("jls_a9a48167414dc60a")));
-    jr_aset(%jtmp_N81115, 10, jr_str(jr_lit("jls_57c1e14db3067834")));
-    jr_aset(%jtmp_N81115, 11, jr_str(jr_lit("jls_75a292dcf840ff7c")));
-    jr_aset(%jtmp_N81115, 12, jr_str(jr_lit("jls_93f66605e4da11f9")));
-    jr_aset(%jtmp_N81115, 13, jr_str(jr_lit("jls_41c4e92c6f797051")));
-    jr_aset(%jtmp_N81115, 14, jr_str(jr_lit("jls_e9c0e786ed17e428")));
-    GameInputMappingInstructionsCanvas__uset_instructions(%this_v, %jtmp_N81115);
+    %jtmp_N87989 = jr_newArray(15);
+    jr_aset(%jtmp_N87989, 0, jr_str(jr_lit("jls_5721239a9417ced5")));
+    jr_aset(%jtmp_N87989, 1, jr_str(jr_lit("jls_57c1e14db3067834")));
+    jr_aset(%jtmp_N87989, 2, jr_str(jr_lit("jls_86322ef5ca14333f")));
+    jr_aset(%jtmp_N87989, 3, jr_str(jr_lit("jls_ba9e87b581186cd2")));
+    jr_aset(%jtmp_N87989, 4, jr_str(jr_lit("jls_0e2c204179aa3756")));
+    jr_aset(%jtmp_N87989, 5, jr_str(jr_lit("jls_81ec251210cef38c")));
+    jr_aset(%jtmp_N87989, 6, jr_str(jr_lit("jls_c123d1bf4ec8d325")));
+    jr_aset(%jtmp_N87989, 7, jr_str(jr_lit("jls_b0f282a24b749c6e")));
+    jr_aset(%jtmp_N87989, 8, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    jr_aset(%jtmp_N87989, 9, jr_str(jr_lit("jls_a9a48167414dc60a")));
+    jr_aset(%jtmp_N87989, 10, jr_str(jr_lit("jls_57c1e14db3067834")));
+    jr_aset(%jtmp_N87989, 11, jr_str(jr_lit("jls_75a292dcf840ff7c")));
+    jr_aset(%jtmp_N87989, 12, jr_str(jr_lit("jls_93f66605e4da11f9")));
+    jr_aset(%jtmp_N87989, 13, jr_str(jr_lit("jls_41c4e92c6f797051")));
+    jr_aset(%jtmp_N87989, 14, jr_str(jr_lit("jls_e9c0e786ed17e428")));
+    GameInputMappingInstructionsCanvas__uset_instructions(%this_v, %jtmp_N87989);
     if (($jexc != 0)) {
         return 0;
     }
@@ -116,7 +116,7 @@ function GameInputMappingInstructionsCanvas__init_2(%this_v, %p_commandListener,
     if (($jexc != 0)) {
         return 0;
     }
-    GameInputMappingInstructionsCanvas__uset_colorFillPaintable(%this_v, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(%l_allBinaryGameLayerManager), 0));
+    GameInputMappingInstructionsCanvas__uset_colorFillPaintable(%this_v, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(%l_allBinaryGameLayerManager), 0));
     if (($jexc != 0)) {
         return 0;
     }

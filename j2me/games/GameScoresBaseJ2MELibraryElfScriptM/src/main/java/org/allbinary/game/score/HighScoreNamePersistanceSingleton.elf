@@ -109,7 +109,7 @@ function HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInform
     %l_gameInfo = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N72793 = "";
+    %jfirst_N71998 = "";
     %l_integer = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_gameInfo = %p_gameInfo;
@@ -118,12 +118,12 @@ function HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInform
         return 0;
     }
     %l_index = 0;
-    %jfirst_N72793 = 1;
+    %jfirst_N71998 = 1;
     while (1) {
-        if ((!(%jfirst_N72793 != 0))) {
+        if ((!(%jfirst_N71998 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N72793 = 0;
+        %jfirst_N71998 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -159,7 +159,7 @@ function HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformat
     %l_deleteId = "";
     %l_recordStore = "";
     %l_e = "";
-    %jsave_N73241 = "";
+    %jsave_N72446 = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_gameInfo = %p_gameInfo;
     %l_deleteId = %p_deleteId;
@@ -187,7 +187,7 @@ function HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformat
             return 0;
         }
     }
-    %jsave_N73241 = $jexc;
+    %jsave_N72446 = $jexc;
     $jexc = 0;
     if (((%l_recordStore != 0) != 0)) {
         PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_a32d9b266c7d3474")), %this_v, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(%this_v)));
@@ -200,7 +200,7 @@ function HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformat
         }
     }
     if (($jexc == 0)) {
-        $jexc = %jsave_N73241;
+        $jexc = %jsave_N72446;
     }
     if (($jexc != 0)) {
         return 0;
@@ -225,7 +225,7 @@ function HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformation
     %l_inputStream = "";
     %l_id = "";
     %l_e = "";
-    %jsave_N73788 = "";
+    %jsave_N72993 = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_gameInfo = %p_gameInfo;
     %l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE();
@@ -277,7 +277,7 @@ function HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformation
                 if (($jexc != 0)) {
                     break;
                 }
-                jm_add_1__hU(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(%this_v), jm_getAt_1__hI(%l_smallIntegerSingletonFactory, %l_id));
+                jm_add_1__hU__xInteger(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(%this_v), jm_getAt_1__hI(%l_smallIntegerSingletonFactory, %l_id));
                 if (($jexc != 0)) {
                     break;
                 }
@@ -300,7 +300,7 @@ function HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformation
             return 0;
         }
     }
-    %jsave_N73788 = $jexc;
+    %jsave_N72993 = $jexc;
     $jexc = 0;
     while (1) {
         if (((%l_recordStore != 0) != 0)) {
@@ -327,7 +327,7 @@ function HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformation
         return 0;
     }
     if (($jexc == 0)) {
-        $jexc = %jsave_N73788;
+        $jexc = %jsave_N72993;
     }
     if (($jexc != 0)) {
         return 0;
@@ -345,7 +345,7 @@ function HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformatio
     %l_outputStream = "";
     %l_savedGameBytes = "";
     %l_e = "";
-    %jsave_N75197 = "";
+    %jsave_N74402 = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_gameInfo = %p_gameInfo;
     %l_name = %p_name;
@@ -375,7 +375,7 @@ function HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformatio
         if (($jexc != 0)) {
             break;
         }
-        jm_addRecord_3__hAII(%l_recordStore, %l_savedGameBytes, 0, jr_alen(%l_savedGameBytes));
+        jm_addRecord_3__hAII__xbyteA_int_int(%l_recordStore, %l_savedGameBytes, 0, jr_alen(%l_savedGameBytes));
         if (($jexc != 0)) {
             break;
         }
@@ -390,7 +390,7 @@ function HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformatio
             return 0;
         }
     }
-    %jsave_N75197 = $jexc;
+    %jsave_N74402 = $jexc;
     $jexc = 0;
     while (1) {
         if (((%l_recordStore != 0) != 0)) {
@@ -417,7 +417,7 @@ function HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformatio
         return 0;
     }
     if (($jexc == 0)) {
-        $jexc = %jsave_N75197;
+        $jexc = %jsave_N74402;
     }
     if (($jexc != 0)) {
         return 0;

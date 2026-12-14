@@ -283,12 +283,12 @@ function AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRot
 function AutoCompoundRotationAnimation__m_set_1__pO__xGL(%this_v, %p_gl) {
     %l_gl = "";
     %l_index = "";
-    %jfirst_N71643 = "";
+    %jfirst_N71151 = "";
     %l_gl = %p_gl;
     %l_index = jr_alen(AutoCompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N71643 = 1;
+    %jfirst_N71151 = 1;
     while (1) {
-        %jfirst_N71643 = 0;
+        %jfirst_N71151 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

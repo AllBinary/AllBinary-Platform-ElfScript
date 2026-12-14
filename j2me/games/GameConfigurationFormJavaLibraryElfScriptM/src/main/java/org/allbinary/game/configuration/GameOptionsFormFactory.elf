@@ -78,6 +78,7 @@ function GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicC
     %l_title = "";
     %l_backgrounBasicColor = "";
     %l_foregroundBasicColor = "";
+    %jreturn_N73987 = "";
     %l_e = "";
     %l_commonStrings = "";
     %l_commandListener = %p_commandListener;
@@ -85,7 +86,11 @@ function GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicC
     %l_backgrounBasicColor = %p_backgrounBasicColor;
     %l_foregroundBasicColor = %p_foregroundBasicColor;
     while (1) {
-        return GameOptionsForm__new_4(%l_commandListener, %l_title, %l_backgrounBasicColor, %l_foregroundBasicColor);
+        %jreturn_N73987 = GameOptionsForm__new_4(%l_commandListener, %l_title, %l_backgrounBasicColor, %l_foregroundBasicColor);
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N73987;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {

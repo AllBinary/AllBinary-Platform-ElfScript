@@ -78,7 +78,7 @@ function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEv
     %l_mirroredCurrentPoint = "";
     %l_motionGestureEvent = %p_motionGestureEvent;
     %l_halfWidth = %p_halfWidth;
-    %l_event = jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(%this_v), jm_getMotionGesture_0(%l_motionGestureEvent));
+    %l_event = jm_getInstance_1__hU__xMotionGestureInput(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(%this_v), jm_getMotionGesture_0(%l_motionGestureEvent));
     if (($jexc != 0)) {
         return 0;
     }

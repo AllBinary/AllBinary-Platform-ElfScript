@@ -286,7 +286,7 @@ function OpenGLConfiguration__m_write_0(%this_v) {
     %l_fileOutputStream = "";
     %l_dataOutputStream = "";
     %l_e = "";
-    %jsave_N75197 = "";
+    %jsave_N74402 = "";
     %l_closeable = NullCloseable__sget_NULL_CLOSEABLE();
     while (1) {
         PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("jls_6bcb755cd2c2cbdb")), jm_toString_0(%this_v)), %this_v, jr_str(jr_lit("jls_80d0afcb851477df")));
@@ -347,14 +347,14 @@ function OpenGLConfiguration__m_write_0(%this_v) {
             return 0;
         }
     }
-    %jsave_N75197 = $jexc;
+    %jsave_N74402 = $jexc;
     $jexc = 0;
     jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), %l_closeable);
     if (($jexc != 0)) {
         return 0;
     }
     if (($jexc == 0)) {
-        $jexc = %jsave_N75197;
+        $jexc = %jsave_N74402;
     }
     if (($jexc != 0)) {
         return 0;

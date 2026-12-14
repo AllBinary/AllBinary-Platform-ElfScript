@@ -53,7 +53,7 @@ function AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xA
     %l_allbinaryLayerFactoryInterface = "";
     %l_total = "";
     %l_localIndex = "";
-    %jfirst_N66933 = "";
+    %jfirst_N66638 = "";
     %l_allbinaryLayerFactoryInterface = %p_allbinaryLayerFactoryInterface;
     %l_total = %p_total;
     AllBinaryLayerCircularPool__uset_circularIndexUtil(%this_v, CircularIndexUtil__s_createInstance_1__hI(%l_total));
@@ -65,12 +65,12 @@ function AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xA
         return 0;
     }
     %l_localIndex = 0;
-    %jfirst_N66933 = 1;
+    %jfirst_N66638 = 1;
     while (1) {
-        if ((!(%jfirst_N66933 != 0))) {
+        if ((!(%jfirst_N66638 != 0))) {
             %l_localIndex = ji((%l_localIndex + 1));
         }
-        %jfirst_N66933 = 0;
+        %jfirst_N66638 = 0;
         if ((!((%l_localIndex < %l_total) != 0))) {
             break;
         }

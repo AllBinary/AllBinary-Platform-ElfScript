@@ -27,18 +27,18 @@ function TimeHudWidget__clinit() {
     return 0;
 }
 function TimeHudWidget__initFields(%this_v) {
-    %jtmp_N69773 = "";
+    %jtmp_N69779 = "";
     TimeHudWidget__uset_TIME_STRING(%this_v, jr_str(jr_lit("jls_572c96b949928141")));
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N69773 = jr_newArray(5);
-    jr_aset(%jtmp_N69773, 0, 84);
-    jr_aset(%jtmp_N69773, 1, 105);
-    jr_aset(%jtmp_N69773, 2, 109);
-    jr_aset(%jtmp_N69773, 3, 101);
-    jr_aset(%jtmp_N69773, 4, 32);
-    TimeHudWidget__uset_TIME_CHAR_ARRAY(%this_v, %jtmp_N69773);
+    %jtmp_N69779 = jr_newArray(5);
+    jr_aset(%jtmp_N69779, 0, 84);
+    jr_aset(%jtmp_N69779, 1, 105);
+    jr_aset(%jtmp_N69779, 2, 109);
+    jr_aset(%jtmp_N69779, 3, 101);
+    jr_aset(%jtmp_N69779, 4, 32);
+    TimeHudWidget__uset_TIME_CHAR_ARRAY(%this_v, %jtmp_N69779);
     if (($jexc != 0)) {
         return 0;
     }

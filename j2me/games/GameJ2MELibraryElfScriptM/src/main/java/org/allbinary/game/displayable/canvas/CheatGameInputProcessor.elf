@@ -79,7 +79,7 @@ function CheatGameInputProcessor__m_update_0(%this_v) {
     %l_list = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N83214 = "";
+    %jfirst_N91779 = "";
     %l_anyType = "";
     %l_key = "";
     %l_e = "";
@@ -97,12 +97,12 @@ function CheatGameInputProcessor__m_update_0(%this_v) {
             break;
         }
         %l_index = 0;
-        %jfirst_N83214 = 1;
+        %jfirst_N91779 = 1;
         while (1) {
-            if ((!(%jfirst_N83214 != 0))) {
+            if ((!(%jfirst_N91779 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N83214 = 0;
+            %jfirst_N91779 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }

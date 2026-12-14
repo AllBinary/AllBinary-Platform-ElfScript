@@ -166,7 +166,7 @@ function GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__
 function GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(%this_v, %p_ev) {
     %l_ev = "";
     %l_ev = %p_ev;
-    jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(%this_v), jm_getMotionGesture_0(%l_ev));
+    jm_add_1__hU__xMotionGestureInput(GameMotionGestureListener__uget_touchGestureCollection(%this_v), jm_getMotionGesture_0(%l_ev));
     if (($jexc != 0)) {
         return 0;
     }
@@ -179,7 +179,7 @@ function GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent(%this_
     %l_stringBuffer = "";
     %l_ev = %p_ev;
     while (1) {
-        jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(%this_v), jm_getMotionGesture_0(%l_ev));
+        jm_add_1__hU__xMotionGestureInput(GameMotionGestureListener__uget_touchGestureCollection(%this_v), jm_getMotionGesture_0(%l_ev));
         if (($jexc != 0)) {
             break;
         }
@@ -204,7 +204,7 @@ function GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent(%this_
         if (($jexc != 0)) {
             return 0;
         }
-        jm_append_1__hS(%l_stringBuffer, jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(%l_ev)));
+        jm_append_1__hS(%l_stringBuffer, jm_toString_1__hU__xMotionGestureInput(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(%l_ev)));
         if (($jexc != 0)) {
             return 0;
         }
@@ -277,7 +277,7 @@ function GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGesture
         if (($jexc != 0)) {
             return 0;
         }
-        jm_append_1__hS(%l_stringBuffer, jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(%l_ev)));
+        jm_append_1__hS(%l_stringBuffer, jm_toString_1__hU__xMotionGestureInput(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(%l_ev)));
         if (($jexc != 0)) {
             return 0;
         }

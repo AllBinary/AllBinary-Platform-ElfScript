@@ -54,7 +54,8 @@ function DatabaseEncoder__s_encode_1__pA(%p_value) {
     %l_array = "";
     %l_stringBuffer = "";
     %l_index = "";
-    %jfirst_N69125 = "";
+    %jfirst_N68798 = "";
+    %jreturn_N69042 = "";
     %l_e = "";
     %l_commonStrings = "";
     DatabaseEncoder__clinit();
@@ -66,12 +67,12 @@ function DatabaseEncoder__s_encode_1__pA(%p_value) {
             break;
         }
         %l_index = 0;
-        %jfirst_N69125 = 1;
+        %jfirst_N68798 = 1;
         while (1) {
-            if ((!(%jfirst_N69125 != 0))) {
+            if ((!(%jfirst_N68798 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N69125 = 0;
+            %jfirst_N68798 = 0;
             if ((!((%l_index < jr_alen(%l_array)) != 0))) {
                 break;
             }
@@ -89,7 +90,11 @@ function DatabaseEncoder__s_encode_1__pA(%p_value) {
         if (($jexc != 0)) {
             break;
         }
-        return jm_toString_0(%l_stringBuffer);
+        %jreturn_N69042 = jm_toString_0(%l_stringBuffer);
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N69042;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
@@ -119,7 +124,8 @@ function DatabaseEncoder__s_decode_1__pS(%p_value) {
     %l_decode = "";
     %l_byteOfData = "";
     %l_index = "";
-    %jfirst_N69908 = "";
+    %jfirst_N69581 = "";
+    %jreturn_N69768 = "";
     %l_e = "";
     %l_commonStrings = "";
     DatabaseEncoder__clinit();
@@ -143,12 +149,12 @@ function DatabaseEncoder__s_decode_1__pS(%p_value) {
         }
         %l_byteOfData = 0;
         %l_index = 0;
-        %jfirst_N69908 = 1;
+        %jfirst_N69581 = 1;
         while (1) {
-            if ((!(%jfirst_N69908 != 0))) {
+            if ((!(%jfirst_N69581 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N69908 = 0;
+            %jfirst_N69581 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }
@@ -164,7 +170,11 @@ function DatabaseEncoder__s_decode_1__pS(%p_value) {
         if (($jexc != 0)) {
             break;
         }
-        return %l_decode;
+        %jreturn_N69768 = %l_decode;
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N69768;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {

@@ -106,7 +106,7 @@ function BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(%this_v, %p_list) 
     %l_size = "";
     %l_secondSwapIndex = "";
     %l_index = "";
-    %jfirst_N68114 = "";
+    %jfirst_N68332 = "";
     %l_list = %p_list;
     %l_lastMinusOneIndex = ji((jm_size_0(%l_list) - 2));
     if (($jexc != 0)) {
@@ -116,12 +116,12 @@ function BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(%this_v, %p_list) 
     %l_size = jidiv(%l_lastMinusOneIndex, 2);
     %l_secondSwapIndex = 0;
     %l_index = 0;
-    %jfirst_N68114 = 1;
+    %jfirst_N68332 = 1;
     while (1) {
-        if ((!(%jfirst_N68114 != 0))) {
+        if ((!(%jfirst_N68332 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N68114 = 0;
+        %jfirst_N68332 = 0;
         if ((!((%l_index <= %l_size) != 0))) {
             break;
         }
@@ -130,7 +130,7 @@ function BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(%this_v, %p_list) 
         if (($jexc != 0)) {
             break;
         }
-        jm_addAt_2__hIU(%l_list, %l_index, jm_removeAt_1__hI(%l_list, %l_secondSwapIndex));
+        jm_addAt_2__hIU__xint_Any(%l_list, %l_index, jm_removeAt_1__hI(%l_list, %l_secondSwapIndex));
         if (($jexc != 0)) {
             break;
         }
@@ -151,7 +151,7 @@ function BasicArrayListUtil__m_log_1__pO__xBasicArrayList(%this_v, %p_list) {
     %l_size = "";
     %l_stringBuffer = "";
     %l_index = "";
-    %jfirst_N68640 = "";
+    %jfirst_N68858 = "";
     %l_usedList = "";
     %l_list = %p_list;
     %l_S_LABEL = jr_str(jr_lit("jls_fff68f98414677f1"));
@@ -172,12 +172,12 @@ function BasicArrayListUtil__m_log_1__pO__xBasicArrayList(%this_v, %p_list) {
         return 0;
     }
     %l_index = ji((%l_size - 1));
-    %jfirst_N68640 = 1;
+    %jfirst_N68858 = 1;
     while (1) {
-        if ((!(%jfirst_N68640 != 0))) {
+        if ((!(%jfirst_N68858 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N68640 = 0;
+        %jfirst_N68858 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }

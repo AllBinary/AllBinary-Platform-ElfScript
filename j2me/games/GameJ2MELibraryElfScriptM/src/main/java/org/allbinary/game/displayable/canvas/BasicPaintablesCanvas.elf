@@ -45,7 +45,7 @@ function BasicPaintablesCanvas__init_4(%this_v, %p_cmdListener, %p_name, %p_allB
     }
     BasicPaintablesCanvas__initFields(%this_v);
     BasicPaintablesCanvas__uset_paintableArray(%this_v, %l_paintableArray);
-    BasicPaintablesCanvas__uset_colorFillPaintable(%this_v, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(%l_allBinaryGameLayerManager), 0));
+    BasicPaintablesCanvas__uset_colorFillPaintable(%this_v, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(%l_allBinaryGameLayerManager), 0));
     if (($jexc != 0)) {
         return 0;
     }
@@ -66,7 +66,7 @@ function BasicPaintablesCanvas__new_4(%p_cmdListener, %p_name, %p_allBinaryGameL
 function BasicPaintablesCanvas__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
     %l_graphics = "";
     %l_index = "";
-    %jfirst_N79104 = "";
+    %jfirst_N87287 = "";
     %l_graphics = %p_graphics;
     jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(%this_v), %l_graphics);
     if (($jexc != 0)) {
@@ -77,12 +77,12 @@ function BasicPaintablesCanvas__m_paint_1__pO__xGraphics(%this_v, %p_graphics) {
         return 0;
     }
     %l_index = ji((jr_alen(BasicPaintablesCanvas__uget_paintableArray(%this_v)) - 1));
-    %jfirst_N79104 = 1;
+    %jfirst_N87287 = 1;
     while (1) {
-        if ((!(%jfirst_N79104 != 0))) {
+        if ((!(%jfirst_N87287 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N79104 = 0;
+        %jfirst_N87287 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }

@@ -80,7 +80,7 @@ function LayerManager__m_update_1__pO__xAllBinaryLayer(%this_v, %p_layerInterfac
     %l_nextLayerInterface = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N71528 = "";
+    %jfirst_N72815 = "";
     %l_layerInterface = %p_layerInterface;
     %l_had = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(%this_v), %l_layerInterface);
     if (($jexc != 0)) {
@@ -93,12 +93,12 @@ function LayerManager__m_update_1__pO__xAllBinaryLayer(%this_v, %p_layerInterfac
             return 0;
         }
         %l_index = 0;
-        %jfirst_N71528 = 1;
+        %jfirst_N72815 = 1;
         while (1) {
-            if ((!(%jfirst_N71528 != 0))) {
+            if ((!(%jfirst_N72815 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N71528 = 0;
+            %jfirst_N72815 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }
@@ -130,7 +130,7 @@ function LayerManager__m_insert_1__pO__xAllBinaryLayer(%this_v, %p_layerInterfac
     %l_nextLayerInterface = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N71930 = "";
+    %jfirst_N73217 = "";
     %l_layerInterface = %p_layerInterface;
     %l_nextLayerInterface = 0;
     %l_size = jm_size_0(LayerManager__uget_list(%this_v));
@@ -138,12 +138,12 @@ function LayerManager__m_insert_1__pO__xAllBinaryLayer(%this_v, %p_layerInterfac
         return 0;
     }
     %l_index = 0;
-    %jfirst_N71930 = 1;
+    %jfirst_N73217 = 1;
     while (1) {
-        if ((!(%jfirst_N71930 != 0))) {
+        if ((!(%jfirst_N73217 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71930 = 0;
+        %jfirst_N73217 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -256,15 +256,15 @@ function LayerManager__m_paint_3__pOII__xGraphics_int_int(%this_v, %p_g, %p_x, %
     %l_y = "";
     %l_comp = "";
     %l_index = "";
-    %jfirst_N73101 = "";
+    %jfirst_N74388 = "";
     %l_g = %p_g;
     %l_x = %p_x;
     %l_y = %p_y;
     %l_comp = 0;
     %l_index = jm_size_0(LayerManager__uget_list(%this_v));
-    %jfirst_N73101 = 1;
+    %jfirst_N74388 = 1;
     while (1) {
-        %jfirst_N73101 = 0;
+        %jfirst_N74388 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

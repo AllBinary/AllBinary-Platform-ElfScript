@@ -159,7 +159,7 @@ function ByteUtil__m_xorByte_2__pAI__xbyteA_int(%this_v, %p_array, %p_index) {
     if (((%l_index == 7) != 0)) {
         %l_mask = jr_i8((-127));
     }
-    return jm_xor_2__hAI(%this_v, %l_array, %l_mask);
+    return jm_xor_2__hAI__xbyteA_byte(%this_v, %l_array, %l_mask);
     return 0;
     return 0;
 }

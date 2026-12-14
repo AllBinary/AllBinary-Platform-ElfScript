@@ -73,19 +73,19 @@ function LocalPlayerInputIdFactory__initFields(%this_v) {
 }
 function LocalPlayerInputIdFactory__init_0(%this_v) {
     %l_index = "";
-    %jfirst_N67697 = "";
+    %jfirst_N66741 = "";
     Object__init_0(%this_v);
     if (($jexc != 0)) {
         return 0;
     }
     LocalPlayerInputIdFactory__initFields(%this_v);
     %l_index = ji((jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(%this_v)) - 1));
-    %jfirst_N67697 = 1;
+    %jfirst_N66741 = 1;
     while (1) {
-        if ((!(%jfirst_N67697 != 0))) {
+        if ((!(%jfirst_N66741 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N67697 = 0;
+        %jfirst_N66741 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -128,7 +128,7 @@ function LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(%this_v, %p_devic
     %l_deviceId = "";
     %l_index = "";
     %l_playerInputId = "";
-    %jfirst_N68032 = "";
+    %jfirst_N67076 = "";
     %l_deviceId = %p_deviceId;
     %l_index = 0;
     if (((%l_deviceId < LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(%this_v)) != 0)) {
@@ -141,12 +141,12 @@ function LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(%this_v, %p_devic
         }
     } else {
         %l_index = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(%this_v) - 1));
-        %jfirst_N68032 = 1;
+        %jfirst_N67076 = 1;
         while (1) {
-            if ((!(%jfirst_N68032 != 0))) {
+            if ((!(%jfirst_N67076 != 0))) {
                 %l_index = ji((%l_index - 1));
             }
-            %jfirst_N68032 = 0;
+            %jfirst_N67076 = 0;
             if ((!((%l_index >= 0) != 0))) {
                 break;
             }
@@ -190,15 +190,15 @@ function LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(%this_v, %p_devic
 function LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0(%this_v) {
     %l_total = "";
     %l_index = "";
-    %jfirst_N68841 = "";
+    %jfirst_N67885 = "";
     %l_total = 0;
     %l_index = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(%this_v) - 1));
-    %jfirst_N68841 = 1;
+    %jfirst_N67885 = 1;
     while (1) {
-        if ((!(%jfirst_N68841 != 0))) {
+        if ((!(%jfirst_N67885 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N68841 = 0;
+        %jfirst_N67885 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }

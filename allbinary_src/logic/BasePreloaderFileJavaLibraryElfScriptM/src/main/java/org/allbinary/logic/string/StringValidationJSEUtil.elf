@@ -53,7 +53,7 @@ function StringValidationJSEUtil__s_isBlank_1__pS(%p_string) {
     %l_string = "";
     %l_len = "";
     %l_i = "";
-    %jfirst_N66168 = "";
+    %jfirst_N67437 = "";
     %l_c = "";
     StringValidationJSEUtil__clinit();
     %l_string = %p_string;
@@ -62,12 +62,12 @@ function StringValidationJSEUtil__s_isBlank_1__pS(%p_string) {
         return 0;
     }
     %l_i = 0;
-    %jfirst_N66168 = 1;
+    %jfirst_N67437 = 1;
     while (1) {
-        if ((!(%jfirst_N66168 != 0))) {
+        if ((!(%jfirst_N67437 != 0))) {
             %l_i = ji((%l_i + 1));
         }
-        %jfirst_N66168 = 0;
+        %jfirst_N67437 = 0;
         if ((!((%l_i < %l_len) != 0))) {
             break;
         }

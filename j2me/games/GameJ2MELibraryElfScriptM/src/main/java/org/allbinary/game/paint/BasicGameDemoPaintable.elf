@@ -47,7 +47,7 @@ function BasicGameDemoPaintable__init_3(%this_v, %p_mainDemoStatePaintable, %p_o
     }
     BasicGameDemoPaintable__initFields(%this_v);
     BasicGameDemoPaintable__uset_mainDemoStatePaintable(%this_v, %l_mainDemoStatePaintable);
-    jm_setCurrentStatePaintable_1__hU(%this_v, NullPaintable__s_getInstance_0());
+    jm_setCurrentStatePaintable_1__hU__xPaintable(%this_v, NullPaintable__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }

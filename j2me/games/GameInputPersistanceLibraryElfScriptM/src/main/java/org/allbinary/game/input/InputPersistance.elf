@@ -81,7 +81,7 @@ function InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(%this
     %l_value = "";
     %l_gameActionInputIdAsString = "";
     %l_e = "";
-    %jsave_N72892 = "";
+    %jsave_N73291 = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE();
     while (1) {
@@ -246,7 +246,7 @@ function InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(%this
                 if (($jexc != 0)) {
                     break;
                 }
-                jm_add_1__hU(InputPersistance__uget_idList(%this_v), jm_getAt_1__hI(%l_smallIntegerSingletonFactory, %l_id));
+                jm_add_1__hU__xInteger(InputPersistance__uget_idList(%this_v), jm_getAt_1__hI(%l_smallIntegerSingletonFactory, %l_id));
                 if (($jexc != 0)) {
                     break;
                 }
@@ -266,7 +266,7 @@ function InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(%this
             return 0;
         }
     }
-    %jsave_N72892 = $jexc;
+    %jsave_N73291 = $jexc;
     $jexc = 0;
     if (((%l_recordStore != 0) != 0)) {
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(%this_v)), %this_v, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(%this_v)));
@@ -279,7 +279,7 @@ function InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(%this
         }
     }
     if (($jexc == 0)) {
-        $jexc = %jsave_N72892;
+        $jexc = %jsave_N73291;
     }
     if (($jexc != 0)) {
         return 0;
@@ -303,13 +303,13 @@ function InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHasht
     %l_inputObjectArray = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N76198 = "";
+    %jfirst_N76597 = "";
     %l_index2 = "";
-    %jfirst_N76335 = "";
+    %jfirst_N76734 = "";
     %l_gameActionInputIdAsString = "";
     %l_inputIdAsString = "";
     %l_e = "";
-    %jsave_N75410 = "";
+    %jsave_N75809 = "";
     %l_abeClientInformation = %p_abeClientInformation;
     %l_hashtable = %p_hashtable;
     %l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE();
@@ -352,12 +352,12 @@ function InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHasht
         }
         %l_size = jr_alen(%l_inputObjectArray);
         %l_index = 0;
-        %jfirst_N76198 = 1;
+        %jfirst_N76597 = 1;
         while (1) {
-            if ((!(%jfirst_N76198 != 0))) {
+            if ((!(%jfirst_N76597 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N76198 = 0;
+            %jfirst_N76597 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }
@@ -370,12 +370,12 @@ function InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHasht
                 break;
             }
             %l_index2 = 0;
-            %jfirst_N76335 = 1;
+            %jfirst_N76734 = 1;
             while (1) {
-                if ((!(%jfirst_N76335 != 0))) {
+                if ((!(%jfirst_N76734 != 0))) {
                     %l_index2 = ji((%l_index2 + 1));
                 }
-                %jfirst_N76335 = 0;
+                %jfirst_N76734 = 0;
                 if ((!((%l_index2 < jm_size_0(%l_list)) != 0))) {
                     break;
                 }
@@ -415,7 +415,7 @@ function InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHasht
         if (($jexc != 0)) {
             break;
         }
-        jm_addRecord_3__hAII(%l_recordStore, %l_savedGameBytes, 0, jr_alen(%l_savedGameBytes));
+        jm_addRecord_3__hAII__xbyteA_int_int(%l_recordStore, %l_savedGameBytes, 0, jr_alen(%l_savedGameBytes));
         if (($jexc != 0)) {
             break;
         }
@@ -429,7 +429,7 @@ function InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHasht
             return 0;
         }
     }
-    %jsave_N75410 = $jexc;
+    %jsave_N75809 = $jexc;
     $jexc = 0;
     if (((%l_recordStore != 0) != 0)) {
         PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(%this_v)), %this_v, jgetf_SAVE(InputPersistance__uget_commonStrings(%this_v)));
@@ -442,7 +442,7 @@ function InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHasht
         }
     }
     if (($jexc == 0)) {
-        $jexc = %jsave_N75410;
+        $jexc = %jsave_N75809;
     }
     if (($jexc != 0)) {
         return 0;

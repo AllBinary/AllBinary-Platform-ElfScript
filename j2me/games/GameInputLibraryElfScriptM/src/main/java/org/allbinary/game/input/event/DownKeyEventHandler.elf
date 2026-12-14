@@ -42,21 +42,21 @@ function DownKeyEventHandler__sset_instanceArray(%v) {
     return 0;
 }
 function DownKeyEventHandler__clinit() {
-    %jtmp_N66991 = "";
+    %jtmp_N66665 = "";
     if (($DownKeyEventHandler__sinit != 0)) {
         return 0;
     }
     $DownKeyEventHandler__sinit = 1;
     DownKeyEventHandlerBase__clinit();
     $DownKeyEventHandler__sv_instance = DownKeyEventHandler__new_0();
-    %jtmp_N66991 = jr_newArray(6);
-    jr_aset(%jtmp_N66991, 0, DownKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_N66991, 1, DownKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_N66991, 2, DownKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_N66991, 3, DownKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_N66991, 4, DownKeyEventHandlerBase__new_0());
-    jr_aset(%jtmp_N66991, 5, DownKeyEventHandlerBase__new_0());
-    $DownKeyEventHandler__sv_instanceArray = %jtmp_N66991;
+    %jtmp_N66665 = jr_newArray(6);
+    jr_aset(%jtmp_N66665, 0, DownKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66665, 1, DownKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66665, 2, DownKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66665, 3, DownKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66665, 4, DownKeyEventHandlerBase__new_0());
+    jr_aset(%jtmp_N66665, 5, DownKeyEventHandlerBase__new_0());
+    $DownKeyEventHandler__sv_instanceArray = %jtmp_N66665;
     return 0;
     return 0;
 }
@@ -115,18 +115,18 @@ function DownKeyEventHandler__new_0() {
 }
 function DownKeyEventHandler__m_removeAllListeners_0(%this_v) {
     %l_index = "";
-    %jfirst_N67451 = "";
+    %jfirst_N67125 = "";
     DownKeyEventHandlerBase__m_removeAllListeners_0(%this_v);
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1));
-    %jfirst_N67451 = 1;
+    %jfirst_N67125 = 1;
     while (1) {
-        if ((!(%jfirst_N67451 != 0))) {
+        if ((!(%jfirst_N67125 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N67451 = 0;
+        %jfirst_N67125 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -144,19 +144,19 @@ function DownKeyEventHandler__m_removeAllListeners_0(%this_v) {
 function DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_index = "";
-    %jfirst_N67652 = "";
+    %jfirst_N67326 = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
     DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(%this_v, %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1));
-    %jfirst_N67652 = 1;
+    %jfirst_N67326 = 1;
     while (1) {
-        if ((!(%jfirst_N67652 != 0))) {
+        if ((!(%jfirst_N67326 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N67652 = 0;
+        %jfirst_N67326 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -174,19 +174,19 @@ function DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListen
 function DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(%this_v, %p_eventListenerInterface) {
     %l_eventListenerInterface = "";
     %l_index = "";
-    %jfirst_N67884 = "";
+    %jfirst_N67558 = "";
     %l_eventListenerInterface = %p_eventListenerInterface;
     DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(%this_v, %l_eventListenerInterface);
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1));
-    %jfirst_N67884 = 1;
+    %jfirst_N67558 = 1;
     while (1) {
-        if ((!(%jfirst_N67884 != 0))) {
+        if ((!(%jfirst_N67558 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N67884 = 0;
+        %jfirst_N67558 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }

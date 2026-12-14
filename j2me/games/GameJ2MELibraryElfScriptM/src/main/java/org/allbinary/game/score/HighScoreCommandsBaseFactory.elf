@@ -60,15 +60,15 @@ function HighScoreCommandsBaseFactory__new_1(%p_HIGH_SCORE_COMMANDS) {
 function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand(%this_v, %p_command) {
     %l_command = "";
     %l_index = "";
-    %jfirst_N69178 = "";
+    %jfirst_N67636 = "";
     %l_command = %p_command;
     %l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(%this_v)) - 1));
-    %jfirst_N69178 = 1;
+    %jfirst_N67636 = 1;
     while (1) {
-        if ((!(%jfirst_N69178 != 0))) {
+        if ((!(%jfirst_N67636 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N69178 = 0;
+        %jfirst_N67636 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -86,15 +86,15 @@ function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand(%thi
 function HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand(%this_v, %p_command) {
     %l_command = "";
     %l_index = "";
-    %jfirst_N69381 = "";
+    %jfirst_N67839 = "";
     %l_command = %p_command;
     %l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(%this_v)) - 1));
-    %jfirst_N69381 = 1;
+    %jfirst_N67839 = 1;
     while (1) {
-        if ((!(%jfirst_N69381 != 0))) {
+        if ((!(%jfirst_N67839 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N69381 = 0;
+        %jfirst_N67839 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }

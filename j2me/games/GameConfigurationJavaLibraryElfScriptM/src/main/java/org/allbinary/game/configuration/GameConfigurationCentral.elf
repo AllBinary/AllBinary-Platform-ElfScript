@@ -197,7 +197,7 @@ function GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface(
             if (($jexc != 0)) {
                 break;
             }
-            jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(%this_v), jm_getAt_1__hI(%l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(%l_value))));
+            jm_setValue_1__hU__xInteger(GameConfigurationCentral__uget_SCALE(%this_v), jm_getAt_1__hI(%l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(%l_value))));
             if (($jexc != 0)) {
                 break;
             }

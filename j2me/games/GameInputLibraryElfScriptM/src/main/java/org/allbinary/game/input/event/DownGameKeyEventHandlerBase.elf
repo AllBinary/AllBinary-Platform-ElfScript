@@ -135,14 +135,14 @@ function DownGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInte
 function DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_index = "";
-    %jfirst_N68254 = "";
+    %jfirst_N68692 = "";
     %l_playerGameInput = "";
     %l_e = "";
     %l_eventObject = %p_eventObject;
     %l_index = jm_size_0(DownGameKeyEventHandlerBase__uget_list(%this_v));
-    %jfirst_N68254 = 1;
+    %jfirst_N68692 = 1;
     while (1) {
-        %jfirst_N68254 = 0;
+        %jfirst_N68692 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

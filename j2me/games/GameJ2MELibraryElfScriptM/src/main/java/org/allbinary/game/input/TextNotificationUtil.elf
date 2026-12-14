@@ -83,7 +83,7 @@ function TextNotificationUtil__s_getInstance_0() {
 function TextNotificationUtil__m_fireError_1__pS(%this_v, %p_message) {
     %l_message = "";
     %l_message = %p_message;
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }
@@ -97,7 +97,7 @@ function TextNotificationUtil__m_fireError_1__pS(%this_v, %p_message) {
 function TextNotificationUtil__m_fireNew_1__pS(%this_v, %p_message) {
     %l_message = "";
     %l_message = %p_message;
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }
@@ -111,7 +111,7 @@ function TextNotificationUtil__m_fireNew_1__pS(%this_v, %p_message) {
 function TextNotificationUtil__m_fireSuccess_1__pS(%this_v, %p_message) {
     %l_message = "";
     %l_message = %p_message;
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }

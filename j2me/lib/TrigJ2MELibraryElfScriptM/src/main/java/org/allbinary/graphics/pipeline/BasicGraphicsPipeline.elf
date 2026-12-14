@@ -76,7 +76,7 @@ function BasicGraphicsPipeline__m_translate_2__pII(%this_v, %p_x, %p_y) {
     %l_pointFactory = "";
     %l_secondPoint = "";
     %l_index = "";
-    %jfirst_N67185 = "";
+    %jfirst_N66901 = "";
     %l_x = %p_x;
     %l_y = %p_y;
     %l_newBasicArrayList = BasicArrayListD__new_0();
@@ -93,12 +93,12 @@ function BasicGraphicsPipeline__m_translate_2__pII(%this_v, %p_x, %p_y) {
     }
     %l_secondPoint = 0;
     %l_index = 0;
-    %jfirst_N67185 = 1;
+    %jfirst_N66901 = 1;
     while (1) {
-        if ((!(%jfirst_N67185 != 0))) {
+        if ((!(%jfirst_N66901 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N67185 = 0;
+        %jfirst_N66901 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -107,7 +107,7 @@ function BasicGraphicsPipeline__m_translate_2__pII(%this_v, %p_x, %p_y) {
             break;
         }
         if (((jm_getX_0(%l_secondPoint) != 1000) != 0)) {
-            jm_add_1__hU(%l_newBasicArrayList, jm_createXY_2__hII(%l_pointFactory, ji((jm_getX_0(%l_secondPoint) + %l_x)), ji((jm_getY_0(%l_secondPoint) + %l_y))));
+            jm_add_1__hU__xGPoint(%l_newBasicArrayList, jm_createXY_2__hII(%l_pointFactory, ji((jm_getX_0(%l_secondPoint) + %l_x)), ji((jm_getY_0(%l_secondPoint) + %l_y))));
             if (($jexc != 0)) {
                 break;
             }
@@ -148,7 +148,7 @@ function BasicGraphicsPipeline__m_rotate_1__pI(%this_v, %p_angle) {
     %l_sin = "";
     %l_cos = "";
     %l_index = "";
-    %jfirst_N68031 = "";
+    %jfirst_N67747 = "";
     %l_angle = %p_angle;
     %l_newBasicArrayList = BasicArrayListD__new_0();
     if (($jexc != 0)) {
@@ -170,12 +170,12 @@ function BasicGraphicsPipeline__m_rotate_1__pI(%this_v, %p_angle) {
     %l_sin = 0;
     %l_cos = 0;
     %l_index = 0;
-    %jfirst_N68031 = 1;
+    %jfirst_N67747 = 1;
     while (1) {
-        if ((!(%jfirst_N68031 != 0))) {
+        if ((!(%jfirst_N67747 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N68031 = 0;
+        %jfirst_N67747 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -236,7 +236,7 @@ function BasicGraphicsPipeline__m_mirror_1__pI(%this_v, %p_width) {
     %l_point = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N69012 = "";
+    %jfirst_N68728 = "";
     %l_width = %p_width;
     %l_pointFactory = PointFactory__s_getInstance_0();
     if (($jexc != 0)) {
@@ -255,12 +255,12 @@ function BasicGraphicsPipeline__m_mirror_1__pI(%this_v, %p_width) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N69012 = 1;
+    %jfirst_N68728 = 1;
     while (1) {
-        if ((!(%jfirst_N69012 != 0))) {
+        if ((!(%jfirst_N68728 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69012 = 0;
+        %jfirst_N68728 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

@@ -193,7 +193,7 @@ function GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String
     %l_size = "";
     %l_anyType = "";
     %l_index = "";
-    %jfirst_N80178 = "";
+    %jfirst_N82669 = "";
     %l_list = %p_list;
     %l_name = %p_name;
     %l_option = %p_option;
@@ -209,12 +209,12 @@ function GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String
     }
     %l_anyType = 0;
     %l_index = 0;
-    %jfirst_N80178 = 1;
+    %jfirst_N82669 = 1;
     while (1) {
-        if ((!(%jfirst_N80178 != 0))) {
+        if ((!(%jfirst_N82669 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N80178 = 0;
+        %jfirst_N82669 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

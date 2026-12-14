@@ -267,7 +267,7 @@ function AbFile__m_mkdirs_0(%this_v) {
 function AbFile__m_renameTo_1__pO__xAbFile(%this_v, %p_dest) {
     %l_dest = "";
     %l_dest = %p_dest;
-    return jm_renameTo_1__hO(AbFile__uget_file(%this_v), jm_getFile_0(%l_dest));
+    return jm_renameTo_1__hO__xFile(AbFile__uget_file(%this_v), jm_getFile_0(%l_dest));
     return 0;
     return 0;
 }

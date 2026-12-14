@@ -99,7 +99,7 @@ function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinary
     %l_increment = "";
     %l_next = "";
     %l_index = "";
-    %jfirst_N74369 = "";
+    %jfirst_N75883 = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;
     %l_angle = %p_angle;
     %l_otherAngle = %p_otherAngle;
@@ -130,12 +130,12 @@ function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinary
     %l_increment = jidiv(%l_reducedWidth, (ji((StraightMultiProjectileWeaponPart__uget_total(%this_v) - 1))));
     %l_next = ji((0 - %l_halfWidth));
     %l_index = 0;
-    %jfirst_N74369 = 1;
+    %jfirst_N75883 = 1;
     while (1) {
-        if ((!(%jfirst_N74369 != 0))) {
+        if ((!(%jfirst_N75883 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N74369 = 0;
+        %jfirst_N75883 = 0;
         if ((!((%l_index < StraightMultiProjectileWeaponPart__uget_total(%this_v)) != 0))) {
             break;
         }

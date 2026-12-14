@@ -58,7 +58,7 @@ function RectangleCollisionPointUtil__s_allPointsInside_5__pIIIIO(%p_rectX1, %p_
     %l_rectangleCollisionUtil = "";
     %l_point = "";
     %l_index = "";
-    %jfirst_N66480 = "";
+    %jfirst_N66193 = "";
     RectangleCollisionPointUtil__clinit();
     %l_rectX1 = %p_rectX1;
     %l_rectY1 = %p_rectY1;
@@ -71,9 +71,9 @@ function RectangleCollisionPointUtil__s_allPointsInside_5__pIIIIO(%p_rectX1, %p_
     }
     %l_point = 0;
     %l_index = jm_size_0(%l_list);
-    %jfirst_N66480 = 1;
+    %jfirst_N66193 = 1;
     while (1) {
-        %jfirst_N66480 = 0;
+        %jfirst_N66193 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -104,7 +104,7 @@ function RectangleCollisionPointUtil__s_allPointsInsideCell_7__pIIIIOII(%p_rectX
     %l_rectangleCollisionUtil = "";
     %l_point = "";
     %l_index = "";
-    %jfirst_N66902 = "";
+    %jfirst_N66615 = "";
     RectangleCollisionPointUtil__clinit();
     %l_rectX1 = %p_rectX1;
     %l_rectY1 = %p_rectY1;
@@ -119,9 +119,9 @@ function RectangleCollisionPointUtil__s_allPointsInsideCell_7__pIIIIOII(%p_rectX
     }
     %l_point = 0;
     %l_index = jm_size_0(%l_list);
-    %jfirst_N66902 = 1;
+    %jfirst_N66615 = 1;
     while (1) {
-        %jfirst_N66902 = 0;
+        %jfirst_N66615 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

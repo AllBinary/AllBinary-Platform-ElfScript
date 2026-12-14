@@ -406,7 +406,7 @@ function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMa
     %l_groupInterfaceArray = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N82082 = "";
+    %jfirst_N91656 = "";
     %l_pickupBehavior = "";
     %l_stringBuffer = %p_stringBuffer;
     %l_commonSeps = CommonSeps__s_getInstance_0();
@@ -431,12 +431,12 @@ function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMa
     }
     %l_size = jr_alen(%l_groupInterfaceArray);
     %l_index = 0;
-    %jfirst_N82082 = 1;
+    %jfirst_N91656 = 1;
     while (1) {
-        if ((!(%jfirst_N82082 != 0))) {
+        if ((!(%jfirst_N91656 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N82082 = 0;
+        %jfirst_N91656 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

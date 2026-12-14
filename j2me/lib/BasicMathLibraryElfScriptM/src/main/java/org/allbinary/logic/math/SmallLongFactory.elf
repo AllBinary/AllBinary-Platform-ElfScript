@@ -81,17 +81,17 @@ function SmallLongFactory__m_initWithRange_2__pII(%this_v, %p_value, %p_negative
     %l_value = "";
     %l_negativeValue = "";
     %l_index = "";
-    %jfirst_N66454 = "";
-    %jfirst_N66615 = "";
+    %jfirst_N67308 = "";
+    %jfirst_N67469 = "";
     %l_value = %p_value;
     %l_negativeValue = %p_negativeValue;
     %l_index = ji((%l_value - 1));
-    %jfirst_N66454 = 1;
+    %jfirst_N67308 = 1;
     while (1) {
-        if ((!(%jfirst_N66454 != 0))) {
+        if ((!(%jfirst_N67308 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N66454 = 0;
+        %jfirst_N67308 = 0;
         if ((!((%l_index >= SmallLongFactory__uget_lastMin(%this_v)) != 0))) {
             break;
         }
@@ -104,12 +104,12 @@ function SmallLongFactory__m_initWithRange_2__pII(%this_v, %p_value, %p_negative
         return 0;
     }
     %l_index = ji((%l_negativeValue - 1));
-    %jfirst_N66615 = 1;
+    %jfirst_N67469 = 1;
     while (1) {
-        if ((!(%jfirst_N66615 != 0))) {
+        if ((!(%jfirst_N67469 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N66615 = 0;
+        %jfirst_N67469 = 0;
         if ((!((%l_index >= SmallLongFactory__uget_lastNegativeMin(%this_v)) != 0))) {
             break;
         }
@@ -133,17 +133,17 @@ function SmallLongFactory__m_initWithRange_2__pII(%this_v, %p_value, %p_negative
 }
 function SmallLongFactory__m_init_0(%this_v) {
     %l_index = "";
-    %jfirst_N67075 = "";
-    %jfirst_N67239 = "";
+    %jfirst_N67929 = "";
+    %jfirst_N68093 = "";
     if (((jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(%this_v), 0) == 0) != 0)) {
         if (((((SmallLongFactory__uget_lastMin(%this_v) < SmallLongFactory__uget_POSITIVE_MAX(%this_v)) != 0) || ((SmallLongFactory__uget_lastNegativeMin(%this_v) < SmallLongFactory__uget_NEGATIVE_MAX(%this_v)) != 0)) != 0)) {
             %l_index = ji((SmallLongFactory__uget_POSITIVE_MAX(%this_v) - 1));
-            %jfirst_N67075 = 1;
+            %jfirst_N67929 = 1;
             while (1) {
-                if ((!(%jfirst_N67075 != 0))) {
+                if ((!(%jfirst_N67929 != 0))) {
                     %l_index = ji((%l_index - 1));
                 }
-                %jfirst_N67075 = 0;
+                %jfirst_N67929 = 0;
                 if ((!((%l_index >= SmallLongFactory__uget_lastMin(%this_v)) != 0))) {
                     break;
                 }
@@ -156,12 +156,12 @@ function SmallLongFactory__m_init_0(%this_v) {
                 return 0;
             }
             %l_index = ji((SmallLongFactory__uget_NEGATIVE_MAX(%this_v) - 1));
-            %jfirst_N67239 = 1;
+            %jfirst_N68093 = 1;
             while (1) {
-                if ((!(%jfirst_N67239 != 0))) {
+                if ((!(%jfirst_N68093 != 0))) {
                     %l_index = ji((%l_index - 1));
                 }
-                %jfirst_N67239 = 0;
+                %jfirst_N68093 = 0;
                 if ((!((%l_index >= SmallLongFactory__uget_lastNegativeMin(%this_v)) != 0))) {
                     break;
                 }

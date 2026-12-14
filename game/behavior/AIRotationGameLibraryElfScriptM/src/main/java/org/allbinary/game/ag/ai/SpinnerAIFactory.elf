@@ -52,14 +52,14 @@ function SpinnerAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_Ga
     %l_hashtable = "";
     %l_ownerLayerInterface = "";
     %l_gameInput = "";
-    %jtmp_N76241 = "";
+    %jtmp_N81597 = "";
     %l_direction = "";
     %l_hashtable = %p_hashtable;
     %l_ownerLayerInterface = %p_ownerLayerInterface;
     %l_gameInput = %p_gameInput;
-    %jtmp_N76241 = jr_newArray(1);
-    jr_aset(%jtmp_N76241, 0, Canvas__sget_LEFT());
-    %l_direction = %jtmp_N76241;
+    %jtmp_N81597 = jr_newArray(1);
+    jr_aset(%jtmp_N81597, 0, Canvas__sget_LEFT());
+    %l_direction = %jtmp_N81597;
     return SpinnerAI__new_3(%l_direction, %l_ownerLayerInterface, %l_gameInput);
     return 0;
     return 0;

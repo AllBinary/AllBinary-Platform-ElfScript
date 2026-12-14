@@ -122,14 +122,14 @@ function LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterfa
 function LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_index = "";
-    %jfirst_N68378 = "";
+    %jfirst_N68796 = "";
     %l_layerManagerEventListener = "";
     %l_e = "";
     %l_eventObject = %p_eventObject;
     %l_index = jm_size_0(LayerManagerEventHandler__uget_list(%this_v));
-    %jfirst_N68378 = 1;
+    %jfirst_N68796 = 1;
     while (1) {
-        %jfirst_N68378 = 0;
+        %jfirst_N68796 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -170,7 +170,7 @@ function LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(%thi
 function LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_index = "";
-    %jfirst_N68870 = "";
+    %jfirst_N69288 = "";
     %l_layerManagerEventListener = "";
     %l_e = "";
     %l_eventListenerInterfaceList = "";
@@ -179,9 +179,9 @@ function LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObjec
     %l_listenerIndex = "";
     %l_eventObject = %p_eventObject;
     %l_index = jm_size_0(LayerManagerEventHandler__uget_list(%this_v));
-    %jfirst_N68870 = 1;
+    %jfirst_N69288 = 1;
     while (1) {
-        %jfirst_N68870 = 0;
+        %jfirst_N69288 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

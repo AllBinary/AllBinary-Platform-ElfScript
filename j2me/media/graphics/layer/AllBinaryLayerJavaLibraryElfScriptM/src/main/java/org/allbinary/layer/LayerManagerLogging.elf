@@ -223,7 +223,7 @@ function LayerManagerLogging__m_log_1__pO__xLayerManager(%this_v, %p_layerManage
     %l_commonSeps = "";
     %l_allBinaryLayer = "";
     %l_index = "";
-    %jfirst_N72946 = "";
+    %jfirst_N75714 = "";
     %l_layerManager = %p_layerManager;
     jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(%this_v), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(%this_v)));
     if (($jexc != 0)) {
@@ -247,12 +247,12 @@ function LayerManagerLogging__m_log_1__pO__xLayerManager(%this_v, %p_layerManage
     }
     %l_allBinaryLayer = 0;
     %l_index = 0;
-    %jfirst_N72946 = 1;
+    %jfirst_N75714 = 1;
     while (1) {
-        if ((!(%jfirst_N72946 != 0))) {
+        if ((!(%jfirst_N75714 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N72946 = 0;
+        %jfirst_N75714 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

@@ -91,7 +91,7 @@ function LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(%this_v, %p_all
     %l_layerManager = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N69940 = "";
+    %jfirst_N71982 = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     %l_layerManager = jm_getLayerManager_0(%this_v);
     if (($jexc != 0)) {
@@ -102,12 +102,12 @@ function LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(%this_v, %p_all
         return 0;
     }
     %l_index = 0;
-    %jfirst_N69940 = 1;
+    %jfirst_N71982 = 1;
     while (1) {
-        if ((!(%jfirst_N69940 != 0))) {
+        if ((!(%jfirst_N71982 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69940 = 0;
+        %jfirst_N71982 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

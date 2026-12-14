@@ -262,7 +262,7 @@ function PCClipWavPlayer__m_update_1__pO__xLineEvent(%this_v, %p_event) {
     %l_event = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N85747 = "";
+    %jfirst_N85264 = "";
     %l_listener = "";
     %l_event = %p_event;
     if ((jm_equals_1__hU(jm_getType_0(%l_event), jgetf_STOP(LineEvent__sget_Type())) != 0)) {
@@ -271,12 +271,12 @@ function PCClipWavPlayer__m_update_1__pO__xLineEvent(%this_v, %p_event) {
             return 0;
         }
         %l_index = 0;
-        %jfirst_N85747 = 1;
+        %jfirst_N85264 = 1;
         while (1) {
-            if ((!(%jfirst_N85747 != 0))) {
+            if ((!(%jfirst_N85264 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N85747 = 0;
+            %jfirst_N85264 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }

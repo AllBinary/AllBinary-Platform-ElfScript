@@ -40,7 +40,7 @@ function AnimationDamageFloaters__init_4(%this_v, %p_layerInterface, %p_animatio
     %l_dx = "";
     %l_dy = "";
     %l_index = "";
-    %jfirst_N71435 = "";
+    %jfirst_N72870 = "";
     %l_layerInterface = %p_layerInterface;
     %l_animationInterfaceArray = %p_animationInterfaceArray;
     %l_dx = %p_dx;
@@ -52,16 +52,16 @@ function AnimationDamageFloaters__init_4(%this_v, %p_layerInterface, %p_animatio
     AnimationDamageFloaters__initFields(%this_v);
     AnimationDamageFloaters__uset_animationInterfaceArray(%this_v, %l_animationInterfaceArray);
     %l_index = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(%this_v)) - 1));
-    %jfirst_N71435 = 1;
+    %jfirst_N72870 = 1;
     while (1) {
-        if ((!(%jfirst_N71435 != 0))) {
+        if ((!(%jfirst_N72870 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N71435 = 0;
+        %jfirst_N72870 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
-        jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(%this_v), %l_index), ji((jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(%this_v), %l_index)) - 1)));
+        jm_setFrame_1__hU(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(%this_v), %l_index), ji((jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(%this_v), %l_index)) - 1)));
         if (($jexc != 0)) {
             break;
         }
@@ -115,7 +115,7 @@ function AnimationDamageFloaters__m_paint_1__pO__xGraphics(%this_v, %p_graphics)
     %l_x = "";
     %l_y = "";
     %l_index = "";
-    %jfirst_N72163 = "";
+    %jfirst_N73598 = "";
     %l_animationInterface = "";
     %l_delta = "";
     %l_e = "";
@@ -136,12 +136,12 @@ function AnimationDamageFloaters__m_paint_1__pO__xGraphics(%this_v, %p_graphics)
             break;
         }
         %l_index = 0;
-        %jfirst_N72163 = 1;
+        %jfirst_N73598 = 1;
         while (1) {
-            if ((!(%jfirst_N72163 != 0))) {
+            if ((!(%jfirst_N73598 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N72163 = 0;
+            %jfirst_N73598 = 0;
             if ((!((%l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(%this_v))) != 0))) {
                 break;
             }

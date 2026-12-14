@@ -49,11 +49,11 @@ function HighScoreCommandsFactory__s_getInstance_0() {
     return 0;
 }
 function HighScoreCommandsFactory__init_0(%this_v) {
-    %jtmp_N68233 = "";
-    %jtmp_N68233 = jr_newArray(2);
-    jr_aset(%jtmp_N68233, 0, jgetf_PERSONAL(HighScoreCommands__s_getInstance_0()));
-    jr_aset(%jtmp_N68233, 1, jgetf_WORLD(HighScoreCommands__s_getInstance_0()));
-    HighScoreCommandsBaseFactory__init_1(%this_v, %jtmp_N68233);
+    %jtmp_N67350 = "";
+    %jtmp_N67350 = jr_newArray(2);
+    jr_aset(%jtmp_N67350, 0, jgetf_PERSONAL(HighScoreCommands__s_getInstance_0()));
+    jr_aset(%jtmp_N67350, 1, jgetf_WORLD(HighScoreCommands__s_getInstance_0()));
+    HighScoreCommandsBaseFactory__init_1(%this_v, %jtmp_N67350);
     if (($jexc != 0)) {
         return 0;
     }

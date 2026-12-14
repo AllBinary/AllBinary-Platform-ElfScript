@@ -104,7 +104,9 @@ function PopupMenuInputProcessor__m_processInputList_0(%this_v) {
     %l_key = "";
     %l_gameKeyEvent = "";
     %l_index = "";
-    %jfirst_N82909 = "";
+    %jfirst_N90725 = "";
+    %jreturn_N91043 = "";
+    %jreturn_N91023 = "";
     %l_e = "";
     while (1) {
         %l_motionInputsIndex = jm_processMotionInputs_0(%this_v);
@@ -122,12 +124,12 @@ function PopupMenuInputProcessor__m_processInputList_0(%this_v) {
         %l_key = 0;
         %l_gameKeyEvent = 0;
         %l_index = 0;
-        %jfirst_N82909 = 1;
+        %jfirst_N90725 = 1;
         while (1) {
-            if ((!(%jfirst_N82909 != 0))) {
+            if ((!(%jfirst_N90725 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N82909 = 0;
+            %jfirst_N90725 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }
@@ -153,9 +155,17 @@ function PopupMenuInputProcessor__m_processInputList_0(%this_v) {
             break;
         }
         if (((((%l_size > 0) != 0) || ((%l_motionInputsIndex >= 0) != 0)) != 0)) {
-            return 1;
+            %jreturn_N91043 = 1;
+            if ($jexc != 0) {
+                break;
+            }
+            return %jreturn_N91043;
         } else {
-            return (-1);
+            %jreturn_N91023 = (-1);
+            if ($jexc != 0) {
+                break;
+            }
+            return %jreturn_N91023;
         }
         break;
     }

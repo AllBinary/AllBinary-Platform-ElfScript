@@ -40,10 +40,10 @@ function AboutPaintableFactory__clinit() {
     return 0;
 }
 function AboutPaintableFactory__initFields(%this_v) {
-    %jtmp_N67109 = "";
-    %jtmp_N67109 = jr_newArray(1);
-    jr_aset(%jtmp_N67109, 0, NullPaintable__s_getInstance_0());
-    AboutPaintableFactory__uset_paintableArray(%this_v, %jtmp_N67109);
+    %jtmp_N67554 = "";
+    %jtmp_N67554 = jr_newArray(1);
+    jr_aset(%jtmp_N67554, 0, NullPaintable__s_getInstance_0());
+    AboutPaintableFactory__uset_paintableArray(%this_v, %jtmp_N67554);
     if (($jexc != 0)) {
         return 0;
     }
@@ -57,30 +57,30 @@ function AboutPaintableFactory__s_getInstance_0() {
     return 0;
 }
 function AboutPaintableFactory__init_0(%this_v) {
-    %jtmp_N66875 = "";
+    %jtmp_N67320 = "";
     %l_INFO = "";
-    %jtmp_N66970 = "";
+    %jtmp_N67415 = "";
     %l_DEVELOPERS = "";
     Object__init_0(%this_v);
     if (($jexc != 0)) {
         return 0;
     }
     AboutPaintableFactory__initFields(%this_v);
-    %jtmp_N66875 = jr_newArray(5);
-    jr_aset(%jtmp_N66875, 0, jr_str(jr_lit("jls_c5c8ecc0b105b8f0")));
-    jr_aset(%jtmp_N66875, 1, jr_str(jr_lit("jls_5bc16626a29ecc49")));
-    jr_aset(%jtmp_N66875, 2, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
-    jr_aset(%jtmp_N66875, 3, jr_str(jr_lit("jls_1eca7602cdd5ca0b")));
-    jr_aset(%jtmp_N66875, 4, jr_str(jr_lit("jls_3e12e9e2bf67b73a")));
-    %l_INFO = %jtmp_N66875;
+    %jtmp_N67320 = jr_newArray(5);
+    jr_aset(%jtmp_N67320, 0, jr_str(jr_lit("jls_c5c8ecc0b105b8f0")));
+    jr_aset(%jtmp_N67320, 1, jr_str(jr_lit("jls_5bc16626a29ecc49")));
+    jr_aset(%jtmp_N67320, 2, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    jr_aset(%jtmp_N67320, 3, jr_str(jr_lit("jls_1eca7602cdd5ca0b")));
+    jr_aset(%jtmp_N67320, 4, jr_str(jr_lit("jls_3e12e9e2bf67b73a")));
+    %l_INFO = %jtmp_N67320;
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N66970 = jr_newArray(2);
-    jr_aset(%jtmp_N66970, 0, jr_str(jr_lit("jls_abe8ae2389e1b860")));
-    jr_aset(%jtmp_N66970, 1, jr_str(jr_lit("jls_e70c855a557ce186")));
-    %l_DEVELOPERS = %jtmp_N66970;
-    AboutPaintableFactory__uset_paintableArray(%this_v, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(%l_INFO, %l_DEVELOPERS)));
+    %jtmp_N67415 = jr_newArray(2);
+    jr_aset(%jtmp_N67415, 0, jr_str(jr_lit("jls_abe8ae2389e1b860")));
+    jr_aset(%jtmp_N67415, 1, jr_str(jr_lit("jls_e70c855a557ce186")));
+    %l_DEVELOPERS = %jtmp_N67415;
+    AboutPaintableFactory__uset_paintableArray(%this_v, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA__xStringA_StringA(%l_INFO, %l_DEVELOPERS)));
     if (($jexc != 0)) {
         return 0;
     }

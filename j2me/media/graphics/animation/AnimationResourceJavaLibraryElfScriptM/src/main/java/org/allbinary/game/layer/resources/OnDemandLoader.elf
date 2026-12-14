@@ -100,16 +100,16 @@ function OnDemandLoader__m_initAll_2__pOS__xImageCache_String(%this_v, %p_imageC
     %l_portion = "";
     %l_onDemandResources = "";
     %l_onDemandIndex = "";
-    %jfirst_N70819 = "";
+    %jfirst_N70597 = "";
     %l_imageCache = %p_imageCache;
     %l_loadingString = %p_loadingString;
     %l_index = 0;
     %l_portion = 120;
     %l_onDemandResources = 0;
     %l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(%this_v));
-    %jfirst_N70819 = 1;
+    %jfirst_N70597 = 1;
     while (1) {
-        %jfirst_N70819 = 0;
+        %jfirst_N70597 = 0;
         %l_onDemandIndex = ji(%l_onDemandIndex - 1);
         if ((!((%l_onDemandIndex >= 0) != 0))) {
             break;
@@ -142,7 +142,7 @@ function OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArra
     %l_onDemandArray = "";
     %l_onDemandResources = "";
     %l_onDemandIndex = "";
-    %jfirst_N71443 = "";
+    %jfirst_N71221 = "";
     %l_layerPlacementInterfaceBasicArrayListFactoryInterface = %p_layerPlacementInterfaceBasicArrayListFactoryInterface;
     %l_imageCache = %p_imageCache;
     %l_level = %p_level;
@@ -163,9 +163,9 @@ function OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArra
     }
     %l_onDemandResources = 0;
     %l_onDemandIndex = jr_alen(%l_onDemandArray);
-    %jfirst_N71443 = 1;
+    %jfirst_N71221 = 1;
     while (1) {
-        %jfirst_N71443 = 0;
+        %jfirst_N71221 = 0;
         %l_onDemandIndex = ji(%l_onDemandIndex - 1);
         if ((!((%l_onDemandIndex >= 0) != 0))) {
             break;

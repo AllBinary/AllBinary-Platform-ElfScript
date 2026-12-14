@@ -70,14 +70,14 @@ function RotationAnimationFactory__new_2(%p_totalAngle, %p_angleIncrement) {
 function RotationAnimationFactory__m_getInstance_1__pI(%this_v, %p_instanceId) {
     %l_instanceId = "";
     %l_instanceId = %p_instanceId;
-    return NullRotationAnimation__s_createTotalAngle_3__hUIU(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(%this_v)), RotationAnimationFactory__uget_totalAngle(%this_v), AnimationBehavior__s_getInstance_0());
+    return NullRotationAnimation__s_createTotalAngle_3__hUIU__xAngleInfo_short_AnimationBehavior(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(%this_v)), RotationAnimationFactory__uget_totalAngle(%this_v), AnimationBehavior__s_getInstance_0());
     return 0;
     return 0;
 }
 function RotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(%this_v, %p_animationInterface) {
     %l_animationInterface = "";
     %l_animationInterface = %p_animationInterface;
-    return NullRotationAnimation__s_createTotalAngle_3__hUIU(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(%this_v)), RotationAnimationFactory__uget_totalAngle(%this_v), AnimationBehavior__s_getInstance_0());
+    return NullRotationAnimation__s_createTotalAngle_3__hUIU__xAngleInfo_short_AnimationBehavior(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(%this_v)), RotationAnimationFactory__uget_totalAngle(%this_v), AnimationBehavior__s_getInstance_0());
     return 0;
     return 0;
 }

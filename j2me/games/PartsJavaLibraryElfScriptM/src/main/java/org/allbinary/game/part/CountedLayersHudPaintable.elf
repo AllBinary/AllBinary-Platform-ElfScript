@@ -128,7 +128,7 @@ function CountedLayersHudPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphic
     %l_layerInterface = "";
     %l_charArray = "";
     %l_index = "";
-    %jfirst_N73085 = "";
+    %jfirst_N75550 = "";
     %l_graphics = %p_graphics;
     jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(%this_v), %l_graphics);
     if (($jexc != 0)) {
@@ -147,12 +147,12 @@ function CountedLayersHudPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphic
     %l_layerInterface = 0;
     %l_charArray = 0;
     %l_index = CountedLayersHudPaintable__uget_startIndex(%this_v);
-    %jfirst_N73085 = 1;
+    %jfirst_N75550 = 1;
     while (1) {
-        if ((!(%jfirst_N73085 != 0))) {
+        if ((!(%jfirst_N75550 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N73085 = 0;
+        %jfirst_N75550 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -190,7 +190,7 @@ function CountedLayersHudPaintable__m_paint_1__pO__xGraphics(%this_v, %p_graphic
             if (($jexc != 0)) {
                 break;
             }
-            jm_drawChars_6__hAIIIII(%l_graphics, %l_charArray, 0, jr_alen(%l_charArray), ji((%l_widthEdge - jm_getXOffset_0(%l_countedLayerInterfaceFactory))), %l_y, 0);
+            jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(%l_graphics, %l_charArray, 0, jr_alen(%l_charArray), ji((%l_widthEdge - jm_getXOffset_0(%l_countedLayerInterfaceFactory))), %l_y, 0);
             if (($jexc != 0)) {
                 break;
             }

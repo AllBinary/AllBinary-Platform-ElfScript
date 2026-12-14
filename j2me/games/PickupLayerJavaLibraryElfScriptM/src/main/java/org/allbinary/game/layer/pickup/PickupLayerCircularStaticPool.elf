@@ -86,7 +86,7 @@ function PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLaye
     if (($jexc != 0)) {
         return 0;
     }
-    jm_init_2__hOU(%l_pickupLayer, %l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(%l_pickedUpLayerInterfaceFactoryInterface));
+    jm_init_2__hOU__xPickedUpLayerInterfaceFactoryInterface_Animation(%l_pickupLayer, %l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(%l_pickedUpLayerInterfaceFactoryInterface));
     if (($jexc != 0)) {
         return 0;
     }

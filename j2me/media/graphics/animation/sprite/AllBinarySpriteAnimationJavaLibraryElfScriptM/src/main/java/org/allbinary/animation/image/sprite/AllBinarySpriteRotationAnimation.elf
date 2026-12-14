@@ -41,7 +41,7 @@ function AllBinarySpriteRotationAnimation__init_3(%this_v, %p_sprite, %p_image, 
         return 0;
     }
     AllBinarySpriteRotationAnimation__initFields(%this_v);
-    jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(%this_v), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(%this_v)));
+    jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(%this_v), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(%this_v)));
     if (($jexc != 0)) {
         return 0;
     }
@@ -64,7 +64,7 @@ function AllBinarySpriteRotationAnimation__m_nextRotation_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(%this_v), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(%this_v)));
+    jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(%this_v), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(%this_v)));
     if (($jexc != 0)) {
         return 0;
     }
@@ -76,7 +76,7 @@ function AllBinarySpriteRotationAnimation__m_previousRotation_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(%this_v), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(%this_v)));
+    jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(%this_v), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(%this_v)));
     if (($jexc != 0)) {
         return 0;
     }

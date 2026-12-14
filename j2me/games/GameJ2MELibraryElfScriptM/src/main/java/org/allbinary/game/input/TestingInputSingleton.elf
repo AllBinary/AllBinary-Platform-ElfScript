@@ -129,7 +129,7 @@ function TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManage
     %l_gameKeyEvent = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N79235 = "";
+    %jfirst_N84497 = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;
     %l_list = %p_list;
     %l_key = 0;
@@ -139,12 +139,12 @@ function TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManage
         return 0;
     }
     %l_index = 0;
-    %jfirst_N79235 = 1;
+    %jfirst_N84497 = 1;
     while (1) {
-        if ((!(%jfirst_N79235 != 0))) {
+        if ((!(%jfirst_N84497 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N79235 = 0;
+        %jfirst_N84497 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

@@ -90,14 +90,14 @@ function WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0() {
 }
 function WeaponLayerArrayLayerCircularStaticPool__m_init_0(%this_v) {
     %l_index = "";
-    %jfirst_N72132 = "";
+    %jfirst_N73799 = "";
     %l_index = 0;
-    %jfirst_N72132 = 1;
+    %jfirst_N73799 = 1;
     while (1) {
-        if ((!(%jfirst_N72132 != 0))) {
+        if ((!(%jfirst_N73799 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N72132 = 0;
+        %jfirst_N73799 = 0;
         if ((!((%l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(%this_v)) != 0))) {
             break;
         }

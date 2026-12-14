@@ -210,7 +210,7 @@ function ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestur
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
         %l_e = $jexc;
         $jexc = 0;
-        jm_put_4__hSOSU(ReleaseControlledMotionGestureListener__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(%this_v))), jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(%l_ev)))), %this_v, jr_str(jr_lit("jls_07f0f8afd997460f")), %l_e);
+        jm_put_4__hSOSU(ReleaseControlledMotionGestureListener__uget_logUtil(%this_v), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(%this_v))), jm_toString_1__hU__xMotionGestureInput(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(%l_ev)))), %this_v, jr_str(jr_lit("jls_07f0f8afd997460f")), %l_e);
         if (($jexc != 0)) {
             return 0;
         }
@@ -245,7 +245,7 @@ function ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__x
     } else {
         if (((ReleaseControlledMotionGestureListener__uget_currentMotionGesture(%this_v) != %l_motionGestureInput) != 0)) {
             ReleaseControlledMotionGestureListener__uset_currentMotionGesture(%this_v, %l_motionGestureInput);
-            jm_add_1__hU(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(%this_v), jm_getMotionGesture_0(%l_ev));
+            jm_add_1__hU__xMotionGestureInput(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(%this_v), jm_getMotionGesture_0(%l_ev));
             if (($jexc != 0)) {
                 return 0;
             }

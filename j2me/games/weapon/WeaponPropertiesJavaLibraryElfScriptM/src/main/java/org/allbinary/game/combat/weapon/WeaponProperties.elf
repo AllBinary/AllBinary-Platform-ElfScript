@@ -236,9 +236,9 @@ function WeaponProperties__m_toStringArray_0(%this_v) {
     %l_index = "";
     %l_stringArray = "";
     %l_stringBuffer = "";
-    %jtmp_N68799 = "";
-    %jtmp_N68941 = "";
-    %jtmp_N69087 = "";
+    %jtmp_N69264 = "";
+    %jtmp_N69406 = "";
+    %jtmp_N69552 = "";
     %l_index = 0;
     %l_stringArray = jr_newArray(3);
     if (($jexc != 0)) {
@@ -248,9 +248,9 @@ function WeaponProperties__m_toStringArray_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N68799 = %l_index;
+    %jtmp_N69264 = %l_index;
     %l_index = ji(%l_index + 1);
-    jr_aset(%l_stringArray, %jtmp_N68799, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(%l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(%this_v))));
+    jr_aset(%l_stringArray, %jtmp_N69264, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(%l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(%this_v))));
     if (($jexc != 0)) {
         return 0;
     }
@@ -258,9 +258,9 @@ function WeaponProperties__m_toStringArray_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N68941 = %l_index;
+    %jtmp_N69406 = %l_index;
     %l_index = ji(%l_index + 1);
-    jr_aset(%l_stringArray, %jtmp_N68941, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(%l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(%this_v))));
+    jr_aset(%l_stringArray, %jtmp_N69406, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(%l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(%this_v))));
     if (($jexc != 0)) {
         return 0;
     }
@@ -268,9 +268,9 @@ function WeaponProperties__m_toStringArray_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N69087 = %l_index;
+    %jtmp_N69552 = %l_index;
     %l_index = ji(%l_index + 1);
-    jr_aset(%l_stringArray, %jtmp_N69087, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(%l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(%this_v))));
+    jr_aset(%l_stringArray, %jtmp_N69552, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(%l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(%this_v))));
     if (($jexc != 0)) {
         return 0;
     }

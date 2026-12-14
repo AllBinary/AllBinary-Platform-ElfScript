@@ -40,7 +40,7 @@ function StringUtil__clinit() {
     return 0;
 }
 function StringUtil__initFields(%this_v) {
-    %jtmp_N66446 = "";
+    %jtmp_N66821 = "";
     StringUtil__uset_INIT_STRING(%this_v, jr_newString1(jr_str(jr_lit("jls_d41d8cd98f00b204"))));
     if (($jexc != 0)) {
         return 0;
@@ -53,9 +53,9 @@ function StringUtil__initFields(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N66446 = jr_newArray(1);
-    jr_aset(%jtmp_N66446, 0, StringUtil__uget_EMPTY_STRING(%this_v));
-    StringUtil__uset_ONE_EMPTY_STRING_ARRAY(%this_v, %jtmp_N66446);
+    %jtmp_N66821 = jr_newArray(1);
+    jr_aset(%jtmp_N66821, 0, StringUtil__uget_EMPTY_STRING(%this_v));
+    StringUtil__uset_ONE_EMPTY_STRING_ARRAY(%this_v, %jtmp_N66821);
     if (($jexc != 0)) {
         return 0;
     }
@@ -114,7 +114,7 @@ function StringUtil__m_count_2__pSC(%this_v, %p_string, %p_aChar) {
     %l_count = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N66891 = "";
+    %jfirst_N67266 = "";
     %l_string = %p_string;
     %l_aChar = %p_aChar;
     %l_count = 0;
@@ -123,12 +123,12 @@ function StringUtil__m_count_2__pSC(%this_v, %p_string, %p_aChar) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N66891 = 1;
+    %jfirst_N67266 = 1;
     while (1) {
-        if ((!(%jfirst_N66891 != 0))) {
+        if ((!(%jfirst_N67266 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N66891 = 0;
+        %jfirst_N67266 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

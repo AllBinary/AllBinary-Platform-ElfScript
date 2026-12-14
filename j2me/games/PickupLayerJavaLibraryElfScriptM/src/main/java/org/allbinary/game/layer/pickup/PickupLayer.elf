@@ -58,7 +58,7 @@ function PickupLayer__init_7(%this_v, %p_name, %p_remoteInfo, %p_total, %p_picke
         return 0;
     }
     PickupLayer__initFields(%this_v);
-    jm_setCollidableInferface_1__hU(%this_v, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()));
+    jm_setCollidableInferface_1__hU__xCollidableBaseBehavior(%this_v, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()));
     if (($jexc != 0)) {
         return 0;
     }

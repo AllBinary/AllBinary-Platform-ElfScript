@@ -215,7 +215,7 @@ function MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_i
     if (($jexc != 0)) {
         return 0;
     }
-    if (((((jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(%this_v), jr_f32(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(%this_v)))) < %l_minimumMotionGesture) != 0) && ((jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(%this_v), jr_f32(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(%this_v)))) < %l_minimumMotionGesture) != 0)) != 0)) {
+    if (((((jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(%this_v), jr_f32(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(%this_v)))) < jr_f32(%l_minimumMotionGesture)) != 0) && ((jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(%this_v), jr_f32(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(%this_v)))) < jr_f32(%l_minimumMotionGesture)) != 0)) != 0)) {
         MotionGestureRecognizer__uset_intermediate(%this_v, %l_current);
         return 0;
     }

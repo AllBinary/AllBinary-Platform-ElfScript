@@ -114,7 +114,7 @@ function HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable(%this_v, %p_hashtab
     %l_objectArray = "";
     %l_index = "";
     %l_enumeration = "";
-    %jtmp_N67829 = "";
+    %jtmp_N67411 = "";
     %l_hashtable = %p_hashtable;
     %l_objectArray = jr_newArray(jm_size_0(%l_hashtable));
     if (($jexc != 0)) {
@@ -126,9 +126,9 @@ function HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable(%this_v, %p_hashtab
         return 0;
     }
     while ((jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(%this_v), %l_enumeration) != 0)) {
-        %jtmp_N67829 = %l_index;
+        %jtmp_N67411 = %l_index;
         %l_index = ji(%l_index + 1);
-        jr_aset(%l_objectArray, %jtmp_N67829, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(%this_v), %l_enumeration));
+        jr_aset(%l_objectArray, %jtmp_N67411, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(%this_v), %l_enumeration));
         if (($jexc != 0)) {
             break;
         }
@@ -154,7 +154,7 @@ function HashtableUtil__m_getKeysAsList_1__pO__xABHashtable(%this_v, %p_hashtabl
         return 0;
     }
     while ((jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(%this_v), %l_enumeration) != 0)) {
-        jm_add_1__hU(%l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(%this_v), %l_enumeration));
+        jm_add_1__hU__xAny(%l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(%this_v), %l_enumeration));
         if (($jexc != 0)) {
             break;
         }

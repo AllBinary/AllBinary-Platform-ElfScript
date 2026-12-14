@@ -117,7 +117,7 @@ function MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI(%this_v, %p_range)
 function MyRandomFactory__m_shuffle_1__pA__xintA(%this_v, %p_intArray) {
     %l_intArray = "";
     %l_intArray = %p_intArray;
-    jm_shuffleTotal_2__hAI(%this_v, %l_intArray, ji(jr_imul(jr_alen(%l_intArray), 7)));
+    jm_shuffleTotal_2__hAI__xintA_int(%this_v, %l_intArray, ji(jr_imul(jr_alen(%l_intArray), 7)));
     if (($jexc != 0)) {
         return 0;
     }
@@ -132,7 +132,7 @@ function MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(%this_v, %p_intArray,
     %l_randomIndex2 = "";
     %l_value = "";
     %l_index = "";
-    %jfirst_N68038 = "";
+    %jfirst_N69133 = "";
     %l_intArray = %p_intArray;
     %l_shuffleTotal = %p_shuffleTotal;
     %l_size = jr_alen(%l_intArray);
@@ -140,12 +140,12 @@ function MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(%this_v, %p_intArray,
     %l_randomIndex2 = 0;
     %l_value = 0;
     %l_index = 0;
-    %jfirst_N68038 = 1;
+    %jfirst_N69133 = 1;
     while (1) {
-        if ((!(%jfirst_N68038 != 0))) {
+        if ((!(%jfirst_N69133 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N68038 = 0;
+        %jfirst_N69133 = 0;
         if ((!((%l_index < %l_shuffleTotal) != 0))) {
             break;
         }
@@ -181,7 +181,7 @@ function MyRandomFactory__m_shuffle2_2__pAA__xintA_intA(%this_v, %p_intArray, %p
     %l_intArray2 = "";
     %l_intArray = %p_intArray;
     %l_intArray2 = %p_intArray2;
-    jm_shuffle2Total_3__hAAI(%this_v, %l_intArray, %l_intArray2, ji(jr_imul(jr_alen(%l_intArray), 7)));
+    jm_shuffle2Total_3__hAAI__xintA_intA_int(%this_v, %l_intArray, %l_intArray2, ji(jr_imul(jr_alen(%l_intArray), 7)));
     if (($jexc != 0)) {
         return 0;
     }
@@ -198,7 +198,7 @@ function MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(%this_v, %p_in
     %l_value = "";
     %l_value2 = "";
     %l_index = "";
-    %jfirst_N68683 = "";
+    %jfirst_N69778 = "";
     %l_intArray = %p_intArray;
     %l_intArray2 = %p_intArray2;
     %l_shuffleTotal = %p_shuffleTotal;
@@ -208,12 +208,12 @@ function MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(%this_v, %p_in
     %l_value = 0;
     %l_value2 = 0;
     %l_index = 0;
-    %jfirst_N68683 = 1;
+    %jfirst_N69778 = 1;
     while (1) {
-        if ((!(%jfirst_N68683 != 0))) {
+        if ((!(%jfirst_N69778 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N68683 = 0;
+        %jfirst_N69778 = 0;
         if ((!((%l_index < %l_shuffleTotal) != 0))) {
             break;
         }
@@ -263,17 +263,17 @@ function MyRandomFactory__s_main_1__pA(%p_args) {
     %l_commonSeps = "";
     %l_size2 = "";
     %l_index = "";
-    %jfirst_N69370 = "";
+    %jfirst_N70465 = "";
     %l_intArray = "";
     %l_intArray2 = "";
     %l_size = "";
-    %jfirst_N69761 = "";
-    %jfirst_N69948 = "";
-    %jfirst_N70182 = "";
+    %jfirst_N70856 = "";
+    %jfirst_N71043 = "";
+    %jfirst_N71277 = "";
     %l_found = "";
-    %jfirst_N70400 = "";
+    %jfirst_N71495 = "";
     %l_index2 = "";
-    %jfirst_N70429 = "";
+    %jfirst_N71524 = "";
     MyRandomFactory__clinit();
     %l_args = %p_args;
     %l_randomFactory = MyRandomFactory__s_getInstance_0();
@@ -290,12 +290,12 @@ function MyRandomFactory__s_main_1__pA(%p_args) {
     }
     %l_size2 = 100;
     %l_index = 0;
-    %jfirst_N69370 = 1;
+    %jfirst_N70465 = 1;
     while (1) {
-        if ((!(%jfirst_N69370 != 0))) {
+        if ((!(%jfirst_N70465 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69370 = 0;
+        %jfirst_N70465 = 0;
         if ((!((%l_index < %l_size2) != 0))) {
             break;
         }
@@ -325,12 +325,12 @@ function MyRandomFactory__s_main_1__pA(%p_args) {
     }
     %l_size = jr_alen(%l_intArray);
     %l_index = 0;
-    %jfirst_N69761 = 1;
+    %jfirst_N70856 = 1;
     while (1) {
-        if ((!(%jfirst_N69761 != 0))) {
+        if ((!(%jfirst_N70856 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69761 = 0;
+        %jfirst_N70856 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -346,17 +346,17 @@ function MyRandomFactory__s_main_1__pA(%p_args) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_shuffle2_2__hAA(%l_randomFactory, %l_intArray, %l_intArray2);
+    jm_shuffle2_2__hAA__xintA_intA(%l_randomFactory, %l_intArray, %l_intArray2);
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N69948 = 1;
+    %jfirst_N71043 = 1;
     while (1) {
-        if ((!(%jfirst_N69948 != 0))) {
+        if ((!(%jfirst_N71043 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69948 = 0;
+        %jfirst_N71043 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -377,12 +377,12 @@ function MyRandomFactory__s_main_1__pA(%p_args) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N70182 = 1;
+    %jfirst_N71277 = 1;
     while (1) {
-        if ((!(%jfirst_N70182 != 0))) {
+        if ((!(%jfirst_N71277 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70182 = 0;
+        %jfirst_N71277 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -400,23 +400,23 @@ function MyRandomFactory__s_main_1__pA(%p_args) {
     }
     %l_found = 0;
     %l_index = 0;
-    %jfirst_N70400 = 1;
+    %jfirst_N71495 = 1;
     while (1) {
-        if ((!(%jfirst_N70400 != 0))) {
+        if ((!(%jfirst_N71495 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70400 = 0;
+        %jfirst_N71495 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
         %l_found = 0;
         %l_index2 = 0;
-        %jfirst_N70429 = 1;
+        %jfirst_N71524 = 1;
         while (1) {
-            if ((!(%jfirst_N70429 != 0))) {
+            if ((!(%jfirst_N71524 != 0))) {
                 %l_index2 = ji((%l_index2 + 1));
             }
-            %jfirst_N70429 = 0;
+            %jfirst_N71524 = 0;
             if ((!((%l_index2 < %l_size) != 0))) {
                 break;
             }

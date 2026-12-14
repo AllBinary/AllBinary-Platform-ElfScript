@@ -72,7 +72,7 @@ function ReleaseTouchInputToGameKeyEventAction__init_0(%this_v) {
         if (($jexc != 0)) {
             break;
         }
-        jm_setGameKeyEvent_1__hU(%this_v, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), %this_v, ReleaseTouchInputToGameKeyEventAction__uget_NONE(%this_v)));
+        jm_setGameKeyEvent_1__hU__xGameKeyEvent(%this_v, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), %this_v, ReleaseTouchInputToGameKeyEventAction__uget_NONE(%this_v)));
         if (($jexc != 0)) {
             break;
         }

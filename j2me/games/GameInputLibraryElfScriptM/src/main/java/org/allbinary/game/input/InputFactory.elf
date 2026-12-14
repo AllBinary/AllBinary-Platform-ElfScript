@@ -86,7 +86,7 @@ function InputFactory__s_getInstance_0() {
 function InputFactory__init_0(%this_v) {
     %l_size = "";
     %l_index = "";
-    %jfirst_N68488 = "";
+    %jfirst_N68016 = "";
     Object__init_0(%this_v);
     if (($jexc != 0)) {
         return 0;
@@ -94,12 +94,12 @@ function InputFactory__init_0(%this_v) {
     InputFactory__initFields(%this_v);
     %l_size = jr_alen(InputFactory__uget_inputIntegerArray(%this_v));
     %l_index = 0;
-    %jfirst_N68488 = 1;
+    %jfirst_N68016 = 1;
     while (1) {
-        if ((!(%jfirst_N68488 != 0))) {
+        if ((!(%jfirst_N68016 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N68488 = 0;
+        %jfirst_N68016 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

@@ -275,12 +275,12 @@ function CompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotatio
 function CompoundRotationAnimation__m_set_1__pO__xGL(%this_v, %p_gl) {
     %l_gl = "";
     %l_index = "";
-    %jfirst_N71590 = "";
+    %jfirst_N71098 = "";
     %l_gl = %p_gl;
     %l_index = jr_alen(CompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N71590 = 1;
+    %jfirst_N71098 = 1;
     while (1) {
-        %jfirst_N71590 = 0;
+        %jfirst_N71098 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

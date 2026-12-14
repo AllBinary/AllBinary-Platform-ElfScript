@@ -133,7 +133,7 @@ function FillAnimation__m_updateModifiers_0(%this_v) {
 function FillAnimation__m_paint_1__pO__xGraphics(%this_v, %p_g) {
     %l_g = "";
     %l_g = %p_g;
-    jm_drawRGB_8__hAIIIIIIZ(%l_g, FillAnimation__uget_pixelBuffer(%this_v), 0, FillAnimation__uget_width(%this_v), 0, 0, FillAnimation__uget_width(%this_v), FillAnimation__uget_height(%this_v), 1);
+    jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean(%l_g, FillAnimation__uget_pixelBuffer(%this_v), 0, FillAnimation__uget_width(%this_v), 0, 0, FillAnimation__uget_width(%this_v), FillAnimation__uget_height(%this_v), 1);
     if (($jexc != 0)) {
         return 0;
     }

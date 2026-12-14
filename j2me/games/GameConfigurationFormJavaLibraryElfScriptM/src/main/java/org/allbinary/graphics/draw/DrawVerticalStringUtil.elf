@@ -89,7 +89,7 @@ function DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(%t
     %l_aChar = "";
     %l_offsetXArray = "";
     %l_index = "";
-    %jfirst_N69181 = "";
+    %jfirst_N69135 = "";
     %l_graphics = %p_graphics;
     %l_string = %p_string;
     %l_openGLFeatureUtil = OpenGLFeatureUtil__s_getInstance_0();
@@ -124,12 +124,12 @@ function DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(%t
         return 0;
     }
     %l_index = ji((%l_size - 1));
-    %jfirst_N69181 = 1;
+    %jfirst_N69135 = 1;
     while (1) {
-        if ((!(%jfirst_N69181 != 0))) {
+        if ((!(%jfirst_N69135 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N69181 = 0;
+        %jfirst_N69135 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -160,7 +160,7 @@ function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int
     %l_size = "";
     %l_aChar = "";
     %l_index = "";
-    %jfirst_N69573 = "";
+    %jfirst_N69527 = "";
     %l_graphics = %p_graphics;
     %l_string = %p_string;
     %l_x = %p_x;
@@ -172,12 +172,12 @@ function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int
     }
     %l_aChar = 0;
     %l_index = ji((%l_size - 1));
-    %jfirst_N69573 = 1;
+    %jfirst_N69527 = 1;
     while (1) {
-        if ((!(%jfirst_N69573 != 0))) {
+        if ((!(%jfirst_N69527 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N69573 = 0;
+        %jfirst_N69527 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -244,7 +244,7 @@ function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_String
     %l_y = "";
     %l_extraLines = "";
     %l_index = "";
-    %jfirst_N70517 = "";
+    %jfirst_N70471 = "";
     %l_string = "";
     %l_width = "";
     %l_minTotalLines = "";
@@ -252,7 +252,7 @@ function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_String
     %l_offset = "";
     %l_currentLength = "";
     %l_size = "";
-    %jtmp_N71322 = "";
+    %jtmp_N71276 = "";
     %l_graphics = %p_graphics;
     %l_stringArray = %p_stringArray;
     %l_maxWidth = %p_maxWidth;
@@ -260,12 +260,12 @@ function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_String
     %l_y = %p_y;
     %l_extraLines = 0;
     %l_index = 0;
-    %jfirst_N70517 = 1;
+    %jfirst_N70471 = 1;
     while (1) {
-        if ((!(%jfirst_N70517 != 0))) {
+        if ((!(%jfirst_N70471 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70517 = 0;
+        %jfirst_N70471 = 0;
         if ((!((%l_index < jr_alen(%l_stringArray)) != 0))) {
             break;
         }
@@ -307,9 +307,9 @@ function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_String
                         %l_currentLength = %l_linePortion;
                     }
                 }
-                %jtmp_N71322 = %l_extraLines;
+                %jtmp_N71276 = %l_extraLines;
                 %l_extraLines = ji(%l_extraLines + 1);
-                jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(%this_v, %l_graphics, %l_string, %l_offset, %l_currentLength, %l_x, ji((%l_y + (ji(jr_imul((ji((%l_index + %jtmp_N71322))), DrawVerticalStringUtil__uget_charHeight(%this_v)))))));
+                jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(%this_v, %l_graphics, %l_string, %l_offset, %l_currentLength, %l_x, ji((%l_y + (ji(jr_imul((ji((%l_index + %jtmp_N71276))), DrawVerticalStringUtil__uget_charHeight(%this_v)))))));
                 if (($jexc != 0)) {
                     break;
                 }

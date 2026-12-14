@@ -176,7 +176,7 @@ function ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_f
     %l_scaleY = %p_scaleY;
     %l_maxScaleX = %p_maxScaleX;
     %l_maxScaleY = %p_maxScaleY;
-    jm_scale_9__hOAAIDDDDZ(%this_v, %l_originalImage, %l_originalImageArray, %l_ximageToShowArray, %l_unused, %l_scaleX, %l_scaleY, %l_maxScaleX, %l_maxScaleY, 1);
+    jm_scale_9__hOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean(%this_v, %l_originalImage, %l_originalImageArray, %l_ximageToShowArray, %l_unused, %l_scaleX, %l_scaleY, %l_maxScaleX, %l_maxScaleY, 1);
     if (($jexc != 0)) {
         return 0;
     }

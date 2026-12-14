@@ -27,20 +27,20 @@ function BasicRandomAI__clinit() {
     return 0;
 }
 function BasicRandomAI__initFields(%this_v) {
-    %jtmp_N77421 = "";
+    %jtmp_N83672 = "";
     BasicRandomAI__uset_i_random(%this_v, 0);
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N77421 = jr_newArray(7);
-    jr_aset(%jtmp_N77421, 0, Canvas__sget_UP());
-    jr_aset(%jtmp_N77421, 1, Canvas__sget_DOWN());
-    jr_aset(%jtmp_N77421, 2, Canvas__sget_LEFT());
-    jr_aset(%jtmp_N77421, 3, Canvas__sget_RIGHT());
-    jr_aset(%jtmp_N77421, 4, Canvas__sget_KEY_NUM1());
-    jr_aset(%jtmp_N77421, 5, Canvas__sget_KEY_NUM7());
-    jr_aset(%jtmp_N77421, 6, Canvas__sget_KEY_NUM9());
-    BasicRandomAI__uset_keyArray(%this_v, %jtmp_N77421);
+    %jtmp_N83672 = jr_newArray(7);
+    jr_aset(%jtmp_N83672, 0, Canvas__sget_UP());
+    jr_aset(%jtmp_N83672, 1, Canvas__sget_DOWN());
+    jr_aset(%jtmp_N83672, 2, Canvas__sget_LEFT());
+    jr_aset(%jtmp_N83672, 3, Canvas__sget_RIGHT());
+    jr_aset(%jtmp_N83672, 4, Canvas__sget_KEY_NUM1());
+    jr_aset(%jtmp_N83672, 5, Canvas__sget_KEY_NUM7());
+    jr_aset(%jtmp_N83672, 6, Canvas__sget_KEY_NUM9());
+    BasicRandomAI__uset_keyArray(%this_v, %jtmp_N83672);
     if (($jexc != 0)) {
         return 0;
     }
@@ -89,7 +89,7 @@ function BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager(%this_v, %p_al
     %l_size = "";
     %l_likelyhoodIntegerKeyArray = "";
     %l_index = "";
-    %jfirst_N78309 = "";
+    %jfirst_N84560 = "";
     %l_key = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     if ((jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(%this_v)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0)) {
@@ -117,12 +117,12 @@ function BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager(%this_v, %p_al
             %l_size = jr_alen(BasicRandomAI__uget_keyArray(%this_v));
             %l_likelyhoodIntegerKeyArray = 0;
             %l_index = 0;
-            %jfirst_N78309 = 1;
+            %jfirst_N84560 = 1;
             while (1) {
-                if ((!(%jfirst_N78309 != 0))) {
+                if ((!(%jfirst_N84560 != 0))) {
                     %l_index = ji((%l_index + 1));
                 }
-                %jfirst_N78309 = 0;
+                %jfirst_N84560 = 0;
                 if ((!((%l_index < %l_size) != 0))) {
                     break;
                 }

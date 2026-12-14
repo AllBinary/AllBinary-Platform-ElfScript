@@ -52,7 +52,7 @@ function ImageArrayAnimation__init_2(%this_v, %p_imageArray, %p_animationBehavio
         return 0;
     }
     ImageArrayAnimation__initFields(%this_v);
-    jm_setImageArray_1__hA(%this_v, %l_imageArray);
+    jm_setImageArray_1__hA__xImageA(%this_v, %l_imageArray);
     if (($jexc != 0)) {
         return 0;
     }

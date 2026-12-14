@@ -81,7 +81,7 @@ function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerMana
     %l_next = "";
     %l_weaponLayer = "";
     %l_index = "";
-    %jfirst_N73862 = "";
+    %jfirst_N75376 = "";
     %l_allbinaryLayerManager = %p_allbinaryLayerManager;
     %l_angle = %p_angle;
     %l_otherAngle = %p_otherAngle;
@@ -92,12 +92,12 @@ function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerMana
     %l_next = 0;
     %l_weaponLayer = 0;
     %l_index = 0;
-    %jfirst_N73862 = 1;
+    %jfirst_N75376 = 1;
     while (1) {
-        if ((!(%jfirst_N73862 != 0))) {
+        if ((!(%jfirst_N75376 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N73862 = 0;
+        %jfirst_N75376 = 0;
         if ((!((%l_index < ArcedMultiBeamWeaponPart__uget_total(%this_v)) != 0))) {
             break;
         }

@@ -64,22 +64,22 @@ function EarlySoundsFactory__new_0() {
 function EarlySoundsFactory__m_getSoundInterfaceArray_0(%this_v) {
     %l_soundInterfaceArray = "";
     %l_index = "";
-    %jtmp_N66527 = "";
-    %jtmp_N66577 = "";
+    %jtmp_N66252 = "";
+    %jtmp_N66302 = "";
     %l_soundInterfaceArray = jr_newArray(2);
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = 0;
-    %jtmp_N66527 = %l_index;
+    %jtmp_N66252 = %l_index;
     %l_index = ji(%l_index + 1);
-    jr_aset(%l_soundInterfaceArray, %jtmp_N66527, SelectSound__s_getInstance_0());
+    jr_aset(%l_soundInterfaceArray, %jtmp_N66252, SelectSound__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N66577 = %l_index;
+    %jtmp_N66302 = %l_index;
     %l_index = ji(%l_index + 1);
-    jr_aset(%l_soundInterfaceArray, %jtmp_N66577, ErrorSound__s_getInstance_0());
+    jr_aset(%l_soundInterfaceArray, %jtmp_N66302, ErrorSound__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }

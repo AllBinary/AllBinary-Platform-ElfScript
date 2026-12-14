@@ -60,7 +60,7 @@ function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
     %l_collidableInterfaceCompositeInterface2 = "";
     %l_collidableBase2 = "";
     %l_index = "";
-    %jfirst_N70584 = "";
+    %jfirst_N72582 = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     %l_layerInterface = %p_layerInterface;
     %l_startIndex = %p_startIndex;
@@ -81,12 +81,12 @@ function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
         %l_collidableInterfaceCompositeInterface2 = 0;
         %l_collidableBase2 = 0;
         %l_index = ji((%l_startIndex + 1));
-        %jfirst_N70584 = 1;
+        %jfirst_N72582 = 1;
         while (1) {
-            if ((!(%jfirst_N70584 != 0))) {
+            if ((!(%jfirst_N72582 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N70584 = 0;
+            %jfirst_N72582 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }

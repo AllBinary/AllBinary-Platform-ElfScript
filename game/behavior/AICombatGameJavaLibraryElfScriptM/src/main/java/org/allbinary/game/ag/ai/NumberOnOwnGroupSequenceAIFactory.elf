@@ -61,12 +61,12 @@ function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable
     %l_integerArray = "";
     %l_list = "";
     %l_index = "";
-    %jfirst_N71278 = "";
+    %jfirst_N73155 = "";
     %l_integerCanBeNull = "";
     %l_stringBuffer = "";
     %l_commonStrings = "";
     %l_numberOnSameTeam = "";
-    %jfirst_N72042 = "";
+    %jfirst_N73919 = "";
     %l_hashtable = %p_hashtable;
     %l_artificialIntelligenceInterface = %p_artificialIntelligenceInterface;
     %l_ownerLayerInterface = %p_ownerLayerInterface;
@@ -80,12 +80,12 @@ function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable
         return 0;
     }
     %l_index = 0;
-    %jfirst_N71278 = 1;
+    %jfirst_N73155 = 1;
     while (1) {
-        if ((!(%jfirst_N71278 != 0))) {
+        if ((!(%jfirst_N73155 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N71278 = 0;
+        %jfirst_N73155 = 0;
         if ((!((%l_index < jr_alen(%l_integerArray)) != 0))) {
             break;
         }
@@ -153,12 +153,12 @@ function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable
         return 0;
     }
     %l_index = 0;
-    %jfirst_N72042 = 1;
+    %jfirst_N73919 = 1;
     while (1) {
-        if ((!(%jfirst_N72042 != 0))) {
+        if ((!(%jfirst_N73919 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N72042 = 0;
+        %jfirst_N73919 = 0;
         if ((!((%l_index < jr_alen(%l_numberOnSameTeam)) != 0))) {
             break;
         }

@@ -83,7 +83,7 @@ function StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA(%this_v, %p_
     %l_buffer = %p_buffer;
     %l_len = 0;
     while ((1 != 0)) {
-        %l_len = jm_read_3__hAII(%l_inputStream, %l_buffer, 0, jr_alen(%l_buffer));
+        %l_len = jm_read_3__hAII__xbyteA_int_int(%l_inputStream, %l_buffer, 0, jr_alen(%l_buffer));
         if (($jexc != 0)) {
             break;
         }
@@ -91,7 +91,7 @@ function StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA(%this_v, %p_
         } else {
             break;
         }
-        jm_write_3__hAII(%l_outputStream, %l_buffer, 0, %l_len);
+        jm_write_3__hAII__xbyteA_int_int(%l_outputStream, %l_buffer, 0, %l_len);
         if (($jexc != 0)) {
             break;
         }
@@ -108,18 +108,23 @@ function StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_
     %l_outputStream2 = "";
     %l_byteArray = "";
     %l_outputStream = "";
+    %jreturn_N68295 = "";
     %l_e = "";
-    %jsave_N69233 = "";
+    %jsave_N68212 = "";
     %l_inputStream = %p_inputStream;
     %l_outputStream2 = %p_outputStream2;
     %l_byteArray = %p_byteArray;
     %l_outputStream = %l_outputStream2;
     while (1) {
-        jm_get_3__hOOA(%this_v, %l_inputStream, %l_outputStream, %l_byteArray);
+        jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(%this_v, %l_inputStream, %l_outputStream, %l_byteArray);
         if (($jexc != 0)) {
             break;
         }
-        return jm_toByteArray_0(%l_outputStream);
+        %jreturn_N68295 = jm_toByteArray_0(%l_outputStream);
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N68295;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
@@ -130,14 +135,14 @@ function StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_
             return 0;
         }
     }
-    %jsave_N69233 = $jexc;
+    %jsave_N68212 = $jexc;
     $jexc = 0;
     jm_close_1__hO__xByteArrayOutputStream(%this_v, %l_outputStream);
     if (($jexc != 0)) {
         return 0;
     }
     if (($jexc == 0)) {
-        $jexc = %jsave_N69233;
+        $jexc = %jsave_N68212;
     }
     if (($jexc != 0)) {
         return 0;
@@ -147,6 +152,7 @@ function StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_
 }
 function StreamUtil__m_close_1__pO__xCloseable(%this_v, %p_closeable) {
     %l_closeable = "";
+    %jreturn_N68542 = "";
     %l_e = "";
     %l_commonStrings = "";
     %l_closeable = %p_closeable;
@@ -157,7 +163,11 @@ function StreamUtil__m_close_1__pO__xCloseable(%this_v, %p_closeable) {
                 break;
             }
         }
-        return 1;
+        %jreturn_N68542 = 1;
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N68542;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {

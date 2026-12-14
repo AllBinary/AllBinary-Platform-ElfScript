@@ -76,7 +76,7 @@ function DemoRunnable__m_run_0(%this_v) {
         if (($jexc != 0)) {
             break;
         }
-        jm_setGameCanvasRunnableInterface_1__hU(DemoRunnable__uget_demoGameMidlet(%this_v), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(%this_v)));
+        jm_setGameCanvasRunnableInterface_1__hU__xGameCanvasRunnableInterface(DemoRunnable__uget_demoGameMidlet(%this_v), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(%this_v)));
         if (($jexc != 0)) {
             break;
         }

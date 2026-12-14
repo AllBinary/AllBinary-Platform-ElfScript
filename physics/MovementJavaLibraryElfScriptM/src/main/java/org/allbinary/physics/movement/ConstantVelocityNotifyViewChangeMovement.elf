@@ -72,7 +72,7 @@ function ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setVelocityWithBigDecimal_3__hOUU(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(%this_v), %l_speedBasicDecimal, jm_getAt_1__hI(%l_angleFactory, %l_angle), jm_getAt_1__hI(%l_angleFactory, %l_otherAngle));
+    jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(%this_v), %l_speedBasicDecimal, jm_getAt_1__hI(%l_angleFactory, %l_angle), jm_getAt_1__hI(%l_angleFactory, %l_otherAngle));
     if (($jexc != 0)) {
         return 0;
     }

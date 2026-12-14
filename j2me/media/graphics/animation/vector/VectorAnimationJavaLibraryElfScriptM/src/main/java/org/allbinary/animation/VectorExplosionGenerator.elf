@@ -93,7 +93,7 @@ function VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_Vec
     %l_size = "";
     %l_points = "";
     %l_index = "";
-    %jfirst_N67412 = "";
+    %jfirst_N67128 = "";
     %l_list = %p_list;
     %l_howMuch = %p_howMuch;
     %l_type = %p_type;
@@ -107,12 +107,12 @@ function VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_Vec
         return 0;
     }
     %l_index = 0;
-    %jfirst_N67412 = 1;
+    %jfirst_N67128 = 1;
     while (1) {
-        if ((!(%jfirst_N67412 != 0))) {
+        if ((!(%jfirst_N67128 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N67412 = 0;
+        %jfirst_N67128 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -132,7 +132,7 @@ function VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_Vec
     if (($jexc != 0)) {
         return 0;
     }
-    return jm_createListFromPoints_4__hOAIO(%this_v, %l_list, %l_points, %l_howMuch, %l_type);
+    return jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(%this_v, %l_list, %l_points, %l_howMuch, %l_type);
     return 0;
     return 0;
 }
@@ -146,7 +146,7 @@ function VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplo
     %l_points = %p_points;
     %l_howMuch = %p_howMuch;
     %l_type = %p_type;
-    %l_pointsBasicArrayList = jm_getInstanceStartFrame_4__hAIOZ(%this_v, %l_points, %l_howMuch, %l_type, 1);
+    %l_pointsBasicArrayList = jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean(%this_v, %l_points, %l_howMuch, %l_type, 1);
     if (($jexc != 0)) {
         return 0;
     }
@@ -171,6 +171,7 @@ function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_
     %l_frameIndex = "";
     %l_tempBasicArrayList = "";
     %l_pointBasicArrayList = "";
+    %jreturn_N68351 = "";
     %l_e = "";
     %l_points = %p_points;
     %l_howMuch = %p_howMuch;
@@ -181,7 +182,7 @@ function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_
         if (($jexc != 0)) {
             break;
         }
-        jm_add_1__hO(%l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA(%this_v, %l_points));
+        jm_add_1__hO(%l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA__xintAA(%this_v, %l_points));
         if (($jexc != 0)) {
             break;
         }
@@ -193,7 +194,7 @@ function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_
             if (($jexc != 0)) {
                 break;
             }
-            %l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO(%this_v, %l_tempBasicArrayList, %l_points, %l_howMuch, %l_type);
+            %l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(%this_v, %l_tempBasicArrayList, %l_points, %l_howMuch, %l_type);
             if (($jexc != 0)) {
                 break;
             }
@@ -212,7 +213,11 @@ function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_
                 break;
             }
         }
-        return %l_pointsBasicArrayList;
+        %jreturn_N68351 = %l_pointsBasicArrayList;
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N68351;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
@@ -239,7 +244,7 @@ function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayL
     %l_sectionBasicArrayList = "";
     %l_size = "";
     %l_index2 = "";
-    %jfirst_N69374 = "";
+    %jfirst_N69090 = "";
     %l_tempBasicArrayList = %p_tempBasicArrayList;
     %l_points = %p_points;
     %l_howMuch = %p_howMuch;
@@ -283,12 +288,12 @@ function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayL
             break;
         }
         %l_index2 = 0;
-        %jfirst_N69374 = 1;
+        %jfirst_N69090 = 1;
         while (1) {
-            if ((!(%jfirst_N69374 != 0))) {
+            if ((!(%jfirst_N69090 != 0))) {
                 %l_index2 = ji((%l_index2 + 1));
             }
-            %jfirst_N69374 = 0;
+            %jfirst_N69090 = 0;
             if ((!((%l_index2 < %l_size) != 0))) {
                 break;
             }
@@ -322,7 +327,7 @@ function VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA(%t
     %l_firstPointBasicArrayList = "";
     %l_pointFactory = "";
     %l_index = "";
-    %jfirst_N70022 = "";
+    %jfirst_N69738 = "";
     %l_points = %p_points;
     if (((jr_alen(%l_points) == 0) != 0)) {
         jthrow(Exception__new_1(jr_str(jr_lit("jls_58a03327d6d5f1c8"))));
@@ -339,16 +344,16 @@ function VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA(%t
         return 0;
     }
     %l_index = 0;
-    %jfirst_N70022 = 1;
+    %jfirst_N69738 = 1;
     while (1) {
-        if ((!(%jfirst_N70022 != 0))) {
+        if ((!(%jfirst_N69738 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70022 = 0;
+        %jfirst_N69738 = 0;
         if ((!((%l_index < jr_alen(%l_points)) != 0))) {
             break;
         }
-        jm_add_1__hU(%l_firstPointBasicArrayList, jm_createXY_2__hUU(%l_pointFactory, jr_aget(jr_aget(%l_points, %l_index), 0), jr_aget(jr_aget(%l_points, %l_index), 1)));
+        jm_add_1__hU__xGPoint(%l_firstPointBasicArrayList, jm_createXY_2__hUU(%l_pointFactory, jr_aget(jr_aget(%l_points, %l_index), 0), jr_aget(jr_aget(%l_points, %l_index), 1)));
         if (($jexc != 0)) {
             break;
         }

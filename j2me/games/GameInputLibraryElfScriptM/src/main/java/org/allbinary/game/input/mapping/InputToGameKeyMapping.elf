@@ -40,17 +40,17 @@ function InputToGameKeyMapping__clinit() {
     return 0;
 }
 function InputToGameKeyMapping__initFields(%this_v) {
-    %jtmp_N75228 = "";
+    %jtmp_N81932 = "";
     InputToGameKeyMapping__uset_gameKeyFactory(%this_v, GameKeyFactory__s_getInstance_0());
     if (($jexc != 0)) {
         return 0;
     }
-    %jtmp_N75228 = jr_newArray(4);
-    jr_aset(%jtmp_N75228, 0, jgetf_UP(InputToGameKeyMapping__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N75228, 1, jgetf_DOWN(InputToGameKeyMapping__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N75228, 2, jgetf_LEFT(InputToGameKeyMapping__uget_gameKeyFactory(%this_v)));
-    jr_aset(%jtmp_N75228, 3, jgetf_RIGHT(InputToGameKeyMapping__uget_gameKeyFactory(%this_v)));
-    InputToGameKeyMapping__uset_mappedGameKeys(%this_v, %jtmp_N75228);
+    %jtmp_N81932 = jr_newArray(4);
+    jr_aset(%jtmp_N81932, 0, jgetf_UP(InputToGameKeyMapping__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N81932, 1, jgetf_DOWN(InputToGameKeyMapping__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N81932, 2, jgetf_LEFT(InputToGameKeyMapping__uget_gameKeyFactory(%this_v)));
+    jr_aset(%jtmp_N81932, 3, jgetf_RIGHT(InputToGameKeyMapping__uget_gameKeyFactory(%this_v)));
+    InputToGameKeyMapping__uset_mappedGameKeys(%this_v, %jtmp_N81932);
     if (($jexc != 0)) {
         return 0;
     }
@@ -107,14 +107,14 @@ function InputToGameKeyMapping__new_0() {
 }
 function InputToGameKeyMapping__m_clear_0(%this_v) {
     %l_index = "";
-    %jfirst_N75587 = "";
+    %jfirst_N82291 = "";
     %l_index = ji((jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(%this_v)) - 1));
-    %jfirst_N75587 = 1;
+    %jfirst_N82291 = 1;
     while (1) {
-        if ((!(%jfirst_N75587 != 0))) {
+        if ((!(%jfirst_N82291 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N75587 = 0;
+        %jfirst_N82291 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -144,16 +144,16 @@ function InputToGameKeyMapping__m_removeAll_0(%this_v) {
 function InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping(%this_v, %p_inputToGameKeyMapping) {
     %l_inputToGameKeyMapping = "";
     %l_index = "";
-    %jfirst_N75823 = "";
+    %jfirst_N82527 = "";
     %l_input = "";
     %l_inputToGameKeyMapping = %p_inputToGameKeyMapping;
     %l_index = ji((jm_getMaxMappable_0(%l_inputToGameKeyMapping) - 1));
-    %jfirst_N75823 = 1;
+    %jfirst_N82527 = 1;
     while (1) {
-        if ((!(%jfirst_N75823 != 0))) {
+        if ((!(%jfirst_N82527 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N75823 = 0;
+        %jfirst_N82527 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -178,17 +178,17 @@ function InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList(%this_v, 
     %l_input = "";
     %l_list = "";
     %l_index = "";
-    %jfirst_N76142 = "";
+    %jfirst_N82846 = "";
     %l_mappedToInput = "";
     %l_input = %p_input;
     %l_list = %p_list;
     %l_index = ji((jm_size_0(%l_list) - 1));
-    %jfirst_N76142 = 1;
+    %jfirst_N82846 = 1;
     while (1) {
-        if ((!(%jfirst_N76142 != 0))) {
+        if ((!(%jfirst_N82846 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N76142 = 0;
+        %jfirst_N82846 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -272,7 +272,7 @@ function InputToGameKeyMapping__m_getReverseInstance_1__pI(%this_v, %p_id) {
     %l_list = "";
     %l_inputFactory = "";
     %l_index = "";
-    %jfirst_N77256 = "";
+    %jfirst_N83960 = "";
     %l_input = "";
     %l_id = %p_id;
     %l_list = BasicArrayListD__new_0();
@@ -284,12 +284,12 @@ function InputToGameKeyMapping__m_getReverseInstance_1__pI(%this_v, %p_id) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N77256 = 1;
+    %jfirst_N83960 = 1;
     while (1) {
-        if ((!(%jfirst_N77256 != 0))) {
+        if ((!(%jfirst_N83960 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N77256 = 0;
+        %jfirst_N83960 = 0;
         if ((!((%l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(%this_v))) != 0))) {
             break;
         }
@@ -349,14 +349,14 @@ function InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas(%t
     %l_nextKey = "";
     %l_smallestKey = "";
     %l_index = "";
-    %jfirst_N78165 = "";
+    %jfirst_N84869 = "";
     %l_canvas = %p_canvas;
     %l_nextKey = 0;
     %l_smallestKey = 0;
     %l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(%this_v));
-    %jfirst_N78165 = 1;
+    %jfirst_N84869 = 1;
     while (1) {
-        %jfirst_N78165 = 0;
+        %jfirst_N84869 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -381,8 +381,8 @@ function InputToGameKeyMapping__m_init_1__pO__xCanvas(%this_v, %p_canvas) {
     %l_negativePlatformToGameKeyMapping = "";
     %l_smallestKey = "";
     %l_index = "";
-    %jfirst_N78690 = "";
-    %jfirst_N78840 = "";
+    %jfirst_N85394 = "";
+    %jfirst_N85544 = "";
     %l_t = "";
     %l_canvas = %p_canvas;
     while (1) {
@@ -404,9 +404,9 @@ function InputToGameKeyMapping__m_init_1__pO__xCanvas(%this_v, %p_canvas) {
                 break;
             }
             %l_index = jr_alen(%l_negativePlatformToGameKeyMapping);
-            %jfirst_N78690 = 1;
+            %jfirst_N85394 = 1;
             while (1) {
-                %jfirst_N78690 = 0;
+                %jfirst_N85394 = 0;
                 %l_index = ji(%l_index - 1);
                 if ((!((%l_index >= 0) != 0))) {
                     break;
@@ -422,9 +422,9 @@ function InputToGameKeyMapping__m_init_1__pO__xCanvas(%this_v, %p_canvas) {
             InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(%this_v, %l_negativePlatformToGameKeyMapping);
         }
         %l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(%this_v));
-        %jfirst_N78840 = 1;
+        %jfirst_N85544 = 1;
         while (1) {
-            %jfirst_N78840 = 0;
+            %jfirst_N85544 = 0;
             %l_index = ji(%l_index - 1);
             if ((!((%l_index >= 0) != 0))) {
                 break;

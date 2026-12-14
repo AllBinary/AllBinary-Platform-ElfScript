@@ -104,17 +104,17 @@ function SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(%this_v, %p_colorAs
     %l_colorAsInt = "";
     %l_basicColor = "";
     %l_index = "";
-    %jfirst_N66862 = "";
+    %jfirst_N66581 = "";
     %l_ALPHA_MASK = "";
     %l_colorAsInt = %p_colorAsInt;
     %l_basicColor = 0;
     %l_index = 0;
-    %jfirst_N66862 = 1;
+    %jfirst_N66581 = 1;
     while (1) {
-        if ((!(%jfirst_N66862 != 0))) {
+        if ((!(%jfirst_N66581 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N66862 = 0;
+        %jfirst_N66581 = 0;
         if ((!((%l_index < SmallBasicColorCacheFactory__uget_SIZE(%this_v)) != 0))) {
             break;
         }

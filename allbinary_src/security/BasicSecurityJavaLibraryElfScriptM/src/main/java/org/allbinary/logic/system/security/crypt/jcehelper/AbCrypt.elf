@@ -98,7 +98,7 @@ function AbCrypt__m_init_1__pS(%this_v, %p_keyAsString) {
         if (($jexc != 0)) {
             break;
         }
-        %l_keySpec = jm_getInstance_2__hSA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(%this_v), %l_key);
+        %l_keySpec = jm_getInstance_2__hSA__xString_byteA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(%this_v), %l_key);
         if (($jexc != 0)) {
             break;
         }
@@ -136,10 +136,15 @@ function AbCrypt__m_init_1__pS(%this_v, %p_keyAsString) {
 }
 function AbCrypt__m_encrypt_1__pA__xbyteA(%this_v, %p_array) {
     %l_array = "";
+    %jreturn_N70216 = "";
     %l_e = "";
     %l_array = %p_array;
     while (1) {
-        return jm_encrypt_1__hA(AbCrypt__uget_secretComposite(%this_v), %l_array);
+        %jreturn_N70216 = jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(%this_v), %l_array);
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N70216;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {
@@ -159,10 +164,15 @@ function AbCrypt__m_encrypt_1__pA__xbyteA(%this_v, %p_array) {
 }
 function AbCrypt__m_decrypt_1__pA__xbyteA(%this_v, %p_array) {
     %l_array = "";
+    %jreturn_N70440 = "";
     %l_e = "";
     %l_array = %p_array;
     while (1) {
-        return jm_decrypt_1__hA(AbCrypt__uget_secretComposite(%this_v), %l_array);
+        %jreturn_N70440 = jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(%this_v), %l_array);
+        if ($jexc != 0) {
+            break;
+        }
+        return %jreturn_N70440;
         break;
     }
     if ((($jexc != 0) && (jr_catch($jcid_Exception) != 0))) {

@@ -74,7 +74,7 @@ function AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableI
     %l_startIndex = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N69978 = "";
+    %jfirst_N71981 = "";
     %l_collidableInterfaceCompositeInterface2 = "";
     %l_layerManager = %p_layerManager;
     %l_collidableInterfaceCompositeInterface = %p_collidableInterfaceCompositeInterface;
@@ -84,12 +84,12 @@ function AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableI
         return 0;
     }
     %l_index = ji((%l_startIndex + 1));
-    %jfirst_N69978 = 1;
+    %jfirst_N71981 = 1;
     while (1) {
-        if ((!(%jfirst_N69978 != 0))) {
+        if ((!(%jfirst_N71981 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69978 = 0;
+        %jfirst_N71981 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

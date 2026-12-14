@@ -69,11 +69,11 @@ function CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_Bas
     %l_isLargeEnoughDisplayForBigMenu = "";
     %l_command = "";
     %l_index = "";
-    %jfirst_N73899 = "";
+    %jfirst_N76139 = "";
     %l_aBoolean = "";
     %l_textItemArray = "";
     %l_size2 = "";
-    %jfirst_N74434 = "";
+    %jfirst_N76674 = "";
     %l_vector = %p_vector;
     %l_backgroundBasicColor = %p_backgroundBasicColor;
     %l_foregroundBasicColor = %p_foregroundBasicColor;
@@ -104,12 +104,12 @@ function CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_Bas
     }
     %l_command = 0;
     %l_index = 0;
-    %jfirst_N73899 = 1;
+    %jfirst_N76139 = 1;
     while (1) {
-        if ((!(%jfirst_N73899 != 0))) {
+        if ((!(%jfirst_N76139 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N73899 = 0;
+        %jfirst_N76139 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -143,12 +143,12 @@ function CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_Bas
     }
     %l_size2 = jr_alen(%l_textItemArray);
     %l_index = 0;
-    %jfirst_N74434 = 1;
+    %jfirst_N76674 = 1;
     while (1) {
-        if ((!(%jfirst_N74434 != 0))) {
+        if ((!(%jfirst_N76674 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N74434 = 0;
+        %jfirst_N76674 = 0;
         if ((!((%l_index < %l_size2) != 0))) {
             break;
         }

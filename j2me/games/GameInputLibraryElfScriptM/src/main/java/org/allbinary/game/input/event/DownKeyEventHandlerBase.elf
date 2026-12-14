@@ -135,15 +135,15 @@ function DownKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterfac
 function DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger(%this_v, %p_eventObject) {
     %l_eventObject = "";
     %l_index = "";
-    %jfirst_N68394 = "";
+    %jfirst_N69157 = "";
     %l_playerGameInput = "";
     %l_e = "";
     %l_eventListenerInterface = "";
     %l_eventObject = %p_eventObject;
     %l_index = jm_size_0(DownKeyEventHandlerBase__uget_list(%this_v));
-    %jfirst_N68394 = 1;
+    %jfirst_N69157 = 1;
     while (1) {
-        %jfirst_N68394 = 0;
+        %jfirst_N69157 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -211,7 +211,7 @@ function DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEven
     %l_eventObject = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N69144 = "";
+    %jfirst_N69907 = "";
     %l_playerGameInput = "";
     %l_e = "";
     %l_eventListenerInterface = "";
@@ -221,9 +221,9 @@ function DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEven
         return 0;
     }
     %l_index = %l_size;
-    %jfirst_N69144 = 1;
+    %jfirst_N69907 = 1;
     while (1) {
-        %jfirst_N69144 = 0;
+        %jfirst_N69907 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -319,7 +319,7 @@ function DownKeyEventHandlerBase__m_toString_0(%this_v) {
     %l_stringBuffer = "";
     %l_eventListenerInterface = "";
     %l_index = "";
-    %jfirst_N70442 = "";
+    %jfirst_N71205 = "";
     %l_e = "";
     %l_stringBuffer = StringMaker__new_0();
     if (($jexc != 0)) {
@@ -339,12 +339,12 @@ function DownKeyEventHandlerBase__m_toString_0(%this_v) {
     }
     %l_eventListenerInterface = 0;
     %l_index = 0;
-    %jfirst_N70442 = 1;
+    %jfirst_N71205 = 1;
     while (1) {
-        if ((!(%jfirst_N70442 != 0))) {
+        if ((!(%jfirst_N71205 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70442 = 0;
+        %jfirst_N71205 = 0;
         if ((!((%l_index < jm_size_0(DownKeyEventHandlerBase__uget_list(%this_v))) != 0))) {
             break;
         }

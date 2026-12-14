@@ -223,7 +223,7 @@ function GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge(%thi
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setValue_1__hU(%l_gameConfiguration, jm_getDefaultValue_0(%l_gameConfiguration));
+    jm_setValue_1__hU__xInteger(%l_gameConfiguration, jm_getDefaultValue_0(%l_gameConfiguration));
     if (($jexc != 0)) {
         return 0;
     }
@@ -237,7 +237,7 @@ function GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameC
     %l_gameConfigurationCentral = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N81035 = "";
+    %jfirst_N80561 = "";
     %l_item = "";
     %l_gauge = "";
     %l_name = "";
@@ -257,19 +257,19 @@ function GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameC
         if (($jexc != 0)) {
             return 0;
         }
-        jm_setValue_1__hU(jgetf_COLLIDE_DAMAGE(%l_gameConfigurationCentral), jm_getValue_0(%l_gameConfiguration));
+        jm_setValue_1__hU__xInteger(jgetf_COLLIDE_DAMAGE(%l_gameConfigurationCentral), jm_getValue_0(%l_gameConfiguration));
         if (($jexc != 0)) {
             return 0;
         }
-        jm_setValue_1__hU(jgetf_ATTACK_CHALLENGE_LEVEL(%l_gameConfigurationCentral), jm_getValue_0(%l_gameConfiguration));
+        jm_setValue_1__hU__xInteger(jgetf_ATTACK_CHALLENGE_LEVEL(%l_gameConfigurationCentral), jm_getValue_0(%l_gameConfiguration));
         if (($jexc != 0)) {
             return 0;
         }
-        jm_setValue_1__hU(jgetf_DURABILITY_CHALLENGE_LEVEL(%l_gameConfigurationCentral), jm_getValue_0(%l_gameConfiguration));
+        jm_setValue_1__hU__xInteger(jgetf_DURABILITY_CHALLENGE_LEVEL(%l_gameConfigurationCentral), jm_getValue_0(%l_gameConfiguration));
         if (($jexc != 0)) {
             return 0;
         }
-        jm_setValue_1__hU(jgetf_SPEED_CHALLENGE_LEVEL(%l_gameConfigurationCentral), jm_getValue_0(%l_gameConfiguration));
+        jm_setValue_1__hU__xInteger(jgetf_SPEED_CHALLENGE_LEVEL(%l_gameConfigurationCentral), jm_getValue_0(%l_gameConfiguration));
         if (($jexc != 0)) {
             return 0;
         }
@@ -278,12 +278,12 @@ function GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameC
             return 0;
         }
         %l_index = 0;
-        %jfirst_N81035 = 1;
+        %jfirst_N80561 = 1;
         while (1) {
-            if ((!(%jfirst_N81035 != 0))) {
+            if ((!(%jfirst_N80561 != 0))) {
                 %l_index = ji((%l_index + 1));
             }
-            %jfirst_N81035 = 0;
+            %jfirst_N80561 = 0;
             if ((!((%l_index < %l_size) != 0))) {
                 break;
             }

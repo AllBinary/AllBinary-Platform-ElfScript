@@ -170,18 +170,18 @@ function CommandForm__m_addCommand_1__pO__xCommand(%this_v, %p_command) {
 function CommandForm__m_removeAllCommands_0(%this_v) {
     %l_size = "";
     %l_index = "";
-    %jfirst_N78666 = "";
+    %jfirst_N76852 = "";
     %l_size = jm_size_0(CommandForm__uget_commandStack(%this_v));
     if (($jexc != 0)) {
         return 0;
     }
     %l_index = 0;
-    %jfirst_N78666 = 1;
+    %jfirst_N76852 = 1;
     while (1) {
-        if ((!(%jfirst_N78666 != 0))) {
+        if ((!(%jfirst_N76852 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N78666 = 0;
+        %jfirst_N76852 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

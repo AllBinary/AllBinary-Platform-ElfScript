@@ -58,7 +58,7 @@ function MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int(%this_
     %l_nextTouchButtonInput = "";
     %l_gameKeyEvent = "";
     %l_index = "";
-    %jfirst_N67291 = "";
+    %jfirst_N66987 = "";
     %l_touchButtonInput = %p_touchButtonInput;
     %l_deviceId = %p_deviceId;
     %l_cancelTouchButtonInput = jm_getCancel_1__hO__xTouchButtonInput(CancelTouchButtonInputFactory__s_getInstance_0(), %l_touchButtonInput);
@@ -68,12 +68,12 @@ function MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int(%this_
     %l_nextTouchButtonInput = 0;
     %l_gameKeyEvent = 0;
     %l_index = ji((jm_size_0(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(%this_v))) - 1));
-    %jfirst_N67291 = 1;
+    %jfirst_N66987 = 1;
     while (1) {
-        if ((!(%jfirst_N67291 != 0))) {
+        if ((!(%jfirst_N66987 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N67291 = 0;
+        %jfirst_N66987 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }

@@ -224,7 +224,7 @@ function BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_Inp
     %l_inputToGameKeyMapping = "";
     %l_touchButtonInput = "";
     %l_index = "";
-    %jfirst_N71622 = "";
+    %jfirst_N70818 = "";
     %l_list = %p_list;
     %l_inputToGameKeyMapping = %p_inputToGameKeyMapping;
     jm_putF_3__hSOS(BasicTouchInputFactory__uget_logUtil(%this_v), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_size_0(%l_list))), %this_v, jr_str(jr_lit("jls_98f37eb3e7d8f3f1")));
@@ -233,12 +233,12 @@ function BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_Inp
     }
     %l_touchButtonInput = 0;
     %l_index = ji((jm_size_0(%l_list) - 1));
-    %jfirst_N71622 = 1;
+    %jfirst_N70818 = 1;
     while (1) {
-        if ((!(%jfirst_N71622 != 0))) {
+        if ((!(%jfirst_N70818 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N71622 = 0;
+        %jfirst_N70818 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }

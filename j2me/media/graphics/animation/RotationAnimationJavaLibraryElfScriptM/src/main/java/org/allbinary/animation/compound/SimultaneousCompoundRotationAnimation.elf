@@ -58,12 +58,12 @@ function SimultaneousCompoundRotationAnimation__new_2(%p_animationInterfaceArray
 function SimultaneousCompoundRotationAnimation__m_setFrame_1__pI(%this_v, %p_frameIndex) {
     %l_frameIndex = "";
     %l_index = "";
-    %jfirst_N69077 = "";
+    %jfirst_N68585 = "";
     %l_frameIndex = %p_frameIndex;
     %l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N69077 = 1;
+    %jfirst_N68585 = 1;
     while (1) {
-        %jfirst_N69077 = 0;
+        %jfirst_N68585 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -96,11 +96,11 @@ function SimultaneousCompoundRotationAnimation__m_getSize_0(%this_v) {
 }
 function SimultaneousCompoundRotationAnimation__m_previousFrame_0(%this_v) {
     %l_index = "";
-    %jfirst_N69471 = "";
+    %jfirst_N68979 = "";
     %l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N69471 = 1;
+    %jfirst_N68979 = 1;
     while (1) {
-        %jfirst_N69471 = 0;
+        %jfirst_N68979 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -118,11 +118,11 @@ function SimultaneousCompoundRotationAnimation__m_previousFrame_0(%this_v) {
 }
 function SimultaneousCompoundRotationAnimation__m_nextFrame_0(%this_v) {
     %l_index = "";
-    %jfirst_N69616 = "";
+    %jfirst_N69124 = "";
     %l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N69616 = 1;
+    %jfirst_N69124 = 1;
     while (1) {
-        %jfirst_N69616 = 0;
+        %jfirst_N69124 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -140,11 +140,11 @@ function SimultaneousCompoundRotationAnimation__m_nextFrame_0(%this_v) {
 }
 function SimultaneousCompoundRotationAnimation__m_previousRotation_0(%this_v) {
     %l_index = "";
-    %jfirst_N69772 = "";
+    %jfirst_N69280 = "";
     %l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N69772 = 1;
+    %jfirst_N69280 = 1;
     while (1) {
-        %jfirst_N69772 = 0;
+        %jfirst_N69280 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -162,11 +162,11 @@ function SimultaneousCompoundRotationAnimation__m_previousRotation_0(%this_v) {
 }
 function SimultaneousCompoundRotationAnimation__m_nextRotation_0(%this_v) {
     %l_index = "";
-    %jfirst_N69917 = "";
+    %jfirst_N69425 = "";
     %l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N69917 = 1;
+    %jfirst_N69425 = 1;
     while (1) {
-        %jfirst_N69917 = 0;
+        %jfirst_N69425 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -198,14 +198,14 @@ function SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int
     %l_x = "";
     %l_y = "";
     %l_index = "";
-    %jfirst_N70184 = "";
+    %jfirst_N69692 = "";
     %l_graphics = %p_graphics;
     %l_x = %p_x;
     %l_y = %p_y;
     %l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N70184 = 1;
+    %jfirst_N69692 = 1;
     while (1) {
-        %jfirst_N70184 = 0;
+        %jfirst_N69692 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -227,15 +227,15 @@ function SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGrap
     %l_y = "";
     %l_z = "";
     %l_index = "";
-    %jfirst_N70423 = "";
+    %jfirst_N69931 = "";
     %l_graphics = %p_graphics;
     %l_x = %p_x;
     %l_y = %p_y;
     %l_z = %p_z;
     %l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N70423 = 1;
+    %jfirst_N69931 = 1;
     while (1) {
-        %jfirst_N70423 = 0;
+        %jfirst_N69931 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -254,12 +254,12 @@ function SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGrap
 function SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection(%this_v, %p_direction) {
     %l_direction = "";
     %l_index = "";
-    %jfirst_N70690 = "";
+    %jfirst_N70198 = "";
     %l_direction = %p_direction;
     %l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N70690 = 1;
+    %jfirst_N70198 = 1;
     while (1) {
-        %jfirst_N70690 = 0;
+        %jfirst_N70198 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -278,12 +278,12 @@ function SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDi
 function SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle(%this_v, %p_angle) {
     %l_angle = "";
     %l_index = "";
-    %jfirst_N70873 = "";
+    %jfirst_N70381 = "";
     %l_angle = %p_angle;
     %l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N70873 = 1;
+    %jfirst_N70381 = 1;
     while (1) {
-        %jfirst_N70873 = 0;
+        %jfirst_N70381 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -312,12 +312,12 @@ function SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAng
 function SimultaneousCompoundRotationAnimation__m_adjustFrame_1__pI(%this_v, %p_angle) {
     %l_angle = "";
     %l_index = "";
-    %jfirst_N71153 = "";
+    %jfirst_N70661 = "";
     %l_angle = %p_angle;
     %l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N71153 = 1;
+    %jfirst_N70661 = 1;
     while (1) {
-        %jfirst_N71153 = 0;
+        %jfirst_N70661 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;
@@ -353,12 +353,12 @@ function SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__
 function SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL(%this_v, %p_gl) {
     %l_gl = "";
     %l_index = "";
-    %jfirst_N71547 = "";
+    %jfirst_N71055 = "";
     %l_gl = %p_gl;
     %l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(%this_v));
-    %jfirst_N71547 = 1;
+    %jfirst_N71055 = 1;
     while (1) {
-        %jfirst_N71547 = 0;
+        %jfirst_N71055 = 0;
         %l_index = ji(%l_index - 1);
         if ((!((%l_index >= 0) != 0))) {
             break;

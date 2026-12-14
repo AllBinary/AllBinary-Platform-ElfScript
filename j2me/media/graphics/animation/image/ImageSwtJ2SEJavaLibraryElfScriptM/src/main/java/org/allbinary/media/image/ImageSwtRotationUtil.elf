@@ -163,7 +163,7 @@ function ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int
     %l_angle = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N76648 = "";
+    %jfirst_N79098 = "";
     %l_bufferedImage = %p_bufferedImage;
     %l_numberOfFrames = %p_numberOfFrames;
     %l_totalAngle = %p_totalAngle;
@@ -174,12 +174,12 @@ function ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int
     %l_angle = 0;
     %l_size = jr_alen(%l_bufferedImageArray);
     %l_index = 0;
-    %jfirst_N76648 = 1;
+    %jfirst_N79098 = 1;
     while (1) {
-        if ((!(%jfirst_N76648 != 0))) {
+        if ((!(%jfirst_N79098 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N76648 = 0;
+        %jfirst_N79098 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -209,7 +209,7 @@ function ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(%th
     %l_rowIndex = "";
     %l_nextBufferedImage = "";
     %l_index = "";
-    %jfirst_N77638 = "";
+    %jfirst_N80088 = "";
     %l_bufferedImageArray = %p_bufferedImageArray;
     %l_columns = 9;
     %l_rows = 0;
@@ -249,12 +249,12 @@ function ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(%th
     %l_rowIndex = 0;
     %l_nextBufferedImage = 0;
     %l_index = 0;
-    %jfirst_N77638 = 1;
+    %jfirst_N80088 = 1;
     while (1) {
-        if ((!(%jfirst_N77638 != 0))) {
+        if ((!(%jfirst_N80088 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N77638 = 0;
+        %jfirst_N80088 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

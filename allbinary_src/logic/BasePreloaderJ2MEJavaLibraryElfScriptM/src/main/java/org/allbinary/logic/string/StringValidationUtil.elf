@@ -91,17 +91,17 @@ function StringValidationUtil__m_isNumber_1__pS(%this_v, %p_value) {
     %l_value = "";
     %l_numberOfDecimalPoints = "";
     %l_index = "";
-    %jfirst_N66526 = "";
+    %jfirst_N66988 = "";
     %l_digit = "";
     %l_value = %p_value;
     %l_numberOfDecimalPoints = 0;
     %l_index = 0;
-    %jfirst_N66526 = 1;
+    %jfirst_N66988 = 1;
     while (1) {
-        if ((!(%jfirst_N66526 != 0))) {
+        if ((!(%jfirst_N66988 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N66526 = 0;
+        %jfirst_N66988 = 0;
         if ((!((%l_index < jm_length_0(%l_value)) != 0))) {
             break;
         }

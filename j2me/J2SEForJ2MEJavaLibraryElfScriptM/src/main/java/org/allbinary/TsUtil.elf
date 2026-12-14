@@ -107,7 +107,7 @@ function TsUtil__m_getRecord_2__pOI__xAny_int(%this_v, %p_anyType, %p_recordId) 
     %l_recordId = "";
     %l_recordStore = "";
     %l_data = "";
-    %jtmp_N75546 = "";
+    %jtmp_N73977 = "";
     %l_anyType = %p_anyType;
     %l_recordId = %p_recordId;
     %l_recordStore = %l_anyType;
@@ -116,16 +116,16 @@ function TsUtil__m_getRecord_2__pOI__xAny_int(%this_v, %p_anyType, %p_recordId) 
     if (($jexc != 0)) {
         return 0;
     }
-    jm_getRecord_3__hIAI(%l_recordStore, %l_recordId, %l_data, 0);
+    jm_getRecord_3__hIAI__xint_byteA_int(%l_recordStore, %l_recordId, %l_data, 0);
     if (($jexc != 0)) {
         return 0;
     }
     if (((jr_alen(%l_data) < 1) != 0)) {
-        %jtmp_N75546 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+        %jtmp_N73977 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
     } else {
-        %jtmp_N75546 = %l_data;
+        %jtmp_N73977 = %l_data;
     }
-    return %jtmp_N75546;
+    return %jtmp_N73977;
     return 0;
     return 0;
 }
@@ -159,7 +159,7 @@ function TsUtil__m_equalsNotstring_2__pOO__xAny_Any(%this_v, %p_anyType, %p_obje
 function TsUtil__m_getClassClassLoader_1__pO__xAny(%this_v, %p_anyType) {
     %l_anyType = "";
     %l_anyType = %p_anyType;
-    return jm_getClassLoader_0(jr_classNameOf(%l_anyType));
+    return jm_getClassLoader_0(jr_classObject(jclass(%l_anyType)));
     return 0;
     return 0;
 }

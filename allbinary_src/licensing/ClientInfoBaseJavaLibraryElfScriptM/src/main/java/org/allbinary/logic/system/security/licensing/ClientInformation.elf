@@ -177,7 +177,7 @@ function ClientInformation__m_toHashtable_0(%this_v) {
     if (($jexc != 0)) {
         return 0;
     }
-    jm_put_2__hSU(%l_clientInfoHashtable, jgetf_OSVERSION(%l_abeClientInformationData), jm_getVersion_0(%l_genericOperatingSystem));
+    jm_put_2__hSU__xString_String(%l_clientInfoHashtable, jgetf_OSVERSION(%l_abeClientInformationData), jm_getVersion_0(%l_genericOperatingSystem));
     if (($jexc != 0)) {
         return 0;
     }
@@ -217,10 +217,10 @@ function ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayLi
     %l_size = "";
     %l_currentSize = "";
     %l_index = "";
-    %jfirst_N89949 = "";
+    %jfirst_N91239 = "";
     %l_newServerName = "";
     %l_index2 = "";
-    %jfirst_N90031 = "";
+    %jfirst_N91321 = "";
     %l_nextOldServerName = "";
     %l_list = %p_list;
     %l_size = ji((jm_size_0(%l_list) - 1));
@@ -235,12 +235,12 @@ function ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayLi
         return 1;
     }
     %l_index = %l_size;
-    %jfirst_N89949 = 1;
+    %jfirst_N91239 = 1;
     while (1) {
-        if ((!(%jfirst_N89949 != 0))) {
+        if ((!(%jfirst_N91239 != 0))) {
             %l_index = ji((%l_index - 1));
         }
-        %jfirst_N89949 = 0;
+        %jfirst_N91239 = 0;
         if ((!((%l_index >= 0) != 0))) {
             break;
         }
@@ -249,12 +249,12 @@ function ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayLi
             break;
         }
         %l_index2 = %l_currentSize;
-        %jfirst_N90031 = 1;
+        %jfirst_N91321 = 1;
         while (1) {
-            if ((!(%jfirst_N90031 != 0))) {
+            if ((!(%jfirst_N91321 != 0))) {
                 %l_index2 = ji((%l_index2 - 1));
             }
-            %jfirst_N90031 = 0;
+            %jfirst_N91321 = 0;
             if ((!((%l_index2 >= 0) != 0))) {
                 break;
             }

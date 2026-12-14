@@ -75,7 +75,7 @@ function BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(%this_v
     %l_gameKey = "";
     %l_list = "";
     %l_index = "";
-    %jfirst_N69665 = "";
+    %jfirst_N70015 = "";
     %l_selectedGameKey = %p_selectedGameKey;
     %l_selectedInput = %p_selectedInput;
     %l_gameKeyMapping = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0());
@@ -96,12 +96,12 @@ function BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(%this_v
     %l_gameKey = 0;
     %l_list = 0;
     %l_index = 0;
-    %jfirst_N69665 = 1;
+    %jfirst_N70015 = 1;
     while (1) {
-        if ((!(%jfirst_N69665 != 0))) {
+        if ((!(%jfirst_N70015 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N69665 = 0;
+        %jfirst_N70015 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
@@ -129,7 +129,7 @@ function BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(%this_v
     if (($jexc != 0)) {
         return 0;
     }
-    HelpPaintable__m_setInputInfoP_1__hA(%this_v, %l_keyInfo);
+    HelpPaintable__m_setInputInfoP_1__hA__xStringA(%this_v, %l_keyInfo);
     if (($jexc != 0)) {
         return 0;
     }
@@ -144,7 +144,7 @@ function BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(%this_v, %
     %l_key = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N70340 = "";
+    %jfirst_N70690 = "";
     %l_keyList = %p_keyList;
     %l_commonSeps = CommonSeps__s_getInstance_0();
     if (($jexc != 0)) {
@@ -161,12 +161,12 @@ function BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(%this_v, %
         return 0;
     }
     %l_index = 0;
-    %jfirst_N70340 = 1;
+    %jfirst_N70690 = 1;
     while (1) {
-        if ((!(%jfirst_N70340 != 0))) {
+        if ((!(%jfirst_N70690 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70340 = 0;
+        %jfirst_N70690 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }

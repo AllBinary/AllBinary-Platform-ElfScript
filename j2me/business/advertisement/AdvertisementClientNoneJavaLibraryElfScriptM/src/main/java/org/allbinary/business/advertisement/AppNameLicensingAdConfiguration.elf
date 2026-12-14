@@ -16,12 +16,12 @@ function AppNameLicensingAdConfiguration__initFields(%this_v) {
     return 0;
 }
 function AppNameLicensingAdConfiguration__init_0(%this_v) {
-    %jtmp_N66281 = "";
-    %jtmp_N66281 = jr_newArray(3);
-    jr_aset(%jtmp_N66281, 0, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
-    jr_aset(%jtmp_N66281, 1, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
-    jr_aset(%jtmp_N66281, 2, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
-    AdConfiguration__init_1(%this_v, %jtmp_N66281);
+    %jtmp_N65905 = "";
+    %jtmp_N65905 = jr_newArray(3);
+    jr_aset(%jtmp_N65905, 0, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    jr_aset(%jtmp_N65905, 1, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    jr_aset(%jtmp_N65905, 2, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    AdConfiguration__init_1(%this_v, %jtmp_N65905);
     if (($jexc != 0)) {
         return 0;
     }

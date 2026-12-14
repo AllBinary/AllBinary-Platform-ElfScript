@@ -80,7 +80,7 @@ function BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(%t
     if (($jexc != 0)) {
         return 0;
     }
-    jm_setVelocityWithBigDecimal_3__hOUU(BasicConstantVelocityMovement__uget_velocityProperties(%this_v), %l_speedBasicDecimal, jm_getAt_1__hI(%l_angleFactory, %l_angle), jm_getAt_1__hI(%l_angleFactory, %l_otherAngle));
+    jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle(BasicConstantVelocityMovement__uget_velocityProperties(%this_v), %l_speedBasicDecimal, jm_getAt_1__hI(%l_angleFactory, %l_angle), jm_getAt_1__hI(%l_angleFactory, %l_otherAngle));
     if (($jexc != 0)) {
         return 0;
     }

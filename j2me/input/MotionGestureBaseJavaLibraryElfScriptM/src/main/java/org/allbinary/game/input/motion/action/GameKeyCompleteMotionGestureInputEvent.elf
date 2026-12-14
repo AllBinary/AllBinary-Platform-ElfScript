@@ -90,11 +90,11 @@ function GameKeyCompleteMotionGestureInputEvent__m_update_0(%this_v) {
     %l_e = "";
     %l_commonStrings = "";
     while (1) {
-        jm_setGameKey_1__hU(%this_v, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(%this_v), jm_getId_0(jm_getMotionGestureInput_0(%this_v))));
+        jm_setGameKey_1__hU__xGameKey(%this_v, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(%this_v), jm_getId_0(jm_getMotionGestureInput_0(%this_v))));
         if (($jexc != 0)) {
             break;
         }
-        jm_setGameKeyEvent_1__hU(%this_v, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(%this_v), %this_v, jm_getGameKey_0(%this_v)));
+        jm_setGameKeyEvent_1__hU__xGameKeyEvent(%this_v, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(%this_v), %this_v, jm_getGameKey_0(%this_v)));
         if (($jexc != 0)) {
             break;
         }

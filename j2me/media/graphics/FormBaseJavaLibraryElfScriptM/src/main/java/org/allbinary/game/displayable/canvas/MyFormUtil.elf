@@ -86,7 +86,7 @@ function MyFormUtil__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) 
     %l_displayInfo = "";
     %l_features = "";
     %l_isOpenGL = "";
-    %jtmp_N77301 = "";
+    %jtmp_N69799 = "";
     %l_TOTAL_CHAR_WIDTH = "";
     %l_width = "";
     %l_pointFactory = "";
@@ -108,11 +108,11 @@ function MyFormUtil__m_updateMeasurement_1__pO__xGraphics(%this_v, %p_graphics) 
         return 0;
     }
     if ((((jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) != 0) && (%l_isOpenGL != 0)) != 0)) {
-        %jtmp_N77301 = 2;
+        %jtmp_N69799 = 2;
     } else {
-        %jtmp_N77301 = 3;
+        %jtmp_N69799 = 3;
     }
-    %l_TOTAL_CHAR_WIDTH = %jtmp_N77301;
+    %l_TOTAL_CHAR_WIDTH = %jtmp_N69799;
     if (($jexc != 0)) {
         return 0;
     }

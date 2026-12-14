@@ -61,16 +61,16 @@ function ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager(%this_v, %p_allBinar
     %l_allBinaryLayerManager = "";
     %l_size = "";
     %l_index = "";
-    %jfirst_N70209 = "";
+    %jfirst_N72221 = "";
     %l_allBinaryLayerManager = %p_allBinaryLayerManager;
     %l_size = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(%this_v));
     %l_index = 0;
-    %jfirst_N70209 = 1;
+    %jfirst_N72221 = 1;
     while (1) {
-        if ((!(%jfirst_N70209 != 0))) {
+        if ((!(%jfirst_N72221 != 0))) {
             %l_index = ji((%l_index + 1));
         }
-        %jfirst_N70209 = 0;
+        %jfirst_N72221 = 0;
         if ((!((%l_index < %l_size) != 0))) {
             break;
         }
